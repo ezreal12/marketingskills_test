@@ -1,0 +1,490 @@
+- generic [ref=f1302e1]:
+  - generic [ref=f1302e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1302e4]
+    - generic [ref=f1302e5]:
+      - main [ref=f1302e6]:
+        - generic [ref=f1302e8]:
+          - generic [ref=f1302e10]:
+            - generic [ref=f1302e11]:
+              - link "Go to Semrush home" [ref=f1302e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1302e13]
+              - navigation [ref=f1302e15]:
+                - link "My apps" [ref=f1302e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1302e18]: My apps
+                - link "Store" [ref=f1302e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1302e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1302e22]:
+              - link "Exploding Topics" [ref=f1302e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1302e25]: Exploding Topics
+            - generic [ref=f1302e26]:
+              - link "User manual" [ref=f1302e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1302e28]:
+                  - img
+                  - generic [ref=f1302e29]: User manual
+              - button "Send feedback" [ref=f1302e30] [cursor=pointer]:
+                - generic [ref=f1302e31]:
+                  - img
+                  - generic [ref=f1302e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1302e33] [cursor=pointer]:
+                - img [ref=f1302e35]
+          - iframe [active] [ref=f1302e38]:
+            - generic [ref=f1303e81]:
+              - generic [ref=f1303e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1303e83]:
+                  - link [ref=f1303e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1303e85]
+                  - link "Dashboard" [ref=f1303e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1303e105]
+                    - generic [ref=f1303e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1303e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1303e112]
+                    - generic [ref=f1303e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1303e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1303e123]
+                    - generic [ref=f1303e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1303e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1303e131]
+                    - generic [ref=f1303e135]: TikTok Insights
+                    - generic [ref=f1303e136]: BETA
+                  - link "Trend Analysis" [ref=f1303e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1303e139]
+                    - generic [ref=f1303e143]: Trend Analysis
+                    - img [ref=f1303e144]
+                  - link "Trending Startups" [ref=f1303e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1303e148]
+                    - generic [ref=f1303e151]: Trending Startups
+                  - link "Trending Products" [ref=f1303e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1303e154]
+                    - generic [ref=f1303e161]: Trending Products
+                  - link "Meta Trends" [ref=f1303e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1303e164]
+                    - generic [ref=f1303e168]: Meta Trends
+                  - link "Reports Library" [ref=f1303e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1303e171]
+                    - generic [ref=f1303e178]: Reports Library
+                  - link "API Access" [ref=f1303e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1303e181]
+                    - generic [ref=f1303e185]: API Access
+              - generic [ref=f1303e235]:
+                - generic [ref=f1303e187]:
+                  - generic [ref=f1303e188]: Trend Analysis
+                  - generic [ref=f1303e190]:
+                    - generic [ref=f1303e191] [cursor=pointer]:
+                      - img [ref=f1303e192]
+                      - button "Quantization" [ref=f1303e236]:
+                        - textbox "Search for any topic" [ref=f1303e196]: Quantization
+                    - generic [ref=f1303e197]:
+                      - button "Worldwide" [ref=f1303e199] [cursor=pointer]:
+                        - generic [ref=f1303e200]:
+                          - img [ref=f1303e201]
+                          - generic [ref=f1303e204]: Worldwide
+                        - img [ref=f1303e206]
+                      - generic [ref=f1303e207]: Search
+                  - generic [ref=f1303e283]:
+                    - generic [ref=f1303e284]: 497/500
+                    - paragraph [ref=f1303e285]: Analyses remaining
+                    - paragraph [ref=f1303e286]: Refreshes in 28 days
+                - generic [ref=f1303e238]:
+                  - generic [ref=f1303e287]:
+                    - link "Quantization 5 years 33.1K Volume +1260% Growth Quantization is a process that involves converting a continuous range of values into a finite range of discrete values, applicable in various fields such as physics, signal processing, and machine learning. In physics, it refers to the transition from classical to quantum mechanics, where certain properties take on discrete values; in signal processing, it is crucial for digitizing analog signals; and in machine learning, it reduces the precision of model parameters to improve computational efficiency. This concept is particularly beneficial for applications requiring efficient data representation and processing, such as digital communications and resource-constrained computing environments. exploding Track Topic" [ref=f1303e291] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/quantization
+                      - generic [ref=f1303e292]:
+                        - generic [ref=f1303e293]:
+                          - generic [ref=f1303e295]: Quantization
+                          - generic [ref=f1303e296]:
+                            - button "5 years" [ref=f1303e299]:
+                              - generic [ref=f1303e300]: 5 years
+                              - img [ref=f1303e301]
+                            - generic [ref=f1303e304]:
+                              - generic [ref=f1303e305]:
+                                - generic [ref=f1303e306]: 33.1K
+                                - generic [ref=f1303e307]: Volume
+                              - generic [ref=f1303e308]:
+                                - generic [ref=f1303e309]: +1260%
+                                - generic [ref=f1303e310]: Growth
+                        - generic [ref=f1303e314]:
+                          - generic [ref=f1303e315]: Quantization is a process that involves converting a continuous range of values into a finite range of discrete values, applicable in various fields such as physics, signal processing, and machine learning. In physics, it refers to the transition from classical to quantum mechanics, where certain properties take on discrete values; in signal processing, it is crucial for digitizing analog signals; and in machine learning, it reduces the precision of model parameters to improve computational efficiency. This concept is particularly beneficial for applications requiring efficient data representation and processing, such as digital communications and resource-constrained computing environments.
+                          - generic [ref=f1303e316]:
+                            - generic [ref=f1303e320]: exploding
+                            - generic [ref=f1303e323]: Track Topic
+                    - generic [ref=f1303e325]:
+                      - generic [ref=f1303e326]:
+                        - text: Channel Breakdown
+                        - img [ref=f1303e327]
+                      - generic [ref=f1303e330]:
+                        - img [ref=f1303e333]
+                        - img [ref=f1303e341]
+                        - img [ref=f1303e348]
+                        - img [ref=f1303e355]
+                        - img [ref=f1303e363]
+                        - img [ref=f1303e371]
+                        - img [ref=f1303e378]
+                        - img [ref=f1303e386]
+                  - generic [ref=f1303e392]:
+                    - generic [ref=f1303e393]:
+                      - generic [ref=f1303e394]:
+                        - img [ref=f1303e395]
+                        - generic [ref=f1303e400]: Related Trends
+                      - button "Export Related Trends Data" [ref=f1303e402] [cursor=pointer]:
+                        - img [ref=f1303e403]
+                        - text: Export Related Trends Data
+                    - generic [ref=f1303e406]:
+                      - table [ref=f1303e407]:
+                        - rowgroup [ref=f1303e408]:
+                          - row "Topic Growth (1 Year) Volume (1 Month) Track" [ref=f1303e409]:
+                            - columnheader "Topic" [ref=f1303e410]:
+                              - generic [ref=f1303e411]:
+                                - text: Topic
+                                - img [ref=f1303e414]
+                            - columnheader "Growth (1 Year)" [ref=f1303e416]:
+                              - generic [ref=f1303e418]:
+                                - generic [ref=f1303e421] [cursor=pointer]: Growth (1 Year)
+                                - img [ref=f1303e425]
+                                - button [ref=f1303e429] [cursor=pointer]:
+                                  - img [ref=f1303e431]
+                            - columnheader "Volume (1 Month)" [ref=f1303e432]:
+                              - generic [ref=f1303e434]:
+                                - generic [ref=f1303e437] [cursor=pointer]: Volume (1 Month)
+                                - img [ref=f1303e441]
+                                - button [ref=f1303e445] [cursor=pointer]:
+                                  - img [ref=f1303e447]
+                            - columnheader "Track" [ref=f1303e448]:
+                              - generic [ref=f1303e449]: Track
+                        - rowgroup [ref=f1303e450]:
+                          - row "quantization of energy +26% 2.4K Track Topic" [ref=f1303e451]:
+                            - cell "quantization of energy" [ref=f1303e452]:
+                              - generic [ref=f1303e453]: quantization of energy
+                            - cell "+26%" [ref=f1303e454]:
+                              - paragraph [ref=f1303e456]: +26%
+                            - cell "2.4K" [ref=f1303e459]:
+                              - generic [ref=f1303e460]: 2.4K
+                            - cell "Track Topic" [ref=f1303e461]:
+                              - generic [ref=f1303e464] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e465]
+                          - row "quantization pronunciation +50% 480 Track Topic" [ref=f1303e467]:
+                            - cell "quantization pronunciation" [ref=f1303e468]:
+                              - generic [ref=f1303e469]: quantization pronunciation
+                            - cell "+50%" [ref=f1303e470]:
+                              - paragraph [ref=f1303e472]: +50%
+                            - cell "480" [ref=f1303e475]:
+                              - generic [ref=f1303e476]: "480"
+                            - cell "Track Topic" [ref=f1303e477]:
+                              - generic [ref=f1303e480] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e481]
+                          - row "quantization ai +53% 260 Track Topic" [ref=f1303e483]:
+                            - cell "quantization ai" [ref=f1303e484]:
+                              - generic [ref=f1303e485]: quantization ai
+                            - cell "+53%" [ref=f1303e486]:
+                              - paragraph [ref=f1303e488]: +53%
+                            - cell "260" [ref=f1303e491]:
+                              - generic [ref=f1303e492]: "260"
+                            - cell "Track Topic" [ref=f1303e493]:
+                              - generic [ref=f1303e496] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e497]
+                          - row "quantization adc +100% 40 Track Topic" [ref=f1303e499]:
+                            - cell "quantization adc" [ref=f1303e500]:
+                              - generic [ref=f1303e501]: quantization adc
+                            - cell "+100%" [ref=f1303e502]:
+                              - paragraph [ref=f1303e504]: +100%
+                            - cell "40" [ref=f1303e507]:
+                              - generic [ref=f1303e508]: "40"
+                            - cell "Track Topic" [ref=f1303e509]:
+                              - generic [ref=f1303e512] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e513]
+                          - row "define quantization of charge +125% 3.6K Track Topic" [ref=f1303e515]:
+                            - cell "define quantization of charge" [ref=f1303e516]:
+                              - generic [ref=f1303e517]: define quantization of charge
+                            - cell "+125%" [ref=f1303e518]:
+                              - paragraph [ref=f1303e520]: +125%
+                            - cell "3.6K" [ref=f1303e523]:
+                              - generic [ref=f1303e524]: 3.6K
+                            - cell "Track Topic" [ref=f1303e525]:
+                              - generic [ref=f1303e528] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e529]
+                          - row "quantization diagram +21% 170 Track Topic" [ref=f1303e531]:
+                            - cell "quantization diagram" [ref=f1303e532]:
+                              - generic [ref=f1303e533]: quantization diagram
+                            - cell "+21%" [ref=f1303e534]:
+                              - paragraph [ref=f1303e536]: +21%
+                            - cell "170" [ref=f1303e539]:
+                              - generic [ref=f1303e540]: "170"
+                            - cell "Track Topic" [ref=f1303e541]:
+                              - generic [ref=f1303e544] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e545]
+                          - row "geometric quantization +51% 590 Track Topic" [ref=f1303e547]:
+                            - cell "geometric quantization" [ref=f1303e548]:
+                              - generic [ref=f1303e549]: geometric quantization
+                            - cell "+51%" [ref=f1303e550]:
+                              - paragraph [ref=f1303e552]: +51%
+                            - cell "590" [ref=f1303e555]:
+                              - generic [ref=f1303e556]: "590"
+                            - cell "Track Topic" [ref=f1303e557]:
+                              - generic [ref=f1303e560] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e561]
+                          - row "flux quantization in superconductors +120% 110 Track Topic" [ref=f1303e563]:
+                            - cell "flux quantization in superconductors" [ref=f1303e564]:
+                              - generic [ref=f1303e565]: flux quantization in superconductors
+                            - cell "+120%" [ref=f1303e566]:
+                              - paragraph [ref=f1303e568]: +120%
+                            - cell "110" [ref=f1303e571]:
+                              - generic [ref=f1303e572]: "110"
+                            - cell "Track Topic" [ref=f1303e573]:
+                              - generic [ref=f1303e576] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e577]
+                          - row "fp4 quantization +56% 140 Track Topic" [ref=f1303e579]:
+                            - cell "fp4 quantization" [ref=f1303e580]:
+                              - generic [ref=f1303e581]: fp4 quantization
+                            - cell "+56%" [ref=f1303e582]:
+                              - paragraph [ref=f1303e584]: +56%
+                            - cell "140" [ref=f1303e587]:
+                              - generic [ref=f1303e588]: "140"
+                            - cell "Track Topic" [ref=f1303e589]:
+                              - generic [ref=f1303e592] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e593]
+                          - row "fp8 quantization +23% 320 Track Topic" [ref=f1303e595]:
+                            - cell "fp8 quantization" [ref=f1303e596]:
+                              - generic [ref=f1303e597]: fp8 quantization
+                            - cell "+23%" [ref=f1303e598]:
+                              - paragraph [ref=f1303e600]: +23%
+                            - cell "320" [ref=f1303e603]:
+                              - generic [ref=f1303e604]: "320"
+                            - cell "Track Topic" [ref=f1303e605]:
+                              - generic [ref=f1303e608] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e609]
+                          - row "quantization formula +24% 210 Track Topic" [ref=f1303e611]:
+                            - cell "quantization formula" [ref=f1303e612]:
+                              - generic [ref=f1303e613]: quantization formula
+                            - cell "+24%" [ref=f1303e614]:
+                              - paragraph [ref=f1303e616]: +24%
+                            - cell "210" [ref=f1303e619]:
+                              - generic [ref=f1303e620]: "210"
+                            - cell "Track Topic" [ref=f1303e621]:
+                              - generic [ref=f1303e624] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e625]
+                          - row "quantization for llms +25% 50 Track Topic" [ref=f1303e627]:
+                            - cell "quantization for llms" [ref=f1303e628]:
+                              - generic [ref=f1303e629]: quantization for llms
+                            - cell "+25%" [ref=f1303e630]:
+                              - paragraph [ref=f1303e632]: +25%
+                            - cell "50" [ref=f1303e635]:
+                              - generic [ref=f1303e636]: "50"
+                            - cell "Track Topic" [ref=f1303e637]:
+                              - generic [ref=f1303e640] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e641]
+                          - row "how quantization works +150% 50 Track Topic" [ref=f1303e643]:
+                            - cell "how quantization works" [ref=f1303e644]:
+                              - generic [ref=f1303e645]: how quantization works
+                            - cell "+150%" [ref=f1303e646]:
+                              - paragraph [ref=f1303e648]: +150%
+                            - cell "50" [ref=f1303e651]:
+                              - generic [ref=f1303e652]: "50"
+                            - cell "Track Topic" [ref=f1303e653]:
+                              - generic [ref=f1303e656] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1303e657]
+                      - generic [ref=f1303e659]:
+                        - generic [ref=f1303e660]: Page 1 of 6
+                        - generic [ref=f1303e661] [cursor=pointer]:
+                          - generic [ref=f1303e662]: Next
+                          - img [ref=f1303e663]
+              - contentinfo [ref=f1303e213]:
+                - paragraph [ref=f1303e214]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1302e39]:
+          - list "유용한 링크" [ref=f1302e41]:
+            - listitem [ref=f1302e42]:
+              - link "쿠키 설정" [ref=f1302e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1302e44]:
+              - link "법률 정보" [ref=f1302e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1302e46]:
+              - link "문의하기" [ref=f1302e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1302e48] [cursor=pointer]
+        - contentinfo [ref=f1302e53]:
+          - generic [ref=f1302e54]:
+            - generic [ref=f1302e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1302e56]
+              - paragraph [ref=f1302e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1302e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1302e59]:
+              - generic [ref=f1302e60]:
+                - paragraph [ref=f1302e61]: Semrush
+                - list [ref=f1302e62]:
+                  - listitem [ref=f1302e63]:
+                    - link "Semrush One" [ref=f1302e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1302e65]:
+                    - link "기능" [ref=f1302e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1302e67]:
+                    - link "가격" [ref=f1302e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1302e69]:
+                    - link "Semrush 비교" [ref=f1302e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1302e71]:
+                    - link "성공사례" [ref=f1302e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1302e73]:
+                    - link "통계 자료 및 수치" [ref=f1302e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1302e75]:
+                    - link "제휴 프로그램" [ref=f1302e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1302e77]:
+                - paragraph [ref=f1302e78]: 추가 도구
+                - list [ref=f1302e79]:
+                  - listitem [ref=f1302e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1302e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1302e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1302e84]:
+                    - link "엔터프라이즈 SI" [ref=f1302e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1302e86]:
+                    - link "Insights24" [ref=f1302e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e88]:
+                    - link "Mfour" [ref=f1302e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e90]:
+                    - link "App Center" [ref=f1302e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e92]:
+                    - link "상위 웹사이트" [ref=f1302e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e94]:
+                    - link "무료 도구" [ref=f1302e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e96]:
+                    - link "Sensor" [ref=f1302e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1302e98]:
+                - paragraph [ref=f1302e99]: 회사
+                - list [ref=f1302e100]:
+                  - listitem [ref=f1302e101]:
+                    - link "회사 정보" [ref=f1302e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1302e103]:
+                    - link "뉴스" [ref=f1302e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1302e105]:
+                    - link "지원 가능 직무" [ref=f1302e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1302e107]:
+                    - link "파트너" [ref=f1302e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1302e109]:
+                    - link "Semrush Select" [ref=f1302e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1302e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1302e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1302e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1302e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1302e115]:
+                    - link "문의하기" [ref=f1302e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1302e117]:
+                - generic [ref=f1302e118]:
+                  - paragraph [ref=f1302e119]: 지원
+                  - list [ref=f1302e120]:
+                    - listitem [ref=f1302e121]:
+                      - link "지식 베이스" [ref=f1302e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1302e123]:
+                      - link "아카데미" [ref=f1302e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1302e125]:
+                      - link "Semrush API" [ref=f1302e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1302e127]:
+                  - paragraph [ref=f1302e128]: 업계 뉴스
+                  - list [ref=f1302e129]:
+                    - listitem [ref=f1302e130]:
+                      - link "Semrush 블로그" [ref=f1302e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1302e132]:
+                      - link "웨비나" [ref=f1302e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1302e134]:
+                      - link "앰배서더 프로그램" [ref=f1302e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1302e136]:
+              - list [ref=f1302e137]:
+                - listitem [ref=f1302e138]:
+                  - link "Semrush linkedin" [ref=f1302e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1302e140]:
+                  - link "Semrush instagram" [ref=f1302e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1302e142]:
+                  - link "Semrush tiktok" [ref=f1302e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1302e144]:
+                  - link "Semrush youtube" [ref=f1302e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1302e146]:
+                  - link "Semrush facebook" [ref=f1302e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1302e148]:
+                  - link "Semrush twitter" [ref=f1302e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1302e150]:
+                - link "Adobe" [ref=f1302e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1302e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1302e154]:
+              - listitem [ref=f1302e155]:
+                - link "개인정보처리방침" [ref=f1302e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1302e157]:
+                - link "서비스 약관" [ref=f1302e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1302e159]:
+                - link "쿠키 설정" [ref=f1302e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1302e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1302e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1302e165] [cursor=pointer]:
+    - img [ref=f1302e167]
+    - generic:
+      - img

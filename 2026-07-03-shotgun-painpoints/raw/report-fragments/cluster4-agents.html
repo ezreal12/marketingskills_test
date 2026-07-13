@@ -1,0 +1,196 @@
+    <div class="item">
+      <span class="item-id mono">C19</span>
+      <div>
+        <p class="item-title">여러 AI 에이전트가 일을 넘겨줄 때 내용을 잊어버리는 문제 방지 도구</p>
+        <p class="item-reason">Mem0·Letta가 이미 하고 있고, 추적/재현 기능은 AgentOps가 핵심상품으로 제공합니다.</p>
+        <details class="item-detail">
+          <summary>탈락 근거 전체 보기 (원본 + 카브아웃)</summary>
+          <div class="detail-body">
+            <p><strong>① 원본 각도 탈락 근거 — Method D 킬게이트 (조사일 2026-07-04, WebSearch)</strong></p>
+            <ul>
+              <li><strong>Mem0</strong> — 누적 $24M 펀딩(시드 $3.9M + Series A $20M, 2025-10, Basis Set Ventures 주도, Peak XV·GitHub Fund·YC 참여). "에이전트 메모리 레이어"로 컨텍스트/상태 유지를 정면으로 다루며, <strong>AWS가 Agent SDK 공식 메모리 프로바이더로 채택</strong>했습니다. API 호출량이 2025년 Q1 3,500만 건에서 Q3 1억8,600만 건으로 급증했습니다.</li>
+              <li><strong>Letta</strong>(구 MemGPT) — $10M 시드(Felicis Ventures 주도, 포스트밸류 $70M), Jeff Dean(Google DeepMind)·Clem Delangue(Hugging Face)가 백업.</li>
+              <li><strong>LangGraph</strong>(LangChain, 누적 $260M 펀딩·$1.25B 밸류, Series B $125M 2025-10)·<strong>CrewAI</strong>($18M Series A, Insight Partners 주도, 2024-10)가 typed state channel/shared memory object로 핸드오프 컨텍스트 관리를 프레임워크 코어에 이미 무료로 내장 — 미들웨어 스타트업이 진입해도 프레임워크 네이티브 기능과 직접 경쟁해야 합니다.</li>
+            </ul>
+            <p><strong>② 카브아웃 각도(핸드오프 실패 포렌식·재현 감사도구) 탈락 근거 — 재검증 (2026-07-04)</strong></p>
+            <p>"Mem0/Letta는 메모리 관리일 뿐, 핸드오프 실패를 사후에 재현·디버깅하는 포렌식 도구는 아니다"라는 차별화 가설로 재검증했습니다.</p>
+            <ul>
+              <li><strong>AgentOps</strong>(누적 $24M 펀딩, Google Ventures·Workday Ventures 투자)가 "session replay"(LLM콜/툴콜/멀티에이전트 인터랙션 시각적 추적) + "time-travel debugging"(체크포인트에서 rewind/replay)을 이미 핵심 상품 기능으로 제공합니다 — 카브아웃이 노리던 "포렌식/재현" 그 자체입니다.</li>
+              <li>LangSmith·Arize Phoenix·Langfuse도 handoff/멀티에이전트 가시성 + replay 메커니즘을 공식 기능으로 이미 제공 중입니다.</li>
+              <li>Retrace(retraceai.tech, "Execution Replay Engine for AI Agents")라는 신생 프로젝트도 발견됐으나 Product Hunt 단계이고 펀딩 정보가 확인되지 않아 경쟁사로 확정하지는 않았습니다 — 다만 이 각도 자체가 이미 여러 곳에서 시도되고 있다는 방증입니다.</li>
+            </ul>
+            <div class="src-list">
+              <span class="src-label">Sources</span>
+              <ul>
+                <li><a href="https://mem0.ai/series-a" target="_blank" rel="noopener">mem0.ai/series-a</a></li>
+                <li><a href="https://techcrunch.com/2025/10/28/mem0-raises-24m-from-yc-peak-xv-and-basis-set-to-build-the-memory-layer-for-ai-apps/" target="_blank" rel="noopener">TechCrunch (2025-10-28) — Mem0 $24M Series A</a></li>
+                <li><span class="no-url">Letta $10M 시드 — AgentMarketCap(2026-04) 종합, 공식 발표 원문 URL 미확인</span></li>
+                <li><a href="https://www.insightpartners.com/ideas/crewai-scaleup-ai-story/" target="_blank" rel="noopener">Insight Partners — CrewAI Series A (2024-10)</a></li>
+                <li><a href="https://fortune.com/2025/10/20/exclusive-early-ai-darling-langchain-is-now-a-unicorn-with-a-fresh-125-million-in-funding/" target="_blank" rel="noopener">Fortune (2025-10-20) — LangChain $1.25B 밸류</a></li>
+                <li><a href="https://www.agentops.ai/" target="_blank" rel="noopener">agentops.ai — session replay / time-travel debugging</a></li>
+                <li><a href="https://www.confident-ai.com/knowledge-base/compare/best-ai-agent-observability-tools-2026" target="_blank" rel="noopener">Confident AI — Best AI Agent Observability Tools 2026</a></li>
+                <li><a href="https://www.braintrust.dev/articles/best-ai-agent-debugging-tools-2026" target="_blank" rel="noopener">Braintrust — Best AI Agent Debugging Tools 2026</a></li>
+                <li><a href="https://retraceai.tech/" target="_blank" rel="noopener">retraceai.tech</a></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+      <span class="pill kill">조기탈락</span>
+    </div>
+
+    <div class="item">
+      <span class="item-id mono">C20</span>
+      <div>
+        <p class="item-title">AI 에이전트가 회사 예산 정책을 지키도록 통제하는 도구</p>
+        <p class="item-reason">Portkey, 그리고 산업맞춤형으로는 Basis가 이미 하고 있습니다.</p>
+        <details class="item-detail">
+          <summary>탈락 근거 전체 보기 (원본 + 카브아웃)</summary>
+          <div class="detail-body">
+            <p><strong>① 원본 각도 탈락 근거 — Method D 킬게이트 (조사일 2026-07-04, WebSearch)</strong></p>
+            <ul>
+              <li><strong>Portkey</strong> — 누적 $18M+ 펀딩(시드 $3M 2023 + Series A $15M, 2026-02, Elevation Capital 주도, Lightspeed 참여). "production AI용 통합 컨트롤 플레인"을 표방하며 정책기반 예산 가드레일·권한·접근경계 통제를 핵심 기능으로 명시. 2026년 펀딩 사용처를 "에이전틱 AI 거버넌스 확장(권한·아이덴티티 통제·접근경계·예산 가드레일)"으로 공식 발표했습니다.</li>
+              <li><strong>LiteLLM</strong> — 오픈소스 프록시로, 유저/팀/프로젝트 단위 예산 설정 + 키별 지출 상한을 이미 무료로 제공해 카테고리 표준처럼 광범위하게 채택돼 있습니다.</li>
+            </ul>
+            <p><strong>② 카브아웃 각도(수직산업 재무시스템 연동 예산승인 워크플로우) 탈락 근거 — 재검증 (2026-07-04)</strong></p>
+            <p>"Portkey는 범용 API 게이트웨이일 뿐이니, 특정 산업(회계·법무 등)의 실제 재무시스템과 연동한 예산 승인 워크플로우는 다르다"는 가설로 재검증했습니다.</p>
+            <ul>
+              <li><strong>Basis</strong>(AI 회계 스타트업) — 2026-02 Series B $100M, 밸류 $1.15B(Accel, GV/Google Ventures, Lloyd Blankfein 등 참여). QuickBooks/Xero/NetSuite/SAP 커넥터를 48시간 이내 연동 지원하고, 세무/감사/워크페이퍼 생성 + human-in-the-loop 승인 워크플로우를 이미 핵심 상품화했습니다. Top25 회계법인의 30%를 고객으로 확보 — 정확히 "회계 수직산업 + 재무시스템 연동 + 승인 워크플로우"에 해당하는 카브아웃입니다.</li>
+              <li><strong>BILL</strong>(공개기업, AP자동화) — 지출/승인/결제 워크플로우에 AI를 확장해, 인보이스 처리·지출관리·상인 제한·임계값 초과 시 승인 요구 등 정책기반 예산가드레일을 이미 상품화했습니다.</li>
+              <li>법무 버티컬만 놓고 보면 직접 확인된 $10M+ 경쟁사는 없었지만, 회계 버티컬만으로도 "수직산업 재무연동 예산승인"이라는 카브아웃 카테고리 전체가 이미 크라우디드하다고 판정하기에 충분했습니다.</li>
+            </ul>
+            <div class="src-list">
+              <span class="src-label">Sources</span>
+              <ul>
+                <li><a href="https://portkey.ai/blog/series-a-funding/" target="_blank" rel="noopener">portkey.ai/blog/series-a-funding (2026-02)</a></li>
+                <li><a href="https://www.truefoundry.com/blog/litellm-pricing-guide" target="_blank" rel="noopener">TrueFoundry — LiteLLM Pricing Guide</a></li>
+                <li><a href="https://siliconangle.com/2026/02/24/ai-accounting-startup-basis-secures-100m-1-15b-valuation-firms-adopt-agent-based-workflows/" target="_blank" rel="noopener">SiliconANGLE (2026-02-24) — Basis $100M/$1.15B</a></li>
+                <li><a href="https://www.getbasis.ai/" target="_blank" rel="noopener">getbasis.ai</a></li>
+                <li><a href="https://www.businesswire.com/news/home/20260224020999/en/Basis-Raises-$100M-at-a-$1.15B-Valuation" target="_blank" rel="noopener">Businesswire (2026-02-24) — Basis Raises $100M</a></li>
+                <li><a href="https://ramp.com/blog/agentic-ai/best-ai-agents-for-ap-automation" target="_blank" rel="noopener">Ramp — Best AI Agents for AP Automation</a></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+      <span class="pill kill">조기탈락</span>
+    </div>
+
+    <div class="item">
+      <span class="item-id mono">C21</span>
+      <div>
+        <p class="item-title">AI 에이전트의 개발환경/운영환경 설정 차이로 생기는 오류를 검증하는 도구</p>
+        <p class="item-reason">LangGraph가 자체 제공하고, 마이크로소프트가 아예 이 영역을 통합해버렸습니다.</p>
+        <details class="item-detail">
+          <summary>탈락 근거 전체 보기 (원본 + 카브아웃)</summary>
+          <div class="detail-body">
+            <p><strong>① 원본 각도 탈락 근거 — Method D 킬게이트 (조사일 2026-07-04, WebSearch, 로드맵 겹침 판정)</strong></p>
+            <ul>
+              <li>독립 펀딩 $10M+ 경쟁사는 검색상 확인되지 않았습니다(니치 도구라 시장 자체가 작음).</li>
+              <li>그러나 <strong>LangGraph</strong>(LangChain, 누적 $260M 펀딩·$1.25B 밸류)가 코어 오픈소스에 <code>langgraph.checkpoint.conformance</code> 모듈을 이미 내장해, <code>checkpointer_test</code>/<code>validate</code> 함수로 커스텀 체크포인터의 dev/prod 정합성 검증을 무료로 제공하고 있습니다 — C21이 풀려던 문제를 프레임워크 자체가 이미 해결한 셈입니다.</li>
+              <li>실제로 <code>langgraph dev</code>가 체크포인터 설정을 무시하고 강제로 in-memory 스토리지를 쓰는 알려진 이슈(GitHub #5790)가 있는데, LangChain이 자체 이슈트래커에서 직접 대응 중이었습니다 — 빅테크급 리소스를 가진 벤더가 자기 로드맵에서 처리 중이라는 뜻입니다.</li>
+            </ul>
+            <p><strong>② 카브아웃 각도(크로스프레임워크 체크포인터 마이그레이션 검증) 탈락 근거 — 재검증 (2026-07-04, 로드맵 겹침)</strong></p>
+            <p>"LangGraph 코어의 conformance 모듈은 LangGraph 전용이니, LangGraph↔CrewAI↔AutoGen처럼 여러 프레임워크를 넘나드는 마이그레이션 검증은 다르다"는 가설로 재검증했습니다.</p>
+            <ul>
+              <li>핵심 반전: <strong>AutoGen이 2026년 현재 maintenance mode(신규기능 없음)</strong>로 전환됐고, Microsoft가 <strong>Microsoft Agent Framework(MAF) 1.0</strong>(2026-04-03 출시)으로 AutoGen과 Semantic Kernel을 공식 통합했습니다. MAF는 기존 코드베이스를 분석해 단계별 업그레이드 플랜을 생성하고 deprecated API를 플래깅하는 <strong>공식 마이그레이션 툴</strong>을 제공하며, 체크포인팅도 모든 오케스트레이션 패턴에서 커스텀 직렬화 코드 없이 uniform하게 pause/persist/resume이 가능합니다.</li>
+              <li>즉 마이그레이션 대상 3개 프레임워크 중 하나(AutoGen)가 빅테크(Microsoft) 로드맵에 흡수됐고, 그 흡수 과정의 체크포인트/상태 마이그레이션 도구까지 Microsoft가 직접 제공하고 있습니다.</li>
+              <li><strong>Google A2A 프로토콜</strong>(2025-04 발표, 2026-04 기준 150+ 기관 참여 — Salesforce/MongoDB/ServiceNow/Accenture/Deloitte/McKinsey 등)이 프레임워크 간 상호운용성을 빅테크 주도로 표준화하는 중이라, 이 좁은 틈새 자체가 표준화 흐름에 흡수될 위험이 높다고 판단했습니다.</li>
+            </ul>
+            <div class="src-list">
+              <span class="src-label">Sources</span>
+              <ul>
+                <li><a href="https://reference.langchain.com/python/langgraph.checkpoint" target="_blank" rel="noopener">LangGraph 공식 레퍼런스 — checkpoint.conformance</a></li>
+                <li><a href="https://github.com/langchain-ai/langgraph/issues/5790" target="_blank" rel="noopener">GitHub langgraph#5790</a></li>
+                <li><a href="https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/" target="_blank" rel="noopener">Microsoft Learn — Migration guide from AutoGen</a></li>
+                <li><a href="https://devblogs.microsoft.com/agent-framework/migrate-your-semantic-kernel-and-autogen-projects-to-microsoft-agent-framework-release-candidate/" target="_blank" rel="noopener">Microsoft DevBlogs — Migrate to Agent Framework RC</a></li>
+                <li><a href="https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/" target="_blank" rel="noopener">Microsoft DevBlogs (2026-04) — Agent Framework 1.0</a></li>
+                <li><a href="https://stellagent.ai/insights/a2a-protocol-google-agent-to-agent" target="_blank" rel="noopener">Stellagent — Google A2A Protocol</a></li>
+                <li><a href="https://www.programming-helper.com/tech/agent-to-agent-protocol-2026-google-a2a-standard" target="_blank" rel="noopener">Google A2A Standard 2026 개관</a></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+      <span class="pill kill">조기탈락</span>
+    </div>
+
+    <div class="item">
+      <span class="item-id mono">C22</span>
+      <div>
+        <p class="item-title">AI 에이전트가 같은 작업을 무한반복하며 비용을 낭비하는 걸 막는 안전장치</p>
+        <p class="item-reason">Galileo 등 이미 경쟁사가 10곳 이상입니다.</p>
+        <details class="item-detail">
+          <summary>탈락 근거 전체 보기 (원본 + 카브아웃)</summary>
+          <div class="detail-body">
+            <p><strong>① 원본 각도 탈락 근거 — Method D 킬게이트 (조사일 2026-07-04, WebSearch, 펀딩액 확정)</strong></p>
+            <ul>
+              <li><strong>Galileo AI</strong> — 누적 $68M 펀딩(Series B $45M, 2024-10, Scale Venture Partners 주도, Premji Invest·Databricks Ventures·ServiceNow Ventures 참여). "Galileo Agent Control: Open Source Guardrails for Production AI" 제품 라인이 실시간 에이전트 액션 가드레일(tool error rate, action advancement/completion 등)을 이미 상품화했고, "eval-to-guardrail" 방식으로 개발단계 평가를 실시간 프로덕션 가드레일로 전환합니다. 무한루프와 직결되는 "문제성 에이전트 액션을 tool 실행 전에 차단"하는 기능도 명시돼 있습니다. 2026년 매출은 전년比 834% 성장했고 Fortune 50 고객 6곳을 확보해 유효성이 재확인됐습니다.</li>
+              <li><strong>OpenAI Agents SDK</strong>가 공식 문서에서 "Guardrails" 섹션을 통해 max-turn 제한·guardrail exception 등을 실행 엔진의 정지 조건으로 코어에 내장 — 빅테크(OpenAI)가 자사 SDK에 무한루프/가드레일 대응 기능을 이미 무료로 제공 중입니다.</li>
+              <li>참고: CodeIntegrity($4.8M 시드, 2026)·Guardrails AI($7.5M 시드, 2024-02)도 유사 문제를 다루지만 $10M 미만이라 킬 판정의 핵심 근거로는 쓰지 않았습니다.</li>
+            </ul>
+            <p><strong>② 카브아웃 각도(의미론적 루프탐지 + 멀티에이전트 교차루프 A→B→A 탐지) 탈락 근거 — 재검증 (2026-07-04, 로드맵 겹침 + 커머디티화)</strong></p>
+            <p>"Galileo·OpenAI SDK의 가드레일은 단순 반복 횟수 제한 위주이니, 의미론적으로 다른 표현이지만 기능적으로 같은 반복이나 여러 에이전트 사이를 오가는 순환(A→B→A)을 탐지하는 건 다르다"는 가설로 재검증했습니다.</p>
+            <ul>
+              <li>"Ping-pong"(에이전트 간 핸드오프 순환) 탐지는 이미 업계에서 명명·표준화된 문제이며, 오픈소스 프로젝트(openclaw 등)에 <code>generic_repeat</code>·<code>known_poll_no_progress</code>·<code>ping_pong</code>·<code>unknown_tool_repeat</code>·<code>global_circuit_breaker</code> 등 탐지 모듈이 임계값(warn=10/critical=20/circuit-breaker=30)까지 포함해 이미 무료로 구현돼 있습니다.</li>
+              <li>Galileo가 자사 블로그에서 "Semantic Textual Similarity Metric"을 다루며 Guardrail Metrics 스위트(ChainPoll, uncertainty estimation, context adherence)에 의미론적 유사도 지표를 로드맵으로 이미 확장 중임을 확인했습니다 — 카브아웃이 전제한 "단순 반복탐지 위주"라는 차별화 근거가 Galileo의 실제 방향성과 어긋났습니다.</li>
+              <li>학계(arXiv)에도 "Unsupervised Cycle Detection in Agentic Applications"(구조적+의미론적 유사도 결합)·"Trajectory Guard"(경량 이상탐지 모델) 등 정확히 이 문제를 다루는 논문이 이미 다수 존재해, 연구 성숙도가 높고 상용 관측성 플랫폼에 빠르게 흡수될 커머디티 기술 영역으로 판단했습니다.</li>
+            </ul>
+            <div class="src-list">
+              <span class="src-label">Sources</span>
+              <ul>
+                <li><a href="https://www.prnewswire.com/news-releases/galileo-raises-45m-series-b-funding-to-bring-evaluation-intelligence-to-generative-ai-teams-everywhere-302276383.html" target="_blank" rel="noopener">PR Newswire (2024-10) — Galileo Series B $45M</a></li>
+                <li><a href="https://galileo.ai/blog/best-ai-agent-observability-platforms" target="_blank" rel="noopener">Galileo Blog — Best AI Agent Observability Platforms (2026)</a></li>
+                <li><a href="https://openai.github.io/openai-agents-python/guardrails/" target="_blank" rel="noopener">OpenAI Agents SDK 공식문서 — Guardrails</a></li>
+                <li><a href="https://www.geekwire.com/2026/codeintegrity-raises-4-8m-to-put-permanent-guardrails-on-unpredictable-ai-agents/" target="_blank" rel="noopener">GeekWire (2026) — CodeIntegrity $4.8M</a></li>
+                <li><a href="https://dev.to/ayushwrite63/the-ping-pong-effect-breaking-infinite-logic-loops-in-multi-agent-ai-12ia" target="_blank" rel="noopener">dev.to — The Ping-Pong Effect</a></li>
+                <li><a href="https://github.com/openclaw/openclaw/issues/77474" target="_blank" rel="noopener">GitHub openclaw#77474</a></li>
+                <li><a href="https://galileo.ai/blog/semantic-textual-similarity-metric" target="_blank" rel="noopener">Galileo Blog — Semantic Textual Similarity Metric</a></li>
+                <li><a href="https://arxiv.org/pdf/2511.10650" target="_blank" rel="noopener">arXiv:2511.10650 — Unsupervised Cycle Detection in Agentic Applications</a></li>
+                <li><a href="https://arxiv.org/html/2601.00516v1" target="_blank" rel="noopener">arXiv:2601.00516 — Trajectory Guard</a></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+      <span class="pill kill">조기탈락</span>
+    </div>
+
+    <div class="item">
+      <span class="item-id mono">C23</span>
+      <div>
+        <p class="item-title">여러 AI 에이전트가 뭘 하고 있는지 추적하는 모니터링 도구</p>
+        <p class="item-reason">LangSmith·Arize·Galileo·AgentOps 등 4곳 이상의 큰 경쟁사가 이미 있는, 가장 혼잡한 영역이었습니다.</p>
+        <details class="item-detail">
+          <summary>탈락 근거 전체 보기 (원본 + 카브아웃)</summary>
+          <div class="detail-body">
+            <p><strong>① 원본 각도 탈락 근거 — Method D 킬게이트 (조사일 2026-07-04, WebSearch, 5개 후보 중 최고 크라우디드)</strong></p>
+            <ul>
+              <li><strong>LangSmith</strong>(LangChain) — 누적 $260M 펀딩, $1.25B 밸류(Series B $125M, 2025-10, IVP 주도, Sequoia·Benchmark·CapitalG·Sapphire Ventures 참여). 트레이스 볼륨이 전년比 12배 성장했고 2025년 매출 $16M을 기록했습니다.</li>
+              <li><strong>Arize AI</strong>(Phoenix) — $70M Series C(Adams Street Partners 주도, M12=Microsoft 벤처펀드·Datadog·PagerDuty·OMERS Ventures 참여) — "AI observability 역사상 최대 투자"로 스스로 명시. Phoenix OSS는 월 200만+ 다운로드를 기록하며 OpenAI Agents SDK·Claude Agent SDK·LangGraph·CrewAI 등 전 프레임워크를 지원합니다.</li>
+              <li><strong>Galileo AI</strong> — 누적 $68M(C22와 동일 회사), 관측성/평가 플랫폼이 본업입니다.</li>
+              <li><strong>AgentOps</strong> — $24M 펀딩, Google Ventures·Workday Ventures 백업. OpenAI/CrewAI/AutoGen/AG2/CamelAI 등 400+ LLM·프레임워크 통합을 명시합니다.</li>
+              <li><strong>Langfuse</strong> — 시드 $4.5M(La Famiglia·Lightspeed·YC)로 $10M 미만이지만, 2026-01 ClickHouse에 인수됐고 인수 시점에 Series A급 텀시트를 보유하고 있었다는 점을 참고 신호로 반영했습니다.</li>
+              <li>Arize에 Microsoft(M12)·Datadog·PagerDuty가 직접 투자한 점에서, 기존 관측성/모니터링 빅테크·대형 벤더가 이미 자본으로 이 시장에 진입했다고 판정했습니다.</li>
+            </ul>
+            <p><strong>② 카브아웃 각도 — 두 갈래로 나눠 재검증 (2026-07-04)</strong></p>
+            <p><em>(a) 규제산업 컴플라이언스 감사로그</em> — 이 서브각도만 단독으로 재검증하지 않고, 법무 아이디어(C17 감사로그 + C29 법률사무소 온프레미스 + C34 AI 법률리서치)와 결합한 별도 트랙에서 함께 검증했습니다. 결과는 <strong>PASS</strong>: 소형 로펌·솔로 변호사 대상 "온프레미스 AI법률리서치 + 감사로그" 결합에서, 감사로그·프로버넌스(누가 어떤 문서에서 답변이 나왔는지 추적)를 소형펌 온프레미스와 결합한 펀딩 $10M+ 경쟁사는 발견되지 않았습니다(Alexi $15M·LEGALFLY €15M+는 중~대형 로펌이 주력이라는 다수 출처 일치). 이 서브각도는 <strong>최종 3개 생존 후보 중 하나인 "소형 법률사무소·1인 변호사 전용 온프레미스 AI법률검색 + 감사로그" 후보의 구성요소로 흡수돼 살아남았습니다</strong> — C23 자체는 킬됐지만, 감사로그 아이디어는 죽지 않았다는 뜻입니다.</p>
+            <p><em>(b) 에어갭/온디바이스 로컬 트레이싱</em> — 이 서브각도는 별도로 재검증했고 <strong>KILL</strong>입니다. <strong>LangSmith 자신이 이미 self-hosted/BYOC 배포를 공식 지원</strong>합니다: Helm chart 0.12.33+ 기반 자체 호스팅 인스턴스에서 70+ 관리작업을 추적하는 감사로그를 OCSF 1.7.0 포맷(Splunk/Datadog SIEM 호환)으로 제공하고, Kubernetes 클러스터(AWS/GCP/Azure) 자체 호스팅으로 "데이터가 perimeter를 벗어나지 않음"을 명시하며, EU AI Act 대응을 위한 LangSmith EU 리전도 별도로 운영 중입니다. <strong>Bifrost</strong>(LLM/MCP/Agents 통합 게이트웨이)도 "규제산업 및 엄격한 엔터프라이즈 요구사항을 위해 설계됨"을 표방하며 에어갭 배포·VPC 격리·온프레미스 인프라 지원을 공식화했고, <strong>TrueFoundry 게이트웨이</strong>도 OpenTelemetry 네이티브로 에어갭 배포 시 벤더 클라우드로 데이터를 보내지 않고 로컬 Prometheus/Loki로 관측성 데이터를 emit합니다. "클라우드 SaaS뿐"이라는 카브아웃의 최초 차별화 전제 자체가 2026년 기준 사실이 아니게 됐습니다.</p>
+            <div class="src-list">
+              <span class="src-label">Sources</span>
+              <ul>
+                <li><a href="https://fortune.com/2025/10/20/exclusive-early-ai-darling-langchain-is-now-a-unicorn-with-a-fresh-125-million-in-funding/" target="_blank" rel="noopener">Fortune (2025-10-20) — LangChain $1.25B 밸류</a></li>
+                <li><a href="https://arize.com/blog/arize-ai-raises-70m-series-c-to-build-the-gold-standard-for-ai-evaluation-observability/" target="_blank" rel="noopener">Arize Blog — $70M Series C</a></li>
+                <li><a href="https://tracxn.com/d/companies/langfuse/" target="_blank" rel="noopener">Tracxn — Langfuse (ClickHouse 인수, 2026-01)</a></li>
+                <li><a href="https://docs.langchain.com/langsmith/audit-logs" target="_blank" rel="noopener">LangChain Docs — LangSmith Audit Logs</a></li>
+                <li><a href="https://support.langchain.com/articles/5478528798-enabling-audit-logs-in-self-hosted-langsmith" target="_blank" rel="noopener">LangChain Support — Enabling Audit Logs in Self-Hosted LangSmith</a></li>
+                <li><a href="https://www.langchain.com/blog/langsmith-langchain-oss-eu-ai-act" target="_blank" rel="noopener">LangChain Blog — LangSmith & EU AI Act</a></li>
+                <li><a href="https://www.getmaxim.ai/articles/5-best-open-source-llm-gateways-for-self-hosted-deployments-in-2026/" target="_blank" rel="noopener">Maxim AI — Best Open Source LLM Gateways 2026 (Bifrost)</a></li>
+                <li><a href="https://www.truefoundry.com/blog/air-gapped-ai-deploying-enterprise-llms-in-highly-regulated-industries" target="_blank" rel="noopener">TrueFoundry Blog — Air-Gapped AI Deployment</a></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+      <span class="pill kill">조기탈락</span>
+    </div>

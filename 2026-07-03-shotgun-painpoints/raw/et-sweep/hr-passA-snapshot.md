@@ -1,0 +1,813 @@
+- generic [active] [ref=f379e1]:
+  - generic [ref=f379e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f379e4]
+    - generic [ref=f379e5]:
+      - main [ref=f379e6]:
+        - generic [ref=f379e8]:
+          - generic [ref=f379e10]:
+            - generic [ref=f379e11]:
+              - link "Go to Semrush home" [ref=f379e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f379e13]
+              - navigation [ref=f379e15]:
+                - link "My apps" [ref=f379e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f379e18]: My apps
+                - link "Store" [ref=f379e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f379e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f379e22]:
+              - link "Exploding Topics" [ref=f379e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f379e25]: Exploding Topics
+            - generic [ref=f379e26]:
+              - link "User manual" [ref=f379e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f379e28]:
+                  - img
+                  - generic [ref=f379e29]: User manual
+              - button "Send feedback" [ref=f379e30] [cursor=pointer]:
+                - generic [ref=f379e31]:
+                  - img
+                  - generic [ref=f379e32]: Send feedback
+              - button "Open the app settings menu" [ref=f379e33] [cursor=pointer]:
+                - img [ref=f379e35]
+          - iframe [ref=f379e38]:
+            - generic [ref=f380e81]:
+              - generic [ref=f380e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f380e83]:
+                  - link [ref=f380e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f380e85]
+                  - link "Dashboard" [ref=f380e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f380e105]
+                    - generic [ref=f380e109]: Dashboard
+                  - link "Trend Tracking" [ref=f380e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f380e112]
+                    - generic [ref=f380e120]: Trend Tracking
+                  - link "Trends Database" [ref=f380e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f380e123]
+                    - generic [ref=f380e128]: Trends Database
+                    - img [ref=f380e129]
+                  - link "TikTok Insights BETA" [ref=f380e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f380e133]
+                    - generic [ref=f380e137]: TikTok Insights
+                    - generic [ref=f380e138]: BETA
+                  - link "Trend Analysis" [ref=f380e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f380e141]
+                    - generic [ref=f380e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f380e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f380e148]
+                    - generic [ref=f380e151]: Trending Startups
+                  - link "Trending Products" [ref=f380e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f380e154]
+                    - generic [ref=f380e161]: Trending Products
+                  - link "Meta Trends" [ref=f380e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f380e164]
+                    - generic [ref=f380e168]: Meta Trends
+                  - link "Reports Library" [ref=f380e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f380e171]
+                    - generic [ref=f380e178]: Reports Library
+                  - link "API Access" [ref=f380e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f380e181]
+                    - generic [ref=f380e185]: API Access
+              - generic [ref=f380e186]:
+                - generic [ref=f380e187]:
+                  - link "Database" [ref=f380e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f380e189]: /
+                  - generic [ref=f380e190]: Human Resources
+                - generic [ref=f380e191]:
+                  - generic [ref=f380e192]: Human Resources Topics
+                  - button "Export Trend Data to CSV" [ref=f380e194] [cursor=pointer]:
+                    - img [ref=f380e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f380e199]:
+                  - generic [ref=f380e200]:
+                    - generic [ref=f380e201]: Sort By
+                    - generic [ref=f380e206] [cursor=pointer]:
+                      - generic [ref=f380e207]: Growth
+                      - img [ref=f380e208]
+                  - generic [ref=f380e210]:
+                    - generic [ref=f380e211]: Timeframe
+                    - generic [ref=f380e216] [cursor=pointer]:
+                      - generic [ref=f380e217]: 5 years
+                      - img [ref=f380e218]
+                  - generic [ref=f380e220]:
+                    - generic [ref=f380e221]: Growth
+                    - generic [ref=f380e226] [cursor=pointer]:
+                      - generic [ref=f380e227]: exploding
+                      - img [ref=f380e228]
+                  - generic [ref=f380e230]:
+                    - generic [ref=f380e231]: Type
+                    - generic [ref=f380e236] [cursor=pointer]:
+                      - generic [ref=f380e237]: brands
+                      - img [ref=f380e238]
+                  - generic [ref=f380e240]:
+                    - generic [ref=f380e241]: Volatility
+                    - generic [ref=f380e246] [cursor=pointer]:
+                      - generic [ref=f380e247]: Volatile + Stable
+                      - img [ref=f380e248]
+                - generic [ref=f380e251]:
+                  - link "workwhile 6.6K Volume +9400% Growth Hourly labor technology platform that matches workers to shifts based on their skills, schedule, and location. WorkWhile leverages cognitive science and other technologies to optimize the matching process, ensuring efficient and suitable job placements. This platform primarily benefits hourly workers seeking flexible employment opportunities and employers looking for reliable, skilled labor. Track Topic" [ref=f380e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/workwhile
+                    - link "workwhile 6.6K Volume +9400% Growth Hourly labor technology platform that matches workers to shifts based on their skills, schedule, and location. WorkWhile leverages cognitive science and other technologies to optimize the matching process, ensuring efficient and suitable job placements. This platform primarily benefits hourly workers seeking flexible employment opportunities and employers looking for reliable, skilled labor. Track Topic" [ref=f380e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/workwhile
+                      - generic [ref=f380e255]:
+                        - generic [ref=f380e256]:
+                          - generic [ref=f380e258]: workwhile
+                          - generic [ref=f380e261]:
+                            - generic [ref=f380e262]:
+                              - generic [ref=f380e263]: 6.6K
+                              - generic [ref=f380e264]: Volume
+                            - generic [ref=f380e265]:
+                              - generic [ref=f380e266]: +9400%
+                              - generic [ref=f380e267]: Growth
+                        - generic [ref=f380e271]:
+                          - generic [ref=f380e272]: Hourly labor technology platform that matches workers to shifts based on their skills, schedule, and location. WorkWhile leverages cognitive science and other technologies to optimize the matching process, ensuring efficient and suitable job placements. This platform primarily benefits hourly workers seeking flexible employment opportunities and employers looking for reliable, skilled labor.
+                          - generic [ref=f380e276]: Track Topic
+                  - link "Prospeo 27.1K Volume +8000% Growth Computer consulting company in Radom, Poland, specializing in implementing Comarch ERP systems to help businesses manage their operations efficiently. Prospeo provides end-to-end support from initial planning to post-implementation and has received several industry awards, distinguishing itself through comprehensive service and recognized expertise. The company primarily targets businesses seeking efficient and reliable ERP solutions to streamline their operations. Track Topic" [ref=f380e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/prospeo
+                    - link "Prospeo 27.1K Volume +8000% Growth Computer consulting company in Radom, Poland, specializing in implementing Comarch ERP systems to help businesses manage their operations efficiently. Prospeo provides end-to-end support from initial planning to post-implementation and has received several industry awards, distinguishing itself through comprehensive service and recognized expertise. The company primarily targets businesses seeking efficient and reliable ERP solutions to streamline their operations. Track Topic" [ref=f380e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/prospeo
+                      - generic [ref=f380e280]:
+                        - generic [ref=f380e281]:
+                          - generic [ref=f380e283]: Prospeo
+                          - generic [ref=f380e286]:
+                            - generic [ref=f380e287]:
+                              - generic [ref=f380e288]: 27.1K
+                              - generic [ref=f380e289]: Volume
+                            - generic [ref=f380e290]:
+                              - generic [ref=f380e291]: +8000%
+                              - generic [ref=f380e292]: Growth
+                        - generic [ref=f380e296]:
+                          - generic [ref=f380e297]: Computer consulting company in Radom, Poland, specializing in implementing Comarch ERP systems to help businesses manage their operations efficiently. Prospeo provides end-to-end support from initial planning to post-implementation and has received several industry awards, distinguishing itself through comprehensive service and recognized expertise. The company primarily targets businesses seeking efficient and reliable ERP solutions to streamline their operations.
+                          - generic [ref=f380e301]: Track Topic
+                  - link "Agent AI 301K Volume +7600% Growth Agent.ai is a professional network and marketplace for AI agents, enabling users to build, discover, and deploy autonomous software agents that perform real work. It offers a no-code, drag‑and‑drop platform leveraging frontier LLMs (OpenAI, Google, Anthropic, Mistral) and integrates with various data sources, allowing both technical and non‑technical users to create sophisticated agents . The platform is designed for professionals, businesses, and developers seeking to automate workflows, improve productivity, and tap into the growing agentic AI ecosystem. Sources Track Topic" [ref=f380e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/agent-ai
+                    - link "Agent AI 301K Volume +7600% Growth Agent.ai is a professional network and marketplace for AI agents, enabling users to build, discover, and deploy autonomous software agents that perform real work. It offers a no-code, drag‑and‑drop platform leveraging frontier LLMs (OpenAI, Google, Anthropic, Mistral) and integrates with various data sources, allowing both technical and non‑technical users to create sophisticated agents . The platform is designed for professionals, businesses, and developers seeking to automate workflows, improve productivity, and tap into the growing agentic AI ecosystem. Sources Track Topic" [ref=f380e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/agent-ai
+                      - generic [ref=f380e305]:
+                        - generic [ref=f380e306]:
+                          - generic [ref=f380e308]: Agent AI
+                          - generic [ref=f380e311]:
+                            - generic [ref=f380e312]:
+                              - generic [ref=f380e313]: 301K
+                              - generic [ref=f380e314]: Volume
+                            - generic [ref=f380e315]:
+                              - generic [ref=f380e316]: +7600%
+                              - generic [ref=f380e317]: Growth
+                        - generic [ref=f380e321]:
+                          - generic [ref=f380e322]: Agent.ai is a professional network and marketplace for AI agents, enabling users to build, discover, and deploy autonomous software agents that perform real work. It offers a no-code, drag‑and‑drop platform leveraging frontier LLMs (OpenAI, Google, Anthropic, Mistral) and integrates with various data sources, allowing both technical and non‑technical users to create sophisticated agents . The platform is designed for professionals, businesses, and developers seeking to automate workflows, improve productivity, and tap into the growing agentic AI ecosystem. Sources
+                          - generic [ref=f380e326]: Track Topic
+                  - link "Team ai 3.6K Volume +7000% Growth Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. Track Topic" [ref=f380e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/team-ai
+                    - link "Team ai 3.6K Volume +7000% Growth Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. Track Topic" [ref=f380e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/team-ai
+                      - generic [ref=f380e330]:
+                        - generic [ref=f380e331]:
+                          - generic [ref=f380e333]: Team ai
+                          - generic [ref=f380e336]:
+                            - generic [ref=f380e337]:
+                              - generic [ref=f380e338]: 3.6K
+                              - generic [ref=f380e339]: Volume
+                            - generic [ref=f380e340]:
+                              - generic [ref=f380e341]: +7000%
+                              - generic [ref=f380e342]: Growth
+                        - generic [ref=f380e346]:
+                          - generic [ref=f380e347]: Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities.
+                          - generic [ref=f380e351]: Track Topic
+                  - link "Growthspace 1K Volume +6600% Growth Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions. Track Topic" [ref=f380e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/growthspace
+                    - link "Growthspace 1K Volume +6600% Growth Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions. Track Topic" [ref=f380e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/growthspace
+                      - generic [ref=f380e355]:
+                        - generic [ref=f380e356]:
+                          - generic [ref=f380e358]: Growthspace
+                          - generic [ref=f380e361]:
+                            - generic [ref=f380e362]:
+                              - generic [ref=f380e363]: 1K
+                              - generic [ref=f380e364]: Volume
+                            - generic [ref=f380e365]:
+                              - generic [ref=f380e366]: +6600%
+                              - generic [ref=f380e367]: Growth
+                        - generic [ref=f380e371]:
+                          - generic [ref=f380e372]: Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions.
+                          - generic [ref=f380e376]: Track Topic
+                  - link "Work AI 12.1K Volume +5400% Growth Comprehensive employee experience app designed to connect frontline, remote, and onsite workforce. It provides mobile access to an internal social media platform, facilitating better communication and engagement among employees. The app is targeted at organizations looking to enhance overall employee experience by offering tools and features that support connectivity and collaboration. Track Topic" [ref=f380e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/work-ai
+                    - link "Work AI 12.1K Volume +5400% Growth Comprehensive employee experience app designed to connect frontline, remote, and onsite workforce. It provides mobile access to an internal social media platform, facilitating better communication and engagement among employees. The app is targeted at organizations looking to enhance overall employee experience by offering tools and features that support connectivity and collaboration. Track Topic" [ref=f380e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/work-ai
+                      - generic [ref=f380e380]:
+                        - generic [ref=f380e381]:
+                          - generic [ref=f380e383]: Work AI
+                          - generic [ref=f380e386]:
+                            - generic [ref=f380e387]:
+                              - generic [ref=f380e388]: 12.1K
+                              - generic [ref=f380e389]: Volume
+                            - generic [ref=f380e390]:
+                              - generic [ref=f380e391]: +5400%
+                              - generic [ref=f380e392]: Growth
+                        - generic [ref=f380e396]:
+                          - generic [ref=f380e397]: Comprehensive employee experience app designed to connect frontline, remote, and onsite workforce. It provides mobile access to an internal social media platform, facilitating better communication and engagement among employees. The app is targeted at organizations looking to enhance overall employee experience by offering tools and features that support connectivity and collaboration.
+                          - generic [ref=f380e401]: Track Topic
+                  - link "People AI 4.4K Volume +5300% Growth People.ai is a revenue intelligence platform that leverages artificial intelligence to improve sales productivity and optimize revenue operations. The platform aggregates data from various sales and customer engagement sources to provide actionable insights, automate data entry, and identify opportunities for business growth. People.ai primarily serves sales teams, revenue operations professionals, and enterprises aiming to enhance sales performance and improve forecasting accuracy. Track Topic" [ref=f380e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/people-ai
+                    - link "People AI 4.4K Volume +5300% Growth People.ai is a revenue intelligence platform that leverages artificial intelligence to improve sales productivity and optimize revenue operations. The platform aggregates data from various sales and customer engagement sources to provide actionable insights, automate data entry, and identify opportunities for business growth. People.ai primarily serves sales teams, revenue operations professionals, and enterprises aiming to enhance sales performance and improve forecasting accuracy. Track Topic" [ref=f380e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/people-ai
+                      - generic [ref=f380e405]:
+                        - generic [ref=f380e406]:
+                          - generic [ref=f380e408]: People AI
+                          - generic [ref=f380e411]:
+                            - generic [ref=f380e412]:
+                              - generic [ref=f380e413]: 4.4K
+                              - generic [ref=f380e414]: Volume
+                            - generic [ref=f380e415]:
+                              - generic [ref=f380e416]: +5300%
+                              - generic [ref=f380e417]: Growth
+                        - generic [ref=f380e421]:
+                          - generic [ref=f380e422]: People.ai is a revenue intelligence platform that leverages artificial intelligence to improve sales productivity and optimize revenue operations. The platform aggregates data from various sales and customer engagement sources to provide actionable insights, automate data entry, and identify opportunities for business growth. People.ai primarily serves sales teams, revenue operations professionals, and enterprises aiming to enhance sales performance and improve forecasting accuracy.
+                          - generic [ref=f380e426]: Track Topic
+                  - link "Tapcheck 27.1K Volume +4900% Growth Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday. Track Topic" [ref=f380e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tapcheck
+                    - link "Tapcheck 27.1K Volume +4900% Growth Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday. Track Topic" [ref=f380e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tapcheck
+                      - generic [ref=f380e430]:
+                        - generic [ref=f380e431]:
+                          - generic [ref=f380e433]: Tapcheck
+                          - generic [ref=f380e436]:
+                            - generic [ref=f380e437]:
+                              - generic [ref=f380e438]: 27.1K
+                              - generic [ref=f380e439]: Volume
+                            - generic [ref=f380e440]:
+                              - generic [ref=f380e441]: +4900%
+                              - generic [ref=f380e442]: Growth
+                        - generic [ref=f380e446]:
+                          - generic [ref=f380e447]: Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday.
+                          - generic [ref=f380e451]: Track Topic
+                  - link "Attio 74K Volume +3100% Growth Software company based in London, England, specializing in a customizable and collaborative customer relationship management (CRM) tool. The CRM is data-driven and designed to support collaboration among users, offering features that enhance team productivity and data management. Attio primarily targets businesses and teams looking for a flexible and collaborative CRM solution to improve their customer relationship management processes. Track Topic" [ref=f380e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/attio
+                    - link "Attio 74K Volume +3100% Growth Software company based in London, England, specializing in a customizable and collaborative customer relationship management (CRM) tool. The CRM is data-driven and designed to support collaboration among users, offering features that enhance team productivity and data management. Attio primarily targets businesses and teams looking for a flexible and collaborative CRM solution to improve their customer relationship management processes. Track Topic" [ref=f380e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/attio
+                      - generic [ref=f380e455]:
+                        - generic [ref=f380e456]:
+                          - generic [ref=f380e458]: Attio
+                          - generic [ref=f380e461]:
+                            - generic [ref=f380e462]:
+                              - generic [ref=f380e463]: 74K
+                              - generic [ref=f380e464]: Volume
+                            - generic [ref=f380e465]:
+                              - generic [ref=f380e466]: +3100%
+                              - generic [ref=f380e467]: Growth
+                        - generic [ref=f380e471]:
+                          - generic [ref=f380e472]: Software company based in London, England, specializing in a customizable and collaborative customer relationship management (CRM) tool. The CRM is data-driven and designed to support collaboration among users, offering features that enhance team productivity and data management. Attio primarily targets businesses and teams looking for a flexible and collaborative CRM solution to improve their customer relationship management processes.
+                          - generic [ref=f380e476]: Track Topic
+                  - link "Inclusion score 10 Volume +2850% Growth Metric that represents the level of inclusion felt by individuals within an organization or a specific group. It allows for the comparison of inclusion levels across different groups and helps track changes in inclusion over time, providing valuable insights for improving diversity and inclusion initiatives. The Inclusion score is particularly useful for HR professionals, diversity officers, and organizational leaders aiming to foster a more inclusive workplace environment. Track Topic" [ref=f380e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/inclusion-score
+                    - link "Inclusion score 10 Volume +2850% Growth Metric that represents the level of inclusion felt by individuals within an organization or a specific group. It allows for the comparison of inclusion levels across different groups and helps track changes in inclusion over time, providing valuable insights for improving diversity and inclusion initiatives. The Inclusion score is particularly useful for HR professionals, diversity officers, and organizational leaders aiming to foster a more inclusive workplace environment. Track Topic" [ref=f380e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/inclusion-score
+                      - generic [ref=f380e480]:
+                        - generic [ref=f380e481]:
+                          - generic [ref=f380e483]: Inclusion score
+                          - generic [ref=f380e486]:
+                            - generic [ref=f380e487]:
+                              - generic [ref=f380e488]: "10"
+                              - generic [ref=f380e489]: Volume
+                            - generic [ref=f380e490]:
+                              - generic [ref=f380e491]: +2850%
+                              - generic [ref=f380e492]: Growth
+                        - generic [ref=f380e496]:
+                          - generic [ref=f380e497]: Metric that represents the level of inclusion felt by individuals within an organization or a specific group. It allows for the comparison of inclusion levels across different groups and helps track changes in inclusion over time, providing valuable insights for improving diversity and inclusion initiatives. The Inclusion score is particularly useful for HR professionals, diversity officers, and organizational leaders aiming to foster a more inclusive workplace environment.
+                          - generic [ref=f380e501]: Track Topic
+                  - link "youscience 90.5K Volume +2400% Growth YouScience is an educational technology platform that combines aptitude-based assessments with career and college readiness tools. It differentiates itself by using short brain-game exercises grounded in over 50 years of aptitude research to identify users' natural strengths and intelligently match them to in-demand careers and industry-recognized certifications Track Topic" [ref=f380e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/youscience
+                    - link "youscience 90.5K Volume +2400% Growth YouScience is an educational technology platform that combines aptitude-based assessments with career and college readiness tools. It differentiates itself by using short brain-game exercises grounded in over 50 years of aptitude research to identify users' natural strengths and intelligently match them to in-demand careers and industry-recognized certifications Track Topic" [ref=f380e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/youscience
+                      - generic [ref=f380e505]:
+                        - generic [ref=f380e506]:
+                          - generic [ref=f380e508]: youscience
+                          - generic [ref=f380e511]:
+                            - generic [ref=f380e512]:
+                              - generic [ref=f380e513]: 90.5K
+                              - generic [ref=f380e514]: Volume
+                            - generic [ref=f380e515]:
+                              - generic [ref=f380e516]: +2400%
+                              - generic [ref=f380e517]: Growth
+                        - generic [ref=f380e521]:
+                          - generic [ref=f380e522]: YouScience is an educational technology platform that combines aptitude-based assessments with career and college readiness tools. It differentiates itself by using short brain-game exercises grounded in over 50 years of aptitude research to identify users' natural strengths and intelligently match them to in-demand careers and industry-recognized certifications
+                          - generic [ref=f380e526]: Track Topic
+                  - link "Code of talent 2.4K Volume +2200% Growth Software company based in Bucharest, Romania, offering an award-winning micro-learning platform. The platform leverages AI technology to create personalized and relevant content for corporate learners, enhancing engagement and effectiveness. It primarily targets businesses seeking impactful and efficient learning solutions for their employees. Track Topic" [ref=f380e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/code-of-talent
+                    - link "Code of talent 2.4K Volume +2200% Growth Software company based in Bucharest, Romania, offering an award-winning micro-learning platform. The platform leverages AI technology to create personalized and relevant content for corporate learners, enhancing engagement and effectiveness. It primarily targets businesses seeking impactful and efficient learning solutions for their employees. Track Topic" [ref=f380e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/code-of-talent
+                      - generic [ref=f380e530]:
+                        - generic [ref=f380e531]:
+                          - generic [ref=f380e533]: Code of talent
+                          - generic [ref=f380e536]:
+                            - generic [ref=f380e537]:
+                              - generic [ref=f380e538]: 2.4K
+                              - generic [ref=f380e539]: Volume
+                            - generic [ref=f380e540]:
+                              - generic [ref=f380e541]: +2200%
+                              - generic [ref=f380e542]: Growth
+                        - generic [ref=f380e546]:
+                          - generic [ref=f380e547]: Software company based in Bucharest, Romania, offering an award-winning micro-learning platform. The platform leverages AI technology to create personalized and relevant content for corporate learners, enhancing engagement and effectiveness. It primarily targets businesses seeking impactful and efficient learning solutions for their employees.
+                          - generic [ref=f380e551]: Track Topic
+                  - link "Eightfold AI 14.8K Volume +2167% Growth Company that provides software solutions focused on talent intelligence, aiming to help organizations hire and develop people to their highest potential. Eightfold AI differentiates itself by leveraging artificial intelligence and machine learning to match candidates with job opportunities and to offer personalized career development insights. The platform is targeted at businesses and HR professionals seeking to optimize their talent acquisition and management processes globally. Track Topic" [ref=f380e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/eightfold-ai
+                    - link "Eightfold AI 14.8K Volume +2167% Growth Company that provides software solutions focused on talent intelligence, aiming to help organizations hire and develop people to their highest potential. Eightfold AI differentiates itself by leveraging artificial intelligence and machine learning to match candidates with job opportunities and to offer personalized career development insights. The platform is targeted at businesses and HR professionals seeking to optimize their talent acquisition and management processes globally. Track Topic" [ref=f380e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/eightfold-ai
+                      - generic [ref=f380e555]:
+                        - generic [ref=f380e556]:
+                          - generic [ref=f380e558]: Eightfold AI
+                          - generic [ref=f380e561]:
+                            - generic [ref=f380e562]:
+                              - generic [ref=f380e563]: 14.8K
+                              - generic [ref=f380e564]: Volume
+                            - generic [ref=f380e565]:
+                              - generic [ref=f380e566]: +2167%
+                              - generic [ref=f380e567]: Growth
+                        - generic [ref=f380e571]:
+                          - generic [ref=f380e572]: Company that provides software solutions focused on talent intelligence, aiming to help organizations hire and develop people to their highest potential. Eightfold AI differentiates itself by leveraging artificial intelligence and machine learning to match candidates with job opportunities and to offer personalized career development insights. The platform is targeted at businesses and HR professionals seeking to optimize their talent acquisition and management processes globally.
+                          - generic [ref=f380e576]: Track Topic
+                  - link "Premier staff 9.9K Volume +1600% Growth Premier Staff is a U.S.-based event staffing agency specializing in providing professional personnel for various events, including corporate functions, private parties, and promotional activities. Founded in 2018 and headquartered in West Hollywood, California, the company offers a diverse range of skilled staff, such as bartenders, brand ambassadors, catering staff, production assistants, and models, ensuring tailored solutions for each client's unique event needs. Premier Staff primarily serves event organizers, corporate clients, and individuals seeking reliable and professional staffing services to enhance their events' success Track Topic" [ref=f380e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/premier-staff
+                    - link "Premier staff 9.9K Volume +1600% Growth Premier Staff is a U.S.-based event staffing agency specializing in providing professional personnel for various events, including corporate functions, private parties, and promotional activities. Founded in 2018 and headquartered in West Hollywood, California, the company offers a diverse range of skilled staff, such as bartenders, brand ambassadors, catering staff, production assistants, and models, ensuring tailored solutions for each client's unique event needs. Premier Staff primarily serves event organizers, corporate clients, and individuals seeking reliable and professional staffing services to enhance their events' success Track Topic" [ref=f380e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/premier-staff
+                      - generic [ref=f380e580]:
+                        - generic [ref=f380e581]:
+                          - generic [ref=f380e583]: Premier staff
+                          - generic [ref=f380e586]:
+                            - generic [ref=f380e587]:
+                              - generic [ref=f380e588]: 9.9K
+                              - generic [ref=f380e589]: Volume
+                            - generic [ref=f380e590]:
+                              - generic [ref=f380e591]: +1600%
+                              - generic [ref=f380e592]: Growth
+                        - generic [ref=f380e596]:
+                          - generic [ref=f380e597]: Premier Staff is a U.S.-based event staffing agency specializing in providing professional personnel for various events, including corporate functions, private parties, and promotional activities. Founded in 2018 and headquartered in West Hollywood, California, the company offers a diverse range of skilled staff, such as bartenders, brand ambassadors, catering staff, production assistants, and models, ensuring tailored solutions for each client's unique event needs. Premier Staff primarily serves event organizers, corporate clients, and individuals seeking reliable and professional staffing services to enhance their events' success
+                          - generic [ref=f380e601]: Track Topic
+                  - link "Wing assistant 9.9K Volume +1500% Growth Innovative software-powered interface to virtual assistants designed to enhance productivity and efficiency. The Wing assistant provides a unique, software-augmented virtual assistant service that integrates various tools and functionalities to streamline tasks and improve user experience. It is particularly beneficial for professionals and businesses seeking to optimize their workflow and manage tasks more effectively. Track Topic" [ref=f380e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wing-assistant
+                    - link "Wing assistant 9.9K Volume +1500% Growth Innovative software-powered interface to virtual assistants designed to enhance productivity and efficiency. The Wing assistant provides a unique, software-augmented virtual assistant service that integrates various tools and functionalities to streamline tasks and improve user experience. It is particularly beneficial for professionals and businesses seeking to optimize their workflow and manage tasks more effectively. Track Topic" [ref=f380e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wing-assistant
+                      - generic [ref=f380e605]:
+                        - generic [ref=f380e606]:
+                          - generic [ref=f380e608]: Wing assistant
+                          - generic [ref=f380e611]:
+                            - generic [ref=f380e612]:
+                              - generic [ref=f380e613]: 9.9K
+                              - generic [ref=f380e614]: Volume
+                            - generic [ref=f380e615]:
+                              - generic [ref=f380e616]: +1500%
+                              - generic [ref=f380e617]: Growth
+                        - generic [ref=f380e621]:
+                          - generic [ref=f380e622]: Innovative software-powered interface to virtual assistants designed to enhance productivity and efficiency. The Wing assistant provides a unique, software-augmented virtual assistant service that integrates various tools and functionalities to streamline tasks and improve user experience. It is particularly beneficial for professionals and businesses seeking to optimize their workflow and manage tasks more effectively.
+                          - generic [ref=f380e626]: Track Topic
+                  - link "findhelp 14.8K Volume +1440% Growth Service that assists individuals in locating food assistance, help with paying bills, and other free or reduced-cost programs, including those related to the COVID-19 pandemic. It enables users to search for and connect with support services such as financial assistance, food pantries, medical care, and other forms of aid available in their area across the United States. This service is particularly beneficial for individuals and families in need of financial and social support, especially during times of crisis. Track Topic" [ref=f380e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/findhelp
+                    - link "findhelp 14.8K Volume +1440% Growth Service that assists individuals in locating food assistance, help with paying bills, and other free or reduced-cost programs, including those related to the COVID-19 pandemic. It enables users to search for and connect with support services such as financial assistance, food pantries, medical care, and other forms of aid available in their area across the United States. This service is particularly beneficial for individuals and families in need of financial and social support, especially during times of crisis. Track Topic" [ref=f380e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/findhelp
+                      - generic [ref=f380e630]:
+                        - generic [ref=f380e631]:
+                          - generic [ref=f380e633]: findhelp
+                          - generic [ref=f380e636]:
+                            - generic [ref=f380e637]:
+                              - generic [ref=f380e638]: 14.8K
+                              - generic [ref=f380e639]: Volume
+                            - generic [ref=f380e640]:
+                              - generic [ref=f380e641]: +1440%
+                              - generic [ref=f380e642]: Growth
+                        - generic [ref=f380e646]:
+                          - generic [ref=f380e647]: Service that assists individuals in locating food assistance, help with paying bills, and other free or reduced-cost programs, including those related to the COVID-19 pandemic. It enables users to search for and connect with support services such as financial assistance, food pantries, medical care, and other forms of aid available in their area across the United States. This service is particularly beneficial for individuals and families in need of financial and social support, especially during times of crisis.
+                          - generic [ref=f380e651]: Track Topic
+                  - link "Vault Platform 480 Volume +1367% Growth Operating system designed for corporate integrity, helping businesses resolve and prevent misconduct and Environmental, Social, and Governance (ESG) violations. The platform differentiates itself by allowing reporting via a mobile app and resolving issues within a centralized hub, providing a streamlined and efficient approach to managing corporate compliance. Vault Platform is primarily targeted at businesses and organizations seeking to enhance their integrity and compliance frameworks. Track Topic" [ref=f380e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vault-platform
+                    - link "Vault Platform 480 Volume +1367% Growth Operating system designed for corporate integrity, helping businesses resolve and prevent misconduct and Environmental, Social, and Governance (ESG) violations. The platform differentiates itself by allowing reporting via a mobile app and resolving issues within a centralized hub, providing a streamlined and efficient approach to managing corporate compliance. Vault Platform is primarily targeted at businesses and organizations seeking to enhance their integrity and compliance frameworks. Track Topic" [ref=f380e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vault-platform
+                      - generic [ref=f380e655]:
+                        - generic [ref=f380e656]:
+                          - generic [ref=f380e658]: Vault Platform
+                          - generic [ref=f380e661]:
+                            - generic [ref=f380e662]:
+                              - generic [ref=f380e663]: "480"
+                              - generic [ref=f380e664]: Volume
+                            - generic [ref=f380e665]:
+                              - generic [ref=f380e666]: +1367%
+                              - generic [ref=f380e667]: Growth
+                        - generic [ref=f380e671]:
+                          - generic [ref=f380e672]: Operating system designed for corporate integrity, helping businesses resolve and prevent misconduct and Environmental, Social, and Governance (ESG) violations. The platform differentiates itself by allowing reporting via a mobile app and resolving issues within a centralized hub, providing a streamlined and efficient approach to managing corporate compliance. Vault Platform is primarily targeted at businesses and organizations seeking to enhance their integrity and compliance frameworks.
+                          - generic [ref=f380e676]: Track Topic
+                  - link "Hoxhunt 18.1K Volume +1300% Growth Human risk management platform that leverages AI and behavioral science to create individualized learning paths aimed at driving behavior change and reducing human risk. It offers automated security awareness training and advanced behavior change mechanisms, focusing on individualized phishing training to enhance security awareness. Hoxhunt is primarily targeted at organizations seeking to improve their cybersecurity posture by educating employees and reducing the risk of human error. Track Topic" [ref=f380e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hoxhunt
+                    - link "Hoxhunt 18.1K Volume +1300% Growth Human risk management platform that leverages AI and behavioral science to create individualized learning paths aimed at driving behavior change and reducing human risk. It offers automated security awareness training and advanced behavior change mechanisms, focusing on individualized phishing training to enhance security awareness. Hoxhunt is primarily targeted at organizations seeking to improve their cybersecurity posture by educating employees and reducing the risk of human error. Track Topic" [ref=f380e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hoxhunt
+                      - generic [ref=f380e680]:
+                        - generic [ref=f380e681]:
+                          - generic [ref=f380e683]: Hoxhunt
+                          - generic [ref=f380e686]:
+                            - generic [ref=f380e687]:
+                              - generic [ref=f380e688]: 18.1K
+                              - generic [ref=f380e689]: Volume
+                            - generic [ref=f380e690]:
+                              - generic [ref=f380e691]: +1300%
+                              - generic [ref=f380e692]: Growth
+                        - generic [ref=f380e696]:
+                          - generic [ref=f380e697]: Human risk management platform that leverages AI and behavioral science to create individualized learning paths aimed at driving behavior change and reducing human risk. It offers automated security awareness training and advanced behavior change mechanisms, focusing on individualized phishing training to enhance security awareness. Hoxhunt is primarily targeted at organizations seeking to improve their cybersecurity posture by educating employees and reducing the risk of human error.
+                          - generic [ref=f380e701]: Track Topic
+                  - link "Connecteam 110K Volume +975% Growth Cloud-based workforce management company founded in 2016, offering an all-in-one employee app. The app is designed to help businesses communicate, operate, and train their non-desk employees, and is known for its ease of use, customization, and affordability. Connecteam primarily targets businesses with non-desk employees, aiming to streamline their operations and improve internal communication. Track Topic" [ref=f380e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/connecteam
+                    - link "Connecteam 110K Volume +975% Growth Cloud-based workforce management company founded in 2016, offering an all-in-one employee app. The app is designed to help businesses communicate, operate, and train their non-desk employees, and is known for its ease of use, customization, and affordability. Connecteam primarily targets businesses with non-desk employees, aiming to streamline their operations and improve internal communication. Track Topic" [ref=f380e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/connecteam
+                      - generic [ref=f380e705]:
+                        - generic [ref=f380e706]:
+                          - generic [ref=f380e708]: Connecteam
+                          - generic [ref=f380e711]:
+                            - generic [ref=f380e712]:
+                              - generic [ref=f380e713]: 110K
+                              - generic [ref=f380e714]: Volume
+                            - generic [ref=f380e715]:
+                              - generic [ref=f380e716]: +975%
+                              - generic [ref=f380e717]: Growth
+                        - generic [ref=f380e721]:
+                          - generic [ref=f380e722]: Cloud-based workforce management company founded in 2016, offering an all-in-one employee app. The app is designed to help businesses communicate, operate, and train their non-desk employees, and is known for its ease of use, customization, and affordability. Connecteam primarily targets businesses with non-desk employees, aiming to streamline their operations and improve internal communication.
+                          - generic [ref=f380e726]: Track Topic
+                  - link "Levels.fyi 110K Volume +900% Growth Online platform that provides detailed compensation data, allowing users to upload, view, and compare salaries and compensation packages across various job titles and employers. It offers detailed breakdowns by company, level, location, skills, and more, helping individuals gain a more accurate understanding of compensation in their field. The platform is particularly useful for job seekers, employees negotiating salaries, and HR professionals looking to benchmark compensation packages. Track Topic" [ref=f380e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/levelsfyi
+                    - link "Levels.fyi 110K Volume +900% Growth Online platform that provides detailed compensation data, allowing users to upload, view, and compare salaries and compensation packages across various job titles and employers. It offers detailed breakdowns by company, level, location, skills, and more, helping individuals gain a more accurate understanding of compensation in their field. The platform is particularly useful for job seekers, employees negotiating salaries, and HR professionals looking to benchmark compensation packages. Track Topic" [ref=f380e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/levelsfyi
+                      - generic [ref=f380e730]:
+                        - generic [ref=f380e731]:
+                          - generic [ref=f380e733]: Levels.fyi
+                          - generic [ref=f380e736]:
+                            - generic [ref=f380e737]:
+                              - generic [ref=f380e738]: 110K
+                              - generic [ref=f380e739]: Volume
+                            - generic [ref=f380e740]:
+                              - generic [ref=f380e741]: +900%
+                              - generic [ref=f380e742]: Growth
+                        - generic [ref=f380e746]:
+                          - generic [ref=f380e747]: Online platform that provides detailed compensation data, allowing users to upload, view, and compare salaries and compensation packages across various job titles and employers. It offers detailed breakdowns by company, level, location, skills, and more, helping individuals gain a more accurate understanding of compensation in their field. The platform is particularly useful for job seekers, employees negotiating salaries, and HR professionals looking to benchmark compensation packages.
+                          - generic [ref=f380e751]: Track Topic
+                  - link "Moniepoint 165K Volume +800% Growth Moniepoint is a Nigerian fintech company that offers an all-in-one financial ecosystem, providing businesses and individuals with services such as payments, banking, credit, and business management tools. Founded in 2015 by Tosin Eniolorunda and Felix Ike, Moniepoint has become Nigeria's largest merchant acquirer, processing over $17 billion monthly and powering most of the country's Point of Sale (POS) transactions. The company primarily serves small and medium-sized enterprises (SMEs) and individual consumers in Nigeria and aims to expand its reach across Africa. Track Topic" [ref=f380e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/moniepoint
+                    - link "Moniepoint 165K Volume +800% Growth Moniepoint is a Nigerian fintech company that offers an all-in-one financial ecosystem, providing businesses and individuals with services such as payments, banking, credit, and business management tools. Founded in 2015 by Tosin Eniolorunda and Felix Ike, Moniepoint has become Nigeria's largest merchant acquirer, processing over $17 billion monthly and powering most of the country's Point of Sale (POS) transactions. The company primarily serves small and medium-sized enterprises (SMEs) and individual consumers in Nigeria and aims to expand its reach across Africa. Track Topic" [ref=f380e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/moniepoint
+                      - generic [ref=f380e755]:
+                        - generic [ref=f380e756]:
+                          - generic [ref=f380e758]: Moniepoint
+                          - generic [ref=f380e761]:
+                            - generic [ref=f380e762]:
+                              - generic [ref=f380e763]: 165K
+                              - generic [ref=f380e764]: Volume
+                            - generic [ref=f380e765]:
+                              - generic [ref=f380e766]: +800%
+                              - generic [ref=f380e767]: Growth
+                        - generic [ref=f380e771]:
+                          - generic [ref=f380e772]: Moniepoint is a Nigerian fintech company that offers an all-in-one financial ecosystem, providing businesses and individuals with services such as payments, banking, credit, and business management tools. Founded in 2015 by Tosin Eniolorunda and Felix Ike, Moniepoint has become Nigeria's largest merchant acquirer, processing over $17 billion monthly and powering most of the country's Point of Sale (POS) transactions. The company primarily serves small and medium-sized enterprises (SMEs) and individual consumers in Nigeria and aims to expand its reach across Africa.
+                          - generic [ref=f380e776]: Track Topic
+                  - link "EY-Parthenon 49.5K Volume +688% Growth A global strategy consulting firm that was originally established as The Parthenon Group LLC in 1991 by former Bain & Company directors William 'Bill' Achtmeyer and John C. Rutherford. The firm merged with EY (Ernst & Young) in 2014, forming EY-Parthenon, and it helps clients develop actionable and impactful strategies to manage complex challenges and transform their organizations. EY-Parthenon primarily serves businesses and organizations seeking strategic guidance to navigate industry dynamics and competitive landscapes. Track Topic" [ref=f380e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ey-parthenon
+                    - link "EY-Parthenon 49.5K Volume +688% Growth A global strategy consulting firm that was originally established as The Parthenon Group LLC in 1991 by former Bain & Company directors William 'Bill' Achtmeyer and John C. Rutherford. The firm merged with EY (Ernst & Young) in 2014, forming EY-Parthenon, and it helps clients develop actionable and impactful strategies to manage complex challenges and transform their organizations. EY-Parthenon primarily serves businesses and organizations seeking strategic guidance to navigate industry dynamics and competitive landscapes. Track Topic" [ref=f380e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ey-parthenon
+                      - generic [ref=f380e780]:
+                        - generic [ref=f380e781]:
+                          - generic [ref=f380e783]: EY-Parthenon
+                          - generic [ref=f380e786]:
+                            - generic [ref=f380e787]:
+                              - generic [ref=f380e788]: 49.5K
+                              - generic [ref=f380e789]: Volume
+                            - generic [ref=f380e790]:
+                              - generic [ref=f380e791]: +688%
+                              - generic [ref=f380e792]: Growth
+                        - generic [ref=f380e796]:
+                          - generic [ref=f380e797]: A global strategy consulting firm that was originally established as The Parthenon Group LLC in 1991 by former Bain & Company directors William 'Bill' Achtmeyer and John C. Rutherford. The firm merged with EY (Ernst & Young) in 2014, forming EY-Parthenon, and it helps clients develop actionable and impactful strategies to manage complex challenges and transform their organizations. EY-Parthenon primarily serves businesses and organizations seeking strategic guidance to navigate industry dynamics and competitive landscapes.
+                          - generic [ref=f380e801]: Track Topic
+                  - link "We work remotely 246K Volume +658% Growth Online platform that specializes in listing remote job opportunities, connecting employers with potential employees seeking remote work. It features a wide range of job categories, including web development, software engineering, customer support, and marketing, distinguished by its user-friendly interface and extensive listings. The platform is a popular resource for companies seeking to hire remote workers and individuals looking for remote job opportunities. Track Topic" [ref=f380e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/we-work-remotely
+                    - link "We work remotely 246K Volume +658% Growth Online platform that specializes in listing remote job opportunities, connecting employers with potential employees seeking remote work. It features a wide range of job categories, including web development, software engineering, customer support, and marketing, distinguished by its user-friendly interface and extensive listings. The platform is a popular resource for companies seeking to hire remote workers and individuals looking for remote job opportunities. Track Topic" [ref=f380e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/we-work-remotely
+                      - generic [ref=f380e805]:
+                        - generic [ref=f380e806]:
+                          - generic [ref=f380e808]: We work remotely
+                          - generic [ref=f380e811]:
+                            - generic [ref=f380e812]:
+                              - generic [ref=f380e813]: 246K
+                              - generic [ref=f380e814]: Volume
+                            - generic [ref=f380e815]:
+                              - generic [ref=f380e816]: +658%
+                              - generic [ref=f380e817]: Growth
+                        - generic [ref=f380e821]:
+                          - generic [ref=f380e822]: Online platform that specializes in listing remote job opportunities, connecting employers with potential employees seeking remote work. It features a wide range of job categories, including web development, software engineering, customer support, and marketing, distinguished by its user-friendly interface and extensive listings. The platform is a popular resource for companies seeking to hire remote workers and individuals looking for remote job opportunities.
+                          - generic [ref=f380e826]: Track Topic
+                  - link "Rippling 673K Volume +586% Growth Company that provides a platform for managing human resources (HR), information technology (IT), and finance operations. It offers a unified system that helps businesses automate and streamline various administrative tasks such as payroll, benefits, employee onboarding, and device management, differentiating itself by integrating with a wide range of third-party applications. The platform is primarily targeted at businesses looking to manage their workforce and IT infrastructure from a single interface. Track Topic" [ref=f380e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rippling-1
+                    - link "Rippling 673K Volume +586% Growth Company that provides a platform for managing human resources (HR), information technology (IT), and finance operations. It offers a unified system that helps businesses automate and streamline various administrative tasks such as payroll, benefits, employee onboarding, and device management, differentiating itself by integrating with a wide range of third-party applications. The platform is primarily targeted at businesses looking to manage their workforce and IT infrastructure from a single interface. Track Topic" [ref=f380e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rippling-1
+                      - generic [ref=f380e830]:
+                        - generic [ref=f380e831]:
+                          - generic [ref=f380e833]: Rippling
+                          - generic [ref=f380e836]:
+                            - generic [ref=f380e837]:
+                              - generic [ref=f380e838]: 673K
+                              - generic [ref=f380e839]: Volume
+                            - generic [ref=f380e840]:
+                              - generic [ref=f380e841]: +586%
+                              - generic [ref=f380e842]: Growth
+                        - generic [ref=f380e846]:
+                          - generic [ref=f380e847]: Company that provides a platform for managing human resources (HR), information technology (IT), and finance operations. It offers a unified system that helps businesses automate and streamline various administrative tasks such as payroll, benefits, employee onboarding, and device management, differentiating itself by integrating with a wide range of third-party applications. The platform is primarily targeted at businesses looking to manage their workforce and IT infrastructure from a single interface.
+                          - generic [ref=f380e851]: Track Topic
+                  - link "TestGorilla 33.1K Volume +563% Growth HR tech company based in Amsterdam, Netherlands, offering pre-employment screening assessments. These assessments aim to replace traditional resumes with objective, reliable, and fair evaluations that measure aptitude, practical job skills, culture fit, and motivation, thereby streamlining the hiring process and reducing bias. TestGorilla's services are primarily targeted at recruiters and hiring managers seeking to improve the accuracy and fairness of their candidate evaluations. Track Topic" [ref=f380e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/testgorilla
+                    - link "TestGorilla 33.1K Volume +563% Growth HR tech company based in Amsterdam, Netherlands, offering pre-employment screening assessments. These assessments aim to replace traditional resumes with objective, reliable, and fair evaluations that measure aptitude, practical job skills, culture fit, and motivation, thereby streamlining the hiring process and reducing bias. TestGorilla's services are primarily targeted at recruiters and hiring managers seeking to improve the accuracy and fairness of their candidate evaluations. Track Topic" [ref=f380e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/testgorilla
+                      - generic [ref=f380e855]:
+                        - generic [ref=f380e856]:
+                          - generic [ref=f380e858]: TestGorilla
+                          - generic [ref=f380e861]:
+                            - generic [ref=f380e862]:
+                              - generic [ref=f380e863]: 33.1K
+                              - generic [ref=f380e864]: Volume
+                            - generic [ref=f380e865]:
+                              - generic [ref=f380e866]: +563%
+                              - generic [ref=f380e867]: Growth
+                        - generic [ref=f380e871]:
+                          - generic [ref=f380e872]: HR tech company based in Amsterdam, Netherlands, offering pre-employment screening assessments. These assessments aim to replace traditional resumes with objective, reliable, and fair evaluations that measure aptitude, practical job skills, culture fit, and motivation, thereby streamlining the hiring process and reducing bias. TestGorilla's services are primarily targeted at recruiters and hiring managers seeking to improve the accuracy and fairness of their candidate evaluations.
+                          - generic [ref=f380e876]: Track Topic
+                  - link "Recruit CRM 14.8K Volume +540% Growth Software solution designed to assist recruiting and staffing agencies in sourcing and tracking candidates for their clients. It includes major features such as an applicant tracking system and customer relationship management, differentiating itself by integrating these functionalities into a single platform. Recruit CRM primarily targets recruiting and staffing agencies looking to streamline their candidate management and client relationship processes. Track Topic" [ref=f380e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/recruit-crm
+                    - link "Recruit CRM 14.8K Volume +540% Growth Software solution designed to assist recruiting and staffing agencies in sourcing and tracking candidates for their clients. It includes major features such as an applicant tracking system and customer relationship management, differentiating itself by integrating these functionalities into a single platform. Recruit CRM primarily targets recruiting and staffing agencies looking to streamline their candidate management and client relationship processes. Track Topic" [ref=f380e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/recruit-crm
+                      - generic [ref=f380e880]:
+                        - generic [ref=f380e881]:
+                          - generic [ref=f380e883]: Recruit CRM
+                          - generic [ref=f380e886]:
+                            - generic [ref=f380e887]:
+                              - generic [ref=f380e888]: 14.8K
+                              - generic [ref=f380e889]: Volume
+                            - generic [ref=f380e890]:
+                              - generic [ref=f380e891]: +540%
+                              - generic [ref=f380e892]: Growth
+                        - generic [ref=f380e896]:
+                          - generic [ref=f380e897]: Software solution designed to assist recruiting and staffing agencies in sourcing and tracking candidates for their clients. It includes major features such as an applicant tracking system and customer relationship management, differentiating itself by integrating these functionalities into a single platform. Recruit CRM primarily targets recruiting and staffing agencies looking to streamline their candidate management and client relationship processes.
+                          - generic [ref=f380e901]: Track Topic
+                  - link "Disprz 14.8K Volume +538% Growth Leading provider of a GenAI-powered learning and skilling suite, which includes Learning Management System (LMS), Learning Experience Platform (LXP), and Frontline Enablement (FLE). The company differentiates itself by offering personalized learning solutions that cater to both knowledge and frontline workers, aiming to unlock business potential through tailored educational experiences. Disprz primarily targets organizations looking to enhance their workforce's skills and capabilities through advanced, AI-driven learning technologies. Track Topic" [ref=f380e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/disprz
+                    - link "Disprz 14.8K Volume +538% Growth Leading provider of a GenAI-powered learning and skilling suite, which includes Learning Management System (LMS), Learning Experience Platform (LXP), and Frontline Enablement (FLE). The company differentiates itself by offering personalized learning solutions that cater to both knowledge and frontline workers, aiming to unlock business potential through tailored educational experiences. Disprz primarily targets organizations looking to enhance their workforce's skills and capabilities through advanced, AI-driven learning technologies. Track Topic" [ref=f380e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/disprz
+                      - generic [ref=f380e905]:
+                        - generic [ref=f380e906]:
+                          - generic [ref=f380e908]: Disprz
+                          - generic [ref=f380e911]:
+                            - generic [ref=f380e912]:
+                              - generic [ref=f380e913]: 14.8K
+                              - generic [ref=f380e914]: Volume
+                            - generic [ref=f380e915]:
+                              - generic [ref=f380e916]: +538%
+                              - generic [ref=f380e917]: Growth
+                        - generic [ref=f380e921]:
+                          - generic [ref=f380e922]: Leading provider of a GenAI-powered learning and skilling suite, which includes Learning Management System (LMS), Learning Experience Platform (LXP), and Frontline Enablement (FLE). The company differentiates itself by offering personalized learning solutions that cater to both knowledge and frontline workers, aiming to unlock business potential through tailored educational experiences. Disprz primarily targets organizations looking to enhance their workforce's skills and capabilities through advanced, AI-driven learning technologies.
+                          - generic [ref=f380e926]: Track Topic
+                  - link "Arcoro 12.1K Volume +525% Growth Company specializing in HR solutions tailored for the construction industry. Arcoro offers a comprehensive suite of HR modules that assist construction companies and specialty contractors with hiring, managing, and growing their workforce, including features like accurate time tracking and automated recruiting processes. The primary target demographic for Arcoro's services includes construction companies and specialty contractors seeking efficient and streamlined HR management solutions. Track Topic" [ref=f380e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arcoro
+                    - link "Arcoro 12.1K Volume +525% Growth Company specializing in HR solutions tailored for the construction industry. Arcoro offers a comprehensive suite of HR modules that assist construction companies and specialty contractors with hiring, managing, and growing their workforce, including features like accurate time tracking and automated recruiting processes. The primary target demographic for Arcoro's services includes construction companies and specialty contractors seeking efficient and streamlined HR management solutions. Track Topic" [ref=f380e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arcoro
+                      - generic [ref=f380e930]:
+                        - generic [ref=f380e931]:
+                          - generic [ref=f380e933]: Arcoro
+                          - generic [ref=f380e936]:
+                            - generic [ref=f380e937]:
+                              - generic [ref=f380e938]: 12.1K
+                              - generic [ref=f380e939]: Volume
+                            - generic [ref=f380e940]:
+                              - generic [ref=f380e941]: +525%
+                              - generic [ref=f380e942]: Growth
+                        - generic [ref=f380e946]:
+                          - generic [ref=f380e947]: Company specializing in HR solutions tailored for the construction industry. Arcoro offers a comprehensive suite of HR modules that assist construction companies and specialty contractors with hiring, managing, and growing their workforce, including features like accurate time tracking and automated recruiting processes. The primary target demographic for Arcoro's services includes construction companies and specialty contractors seeking efficient and streamlined HR management solutions.
+                          - generic [ref=f380e951]: Track Topic
+                  - link "Awardco 27.1K Volume +515% Growth Awardco is a software company that provides a SaaS employee recognition and engagement solution in collaboration with Amazon Business. The platform aims to enhance the modern employee experience by offering tools for motivation, recognition, and engagement without markups, including custom service awards and spot recognition. Awardco primarily targets businesses looking to improve employee satisfaction and retention through effective recognition programs. Track Topic" [ref=f380e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/awardco
+                    - link "Awardco 27.1K Volume +515% Growth Awardco is a software company that provides a SaaS employee recognition and engagement solution in collaboration with Amazon Business. The platform aims to enhance the modern employee experience by offering tools for motivation, recognition, and engagement without markups, including custom service awards and spot recognition. Awardco primarily targets businesses looking to improve employee satisfaction and retention through effective recognition programs. Track Topic" [ref=f380e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/awardco
+                      - generic [ref=f380e955]:
+                        - generic [ref=f380e956]:
+                          - generic [ref=f380e958]: Awardco
+                          - generic [ref=f380e961]:
+                            - generic [ref=f380e962]:
+                              - generic [ref=f380e963]: 27.1K
+                              - generic [ref=f380e964]: Volume
+                            - generic [ref=f380e965]:
+                              - generic [ref=f380e966]: +515%
+                              - generic [ref=f380e967]: Growth
+                        - generic [ref=f380e971]:
+                          - generic [ref=f380e972]: Awardco is a software company that provides a SaaS employee recognition and engagement solution in collaboration with Amazon Business. The platform aims to enhance the modern employee experience by offering tools for motivation, recognition, and engagement without markups, including custom service awards and spot recognition. Awardco primarily targets businesses looking to improve employee satisfaction and retention through effective recognition programs.
+                          - generic [ref=f380e976]: Track Topic
+                  - link "Remote.co 110K Volume +514% Growth Resource platform for companies that view remote work as an opportunity. It provides expert insights, best practices, and valuable support for organizations that are exploring or already embracing remote work, helping them optimize their remote work strategies and operations. Remote.co primarily targets businesses and HR professionals looking to implement or improve remote work policies and practices. Track Topic" [ref=f380e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/remoteco-1
+                    - link "Remote.co 110K Volume +514% Growth Resource platform for companies that view remote work as an opportunity. It provides expert insights, best practices, and valuable support for organizations that are exploring or already embracing remote work, helping them optimize their remote work strategies and operations. Remote.co primarily targets businesses and HR professionals looking to implement or improve remote work policies and practices. Track Topic" [ref=f380e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/remoteco-1
+                      - generic [ref=f380e980]:
+                        - generic [ref=f380e981]:
+                          - generic [ref=f380e983]: Remote.co
+                          - generic [ref=f380e986]:
+                            - generic [ref=f380e987]:
+                              - generic [ref=f380e988]: 110K
+                              - generic [ref=f380e989]: Volume
+                            - generic [ref=f380e990]:
+                              - generic [ref=f380e991]: +514%
+                              - generic [ref=f380e992]: Growth
+                        - generic [ref=f380e996]:
+                          - generic [ref=f380e997]: Resource platform for companies that view remote work as an opportunity. It provides expert insights, best practices, and valuable support for organizations that are exploring or already embracing remote work, helping them optimize their remote work strategies and operations. Remote.co primarily targets businesses and HR professionals looking to implement or improve remote work policies and practices.
+                          - generic [ref=f380e1001]: Track Topic
+                - generic [ref=f380e1003]:
+                  - generic [ref=f380e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f380e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f380e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f380e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f380e1008]
+              - contentinfo [ref=f380e1010]:
+                - paragraph [ref=f380e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f379e39]:
+          - list "유용한 링크" [ref=f379e41]:
+            - listitem [ref=f379e42]:
+              - link "쿠키 설정" [ref=f379e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f379e44]:
+              - link "법률 정보" [ref=f379e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f379e46]:
+              - link "문의하기" [ref=f379e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f379e48] [cursor=pointer]
+        - contentinfo [ref=f379e53]:
+          - generic [ref=f379e54]:
+            - generic [ref=f379e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f379e56]
+              - paragraph [ref=f379e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f379e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f379e59]:
+              - generic [ref=f379e60]:
+                - paragraph [ref=f379e61]: Semrush
+                - list [ref=f379e62]:
+                  - listitem [ref=f379e63]:
+                    - link "Semrush One" [ref=f379e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f379e65]:
+                    - link "기능" [ref=f379e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f379e67]:
+                    - link "가격" [ref=f379e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f379e69]:
+                    - link "Semrush 비교" [ref=f379e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f379e71]:
+                    - link "성공사례" [ref=f379e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f379e73]:
+                    - link "통계 자료 및 수치" [ref=f379e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f379e75]:
+                    - link "제휴 프로그램" [ref=f379e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f379e77]:
+                - paragraph [ref=f379e78]: 추가 도구
+                - list [ref=f379e79]:
+                  - listitem [ref=f379e80]:
+                    - link "엔터프라이즈 SEO" [ref=f379e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f379e82]:
+                    - link "엔터프라이즈 AIO" [ref=f379e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f379e84]:
+                    - link "엔터프라이즈 SI" [ref=f379e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f379e86]:
+                    - link "Insights24" [ref=f379e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f379e88]:
+                    - link "Mfour" [ref=f379e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f379e90]:
+                    - link "App Center" [ref=f379e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f379e92]:
+                    - link "상위 웹사이트" [ref=f379e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f379e94]:
+                    - link "무료 도구" [ref=f379e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f379e96]:
+                    - link "Sensor" [ref=f379e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f379e98]:
+                - paragraph [ref=f379e99]: 회사
+                - list [ref=f379e100]:
+                  - listitem [ref=f379e101]:
+                    - link "회사 정보" [ref=f379e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f379e103]:
+                    - link "뉴스" [ref=f379e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f379e105]:
+                    - link "지원 가능 직무" [ref=f379e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f379e107]:
+                    - link "파트너" [ref=f379e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f379e109]:
+                    - link "Semrush Select" [ref=f379e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f379e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f379e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f379e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f379e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f379e115]:
+                    - link "문의하기" [ref=f379e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f379e117]:
+                - generic [ref=f379e118]:
+                  - paragraph [ref=f379e119]: 지원
+                  - list [ref=f379e120]:
+                    - listitem [ref=f379e121]:
+                      - link "지식 베이스" [ref=f379e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f379e123]:
+                      - link "아카데미" [ref=f379e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f379e125]:
+                      - link "Semrush API" [ref=f379e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f379e127]:
+                  - paragraph [ref=f379e128]: 업계 뉴스
+                  - list [ref=f379e129]:
+                    - listitem [ref=f379e130]:
+                      - link "Semrush 블로그" [ref=f379e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f379e132]:
+                      - link "웨비나" [ref=f379e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f379e134]:
+                      - link "앰배서더 프로그램" [ref=f379e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f379e136]:
+              - list [ref=f379e137]:
+                - listitem [ref=f379e138]:
+                  - link "Semrush linkedin" [ref=f379e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f379e140]:
+                  - link "Semrush instagram" [ref=f379e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f379e142]:
+                  - link "Semrush tiktok" [ref=f379e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f379e144]:
+                  - link "Semrush youtube" [ref=f379e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f379e146]:
+                  - link "Semrush facebook" [ref=f379e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f379e148]:
+                  - link "Semrush twitter" [ref=f379e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f379e150]:
+                - link "Adobe" [ref=f379e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f379e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f379e154]:
+              - listitem [ref=f379e155]:
+                - link "개인정보처리방침" [ref=f379e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f379e157]:
+                - link "서비스 약관" [ref=f379e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f379e159]:
+                - link "쿠키 설정" [ref=f379e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f379e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f379e164]:
+    
+  - button "Open Intercom Messenger" [ref=f379e165] [cursor=pointer]:
+    - img [ref=f379e167]
+    - generic:
+      - img

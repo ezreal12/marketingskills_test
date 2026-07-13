@@ -1,0 +1,338 @@
+- generic [active] [ref=f1060e1]:
+  - generic [ref=f1060e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1060e4]
+    - generic [ref=f1060e5]:
+      - main [ref=f1060e6]:
+        - generic [ref=f1060e8]:
+          - generic [ref=f1060e10]:
+            - generic [ref=f1060e11]:
+              - link "Go to Semrush home" [ref=f1060e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1060e13]
+              - navigation [ref=f1060e15]:
+                - link "My apps" [ref=f1060e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1060e18]: My apps
+                - link "Store" [ref=f1060e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1060e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1060e22]:
+              - link "Exploding Topics" [ref=f1060e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1060e25]: Exploding Topics
+            - generic [ref=f1060e26]:
+              - link "User manual" [ref=f1060e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1060e28]:
+                  - img
+                  - generic [ref=f1060e29]: User manual
+              - button "Send feedback" [ref=f1060e30] [cursor=pointer]:
+                - generic [ref=f1060e31]:
+                  - img
+                  - generic [ref=f1060e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1060e33] [cursor=pointer]:
+                - img [ref=f1060e35]
+          - iframe [ref=f1060e38]:
+            - generic [ref=f1061e81]:
+              - generic [ref=f1061e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1061e83]:
+                  - link [ref=f1061e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1061e85]
+                  - link "Dashboard" [ref=f1061e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1061e105]
+                    - generic [ref=f1061e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1061e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1061e112]
+                    - generic [ref=f1061e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1061e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1061e123]
+                    - generic [ref=f1061e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1061e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1061e131]
+                    - generic [ref=f1061e135]: TikTok Insights
+                    - generic [ref=f1061e136]: BETA
+                  - link "Trend Analysis" [ref=f1061e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1061e139]
+                    - generic [ref=f1061e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f1061e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1061e146]
+                    - generic [ref=f1061e149]: Trending Startups
+                  - link "Trending Products" [ref=f1061e150] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1061e152]
+                    - generic [ref=f1061e159]: Trending Products
+                  - link "Meta Trends" [ref=f1061e160] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1061e162]
+                    - generic [ref=f1061e166]: Meta Trends
+                    - img [ref=f1061e167]
+                  - link "Reports Library" [ref=f1061e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1061e171]
+                    - generic [ref=f1061e178]: Reports Library
+                  - link "API Access" [ref=f1061e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1061e181]
+                    - generic [ref=f1061e185]: API Access
+              - generic [ref=f1061e186]:
+                - generic [ref=f1061e187]:
+                  - link "All Meta Trends" [ref=f1061e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                  - generic [ref=f1061e189]: /
+                  - generic [ref=f1061e190]: Acid Skincare
+                - generic [ref=f1061e191]:
+                  - text: Acid Skincare
+                  - generic [ref=f1061e192]:
+                    - generic [ref=f1061e197]:
+                      - generic [ref=f1061e198]: Inner Ring
+                      - img [ref=f1061e200]
+                    - generic [ref=f1061e203]:
+                      - generic [ref=f1061e204]: Outer Ring
+                      - img [ref=f1061e206]
+                - generic [ref=f1061e208]:
+                  - generic [ref=f1061e209]:
+                    - generic [ref=f1061e210]:
+                      - generic [ref=f1061e212]: Background & Analysis
+                      - generic [ref=f1061e213]:
+                        - paragraph [ref=f1061e214]: The global skincare market size estimated to hit $155.7B in 2023 and forecasted to reach $186.2B by 2028.
+                        - paragraph [ref=f1061e215]: Searches for acids in skin care have been on the rise in the past few years. For example, searches for "tranexamic acid serum" increased by 4900% over past 5 years and keyword volume for "hyaluronic acid serum" hit over 200K monthly searches.
+                        - paragraph [ref=f1061e216]: Amazon beauty shoppers are increasingly looking for acid skincare ingredients.
+                        - paragraph
+                      - button "Read More" [ref=f1061e217] [cursor=pointer]:
+                        - generic [ref=f1061e218]: Read More
+                        - img [ref=f1061e220]
+                    - generic [ref=f1061e223]:
+                      - generic [ref=f1061e225]: Related Meta Trends
+                      - generic [ref=f1061e226]:
+                        - generic [ref=f1061e227]:
+                          - link "Ingredient-Led Skincare" [ref=f1061e228] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Ingredient-Led-Skincare
+                            - heading "Ingredient-Led Skincare" [level=4] [ref=f1061e229]
+                          - link "View Trend" [ref=f1061e230] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Ingredient-Led-Skincare
+                            - generic [ref=f1061e231]: View Trend
+                            - img [ref=f1061e232]
+                        - generic [ref=f1061e234]:
+                          - link "TikTok Skincare" [ref=f1061e235] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-skincare
+                            - heading "TikTok Skincare" [level=4] [ref=f1061e236]
+                          - link "View Trend" [ref=f1061e237] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-skincare
+                            - generic [ref=f1061e238]: View Trend
+                            - img [ref=f1061e239]
+                        - generic [ref=f1061e241]:
+                          - link "Antioxidant Skincare" [ref=f1061e242] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Antioxidant-Skincare
+                            - heading "Antioxidant Skincare" [level=4] [ref=f1061e243]
+                          - link "View Trend" [ref=f1061e244] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Antioxidant-Skincare
+                            - generic [ref=f1061e245]: View Trend
+                            - img [ref=f1061e246]
+                        - generic [ref=f1061e248]:
+                          - link "Hair Wellness" [ref=f1061e249] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Hair-Wellness
+                            - heading "Hair Wellness" [level=4] [ref=f1061e250]
+                          - link "View Trend" [ref=f1061e251] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Hair-Wellness
+                            - generic [ref=f1061e252]: View Trend
+                            - img [ref=f1061e253]
+                  - generic [ref=f1061e257]:
+                    - img
+                    - generic [ref=f1061e258]:
+                      - generic [ref=f1061e259]: Acid Skincare
+                      - generic [ref=f1061e260]:
+                        - generic [ref=f1061e262] [cursor=pointer]: Hypochlorous acid spray
+                        - generic [ref=f1061e264] [cursor=pointer]: AHA deodorant
+                        - generic [ref=f1061e266] [cursor=pointer]: Hyaluronic acid shampoo
+                        - generic [ref=f1061e268] [cursor=pointer]: Kojic acid scrub
+                        - generic [ref=f1061e270] [cursor=pointer]: Salicylic acid shampoo
+                        - generic [ref=f1061e272] [cursor=pointer]: Kojic acid cream
+                        - generic [ref=f1061e274] [cursor=pointer]: Tranexamic acid
+                      - generic [ref=f1061e275]:
+                        - generic [ref=f1061e277] [cursor=pointer]: Beauty of joseon
+                        - generic [ref=f1061e279] [cursor=pointer]: Hyaluronic acid conditioner
+                        - generic [ref=f1061e281] [cursor=pointer]: Kojic acid serum
+                        - generic [ref=f1061e283] [cursor=pointer]: Kojic acid gel
+                        - generic [ref=f1061e285] [cursor=pointer]: Tranexamic acid powder
+                        - generic [ref=f1061e287] [cursor=pointer]: Glycolic acid face wash
+                        - generic [ref=f1061e289] [cursor=pointer]: Salicylic Acid cream
+              - contentinfo [ref=f1061e290]:
+                - paragraph [ref=f1061e291]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1060e39]:
+          - list "유용한 링크" [ref=f1060e41]:
+            - listitem [ref=f1060e42]:
+              - link "쿠키 설정" [ref=f1060e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1060e44]:
+              - link "법률 정보" [ref=f1060e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1060e46]:
+              - link "문의하기" [ref=f1060e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1060e48] [cursor=pointer]
+        - contentinfo [ref=f1060e53]:
+          - generic [ref=f1060e54]:
+            - generic [ref=f1060e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1060e56]
+              - paragraph [ref=f1060e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1060e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1060e59]:
+              - generic [ref=f1060e60]:
+                - paragraph [ref=f1060e61]: Semrush
+                - list [ref=f1060e62]:
+                  - listitem [ref=f1060e63]:
+                    - link "Semrush One" [ref=f1060e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1060e65]:
+                    - link "기능" [ref=f1060e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1060e67]:
+                    - link "가격" [ref=f1060e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1060e69]:
+                    - link "Semrush 비교" [ref=f1060e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1060e71]:
+                    - link "성공사례" [ref=f1060e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1060e73]:
+                    - link "통계 자료 및 수치" [ref=f1060e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1060e75]:
+                    - link "제휴 프로그램" [ref=f1060e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1060e77]:
+                - paragraph [ref=f1060e78]: 추가 도구
+                - list [ref=f1060e79]:
+                  - listitem [ref=f1060e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1060e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1060e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1060e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1060e84]:
+                    - link "엔터프라이즈 SI" [ref=f1060e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1060e86]:
+                    - link "Insights24" [ref=f1060e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1060e88]:
+                    - link "Mfour" [ref=f1060e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1060e90]:
+                    - link "App Center" [ref=f1060e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1060e92]:
+                    - link "상위 웹사이트" [ref=f1060e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1060e94]:
+                    - link "무료 도구" [ref=f1060e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1060e96]:
+                    - link "Sensor" [ref=f1060e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1060e98]:
+                - paragraph [ref=f1060e99]: 회사
+                - list [ref=f1060e100]:
+                  - listitem [ref=f1060e101]:
+                    - link "회사 정보" [ref=f1060e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1060e103]:
+                    - link "뉴스" [ref=f1060e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1060e105]:
+                    - link "지원 가능 직무" [ref=f1060e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1060e107]:
+                    - link "파트너" [ref=f1060e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1060e109]:
+                    - link "Semrush Select" [ref=f1060e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1060e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1060e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1060e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1060e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1060e115]:
+                    - link "문의하기" [ref=f1060e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1060e117]:
+                - generic [ref=f1060e118]:
+                  - paragraph [ref=f1060e119]: 지원
+                  - list [ref=f1060e120]:
+                    - listitem [ref=f1060e121]:
+                      - link "지식 베이스" [ref=f1060e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1060e123]:
+                      - link "아카데미" [ref=f1060e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1060e125]:
+                      - link "Semrush API" [ref=f1060e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1060e127]:
+                  - paragraph [ref=f1060e128]: 업계 뉴스
+                  - list [ref=f1060e129]:
+                    - listitem [ref=f1060e130]:
+                      - link "Semrush 블로그" [ref=f1060e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1060e132]:
+                      - link "웨비나" [ref=f1060e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1060e134]:
+                      - link "앰배서더 프로그램" [ref=f1060e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1060e136]:
+              - list [ref=f1060e137]:
+                - listitem [ref=f1060e138]:
+                  - link "Semrush linkedin" [ref=f1060e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1060e140]:
+                  - link "Semrush instagram" [ref=f1060e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1060e142]:
+                  - link "Semrush tiktok" [ref=f1060e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1060e144]:
+                  - link "Semrush youtube" [ref=f1060e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1060e146]:
+                  - link "Semrush facebook" [ref=f1060e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1060e148]:
+                  - link "Semrush twitter" [ref=f1060e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1060e150]:
+                - link "Adobe" [ref=f1060e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1060e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1060e154]:
+              - listitem [ref=f1060e155]:
+                - link "개인정보처리방침" [ref=f1060e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1060e157]:
+                - link "서비스 약관" [ref=f1060e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1060e159]:
+                - link "쿠키 설정" [ref=f1060e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1060e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1060e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1060e165] [cursor=pointer]:
+    - img [ref=f1060e167]
+    - generic:
+      - img

@@ -1,0 +1,809 @@
+- generic [active] [ref=f93e1]:
+  - generic [ref=f93e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f93e4]
+    - generic [ref=f93e5]:
+      - main [ref=f93e6]:
+        - generic [ref=f93e8]:
+          - generic [ref=f93e10]:
+            - generic [ref=f93e11]:
+              - link "Go to Semrush home" [ref=f93e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f93e13]
+              - navigation [ref=f93e15]:
+                - link "My apps" [ref=f93e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f93e18]: My apps
+                - link "Store" [ref=f93e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f93e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f93e22]:
+              - link "Exploding Topics" [ref=f93e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f93e25]: Exploding Topics
+            - generic [ref=f93e26]:
+              - link "User manual" [ref=f93e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f93e28]:
+                  - img
+                  - generic [ref=f93e29]: User manual
+              - button "Send feedback" [ref=f93e30] [cursor=pointer]:
+                - generic [ref=f93e31]:
+                  - img
+                  - generic [ref=f93e32]: Send feedback
+              - button "Open the app settings menu" [ref=f93e33] [cursor=pointer]:
+                - img [ref=f93e35]
+          - iframe [ref=f93e38]:
+            - generic [ref=f94e81]:
+              - generic [ref=f94e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f94e83]:
+                  - link [ref=f94e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f94e85]
+                  - link "Dashboard" [ref=f94e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f94e105]
+                    - generic [ref=f94e109]: Dashboard
+                  - link "Trend Tracking" [ref=f94e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f94e112]
+                    - generic [ref=f94e120]: Trend Tracking
+                  - link "Trends Database" [ref=f94e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f94e123]
+                    - generic [ref=f94e128]: Trends Database
+                    - img [ref=f94e129]
+                  - link "TikTok Insights BETA" [ref=f94e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f94e133]
+                    - generic [ref=f94e137]: TikTok Insights
+                    - generic [ref=f94e138]: BETA
+                  - link "Trend Analysis" [ref=f94e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f94e141]
+                    - generic [ref=f94e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f94e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f94e148]
+                    - generic [ref=f94e151]: Trending Startups
+                  - link "Trending Products" [ref=f94e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f94e154]
+                    - generic [ref=f94e161]: Trending Products
+                  - link "Meta Trends" [ref=f94e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f94e164]
+                    - generic [ref=f94e168]: Meta Trends
+                  - link "Reports Library" [ref=f94e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f94e171]
+                    - generic [ref=f94e178]: Reports Library
+                  - link "API Access" [ref=f94e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f94e181]
+                    - generic [ref=f94e185]: API Access
+              - generic [ref=f94e186]:
+                - generic [ref=f94e187]:
+                  - link "Database" [ref=f94e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f94e189]: /
+                  - generic [ref=f94e190]: Health & Wellness
+                - generic [ref=f94e191]:
+                  - generic [ref=f94e192]: Health & Wellness Topics
+                  - button "Export Trend Data to CSV" [ref=f94e194] [cursor=pointer]:
+                    - img [ref=f94e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f94e199]:
+                  - generic [ref=f94e200]:
+                    - generic [ref=f94e201]: Sort By
+                    - generic [ref=f94e206] [cursor=pointer]:
+                      - generic [ref=f94e207]: Growth
+                      - img [ref=f94e208]
+                  - generic [ref=f94e210]:
+                    - generic [ref=f94e211]: Timeframe
+                    - generic [ref=f94e216] [cursor=pointer]:
+                      - generic [ref=f94e217]: 5 years
+                      - img [ref=f94e218]
+                  - generic [ref=f94e220]:
+                    - generic [ref=f94e221]: Growth
+                    - generic [ref=f94e226] [cursor=pointer]:
+                      - generic [ref=f94e227]: exploding
+                      - img [ref=f94e228]
+                  - generic [ref=f94e230]:
+                    - generic [ref=f94e231]: Type
+                    - generic [ref=f94e236] [cursor=pointer]:
+                      - generic [ref=f94e237]: brands
+                      - img [ref=f94e238]
+                  - generic [ref=f94e240]:
+                    - generic [ref=f94e241]: Volatility
+                    - generic [ref=f94e246] [cursor=pointer]:
+                      - generic [ref=f94e247]: Volatile + Stable
+                      - img [ref=f94e248]
+                - generic [ref=f94e251]:
+                  - link "EvolutionIQ 1.3K Volume +99X+ Growth AI software platform designed to assist injured and disabled individuals in returning to work by guiding examiners and adjusters to the appropriate claims. EvolutionIQ differentiates itself by leveraging advanced machine learning algorithms to streamline the claims process, improving efficiency and accuracy in claim handling. The platform primarily benefits insurance companies, claims adjusters, and injured or disabled individuals seeking a smoother return-to-work process. Track Topic" [ref=f94e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/evolutioniq
+                    - link "EvolutionIQ 1.3K Volume +99X+ Growth AI software platform designed to assist injured and disabled individuals in returning to work by guiding examiners and adjusters to the appropriate claims. EvolutionIQ differentiates itself by leveraging advanced machine learning algorithms to streamline the claims process, improving efficiency and accuracy in claim handling. The platform primarily benefits insurance companies, claims adjusters, and injured or disabled individuals seeking a smoother return-to-work process. Track Topic" [ref=f94e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/evolutioniq
+                      - generic [ref=f94e255]:
+                        - generic [ref=f94e256]:
+                          - generic [ref=f94e258]: EvolutionIQ
+                          - generic [ref=f94e261]:
+                            - generic [ref=f94e262]:
+                              - generic [ref=f94e263]: 1.3K
+                              - generic [ref=f94e264]: Volume
+                            - generic [ref=f94e265]:
+                              - generic [ref=f94e266]: +99X+
+                              - generic [ref=f94e267]: Growth
+                        - generic [ref=f94e271]:
+                          - generic [ref=f94e272]: AI software platform designed to assist injured and disabled individuals in returning to work by guiding examiners and adjusters to the appropriate claims. EvolutionIQ differentiates itself by leveraging advanced machine learning algorithms to streamline the claims process, improving efficiency and accuracy in claim handling. The platform primarily benefits insurance companies, claims adjusters, and injured or disabled individuals seeking a smoother return-to-work process.
+                          - generic [ref=f94e276]: Track Topic
+                  - link "rē•spin by Halle Berry 70 Volume +99X+ Growth Community platform dedicated to health and wellness, offering stories, conversations, and products to support individuals in their wellness journeys. It differentiates itself by integrating a holistic approach to wellness, combining physical, mental, and emotional health resources curated by Halle Berry. The platform primarily targets individuals seeking comprehensive wellness solutions and inspiration for a balanced lifestyle. Track Topic" [ref=f94e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rspin-by-halle-berry
+                    - link "rē•spin by Halle Berry 70 Volume +99X+ Growth Community platform dedicated to health and wellness, offering stories, conversations, and products to support individuals in their wellness journeys. It differentiates itself by integrating a holistic approach to wellness, combining physical, mental, and emotional health resources curated by Halle Berry. The platform primarily targets individuals seeking comprehensive wellness solutions and inspiration for a balanced lifestyle. Track Topic" [ref=f94e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rspin-by-halle-berry
+                      - generic [ref=f94e280]:
+                        - generic [ref=f94e281]:
+                          - generic [ref=f94e283]: rē•spin by Halle Berry
+                          - generic [ref=f94e286]:
+                            - generic [ref=f94e287]:
+                              - generic [ref=f94e288]: "70"
+                              - generic [ref=f94e289]: Volume
+                            - generic [ref=f94e290]:
+                              - generic [ref=f94e291]: +99X+
+                              - generic [ref=f94e292]: Growth
+                        - generic [ref=f94e296]:
+                          - generic [ref=f94e297]: Community platform dedicated to health and wellness, offering stories, conversations, and products to support individuals in their wellness journeys. It differentiates itself by integrating a holistic approach to wellness, combining physical, mental, and emotional health resources curated by Halle Berry. The platform primarily targets individuals seeking comprehensive wellness solutions and inspiration for a balanced lifestyle.
+                          - generic [ref=f94e301]: Track Topic
+                  - link "Athletic Greens® 22.2K Volume +9800% Growth Comprehensive, science-driven formula that includes 75 high-quality ingredients. These ingredients are selected to work synergistically to provide a wide range of vitamins, minerals, and other nutrients, differentiating it from other supplements by its extensive ingredient list and holistic approach. The supplement is designed for individuals seeking to support overall health, energy, and well-being. Track Topic" [ref=f94e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/athletic-greens-1
+                    - link "Athletic Greens® 22.2K Volume +9800% Growth Comprehensive, science-driven formula that includes 75 high-quality ingredients. These ingredients are selected to work synergistically to provide a wide range of vitamins, minerals, and other nutrients, differentiating it from other supplements by its extensive ingredient list and holistic approach. The supplement is designed for individuals seeking to support overall health, energy, and well-being. Track Topic" [ref=f94e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/athletic-greens-1
+                      - generic [ref=f94e305]:
+                        - generic [ref=f94e306]:
+                          - generic [ref=f94e308]: Athletic Greens®
+                          - generic [ref=f94e311]:
+                            - generic [ref=f94e312]:
+                              - generic [ref=f94e313]: 22.2K
+                              - generic [ref=f94e314]: Volume
+                            - generic [ref=f94e315]:
+                              - generic [ref=f94e316]: +9800%
+                              - generic [ref=f94e317]: Growth
+                        - generic [ref=f94e321]:
+                          - generic [ref=f94e322]: Comprehensive, science-driven formula that includes 75 high-quality ingredients. These ingredients are selected to work synergistically to provide a wide range of vitamins, minerals, and other nutrients, differentiating it from other supplements by its extensive ingredient list and holistic approach. The supplement is designed for individuals seeking to support overall health, energy, and well-being.
+                          - generic [ref=f94e326]: Track Topic
+                  - link "Petfolk 12.1K Volume +9700% Growth Founded in 2019 by experienced veterinarians, this company is dedicated to providing world-class veterinary care. It differentiates itself by offering comprehensive and personalized pet healthcare services, utilizing modern technology to enhance the veterinary experience. The primary target demographic includes pet owners seeking high-quality, accessible, and innovative veterinary services for their animals. Track Topic" [ref=f94e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/petfolk
+                    - link "Petfolk 12.1K Volume +9700% Growth Founded in 2019 by experienced veterinarians, this company is dedicated to providing world-class veterinary care. It differentiates itself by offering comprehensive and personalized pet healthcare services, utilizing modern technology to enhance the veterinary experience. The primary target demographic includes pet owners seeking high-quality, accessible, and innovative veterinary services for their animals. Track Topic" [ref=f94e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/petfolk
+                      - generic [ref=f94e330]:
+                        - generic [ref=f94e331]:
+                          - generic [ref=f94e333]: Petfolk
+                          - generic [ref=f94e336]:
+                            - generic [ref=f94e337]:
+                              - generic [ref=f94e338]: 12.1K
+                              - generic [ref=f94e339]: Volume
+                            - generic [ref=f94e340]:
+                              - generic [ref=f94e341]: +9700%
+                              - generic [ref=f94e342]: Growth
+                        - generic [ref=f94e346]:
+                          - generic [ref=f94e347]: Founded in 2019 by experienced veterinarians, this company is dedicated to providing world-class veterinary care. It differentiates itself by offering comprehensive and personalized pet healthcare services, utilizing modern technology to enhance the veterinary experience. The primary target demographic includes pet owners seeking high-quality, accessible, and innovative veterinary services for their animals.
+                          - generic [ref=f94e351]: Track Topic
+                  - link "Xpanceo 2.4K Volume +9500% Growth Track Topic" [ref=f94e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/xpanceo-sGBdJfNw
+                    - link "Xpanceo 2.4K Volume +9500% Growth Track Topic" [ref=f94e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/xpanceo-sGBdJfNw
+                      - generic [ref=f94e355]:
+                        - generic [ref=f94e356]:
+                          - generic [ref=f94e358]: Xpanceo
+                          - generic [ref=f94e361]:
+                            - generic [ref=f94e362]:
+                              - generic [ref=f94e363]: 2.4K
+                              - generic [ref=f94e364]: Volume
+                            - generic [ref=f94e365]:
+                              - generic [ref=f94e366]: +9500%
+                              - generic [ref=f94e367]: Growth
+                        - generic [ref=f94e376]: Track Topic
+                  - link "Alloy health 8.1K Volume +8900% Growth A company focused on healthcare solutions for women undergoing menopause, offering personalized treatment plans and online hormone replacement therapy (HRT). Alloy Health differentiates itself by providing expert consultations and discreet delivery of prescriptions, ensuring treatments are tailored to individual needs. Their services primarily benefit women experiencing menopause who seek convenient and personalized healthcare solutions. Track Topic" [ref=f94e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/alloy-health-NWkHmCT4
+                    - link "Alloy health 8.1K Volume +8900% Growth A company focused on healthcare solutions for women undergoing menopause, offering personalized treatment plans and online hormone replacement therapy (HRT). Alloy Health differentiates itself by providing expert consultations and discreet delivery of prescriptions, ensuring treatments are tailored to individual needs. Their services primarily benefit women experiencing menopause who seek convenient and personalized healthcare solutions. Track Topic" [ref=f94e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/alloy-health-NWkHmCT4
+                      - generic [ref=f94e380]:
+                        - generic [ref=f94e381]:
+                          - generic [ref=f94e383]: Alloy health
+                          - generic [ref=f94e386]:
+                            - generic [ref=f94e387]:
+                              - generic [ref=f94e388]: 8.1K
+                              - generic [ref=f94e389]: Volume
+                            - generic [ref=f94e390]:
+                              - generic [ref=f94e391]: +8900%
+                              - generic [ref=f94e392]: Growth
+                        - generic [ref=f94e396]:
+                          - generic [ref=f94e397]: A company focused on healthcare solutions for women undergoing menopause, offering personalized treatment plans and online hormone replacement therapy (HRT). Alloy Health differentiates itself by providing expert consultations and discreet delivery of prescriptions, ensuring treatments are tailored to individual needs. Their services primarily benefit women experiencing menopause who seek convenient and personalized healthcare solutions.
+                          - generic [ref=f94e401]: Track Topic
+                  - link "pudolla 880 Volume +8900% Growth Brand specializing in men's athletic wear, particularly running and workout shorts. Pudolla's products are designed to be lightweight, quick-drying, and often feature zipper pockets, differentiating them from competitors by focusing on functionality and convenience. The target demographic includes active men seeking durable and practical athletic wear for running and workouts. Track Topic" [ref=f94e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pudolla
+                    - link "pudolla 880 Volume +8900% Growth Brand specializing in men's athletic wear, particularly running and workout shorts. Pudolla's products are designed to be lightweight, quick-drying, and often feature zipper pockets, differentiating them from competitors by focusing on functionality and convenience. The target demographic includes active men seeking durable and practical athletic wear for running and workouts. Track Topic" [ref=f94e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pudolla
+                      - generic [ref=f94e405]:
+                        - generic [ref=f94e406]:
+                          - generic [ref=f94e408]: pudolla
+                          - generic [ref=f94e411]:
+                            - generic [ref=f94e412]:
+                              - generic [ref=f94e413]: "880"
+                              - generic [ref=f94e414]: Volume
+                            - generic [ref=f94e415]:
+                              - generic [ref=f94e416]: +8900%
+                              - generic [ref=f94e417]: Growth
+                        - generic [ref=f94e421]:
+                          - generic [ref=f94e422]: Brand specializing in men's athletic wear, particularly running and workout shorts. Pudolla's products are designed to be lightweight, quick-drying, and often feature zipper pockets, differentiating them from competitors by focusing on functionality and convenience. The target demographic includes active men seeking durable and practical athletic wear for running and workouts.
+                          - generic [ref=f94e426]: Track Topic
+                  - link "OpenEvidence 270 Volume +8800% Growth OpenEvidence is an AI platform that provides evidence-based medical insights by analyzing vast amounts of scientific literature to support clinical decision-making. It differentiates itself by using automation and large language models to synthesize medical research into clear, up-to-date conclusions that clinicians can trust at the point of care. Its target audience includes healthcare providers, medical researchers, and clinical teams seeking reliable, data-driven medical guidance. Track Topic" [ref=f94e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/openevidence
+                    - link "OpenEvidence 270 Volume +8800% Growth OpenEvidence is an AI platform that provides evidence-based medical insights by analyzing vast amounts of scientific literature to support clinical decision-making. It differentiates itself by using automation and large language models to synthesize medical research into clear, up-to-date conclusions that clinicians can trust at the point of care. Its target audience includes healthcare providers, medical researchers, and clinical teams seeking reliable, data-driven medical guidance. Track Topic" [ref=f94e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/openevidence
+                      - generic [ref=f94e430]:
+                        - generic [ref=f94e431]:
+                          - generic [ref=f94e433]: OpenEvidence
+                          - generic [ref=f94e436]:
+                            - generic [ref=f94e437]:
+                              - generic [ref=f94e438]: "270"
+                              - generic [ref=f94e439]: Volume
+                            - generic [ref=f94e440]:
+                              - generic [ref=f94e441]: +8800%
+                              - generic [ref=f94e442]: Growth
+                        - generic [ref=f94e446]:
+                          - generic [ref=f94e447]: OpenEvidence is an AI platform that provides evidence-based medical insights by analyzing vast amounts of scientific literature to support clinical decision-making. It differentiates itself by using automation and large language models to synthesize medical research into clear, up-to-date conclusions that clinicians can trust at the point of care. Its target audience includes healthcare providers, medical researchers, and clinical teams seeking reliable, data-driven medical guidance.
+                          - generic [ref=f94e451]: Track Topic
+                  - link "Serene herbs 33.1K Volume +8500% Growth A fast-growing herbal wellness brand in the U.S. that likely offers products aimed at promoting wellness with a focus on calming or relaxing properties. The brand differentiates itself by providing natural and herbal solutions for stress relief and overall well-being. Serene Herbs primarily targets individuals seeking natural remedies for stress management and relaxation. Track Topic" [ref=f94e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/serene-herbs
+                    - link "Serene herbs 33.1K Volume +8500% Growth A fast-growing herbal wellness brand in the U.S. that likely offers products aimed at promoting wellness with a focus on calming or relaxing properties. The brand differentiates itself by providing natural and herbal solutions for stress relief and overall well-being. Serene Herbs primarily targets individuals seeking natural remedies for stress management and relaxation. Track Topic" [ref=f94e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/serene-herbs
+                      - generic [ref=f94e455]:
+                        - generic [ref=f94e456]:
+                          - generic [ref=f94e458]: Serene herbs
+                          - generic [ref=f94e461]:
+                            - generic [ref=f94e462]:
+                              - generic [ref=f94e463]: 33.1K
+                              - generic [ref=f94e464]: Volume
+                            - generic [ref=f94e465]:
+                              - generic [ref=f94e466]: +8500%
+                              - generic [ref=f94e467]: Growth
+                        - generic [ref=f94e471]:
+                          - generic [ref=f94e472]: A fast-growing herbal wellness brand in the U.S. that likely offers products aimed at promoting wellness with a focus on calming or relaxing properties. The brand differentiates itself by providing natural and herbal solutions for stress relief and overall well-being. Serene Herbs primarily targets individuals seeking natural remedies for stress management and relaxation.
+                          - generic [ref=f94e476]: Track Topic
+                  - link "Rula therapy 9.9K Volume +8400% Growth Associated with a mental health service provider, this therapy may involve counseling or therapy sessions. It is not a widely recognized therapeutic method under the name 'Rula therapy,' and specific details about its unique approach or differentiation from other therapies are not well-documented. The target demographic likely includes individuals seeking mental health support or counseling services. Track Topic" [ref=f94e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rula-therapy
+                    - link "Rula therapy 9.9K Volume +8400% Growth Associated with a mental health service provider, this therapy may involve counseling or therapy sessions. It is not a widely recognized therapeutic method under the name 'Rula therapy,' and specific details about its unique approach or differentiation from other therapies are not well-documented. The target demographic likely includes individuals seeking mental health support or counseling services. Track Topic" [ref=f94e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rula-therapy
+                      - generic [ref=f94e480]:
+                        - generic [ref=f94e481]:
+                          - generic [ref=f94e483]: Rula therapy
+                          - generic [ref=f94e486]:
+                            - generic [ref=f94e487]:
+                              - generic [ref=f94e488]: 9.9K
+                              - generic [ref=f94e489]: Volume
+                            - generic [ref=f94e490]:
+                              - generic [ref=f94e491]: +8400%
+                              - generic [ref=f94e492]: Growth
+                        - generic [ref=f94e496]:
+                          - generic [ref=f94e497]: Associated with a mental health service provider, this therapy may involve counseling or therapy sessions. It is not a widely recognized therapeutic method under the name 'Rula therapy,' and specific details about its unique approach or differentiation from other therapies are not well-documented. The target demographic likely includes individuals seeking mental health support or counseling services.
+                          - generic [ref=f94e501]: Track Topic
+                  - link "light ai 9.9K Volume +8400% Growth Light AI is an artificial intelligence health-tech company developing smartphone-based diagnostic tools to distinguish between bacterial and viral infections at the point of care. Its patented platform applies AI algorithms to images of the throat (initially targeting Group A Streptococcus) and, in pre‑FDA validation, achieved 96–97% accuracy and a 100% negative predictive value, positioning it as a rapid, non-invasive alternative to traditional swab tests . The company, a public entity headquartered in Vancouver, BC, primarily serves healthcare professionals, clinicians, and patients in need of quick diagnostic support, with an upcoming consumer-facing wellness app planned for commercial release in Q3 2025 Track Topic" [ref=f94e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/light-ai
+                    - link "light ai 9.9K Volume +8400% Growth Light AI is an artificial intelligence health-tech company developing smartphone-based diagnostic tools to distinguish between bacterial and viral infections at the point of care. Its patented platform applies AI algorithms to images of the throat (initially targeting Group A Streptococcus) and, in pre‑FDA validation, achieved 96–97% accuracy and a 100% negative predictive value, positioning it as a rapid, non-invasive alternative to traditional swab tests . The company, a public entity headquartered in Vancouver, BC, primarily serves healthcare professionals, clinicians, and patients in need of quick diagnostic support, with an upcoming consumer-facing wellness app planned for commercial release in Q3 2025 Track Topic" [ref=f94e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/light-ai
+                      - generic [ref=f94e505]:
+                        - generic [ref=f94e506]:
+                          - generic [ref=f94e508]: light ai
+                          - generic [ref=f94e511]:
+                            - generic [ref=f94e512]:
+                              - generic [ref=f94e513]: 9.9K
+                              - generic [ref=f94e514]: Volume
+                            - generic [ref=f94e515]:
+                              - generic [ref=f94e516]: +8400%
+                              - generic [ref=f94e517]: Growth
+                        - generic [ref=f94e521]:
+                          - generic [ref=f94e522]: Light AI is an artificial intelligence health-tech company developing smartphone-based diagnostic tools to distinguish between bacterial and viral infections at the point of care. Its patented platform applies AI algorithms to images of the throat (initially targeting Group A Streptococcus) and, in pre‑FDA validation, achieved 96–97% accuracy and a 100% negative predictive value, positioning it as a rapid, non-invasive alternative to traditional swab tests . The company, a public entity headquartered in Vancouver, BC, primarily serves healthcare professionals, clinicians, and patients in need of quick diagnostic support, with an upcoming consumer-facing wellness app planned for commercial release in Q3 2025
+                          - generic [ref=f94e526]: Track Topic
+                  - link "Create creatine 18.1K Volume +7800% Growth Create Wellness is a New York-based company specializing in creatine-based supplements, notably offering the world's first creatine monohydrate gummies. Their products utilize Creapure® creatine monohydrate and are NSF certified and third-party tested to ensure high quality and efficacy. Create Wellness caters to individuals seeking convenient and effective supplements to enhance physical performance and cognitive function Track Topic" [ref=f94e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/create-creatine-CF93NDmA
+                    - link "Create creatine 18.1K Volume +7800% Growth Create Wellness is a New York-based company specializing in creatine-based supplements, notably offering the world's first creatine monohydrate gummies. Their products utilize Creapure® creatine monohydrate and are NSF certified and third-party tested to ensure high quality and efficacy. Create Wellness caters to individuals seeking convenient and effective supplements to enhance physical performance and cognitive function Track Topic" [ref=f94e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/create-creatine-CF93NDmA
+                      - generic [ref=f94e530]:
+                        - generic [ref=f94e531]:
+                          - generic [ref=f94e533]: Create creatine
+                          - generic [ref=f94e536]:
+                            - generic [ref=f94e537]:
+                              - generic [ref=f94e538]: 18.1K
+                              - generic [ref=f94e539]: Volume
+                            - generic [ref=f94e540]:
+                              - generic [ref=f94e541]: +7800%
+                              - generic [ref=f94e542]: Growth
+                        - generic [ref=f94e546]:
+                          - generic [ref=f94e547]: Create Wellness is a New York-based company specializing in creatine-based supplements, notably offering the world's first creatine monohydrate gummies. Their products utilize Creapure® creatine monohydrate and are NSF certified and third-party tested to ensure high quality and efficacy. Create Wellness caters to individuals seeking convenient and effective supplements to enhance physical performance and cognitive function
+                          - generic [ref=f94e551]: Track Topic
+                  - link "Vetrec 6.6K Volume +7400% Growth AI-powered veterinary scribe system that automates the creation of clinical notes, translating consultations into SOAP-style notes in 60 seconds. Vetrec differentiates itself by allowing veterinarians to focus more on patient care by reducing the time spent on documentation. This system is particularly beneficial for veterinarians and veterinary clinics seeking to enhance efficiency and improve the quality of patient care. Track Topic" [ref=f94e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vetrec-oaaToq4b
+                    - link "Vetrec 6.6K Volume +7400% Growth AI-powered veterinary scribe system that automates the creation of clinical notes, translating consultations into SOAP-style notes in 60 seconds. Vetrec differentiates itself by allowing veterinarians to focus more on patient care by reducing the time spent on documentation. This system is particularly beneficial for veterinarians and veterinary clinics seeking to enhance efficiency and improve the quality of patient care. Track Topic" [ref=f94e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vetrec-oaaToq4b
+                      - generic [ref=f94e555]:
+                        - generic [ref=f94e556]:
+                          - generic [ref=f94e558]: Vetrec
+                          - generic [ref=f94e561]:
+                            - generic [ref=f94e562]:
+                              - generic [ref=f94e563]: 6.6K
+                              - generic [ref=f94e564]: Volume
+                            - generic [ref=f94e565]:
+                              - generic [ref=f94e566]: +7400%
+                              - generic [ref=f94e567]: Growth
+                        - generic [ref=f94e571]:
+                          - generic [ref=f94e572]: AI-powered veterinary scribe system that automates the creation of clinical notes, translating consultations into SOAP-style notes in 60 seconds. Vetrec differentiates itself by allowing veterinarians to focus more on patient care by reducing the time spent on documentation. This system is particularly beneficial for veterinarians and veterinary clinics seeking to enhance efficiency and improve the quality of patient care.
+                          - generic [ref=f94e576]: Track Topic
+                  - link "Talkiatry 74K Volume +7000% Growth National psychiatry practice offering in-network, virtual mental health care. Co-founded by a patient and a triple-board-certified psychiatrist, it differentiates itself with over 300 doctors and partnerships with 60 insurance providers, providing treatment for conditions like ADHD, anxiety, depression, bipolar disorder, OCD, and PTSD. The service is designed for individuals seeking accessible and timely mental health care, with online assessments and extended operating hours to accommodate various schedules. Track Topic" [ref=f94e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/talkiatry
+                    - link "Talkiatry 74K Volume +7000% Growth National psychiatry practice offering in-network, virtual mental health care. Co-founded by a patient and a triple-board-certified psychiatrist, it differentiates itself with over 300 doctors and partnerships with 60 insurance providers, providing treatment for conditions like ADHD, anxiety, depression, bipolar disorder, OCD, and PTSD. The service is designed for individuals seeking accessible and timely mental health care, with online assessments and extended operating hours to accommodate various schedules. Track Topic" [ref=f94e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/talkiatry
+                      - generic [ref=f94e580]:
+                        - generic [ref=f94e581]:
+                          - generic [ref=f94e583]: Talkiatry
+                          - generic [ref=f94e586]:
+                            - generic [ref=f94e587]:
+                              - generic [ref=f94e588]: 74K
+                              - generic [ref=f94e589]: Volume
+                            - generic [ref=f94e590]:
+                              - generic [ref=f94e591]: +7000%
+                              - generic [ref=f94e592]: Growth
+                        - generic [ref=f94e596]:
+                          - generic [ref=f94e597]: National psychiatry practice offering in-network, virtual mental health care. Co-founded by a patient and a triple-board-certified psychiatrist, it differentiates itself with over 300 doctors and partnerships with 60 insurance providers, providing treatment for conditions like ADHD, anxiety, depression, bipolar disorder, OCD, and PTSD. The service is designed for individuals seeking accessible and timely mental health care, with online assessments and extended operating hours to accommodate various schedules.
+                          - generic [ref=f94e601]: Track Topic
+                  - link "Allmatters 1K Volume +6900% Growth Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options. Track Topic" [ref=f94e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/allmatters
+                    - link "Allmatters 1K Volume +6900% Growth Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options. Track Topic" [ref=f94e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/allmatters
+                      - generic [ref=f94e605]:
+                        - generic [ref=f94e606]:
+                          - generic [ref=f94e608]: Allmatters
+                          - generic [ref=f94e611]:
+                            - generic [ref=f94e612]:
+                              - generic [ref=f94e613]: 1K
+                              - generic [ref=f94e614]: Volume
+                            - generic [ref=f94e615]:
+                              - generic [ref=f94e616]: +6900%
+                              - generic [ref=f94e617]: Growth
+                        - generic [ref=f94e621]:
+                          - generic [ref=f94e622]: Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options.
+                          - generic [ref=f94e626]: Track Topic
+                  - link "Ringconn 246K Volume +6900% Growth A company that provides a smart ring aimed at monitoring sleep and tracking various health metrics to enhance overall wellness. The smart ring utilizes advanced sensors and AI algorithms to offer detailed insights into the user's health, setting it apart from other wearable health devices. It primarily targets health-conscious individuals seeking to improve their wellness through technology-driven solutions. Track Topic" [ref=f94e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ringconn
+                    - link "Ringconn 246K Volume +6900% Growth A company that provides a smart ring aimed at monitoring sleep and tracking various health metrics to enhance overall wellness. The smart ring utilizes advanced sensors and AI algorithms to offer detailed insights into the user's health, setting it apart from other wearable health devices. It primarily targets health-conscious individuals seeking to improve their wellness through technology-driven solutions. Track Topic" [ref=f94e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ringconn
+                      - generic [ref=f94e630]:
+                        - generic [ref=f94e631]:
+                          - generic [ref=f94e633]: Ringconn
+                          - generic [ref=f94e636]:
+                            - generic [ref=f94e637]:
+                              - generic [ref=f94e638]: 246K
+                              - generic [ref=f94e639]: Volume
+                            - generic [ref=f94e640]:
+                              - generic [ref=f94e641]: +6900%
+                              - generic [ref=f94e642]: Growth
+                        - generic [ref=f94e646]:
+                          - generic [ref=f94e647]: A company that provides a smart ring aimed at monitoring sleep and tracking various health metrics to enhance overall wellness. The smart ring utilizes advanced sensors and AI algorithms to offer detailed insights into the user's health, setting it apart from other wearable health devices. It primarily targets health-conscious individuals seeking to improve their wellness through technology-driven solutions.
+                          - generic [ref=f94e651]: Track Topic
+                  - link "Taste salud 18.1K Volume +6800% Growth Taste Salud is a brand that offers a hydration and immunity drink mix designed to help with dehydration and boost immunity. The product is distinguished by its gluten-free, vegan, non-GMO, dairy-free, and soy-free formulation, and it includes beneficial ingredients like electrolytes and elderberry. It is targeted at health-conscious individuals seeking convenient and effective hydration and immune support solutions. Track Topic" [ref=f94e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/taste-salud
+                    - link "Taste salud 18.1K Volume +6800% Growth Taste Salud is a brand that offers a hydration and immunity drink mix designed to help with dehydration and boost immunity. The product is distinguished by its gluten-free, vegan, non-GMO, dairy-free, and soy-free formulation, and it includes beneficial ingredients like electrolytes and elderberry. It is targeted at health-conscious individuals seeking convenient and effective hydration and immune support solutions. Track Topic" [ref=f94e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/taste-salud
+                      - generic [ref=f94e655]:
+                        - generic [ref=f94e656]:
+                          - generic [ref=f94e658]: Taste salud
+                          - generic [ref=f94e661]:
+                            - generic [ref=f94e662]:
+                              - generic [ref=f94e663]: 18.1K
+                              - generic [ref=f94e664]: Volume
+                            - generic [ref=f94e665]:
+                              - generic [ref=f94e666]: +6800%
+                              - generic [ref=f94e667]: Growth
+                        - generic [ref=f94e671]:
+                          - generic [ref=f94e672]: Taste Salud is a brand that offers a hydration and immunity drink mix designed to help with dehydration and boost immunity. The product is distinguished by its gluten-free, vegan, non-GMO, dairy-free, and soy-free formulation, and it includes beneficial ingredients like electrolytes and elderberry. It is targeted at health-conscious individuals seeking convenient and effective hydration and immune support solutions.
+                          - generic [ref=f94e676]: Track Topic
+                  - link "momcozy 368K Volume +6700% Growth Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products. Track Topic" [ref=f94e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/momcozy
+                    - link "momcozy 368K Volume +6700% Growth Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products. Track Topic" [ref=f94e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/momcozy
+                      - generic [ref=f94e680]:
+                        - generic [ref=f94e681]:
+                          - generic [ref=f94e683]: momcozy
+                          - generic [ref=f94e686]:
+                            - generic [ref=f94e687]:
+                              - generic [ref=f94e688]: 368K
+                              - generic [ref=f94e689]: Volume
+                            - generic [ref=f94e690]:
+                              - generic [ref=f94e691]: +6700%
+                              - generic [ref=f94e692]: Growth
+                        - generic [ref=f94e696]:
+                          - generic [ref=f94e697]: Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products.
+                          - generic [ref=f94e701]: Track Topic
+                  - link "Growthspace 1K Volume +6600% Growth Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions. Track Topic" [ref=f94e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/growthspace
+                    - link "Growthspace 1K Volume +6600% Growth Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions. Track Topic" [ref=f94e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/growthspace
+                      - generic [ref=f94e705]:
+                        - generic [ref=f94e706]:
+                          - generic [ref=f94e708]: Growthspace
+                          - generic [ref=f94e711]:
+                            - generic [ref=f94e712]:
+                              - generic [ref=f94e713]: 1K
+                              - generic [ref=f94e714]: Volume
+                            - generic [ref=f94e715]:
+                              - generic [ref=f94e716]: +6600%
+                              - generic [ref=f94e717]: Growth
+                        - generic [ref=f94e721]:
+                          - generic [ref=f94e722]: Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions.
+                          - generic [ref=f94e726]: Track Topic
+                  - link "Cal ai 60.5K Volume +6500% Growth Cal AI is a calorie counter application that utilizes artificial intelligence to assist users in managing their meals and tracking carbohydrate intake. It differentiates itself by providing personalized meal recommendations and real-time nutritional insights, enhancing the user's ability to maintain a balanced diet. The application is primarily targeted at individuals seeking to monitor their dietary habits and improve their nutritional health through technology-driven solutions. Track Topic" [ref=f94e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cal-ai-CYEJfSai
+                    - link "Cal ai 60.5K Volume +6500% Growth Cal AI is a calorie counter application that utilizes artificial intelligence to assist users in managing their meals and tracking carbohydrate intake. It differentiates itself by providing personalized meal recommendations and real-time nutritional insights, enhancing the user's ability to maintain a balanced diet. The application is primarily targeted at individuals seeking to monitor their dietary habits and improve their nutritional health through technology-driven solutions. Track Topic" [ref=f94e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cal-ai-CYEJfSai
+                      - generic [ref=f94e730]:
+                        - generic [ref=f94e731]:
+                          - generic [ref=f94e733]: Cal ai
+                          - generic [ref=f94e736]:
+                            - generic [ref=f94e737]:
+                              - generic [ref=f94e738]: 60.5K
+                              - generic [ref=f94e739]: Volume
+                            - generic [ref=f94e740]:
+                              - generic [ref=f94e741]: +6500%
+                              - generic [ref=f94e742]: Growth
+                        - generic [ref=f94e746]:
+                          - generic [ref=f94e747]: Cal AI is a calorie counter application that utilizes artificial intelligence to assist users in managing their meals and tracking carbohydrate intake. It differentiates itself by providing personalized meal recommendations and real-time nutritional insights, enhancing the user's ability to maintain a balanced diet. The application is primarily targeted at individuals seeking to monitor their dietary habits and improve their nutritional health through technology-driven solutions.
+                          - generic [ref=f94e751]: Track Topic
+                  - link "Chai discovery 4.4K Volume +6400% Growth Track Topic" [ref=f94e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/chai-discovery-vQt6ZZg8
+                    - link "Chai discovery 4.4K Volume +6400% Growth Track Topic" [ref=f94e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/chai-discovery-vQt6ZZg8
+                      - generic [ref=f94e755]:
+                        - generic [ref=f94e756]:
+                          - generic [ref=f94e758]: Chai discovery
+                          - generic [ref=f94e761]:
+                            - generic [ref=f94e762]:
+                              - generic [ref=f94e763]: 4.4K
+                              - generic [ref=f94e764]: Volume
+                            - generic [ref=f94e765]:
+                              - generic [ref=f94e766]: +6400%
+                              - generic [ref=f94e767]: Growth
+                        - generic [ref=f94e776]: Track Topic
+                  - link "Snapcalorie 6.6K Volume +6400% Growth Nutrition application that leverages artificial intelligence to deliver precise calorie counts and nutritional details from images of meals. It differentiates itself by offering personalized meal tracking and expert guidance, enhancing user experience in managing dietary habits. The app is particularly beneficial for individuals seeking to monitor their nutrition intake and maintain a balanced diet through technology-driven solutions. Track Topic" [ref=f94e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/snapcalorie-4XBJHpgS
+                    - link "Snapcalorie 6.6K Volume +6400% Growth Nutrition application that leverages artificial intelligence to deliver precise calorie counts and nutritional details from images of meals. It differentiates itself by offering personalized meal tracking and expert guidance, enhancing user experience in managing dietary habits. The app is particularly beneficial for individuals seeking to monitor their nutrition intake and maintain a balanced diet through technology-driven solutions. Track Topic" [ref=f94e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/snapcalorie-4XBJHpgS
+                      - generic [ref=f94e780]:
+                        - generic [ref=f94e781]:
+                          - generic [ref=f94e783]: Snapcalorie
+                          - generic [ref=f94e786]:
+                            - generic [ref=f94e787]:
+                              - generic [ref=f94e788]: 6.6K
+                              - generic [ref=f94e789]: Volume
+                            - generic [ref=f94e790]:
+                              - generic [ref=f94e791]: +6400%
+                              - generic [ref=f94e792]: Growth
+                        - generic [ref=f94e796]:
+                          - generic [ref=f94e797]: Nutrition application that leverages artificial intelligence to deliver precise calorie counts and nutritional details from images of meals. It differentiates itself by offering personalized meal tracking and expert guidance, enhancing user experience in managing dietary habits. The app is particularly beneficial for individuals seeking to monitor their nutrition intake and maintain a balanced diet through technology-driven solutions.
+                          - generic [ref=f94e801]: Track Topic
+                  - link "Rascals diapers 40.5K Volume +6200% Growth Rascals is a baby care brand specializing in premium diapers, training pants, and wipes, founded in 2016 by Louise Taylor in New Zealand. The company offers products engineered with six core innovations, including ultra-absorbent materials and a unique Hydrolock Core™ technology, to provide up to 12 hours of leak protection while being gentle on sensitive skin. Rascals primarily caters to parents seeking high-quality, affordable, and dermatologist-tested diapering solutions for their children Track Topic" [ref=f94e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rascals-diapers-T4HKKW2w
+                    - link "Rascals diapers 40.5K Volume +6200% Growth Rascals is a baby care brand specializing in premium diapers, training pants, and wipes, founded in 2016 by Louise Taylor in New Zealand. The company offers products engineered with six core innovations, including ultra-absorbent materials and a unique Hydrolock Core™ technology, to provide up to 12 hours of leak protection while being gentle on sensitive skin. Rascals primarily caters to parents seeking high-quality, affordable, and dermatologist-tested diapering solutions for their children Track Topic" [ref=f94e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rascals-diapers-T4HKKW2w
+                      - generic [ref=f94e805]:
+                        - generic [ref=f94e806]:
+                          - generic [ref=f94e808]: Rascals diapers
+                          - generic [ref=f94e811]:
+                            - generic [ref=f94e812]:
+                              - generic [ref=f94e813]: 40.5K
+                              - generic [ref=f94e814]: Volume
+                            - generic [ref=f94e815]:
+                              - generic [ref=f94e816]: +6200%
+                              - generic [ref=f94e817]: Growth
+                        - generic [ref=f94e821]:
+                          - generic [ref=f94e822]: Rascals is a baby care brand specializing in premium diapers, training pants, and wipes, founded in 2016 by Louise Taylor in New Zealand. The company offers products engineered with six core innovations, including ultra-absorbent materials and a unique Hydrolock Core™ technology, to provide up to 12 hours of leak protection while being gentle on sensitive skin. Rascals primarily caters to parents seeking high-quality, affordable, and dermatologist-tested diapering solutions for their children
+                          - generic [ref=f94e826]: Track Topic
+                  - link "Owlet dream 5.4K Volume +6100% Growth Smart baby monitoring system that includes the Dream Sock and Owlet Cam. The Dream Sock monitors live health readings such as heart rate and oxygen levels, while the Owlet Cam streams HD video with night vision and offers sound and motion notifications, providing comprehensive health and sleep tracking for infants. This system is primarily targeted at parents who want to closely monitor their baby's health and sleep patterns for added peace of mind. Track Topic" [ref=f94e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/owlet-dream
+                    - link "Owlet dream 5.4K Volume +6100% Growth Smart baby monitoring system that includes the Dream Sock and Owlet Cam. The Dream Sock monitors live health readings such as heart rate and oxygen levels, while the Owlet Cam streams HD video with night vision and offers sound and motion notifications, providing comprehensive health and sleep tracking for infants. This system is primarily targeted at parents who want to closely monitor their baby's health and sleep patterns for added peace of mind. Track Topic" [ref=f94e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/owlet-dream
+                      - generic [ref=f94e830]:
+                        - generic [ref=f94e831]:
+                          - generic [ref=f94e833]: Owlet dream
+                          - generic [ref=f94e836]:
+                            - generic [ref=f94e837]:
+                              - generic [ref=f94e838]: 5.4K
+                              - generic [ref=f94e839]: Volume
+                            - generic [ref=f94e840]:
+                              - generic [ref=f94e841]: +6100%
+                              - generic [ref=f94e842]: Growth
+                        - generic [ref=f94e846]:
+                          - generic [ref=f94e847]: Smart baby monitoring system that includes the Dream Sock and Owlet Cam. The Dream Sock monitors live health readings such as heart rate and oxygen levels, while the Owlet Cam streams HD video with night vision and offers sound and motion notifications, providing comprehensive health and sleep tracking for infants. This system is primarily targeted at parents who want to closely monitor their baby's health and sleep patterns for added peace of mind.
+                          - generic [ref=f94e851]: Track Topic
+                  - link "Microbiome support 320 Volume +5500% Growth Microbiome support refers to products or practices intended to maintain or enhance the balance of beneficial microorganisms in the human gut and other bodily microbiomes. These offerings typically include probiotics, prebiotics, synbiotics, or dietary formulations designed to improve digestive function, immune response, and overall microbial diversity, differentiating themselves by targeting measurable changes in microbiome composition. Microbiome support is primarily geared toward health-conscious individuals seeking to improve gut health, manage digestive discomfort, or support overall wellness through microbiome-focused interventions. Track Topic" [ref=f94e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/microbiome-support
+                    - link "Microbiome support 320 Volume +5500% Growth Microbiome support refers to products or practices intended to maintain or enhance the balance of beneficial microorganisms in the human gut and other bodily microbiomes. These offerings typically include probiotics, prebiotics, synbiotics, or dietary formulations designed to improve digestive function, immune response, and overall microbial diversity, differentiating themselves by targeting measurable changes in microbiome composition. Microbiome support is primarily geared toward health-conscious individuals seeking to improve gut health, manage digestive discomfort, or support overall wellness through microbiome-focused interventions. Track Topic" [ref=f94e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/microbiome-support
+                      - generic [ref=f94e855]:
+                        - generic [ref=f94e856]:
+                          - generic [ref=f94e858]: Microbiome support
+                          - generic [ref=f94e861]:
+                            - generic [ref=f94e862]:
+                              - generic [ref=f94e863]: "320"
+                              - generic [ref=f94e864]: Volume
+                            - generic [ref=f94e865]:
+                              - generic [ref=f94e866]: +5500%
+                              - generic [ref=f94e867]: Growth
+                        - generic [ref=f94e871]:
+                          - generic [ref=f94e872]: Microbiome support refers to products or practices intended to maintain or enhance the balance of beneficial microorganisms in the human gut and other bodily microbiomes. These offerings typically include probiotics, prebiotics, synbiotics, or dietary formulations designed to improve digestive function, immune response, and overall microbial diversity, differentiating themselves by targeting measurable changes in microbiome composition. Microbiome support is primarily geared toward health-conscious individuals seeking to improve gut health, manage digestive discomfort, or support overall wellness through microbiome-focused interventions.
+                          - generic [ref=f94e876]: Track Topic
+                  - link "Perelel 33.1K Volume +5500% Growth Health and wellness company providing prenatal vitamins and supplements tailored for various stages of pregnancy, along with multivitamins for men. Perelel differentiates itself by offering stage-specific formulations that address the unique nutritional needs of each trimester, aiming to support maternal health and fetal development. The products are primarily targeted at pregnant women and men seeking comprehensive nutritional support during and after pregnancy. Track Topic" [ref=f94e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/perelel-ANRaKFqH
+                    - link "Perelel 33.1K Volume +5500% Growth Health and wellness company providing prenatal vitamins and supplements tailored for various stages of pregnancy, along with multivitamins for men. Perelel differentiates itself by offering stage-specific formulations that address the unique nutritional needs of each trimester, aiming to support maternal health and fetal development. The products are primarily targeted at pregnant women and men seeking comprehensive nutritional support during and after pregnancy. Track Topic" [ref=f94e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/perelel-ANRaKFqH
+                      - generic [ref=f94e880]:
+                        - generic [ref=f94e881]:
+                          - generic [ref=f94e883]: Perelel
+                          - generic [ref=f94e886]:
+                            - generic [ref=f94e887]:
+                              - generic [ref=f94e888]: 33.1K
+                              - generic [ref=f94e889]: Volume
+                            - generic [ref=f94e890]:
+                              - generic [ref=f94e891]: +5500%
+                              - generic [ref=f94e892]: Growth
+                        - generic [ref=f94e896]:
+                          - generic [ref=f94e897]: Health and wellness company providing prenatal vitamins and supplements tailored for various stages of pregnancy, along with multivitamins for men. Perelel differentiates itself by offering stage-specific formulations that address the unique nutritional needs of each trimester, aiming to support maternal health and fetal development. The products are primarily targeted at pregnant women and men seeking comprehensive nutritional support during and after pregnancy.
+                          - generic [ref=f94e901]: Track Topic
+                  - link "Ultrahuman 60.5K Volume +5400% Growth Bengaluru-based longevity and health-monitoring platform that designs, manufactures, and sells health tracking devices. Ultrahuman differentiates itself by offering advanced health tracking solutions such as the Ultrahuman Ring Air health tracker and the Ultrahuman M1 Continuous Glucose Monitor, along with services like the pre-release Ultrahuman Home health monitor and Blood Vision blood testing services. The platform primarily targets health-conscious individuals and those looking to monitor and improve their long-term health and wellness. Track Topic" [ref=f94e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ultrahuman
+                    - link "Ultrahuman 60.5K Volume +5400% Growth Bengaluru-based longevity and health-monitoring platform that designs, manufactures, and sells health tracking devices. Ultrahuman differentiates itself by offering advanced health tracking solutions such as the Ultrahuman Ring Air health tracker and the Ultrahuman M1 Continuous Glucose Monitor, along with services like the pre-release Ultrahuman Home health monitor and Blood Vision blood testing services. The platform primarily targets health-conscious individuals and those looking to monitor and improve their long-term health and wellness. Track Topic" [ref=f94e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ultrahuman
+                      - generic [ref=f94e905]:
+                        - generic [ref=f94e906]:
+                          - generic [ref=f94e908]: Ultrahuman
+                          - generic [ref=f94e911]:
+                            - generic [ref=f94e912]:
+                              - generic [ref=f94e913]: 60.5K
+                              - generic [ref=f94e914]: Volume
+                            - generic [ref=f94e915]:
+                              - generic [ref=f94e916]: +5400%
+                              - generic [ref=f94e917]: Growth
+                        - generic [ref=f94e921]:
+                          - generic [ref=f94e922]: Bengaluru-based longevity and health-monitoring platform that designs, manufactures, and sells health tracking devices. Ultrahuman differentiates itself by offering advanced health tracking solutions such as the Ultrahuman Ring Air health tracker and the Ultrahuman M1 Continuous Glucose Monitor, along with services like the pre-release Ultrahuman Home health monitor and Blood Vision blood testing services. The platform primarily targets health-conscious individuals and those looking to monitor and improve their long-term health and wellness.
+                          - generic [ref=f94e926]: Track Topic
+                  - 'link "Heart Rate Social 10 Volume +4900% Growth Heart Rate Social is a platform designed to help active individuals find healthy relationships. It differentiates itself by encouraging users to tag their posts with #heartratesocial, fostering a community centered around fitness and well-being. The platform primarily targets fitness enthusiasts and health-conscious individuals seeking like-minded partners. Track Topic" [ref=f94e928] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/heart-rate-social
+                    - 'link "Heart Rate Social 10 Volume +4900% Growth Heart Rate Social is a platform designed to help active individuals find healthy relationships. It differentiates itself by encouraging users to tag their posts with #heartratesocial, fostering a community centered around fitness and well-being. The platform primarily targets fitness enthusiasts and health-conscious individuals seeking like-minded partners. Track Topic" [ref=f94e929]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/heart-rate-social
+                      - generic [ref=f94e930]:
+                        - generic [ref=f94e931]:
+                          - generic [ref=f94e933]: Heart Rate Social
+                          - generic [ref=f94e936]:
+                            - generic [ref=f94e937]:
+                              - generic [ref=f94e938]: "10"
+                              - generic [ref=f94e939]: Volume
+                            - generic [ref=f94e940]:
+                              - generic [ref=f94e941]: +4900%
+                              - generic [ref=f94e942]: Growth
+                        - generic [ref=f94e946]:
+                          - generic [ref=f94e947]: "Heart Rate Social is a platform designed to help active individuals find healthy relationships. It differentiates itself by encouraging users to tag their posts with #heartratesocial, fostering a community centered around fitness and well-being. The platform primarily targets fitness enthusiasts and health-conscious individuals seeking like-minded partners."
+                          - generic [ref=f94e951]: Track Topic
+                  - link "Social Fever 390 Volume +4900% Growth Android application developed by Systweak Software aimed at helping users reduce phone addiction. It offers features like app tracking reports, total screen time monitoring, and health reminders, allowing users to see detailed charts of app usage and manage their most used apps. Social Fever is targeted at individuals looking to manage their screen time and improve their digital well-being. Track Topic" [ref=f94e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/social-fever
+                    - link "Social Fever 390 Volume +4900% Growth Android application developed by Systweak Software aimed at helping users reduce phone addiction. It offers features like app tracking reports, total screen time monitoring, and health reminders, allowing users to see detailed charts of app usage and manage their most used apps. Social Fever is targeted at individuals looking to manage their screen time and improve their digital well-being. Track Topic" [ref=f94e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/social-fever
+                      - generic [ref=f94e955]:
+                        - generic [ref=f94e956]:
+                          - generic [ref=f94e958]: Social Fever
+                          - generic [ref=f94e961]:
+                            - generic [ref=f94e962]:
+                              - generic [ref=f94e963]: "390"
+                              - generic [ref=f94e964]: Volume
+                            - generic [ref=f94e965]:
+                              - generic [ref=f94e966]: +4900%
+                              - generic [ref=f94e967]: Growth
+                        - generic [ref=f94e971]:
+                          - generic [ref=f94e972]: Android application developed by Systweak Software aimed at helping users reduce phone addiction. It offers features like app tracking reports, total screen time monitoring, and health reminders, allowing users to see detailed charts of app usage and manage their most used apps. Social Fever is targeted at individuals looking to manage their screen time and improve their digital well-being.
+                          - generic [ref=f94e976]: Track Topic
+                  - link "Ss-31 40.5K Volume +4900% Growth A compound designed to target mitochondria, aiming to protect and enhance their function. It has shown promise in reversing age-related oxidative stress and improving exercise tolerance in aged mice, suggesting potential therapeutic applications for conditions linked to mitochondrial dysfunction. The primary beneficiaries of this compound are researchers and healthcare professionals exploring treatments for age-related diseases and mitochondrial disorders. Track Topic" [ref=f94e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ss-31
+                    - link "Ss-31 40.5K Volume +4900% Growth A compound designed to target mitochondria, aiming to protect and enhance their function. It has shown promise in reversing age-related oxidative stress and improving exercise tolerance in aged mice, suggesting potential therapeutic applications for conditions linked to mitochondrial dysfunction. The primary beneficiaries of this compound are researchers and healthcare professionals exploring treatments for age-related diseases and mitochondrial disorders. Track Topic" [ref=f94e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ss-31
+                      - generic [ref=f94e980]:
+                        - generic [ref=f94e981]:
+                          - generic [ref=f94e983]: Ss-31
+                          - generic [ref=f94e986]:
+                            - generic [ref=f94e987]:
+                              - generic [ref=f94e988]: 40.5K
+                              - generic [ref=f94e989]: Volume
+                            - generic [ref=f94e990]:
+                              - generic [ref=f94e991]: +4900%
+                              - generic [ref=f94e992]: Growth
+                        - generic [ref=f94e996]:
+                          - generic [ref=f94e997]: A compound designed to target mitochondria, aiming to protect and enhance their function. It has shown promise in reversing age-related oxidative stress and improving exercise tolerance in aged mice, suggesting potential therapeutic applications for conditions linked to mitochondrial dysfunction. The primary beneficiaries of this compound are researchers and healthcare professionals exploring treatments for age-related diseases and mitochondrial disorders.
+                          - generic [ref=f94e1001]: Track Topic
+                - generic [ref=f94e1003]:
+                  - generic [ref=f94e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f94e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f94e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f94e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f94e1008]
+              - contentinfo [ref=f94e1010]:
+                - paragraph [ref=f94e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f93e39]:
+          - list "유용한 링크" [ref=f93e41]:
+            - listitem [ref=f93e42]:
+              - link "쿠키 설정" [ref=f93e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f93e44]:
+              - link "법률 정보" [ref=f93e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f93e46]:
+              - link "문의하기" [ref=f93e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f93e48] [cursor=pointer]
+        - contentinfo [ref=f93e53]:
+          - generic [ref=f93e54]:
+            - generic [ref=f93e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f93e56]
+              - paragraph [ref=f93e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f93e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f93e59]:
+              - generic [ref=f93e60]:
+                - paragraph [ref=f93e61]: Semrush
+                - list [ref=f93e62]:
+                  - listitem [ref=f93e63]:
+                    - link "Semrush One" [ref=f93e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f93e65]:
+                    - link "기능" [ref=f93e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f93e67]:
+                    - link "가격" [ref=f93e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f93e69]:
+                    - link "Semrush 비교" [ref=f93e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f93e71]:
+                    - link "성공사례" [ref=f93e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f93e73]:
+                    - link "통계 자료 및 수치" [ref=f93e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f93e75]:
+                    - link "제휴 프로그램" [ref=f93e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f93e77]:
+                - paragraph [ref=f93e78]: 추가 도구
+                - list [ref=f93e79]:
+                  - listitem [ref=f93e80]:
+                    - link "엔터프라이즈 SEO" [ref=f93e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e82]:
+                    - link "엔터프라이즈 AIO" [ref=f93e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f93e84]:
+                    - link "엔터프라이즈 SI" [ref=f93e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f93e86]:
+                    - link "Insights24" [ref=f93e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e88]:
+                    - link "Mfour" [ref=f93e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e90]:
+                    - link "App Center" [ref=f93e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e92]:
+                    - link "상위 웹사이트" [ref=f93e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e94]:
+                    - link "무료 도구" [ref=f93e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e96]:
+                    - link "Sensor" [ref=f93e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f93e98]:
+                - paragraph [ref=f93e99]: 회사
+                - list [ref=f93e100]:
+                  - listitem [ref=f93e101]:
+                    - link "회사 정보" [ref=f93e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f93e103]:
+                    - link "뉴스" [ref=f93e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f93e105]:
+                    - link "지원 가능 직무" [ref=f93e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f93e107]:
+                    - link "파트너" [ref=f93e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f93e109]:
+                    - link "Semrush Select" [ref=f93e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f93e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f93e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f93e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f93e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f93e115]:
+                    - link "문의하기" [ref=f93e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f93e117]:
+                - generic [ref=f93e118]:
+                  - paragraph [ref=f93e119]: 지원
+                  - list [ref=f93e120]:
+                    - listitem [ref=f93e121]:
+                      - link "지식 베이스" [ref=f93e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f93e123]:
+                      - link "아카데미" [ref=f93e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f93e125]:
+                      - link "Semrush API" [ref=f93e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f93e127]:
+                  - paragraph [ref=f93e128]: 업계 뉴스
+                  - list [ref=f93e129]:
+                    - listitem [ref=f93e130]:
+                      - link "Semrush 블로그" [ref=f93e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f93e132]:
+                      - link "웨비나" [ref=f93e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f93e134]:
+                      - link "앰배서더 프로그램" [ref=f93e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f93e136]:
+              - list [ref=f93e137]:
+                - listitem [ref=f93e138]:
+                  - link "Semrush linkedin" [ref=f93e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f93e140]:
+                  - link "Semrush instagram" [ref=f93e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f93e142]:
+                  - link "Semrush tiktok" [ref=f93e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f93e144]:
+                  - link "Semrush youtube" [ref=f93e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f93e146]:
+                  - link "Semrush facebook" [ref=f93e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f93e148]:
+                  - link "Semrush twitter" [ref=f93e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f93e150]:
+                - link "Adobe" [ref=f93e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f93e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f93e154]:
+              - listitem [ref=f93e155]:
+                - link "개인정보처리방침" [ref=f93e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f93e157]:
+                - link "서비스 약관" [ref=f93e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f93e159]:
+                - link "쿠키 설정" [ref=f93e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f93e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f93e164]:
+    
+  - button "Open Intercom Messenger" [ref=f93e165] [cursor=pointer]:
+    - img [ref=f93e167]
+    - generic:
+      - img

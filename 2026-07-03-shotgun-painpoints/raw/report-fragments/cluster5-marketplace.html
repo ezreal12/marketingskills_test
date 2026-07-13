@@ -1,0 +1,147 @@
+    <div class="item">
+      <span class="item-id mono">C24</span>
+      <div>
+        <p class="item-title">코드 편집기 확장에서 로컬 AI모델 연결이 자꾸 끊기는 문제 해결</p>
+        <p class="item-reason">마이크로소프트가 2026년 3월 이 기능을 GitHub Copilot에 공식으로 넣어버렸습니다.</p>
+        <details class="item-detail">
+          <summary>판정 근거 보기</summary>
+          <div class="detail-body">
+            <p><strong>펀딩 $10M+ 경쟁사 3곳 확인</strong> (Method D 킬 조건 성립):</p>
+            <ul>
+              <li><strong>Cline</strong> — 누적 $32M(Seed+Series A), Series A $27M(2025-07-31, post-money $110M, Emergence Capital 리드). Ollama·LM Studio 등 로컬모델 연결을 지원하는 VS Code 확장.</li>
+              <li><strong>Sourcegraph Cody</strong> — 누적 $223M~$351M(출처마다 편차), 2021 Series D 기준 밸류 $2.6B. 로컬/자체호스팅 모델 연결을 지원하는 VS Code 확장.</li>
+              <li><strong>Continue</strong> — 자체 펀딩은 $5.1M(시드+SAFE, 2025-02, Heavybit/YC 주도)로 단독으로는 $10M 미만이지만, 2026-06 <strong>Cursor에 인수(acqui-hire)되며 제품 자체가 셧다운</strong>(2026-07-15 데이터 익스포트 마감). Cursor는 2026-06 SpaceX가 $60B에 전액주식으로 인수 발표(xAI 산하 편입 예정) — 이 문제영역의 경쟁 지형이 초대형 자본(Cursor/SpaceX)으로 통합되는 중입니다.</li>
+            </ul>
+            <p><strong>빅테크 로드맵 정면 충돌:</strong> GitHub Copilot(Microsoft)이 2026-03 Ollama 통합을 정식 출시해, 코드제안·채팅·에이전틱 워크플로우 전체를 로컬 <code>localhost:11434</code> Ollama로 라우팅할 수 있게 됐습니다. VS Code 공식 문서는 "The built-in Ollama provider is deprecated, and for local Ollama models, you should install the official Ollama extension from the Ollama publisher on the Visual Studio Marketplace instead, as it is maintained by the Ollama team"라고 명시합니다 — 로컬모델 연결이라는 기능 자체가 Microsoft/Ollama 팀이 직접 유지보수하는 공식 채널로 완전히 흡수됐다는 뜻입니다.</p>
+            <p><strong>카브아웃 검토:</strong> 공식 Ollama 확장을 대상으로 한 진단·워치독 유틸리티(연결 실패를 감지·자동복구하는 보조 도구, 제품 대체 아님)를 검토했으나, 이미 공식 채널이 계속 개선 중인 영역이라 수요 지속성이 불확실해 미검증(N) 상태로 보류했습니다.</p>
+            <div class="src-list">
+              <span class="src-label">출처</span>
+              <ul>
+                <li><span class="no-url">cline.bot 블로그</span> (2025-07, 오래됨 — 펀딩총액 사실 자체는 유효)</li>
+                <li><span class="no-url">Forbes</span> (2025-07-31, 오래됨)</li>
+                <li><span class="no-url">GlobeNewswire</span> (2025-07-31, 오래됨)</li>
+                <li><span class="no-url">Wikipedia / Tracxn / getlatka</span> (날짜 미상 — Sourcegraph Cody 펀딩·밸류)</li>
+                <li><span class="no-url">thenewstack.io</span> (2026-06, 최신)</li>
+                <li><span class="no-url">techregard.com</span> (2026-06, 최신)</li>
+                <li><span class="no-url">cbsnews.com</span> (2026-06, 최신 — Cursor/SpaceX 인수설)</li>
+                <li><span class="no-url">pooya.blog</span> (2026-03, 최신)</li>
+                <li><a href="https://dev.to/pooyagolchian" target="_blank" rel="noopener">dev.to/pooyagolchian</a> (2026-03, 최신)</li>
+                <li><a href="https://code.visualstudio.com/docs/agent-customization/language-models" target="_blank" rel="noopener">code.visualstudio.com/docs/agent-customization/language-models</a> (조사 시점 기준 현재 문서, 최신)</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+      <span class="pill kill">조기탈락</span>
+    </div>
+
+    <div class="item">
+      <span class="item-id mono">C25</span>
+      <div>
+        <p class="item-title">AI 코딩 도우미가 자꾸 멈추는(freeze) 문제 해결 도구</p>
+        <p class="item-reason">해당 회사(Cline)가 이미 자체적으로 대응 중입니다.</p>
+        <details class="item-detail">
+          <summary>판정 근거 보기</summary>
+          <div class="detail-body">
+            <p><strong>펀딩 $10M+ 경쟁사가 이 문제를 자기 제품 안에서 직접 겪는 당사자입니다:</strong></p>
+            <ul>
+              <li><strong>Cline</strong> — 누적 $32M(2025-07 Series A $27M, Emergence Capital 리드). 정확히 이 문제(에이전트 채팅 프리징)를 자사 GitHub 이슈로 공개 추적하며 자체 대응 중:
+                <ul>
+                  <li><a href="https://github.com/cline/cline/issues/7624" target="_blank" rel="noopener">#7624</a> "VSCode Extension on Windows Freezes (Gray Panel) and Loses History on Restart"</li>
+                  <li><a href="https://github.com/cline/cline/issues/5289" target="_blank" rel="noopener">#5289</a> "Cline extension becomes unresponsive (grayed out)... frequency increasing over time"</li>
+                  <li><a href="https://github.com/cline/cline/issues/8778" target="_blank" rel="noopener">#8778</a> "VS Code keeps restarting / extension crash"</li>
+                  <li><a href="https://github.com/cline/cline/issues/9112" target="_blank" rel="noopener">#9112</a> "Cline always lags and becomes frozen in the latest version"</li>
+                </ul>
+                최근 릴리즈 노트에서도 "rolling back the VS Code extension to the pre-SDK-migration codebase to address regressions"라고 명시합니다 — 안정성 문제를 벤더가 이미 제품 내부에서 직접 고치고 있다는 뜻입니다.
+              </li>
+              <li><strong>Cursor(Anysphere)</strong> — Continue 인수(2026-06), Supermaven 인수(2025-11)로 에이전트 코딩 생태계 전반을 흡수 중이며, 2026-06 SpaceX $60B 인수설까지 겹쳐 자본 집중도가 매우 높습니다.</li>
+            </ul>
+            <p><strong>빅테크 로드맵 겹침:</strong> "VS Code 확장 프리징 방지"를 직접 타깃한 Microsoft 네이티브 로드맵 항목은 확인되지 않았습니다(부분 성립) — 다만 확장 호스트(extension host) 안정성 자체가 Microsoft 코어 인프라 소관이라, 서드파티가 "범용 안정성 레이어"를 얹기엔 플랫폼 소유자와의 책임 경계가 모호합니다. 펀딩 조건 하나만으로도 Method D 킬 조건(펀딩$10M+ 경쟁사 존재)은 이미 충족됩니다.</p>
+            <p><strong>카브아웃 검토:</strong> 특정 벤더(Cline 등)에 종속되지 않는 범용 VS Code 확장호스트 헬스모니터/자동복구 유틸(그레이아웃·행 발생 시 확장호스트만 선택적 재시작)을 검토했습니다. 다만 [범용] 태그가 붙어 있어 니치스킬(엣지LLM/양자화)과 무관 — 스킬적합성 게이트에서 이미 우선순위가 낮게 매겨져 있어, 별도 검증 시급성 낮음(N, 우선순위 하향 유지)으로 판단했습니다.</p>
+            <div class="src-list">
+              <span class="src-label">출처</span>
+              <ul>
+                <li><a href="https://github.com/cline/cline/issues" target="_blank" rel="noopener">github.com/cline/cline/issues</a> (2025~2026, 최신 이슈 다수 12개월 이내)</li>
+                <li><span class="no-url">검색결과 종합(Cursor/Anysphere의 Continue·Supermaven 인수 이력, SpaceX 인수설)</span> (2025-11 / 2026-06, 최신)</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+      <span class="pill kill">조기탈락</span>
+    </div>
+
+    <div class="item">
+      <span class="item-id mono">C26</span>
+      <div>
+        <p class="item-title">여러 AI 모델 제공사를 자유롭게 바꿔 쓰게 해주는 어댑터</p>
+        <p class="item-reason">OpenRouter와 마이크로소프트가 이미 제공합니다.</p>
+        <details class="item-detail">
+          <summary>판정 근거 보기</summary>
+          <div class="detail-body">
+            <p><strong>펀딩 $10M+ 경쟁사 확인:</strong></p>
+            <ul>
+              <li><strong>OpenRouter</strong> — 누적 $40M(시드 $12.5M a16z 리드 + Series A $28M Menlo Ventures 리드, 2025-04), 밸류 $500M. 500개+ 모델을 단일 API로 추상화하는 멀티프로바이더 게이트웨이 — 정확히 이 문제를 해결하는 상업 제품입니다.</li>
+              <li><strong>LiteLLM</strong> — 오픈소스 프록시, 47만+ 다운로드, 100개+ LLM API 통합. BerriAI(YC 계열) 배경 — 자체 펀딩 규모는 검색으로 명시적 확인되지 않았으나 채택 규모가 매우 큽니다.</li>
+            </ul>
+            <p><strong>빅테크 로드맵 정면 충돌:</strong> GitHub Copilot <strong>BYOK(Bring Your Own Key)</strong>가 VS Code에 네이티브로 탑재됐습니다(2025-10 발표 → 2026-04 정식 GA, 2026-06 추가 개선). Azure·Anthropic·Huggingface·Gemini·OpenAI·OpenRouter·로컬(Ollama, Foundry Local) 등 다양한 프로바이더를 Chat 모델피커에서 자유롭게 전환할 수 있습니다 — "멀티프로바이더 어댑터로 벤더락인을 해소한다"는 문제의식 자체를 Microsoft가 VS Code 코어 기능으로 이미 무료 제공 중입니다.</p>
+            <p><strong>카브아웃 검토:</strong> BYOK 공식 문서는 "BYOK applies to chat and utility tasks, not standard code completions"라고 명시합니다 — 즉 <strong>인라인 코드 자동완성(completion)에는 적용되지 않습니다.</strong> 카브아웃 후보로 completion 전용 멀티프로바이더 라우팅/락인 해소 레이어를 검토했으나, [범용] 태그가 이미 붙어 있고 니치스킬과의 연결이 약해 별도 검증 우선순위는 낮음(N, 우선순위 하향)으로 판단했습니다.</p>
+            <div class="src-list">
+              <span class="src-label">출처</span>
+              <ul>
+                <li><span class="no-url">sacra.com</span> (2025-04, 오래됨 — 펀딩총액 사실 자체는 유효)</li>
+                <li><a href="https://openrouter.ai/blog" target="_blank" rel="noopener">openrouter.ai/blog</a> (2025-04, 오래됨 — 펀딩총액 사실 자체는 유효)</li>
+                <li><a href="https://code.visualstudio.com/blogs/2026/06/18/byok-vscode" target="_blank" rel="noopener">code.visualstudio.com/blogs/2026/06/18/byok-vscode</a> (2026-06, 최신)</li>
+                <li><a href="https://github.blog/changelog" target="_blank" rel="noopener">github.blog/changelog</a> (2026-04-22, 최신)</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+      <span class="pill kill">조기탈락</span>
+    </div>
+
+    <div class="item">
+      <span class="item-id mono">C27</span>
+      <div>
+        <p class="item-title">로컬 AI모델의 코드 자동완성 품질을 개선하는 도구</p>
+        <p class="item-reason">Tabnine·Codeium이 이미 하고 있습니다. <span class="followup">→ "에어갭 전용" 결합버전도 시도했으나, Tabnine이 이미 "유일한 에어갭 코딩 플랫폼"이라는 문구로 정확히 이 자리를 차지하고 있었습니다.</span></p>
+        <details class="item-detail">
+          <summary>판정 근거 보기</summary>
+          <div class="detail-body">
+            <p><strong>펀딩 $10M+ 경쟁사 3곳 확인:</strong></p>
+            <ul>
+              <li><strong>Tabnine</strong> — 누적 $102M(Khosla Ventures, Headline, Telstra Ventures 등). 로컬모델 지원을 포함한 자동완성 전문 기업입니다.</li>
+              <li><strong>Codeium/Windsurf</strong> — 누적 약 $243M(2024-08 Series C $150M, General Catalyst 리드, $1.25B 밸류). 2025-07 Google DeepMind가 창업팀을 $2.4B에 acqui-hire, 이후 Cognition AI가 잔여 제품·IP·고객·팀을 약 $250M에 인수했습니다. 로컬/자체호스팅 옵션을 포함한 자동완성 제품입니다.</li>
+              <li><strong>Supermaven</strong> — Cursor(Anysphere)에 인수된 후 2025-11-30 자체 서비스가 종료되고 Cursor Tab 자동완성 엔진(Babble 모델)으로 흡수됐습니다. Cursor는 2026-06 SpaceX $60B 인수설까지 나온 초대형 자본 생태계에 속해 있습니다.</li>
+            </ul>
+            <p><strong>빅테크 로드맵 겹침:</strong> "로컬모델 자동완성 컨텍스트 품질"을 직접 타깃한 Microsoft/Google 네이티브 로드맵 항목은 이번 조사로 직접 확인되지 않았습니다(부분 성립) — 다만 Google DeepMind가 Windsurf 팀을 통째로 acqui-hire했다는 사실 자체가, 이 영역이 빅테크가 인재·기술을 직접 흡수할 만큼 전략적으로 중요하다는 간접 신호입니다. 펀딩 조건 하나만으로도 Method D 킬 조건은 이미 충족됩니다.</p>
+            <p><strong>카브아웃 재검증 — "에어갭 전용" 결합 아이디어도 KILL:</strong> Tabnine·Codeium·Cursor 계열이 전부 클라우드 우선 비즈니스모델이라는 점에 착안해, "완전 오프라인/에어갭 환경(규제산업)에 특화된 로컬모델 컨텍스트 품질 도구"(C28 에어갭 클러스터와 결합)를 별도로 재조사했습니다. 그 결과 <strong>Tabnine이 이미 정확히 이 자리를 차지하고 있었습니다:</strong></p>
+            <p style="margin-left:14px;">"<em>Tabnine Stands Alone: The Only Air-Gapped AI Software Development Platform for Mission-Critical Engineering</em>" — 위성 payload·미사일방어·보안통신·항공전자 소프트웨어 등 정부/국방 미션크리티컬 영역을 명시적으로 타깃하며, "no external data access, no cloud dependency, complete control over IP"라는 zero-egress 포지셔닝을 그대로 씁니다.</p>
+            <p style="margin-left:14px;">추가 경쟁: <strong>OutcomeOps.ai</strong>(국방/항공/금융/헬스케어 대상 single-tenant Context Engineering 플랫폼, AWS GovCloud/ITAR + 완전 air-gapped 지원), <strong>AirgapAI(Iternal Technologies)</strong>(Intel 공식 파트너, Dell/AWS 파트너, 저비용 turnkey 에어갭 배포), <strong>ibl.ai</strong>(FedRAMP-High/IL4/IL5 대상 air-gapped AI 포지셔닝 확인), <strong>GitHub Copilot</strong>(2026-04-13 FedRAMP 인가 모델·US+EU 데이터 레지던시 공식 발표 — 완전한 zero-egress는 아니나 정부 조달 관점에서 대체재로 작동), <strong>Google Distributed Cloud air-gapped</strong>(정부/주권 클라우드 인프라 로드맵에 air-gapped 배포 옵션 존재, Gemini Code Assist가 이 위에서 구동 가능 — augmentcode.com 비교 아티클에서 이미 Tabnine과 "Air-Gapped Deployment" 축으로 직접 비교되는 카테고리로 굳어져 있음을 확인). DefenseScoop(2026-02-26) 보도에 따르면 국방부가 수만 명 규모 사용자 대상 AI 코딩 도구를 원한다는 수요 자체는 실재하나, 이미 Tabnine/OutcomeOps/Copilot이 그 공급을 놓고 경쟁 중입니다.</p>
+            <p><strong>더 좁힌 카브아웃도 기존 후보로 흡수됨:</strong> ① 벤더불문 독립 zero-egress 인증·감사 서비스는 C28 카브아웃과 사실상 동일한 각도(신규 아님, 미검증 상태만 재확인). ② 법무 버티컬 특화(코드가 아닌 문서·계약 리뷰)는 이미 C29로 별도 등록돼 Method D PASS 판정을 받은 기존 후보와 중복됩니다. → C24+C27+C28을 결합해도 새 백지 시장이 아니라 Tabnine이 이미 점유한 기존 카테고리로 확인됐고, 신규로 남는 미검증 카브아웃은 없습니다.</p>
+            <div class="src-list">
+              <span class="src-label">출처</span>
+              <ul>
+                <li><span class="no-url">tracxn.com</span> (날짜 미상 — Tabnine 펀딩총액 참고용)</li>
+                <li><span class="no-url">검색결과 종합(Codeium/Google DeepMind/Cognition AI 인수 체인)</span> (2025-07, 최신)</li>
+                <li><span class="no-url">검색결과 종합(Supermaven/Cursor 흡수, SpaceX 인수설)</span> (2025-11 / 2026-06, 최신)</li>
+                <li><a href="https://tabnine.com/blog/the-only-airgapped-ai-software-development-platform/" target="_blank" rel="noopener">tabnine.com/blog/the-only-airgapped-ai-software-development-platform</a> (2026, 게시일 불명확 — 현재 서비스 페이지로 최신 취급)</li>
+                <li><a href="https://tabnine.com/blog/ai-built-for-mission-critical-software-development/" target="_blank" rel="noopener">tabnine.com/blog/ai-built-for-mission-critical-software-development</a> (2026, 최신 취급)</li>
+                <li><a href="https://tabnine.com/blog/what-it-really-takes-to-be-air-gapped/" target="_blank" rel="noopener">tabnine.com/blog/what-it-really-takes-to-be-air-gapped</a> (2026, 최신 취급)</li>
+                <li><a href="https://clay.com/dossier/tabnine-funding" target="_blank" rel="noopener">clay.com/dossier/tabnine-funding</a> (날짜 미상 — $102M 펀딩 확인)</li>
+                <li><a href="https://outcomeops.ai/blogs/air-gapped-ai-coding-defense-aerospace" target="_blank" rel="noopener">outcomeops.ai/blogs/air-gapped-ai-coding-defense-aerospace</a> (2026, 최신)</li>
+                <li><span class="no-url">Iternal Technologies(AirgapAI) — builders.intel.com 파트너 등록</span> (날짜 미상)</li>
+                <li><span class="no-url">ibl.ai/blog/air-gapped-ai-for-federal-agencies</span> (2026, 최신)</li>
+                <li><a href="https://github.blog/changelog/2026-04-13-copilot-data-residency-in-us-eu-and-fedramp-compliance-now-available/" target="_blank" rel="noopener">github.blog/changelog/2026-04-13-copilot-data-residency-in-us-eu-and-fedramp-compliance-now-available</a> (2026-04, 최신)</li>
+                <li><a href="https://docs.github.com/copilot/concepts/fedramp-models" target="_blank" rel="noopener">docs.github.com/copilot/concepts/fedramp-models</a> (최신)</li>
+                <li><a href="https://cloud.google.com/distributed-cloud-air-gapped" target="_blank" rel="noopener">cloud.google.com/distributed-cloud-air-gapped</a> (날짜 미상)</li>
+                <li><span class="no-url">augmentcode.com 비교 아티클(Tabnine vs Gemini Code Assist: Air-Gapped Deployment)</span> (날짜 미상)</li>
+                <li><span class="no-url">DefenseScoop</span> (2026-02-26, 최신 — DoD 코딩툴 수요 보도)</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+      <span class="pill kill">조기탈락</span>
+    </div>

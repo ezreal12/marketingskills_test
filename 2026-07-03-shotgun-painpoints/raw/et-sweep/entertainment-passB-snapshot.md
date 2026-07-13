@@ -1,0 +1,813 @@
+- generic [active] [ref=f148e1]:
+  - generic [ref=f148e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f148e4]
+    - generic [ref=f148e5]:
+      - main [ref=f148e6]:
+        - generic [ref=f148e8]:
+          - generic [ref=f148e10]:
+            - generic [ref=f148e11]:
+              - link "Go to Semrush home" [ref=f148e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f148e13]
+              - navigation [ref=f148e15]:
+                - link "My apps" [ref=f148e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f148e18]: My apps
+                - link "Store" [ref=f148e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f148e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f148e22]:
+              - link "Exploding Topics" [ref=f148e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f148e25]: Exploding Topics
+            - generic [ref=f148e26]:
+              - link "User manual" [ref=f148e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f148e28]:
+                  - img
+                  - generic [ref=f148e29]: User manual
+              - button "Send feedback" [ref=f148e30] [cursor=pointer]:
+                - generic [ref=f148e31]:
+                  - img
+                  - generic [ref=f148e32]: Send feedback
+              - button "Open the app settings menu" [ref=f148e33] [cursor=pointer]:
+                - img [ref=f148e35]
+          - iframe [ref=f148e38]:
+            - generic [ref=f149e81]:
+              - generic [ref=f149e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f149e83]:
+                  - link [ref=f149e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f149e85]
+                  - link "Dashboard" [ref=f149e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f149e105]
+                    - generic [ref=f149e109]: Dashboard
+                  - link "Trend Tracking" [ref=f149e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f149e112]
+                    - generic [ref=f149e120]: Trend Tracking
+                  - link "Trends Database" [ref=f149e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f149e123]
+                    - generic [ref=f149e128]: Trends Database
+                    - img [ref=f149e129]
+                  - link "TikTok Insights BETA" [ref=f149e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f149e133]
+                    - generic [ref=f149e137]: TikTok Insights
+                    - generic [ref=f149e138]: BETA
+                  - link "Trend Analysis" [ref=f149e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f149e141]
+                    - generic [ref=f149e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f149e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f149e148]
+                    - generic [ref=f149e151]: Trending Startups
+                  - link "Trending Products" [ref=f149e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f149e154]
+                    - generic [ref=f149e161]: Trending Products
+                  - link "Meta Trends" [ref=f149e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f149e164]
+                    - generic [ref=f149e168]: Meta Trends
+                  - link "Reports Library" [ref=f149e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f149e171]
+                    - generic [ref=f149e178]: Reports Library
+                  - link "API Access" [ref=f149e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f149e181]
+                    - generic [ref=f149e185]: API Access
+              - generic [ref=f149e186]:
+                - generic [ref=f149e187]:
+                  - link "Database" [ref=f149e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f149e189]: /
+                  - generic [ref=f149e190]: Entertainment
+                - generic [ref=f149e191]:
+                  - generic [ref=f149e192]: Entertainment Topics
+                  - button "Export Trend Data to CSV" [ref=f149e194] [cursor=pointer]:
+                    - img [ref=f149e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f149e199]:
+                  - generic [ref=f149e200]:
+                    - generic [ref=f149e201]: Sort By
+                    - generic [ref=f149e206] [cursor=pointer]:
+                      - generic [ref=f149e207]: Lowest Volume
+                      - img [ref=f149e208]
+                  - generic [ref=f149e210]:
+                    - generic [ref=f149e211]: Timeframe
+                    - generic [ref=f149e216] [cursor=pointer]:
+                      - generic [ref=f149e217]: 5 years
+                      - img [ref=f149e218]
+                  - generic [ref=f149e220]:
+                    - generic [ref=f149e221]: Growth
+                    - generic [ref=f149e226] [cursor=pointer]:
+                      - generic [ref=f149e227]: regular
+                      - img [ref=f149e228]
+                  - generic [ref=f149e230]:
+                    - generic [ref=f149e231]: Type
+                    - generic [ref=f149e236] [cursor=pointer]:
+                      - generic [ref=f149e237]: non-brands
+                      - img [ref=f149e238]
+                  - generic [ref=f149e240]:
+                    - generic [ref=f149e241]: Volatility
+                    - generic [ref=f149e246] [cursor=pointer]:
+                      - generic [ref=f149e247]: Volatile + Stable
+                      - img [ref=f149e248]
+                - generic [ref=f149e251]:
+                  - link "Corporate metaverse 10 Volume +3300% Growth The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences. Track Topic" [ref=f149e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/corporate-metaverse
+                    - link "Corporate metaverse 10 Volume +3300% Growth The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences. Track Topic" [ref=f149e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/corporate-metaverse
+                      - generic [ref=f149e255]:
+                        - generic [ref=f149e256]:
+                          - generic [ref=f149e258]: Corporate metaverse
+                          - generic [ref=f149e261]:
+                            - generic [ref=f149e262]:
+                              - generic [ref=f149e263]: "10"
+                              - generic [ref=f149e264]: Volume
+                            - generic [ref=f149e265]:
+                              - generic [ref=f149e266]: +3300%
+                              - generic [ref=f149e267]: Growth
+                        - generic [ref=f149e271]:
+                          - generic [ref=f149e272]: The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences.
+                          - generic [ref=f149e276]: Track Topic
+                  - link "Sports performance technology 10 Volume +1900% Growth Tools and devices designed to enhance athletic performance and optimize training. These include wearable devices like fitness trackers and smartwatches that monitor metrics such as heart rate, steps, and sleep patterns, as well as apps and software tools for performance analysis and training optimization. Sports performance technology is beneficial for athletes and fitness enthusiasts looking to improve their performance and achieve their goals. Track Topic" [ref=f149e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sports-performance-technology
+                    - link "Sports performance technology 10 Volume +1900% Growth Tools and devices designed to enhance athletic performance and optimize training. These include wearable devices like fitness trackers and smartwatches that monitor metrics such as heart rate, steps, and sleep patterns, as well as apps and software tools for performance analysis and training optimization. Sports performance technology is beneficial for athletes and fitness enthusiasts looking to improve their performance and achieve their goals. Track Topic" [ref=f149e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sports-performance-technology
+                      - generic [ref=f149e280]:
+                        - generic [ref=f149e281]:
+                          - generic [ref=f149e283]: Sports performance technology
+                          - generic [ref=f149e286]:
+                            - generic [ref=f149e287]:
+                              - generic [ref=f149e288]: "10"
+                              - generic [ref=f149e289]: Volume
+                            - generic [ref=f149e290]:
+                              - generic [ref=f149e291]: +1900%
+                              - generic [ref=f149e292]: Growth
+                        - generic [ref=f149e296]:
+                          - generic [ref=f149e297]: Tools and devices designed to enhance athletic performance and optimize training. These include wearable devices like fitness trackers and smartwatches that monitor metrics such as heart rate, steps, and sleep patterns, as well as apps and software tools for performance analysis and training optimization. Sports performance technology is beneficial for athletes and fitness enthusiasts looking to improve their performance and achieve their goals.
+                          - generic [ref=f149e301]: Track Topic
+                  - link "Crate trend 20 Volume +3900% Growth The term 'Crate trend' does not seem to have widely recognized or specific information available in the current context. It may refer to a niche or emerging trend that hasn't been broadly documented yet. Further details are required to provide a comprehensive description. Track Topic" [ref=f149e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crate-trend
+                    - link "Crate trend 20 Volume +3900% Growth The term 'Crate trend' does not seem to have widely recognized or specific information available in the current context. It may refer to a niche or emerging trend that hasn't been broadly documented yet. Further details are required to provide a comprehensive description. Track Topic" [ref=f149e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crate-trend
+                      - generic [ref=f149e305]:
+                        - generic [ref=f149e306]:
+                          - generic [ref=f149e308]: Crate trend
+                          - generic [ref=f149e311]:
+                            - generic [ref=f149e312]:
+                              - generic [ref=f149e313]: "20"
+                              - generic [ref=f149e314]: Volume
+                            - generic [ref=f149e315]:
+                              - generic [ref=f149e316]: +3900%
+                              - generic [ref=f149e317]: Growth
+                        - generic [ref=f149e321]:
+                          - generic [ref=f149e322]: The term 'Crate trend' does not seem to have widely recognized or specific information available in the current context. It may refer to a niche or emerging trend that hasn't been broadly documented yet. Further details are required to provide a comprehensive description.
+                          - generic [ref=f149e326]: Track Topic
+                  - link "Metaverse sports 20 Volume +3200% Growth The integration of virtual reality (VR) and augmented reality (AR) technologies to transform traditional sports events and broadcasting. This approach allows audiences to experience sports in innovative ways, such as watching a match from a player's perspective in VR or viewing real-time statistics through AR glasses. Metaverse sports primarily target tech-savvy sports enthusiasts and broadcasters looking to enhance viewer engagement and interactivity. Track Topic" [ref=f149e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/metaverse-sports
+                    - link "Metaverse sports 20 Volume +3200% Growth The integration of virtual reality (VR) and augmented reality (AR) technologies to transform traditional sports events and broadcasting. This approach allows audiences to experience sports in innovative ways, such as watching a match from a player's perspective in VR or viewing real-time statistics through AR glasses. Metaverse sports primarily target tech-savvy sports enthusiasts and broadcasters looking to enhance viewer engagement and interactivity. Track Topic" [ref=f149e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/metaverse-sports
+                      - generic [ref=f149e330]:
+                        - generic [ref=f149e331]:
+                          - generic [ref=f149e333]: Metaverse sports
+                          - generic [ref=f149e336]:
+                            - generic [ref=f149e337]:
+                              - generic [ref=f149e338]: "20"
+                              - generic [ref=f149e339]: Volume
+                            - generic [ref=f149e340]:
+                              - generic [ref=f149e341]: +3200%
+                              - generic [ref=f149e342]: Growth
+                        - generic [ref=f149e346]:
+                          - generic [ref=f149e347]: The integration of virtual reality (VR) and augmented reality (AR) technologies to transform traditional sports events and broadcasting. This approach allows audiences to experience sports in innovative ways, such as watching a match from a player's perspective in VR or viewing real-time statistics through AR glasses. Metaverse sports primarily target tech-savvy sports enthusiasts and broadcasters looking to enhance viewer engagement and interactivity.
+                          - generic [ref=f149e351]: Track Topic
+                  - link "Video game monetization 50 Volume +4900% Growth Video game monetization encompasses various strategies and methods used by game developers and publishers to generate revenue from their games. These methods include premium models, free-to-play models with in-game purchases, subscription services, in-game advertising, battle passes, downloadable content, loot boxes, and crowdfunding. The target demographic for these monetization strategies includes gamers across different platforms, ranging from casual mobile players to dedicated console and PC gamers. Track Topic" [ref=f149e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/video-game-monetization
+                    - link "Video game monetization 50 Volume +4900% Growth Video game monetization encompasses various strategies and methods used by game developers and publishers to generate revenue from their games. These methods include premium models, free-to-play models with in-game purchases, subscription services, in-game advertising, battle passes, downloadable content, loot boxes, and crowdfunding. The target demographic for these monetization strategies includes gamers across different platforms, ranging from casual mobile players to dedicated console and PC gamers. Track Topic" [ref=f149e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/video-game-monetization
+                      - generic [ref=f149e355]:
+                        - generic [ref=f149e356]:
+                          - generic [ref=f149e358]: Video game monetization
+                          - generic [ref=f149e361]:
+                            - generic [ref=f149e362]:
+                              - generic [ref=f149e363]: "50"
+                              - generic [ref=f149e364]: Volume
+                            - generic [ref=f149e365]:
+                              - generic [ref=f149e366]: +4900%
+                              - generic [ref=f149e367]: Growth
+                        - generic [ref=f149e371]:
+                          - generic [ref=f149e372]: Video game monetization encompasses various strategies and methods used by game developers and publishers to generate revenue from their games. These methods include premium models, free-to-play models with in-game purchases, subscription services, in-game advertising, battle passes, downloadable content, loot boxes, and crowdfunding. The target demographic for these monetization strategies includes gamers across different platforms, ranging from casual mobile players to dedicated console and PC gamers.
+                          - generic [ref=f149e376]: Track Topic
+                  - link "Speaker bracelet 70 Volume +1800% Growth A wearable device that combines the functionality of a speaker with the convenience of a bracelet. These devices are designed to be portable and hands-free, allowing users to listen to music, take calls, and interact with voice assistants while on the go. They are ideal for individuals who seek a convenient and stylish way to enjoy audio content without the need for traditional headphones or speakers. Track Topic" [ref=f149e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/speaker-bracelet
+                    - link "Speaker bracelet 70 Volume +1800% Growth A wearable device that combines the functionality of a speaker with the convenience of a bracelet. These devices are designed to be portable and hands-free, allowing users to listen to music, take calls, and interact with voice assistants while on the go. They are ideal for individuals who seek a convenient and stylish way to enjoy audio content without the need for traditional headphones or speakers. Track Topic" [ref=f149e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/speaker-bracelet
+                      - generic [ref=f149e380]:
+                        - generic [ref=f149e381]:
+                          - generic [ref=f149e383]: Speaker bracelet
+                          - generic [ref=f149e386]:
+                            - generic [ref=f149e387]:
+                              - generic [ref=f149e388]: "70"
+                              - generic [ref=f149e389]: Volume
+                            - generic [ref=f149e390]:
+                              - generic [ref=f149e391]: +1800%
+                              - generic [ref=f149e392]: Growth
+                        - generic [ref=f149e396]:
+                          - generic [ref=f149e397]: A wearable device that combines the functionality of a speaker with the convenience of a bracelet. These devices are designed to be portable and hands-free, allowing users to listen to music, take calls, and interact with voice assistants while on the go. They are ideal for individuals who seek a convenient and stylish way to enjoy audio content without the need for traditional headphones or speakers.
+                          - generic [ref=f149e401]: Track Topic
+                  - link "Crypto collectibles 140 Volume +2900% Growth Unique digital assets verified using blockchain technology, also known as non-fungible tokens (NFTs). Unlike cryptocurrencies, NFTs are unique and cannot be exchanged on a one-to-one basis, often representing ownership of digital or physical items such as art, music, and in-game items. They appeal to collectors, artists, and investors interested in digital ownership and blockchain technology. Track Topic" [ref=f149e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crypto-collectibles
+                    - link "Crypto collectibles 140 Volume +2900% Growth Unique digital assets verified using blockchain technology, also known as non-fungible tokens (NFTs). Unlike cryptocurrencies, NFTs are unique and cannot be exchanged on a one-to-one basis, often representing ownership of digital or physical items such as art, music, and in-game items. They appeal to collectors, artists, and investors interested in digital ownership and blockchain technology. Track Topic" [ref=f149e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crypto-collectibles
+                      - generic [ref=f149e405]:
+                        - generic [ref=f149e406]:
+                          - generic [ref=f149e408]: Crypto collectibles
+                          - generic [ref=f149e411]:
+                            - generic [ref=f149e412]:
+                              - generic [ref=f149e413]: "140"
+                              - generic [ref=f149e414]: Volume
+                            - generic [ref=f149e415]:
+                              - generic [ref=f149e416]: +2900%
+                              - generic [ref=f149e417]: Growth
+                        - generic [ref=f149e421]:
+                          - generic [ref=f149e422]: Unique digital assets verified using blockchain technology, also known as non-fungible tokens (NFTs). Unlike cryptocurrencies, NFTs are unique and cannot be exchanged on a one-to-one basis, often representing ownership of digital or physical items such as art, music, and in-game items. They appeal to collectors, artists, and investors interested in digital ownership and blockchain technology.
+                          - generic [ref=f149e426]: Track Topic
+                  - link "Customizable led mask 140 Volume +700% Growth Customizable LED masks are wearable devices equipped with LED lights that can display various patterns and animations. These masks allow users to personalize the displayed designs through a mobile app, often including features like gesture sensing for pattern changes. They are popular for costume parties, cosplay, and entertainment events, appealing to individuals looking to add a unique and interactive element to their attire. Track Topic" [ref=f149e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/customizable-led-mask
+                    - link "Customizable led mask 140 Volume +700% Growth Customizable LED masks are wearable devices equipped with LED lights that can display various patterns and animations. These masks allow users to personalize the displayed designs through a mobile app, often including features like gesture sensing for pattern changes. They are popular for costume parties, cosplay, and entertainment events, appealing to individuals looking to add a unique and interactive element to their attire. Track Topic" [ref=f149e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/customizable-led-mask
+                      - generic [ref=f149e430]:
+                        - generic [ref=f149e431]:
+                          - generic [ref=f149e433]: Customizable led mask
+                          - generic [ref=f149e436]:
+                            - generic [ref=f149e437]:
+                              - generic [ref=f149e438]: "140"
+                              - generic [ref=f149e439]: Volume
+                            - generic [ref=f149e440]:
+                              - generic [ref=f149e441]: +700%
+                              - generic [ref=f149e442]: Growth
+                        - generic [ref=f149e446]:
+                          - generic [ref=f149e447]: Customizable LED masks are wearable devices equipped with LED lights that can display various patterns and animations. These masks allow users to personalize the displayed designs through a mobile app, often including features like gesture sensing for pattern changes. They are popular for costume parties, cosplay, and entertainment events, appealing to individuals looking to add a unique and interactive element to their attire.
+                          - generic [ref=f149e451]: Track Topic
+                  - link "BIPOC books 170 Volume +30% Growth Books authored by Black, Indigenous, and People of Color (BIPOC) that focus on themes such as cultural identity, activism, and socio-political issues. These works span various genres and aim to amplify the voices and experiences of BIPOC individuals, offering unique perspectives and narratives often underrepresented in mainstream literature. BIPOC books are particularly valuable for readers interested in diverse viewpoints and social justice topics. Track Topic" [ref=f149e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bipoc-books
+                    - link "BIPOC books 170 Volume +30% Growth Books authored by Black, Indigenous, and People of Color (BIPOC) that focus on themes such as cultural identity, activism, and socio-political issues. These works span various genres and aim to amplify the voices and experiences of BIPOC individuals, offering unique perspectives and narratives often underrepresented in mainstream literature. BIPOC books are particularly valuable for readers interested in diverse viewpoints and social justice topics. Track Topic" [ref=f149e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bipoc-books
+                      - generic [ref=f149e455]:
+                        - generic [ref=f149e456]:
+                          - generic [ref=f149e458]: BIPOC books
+                          - generic [ref=f149e461]:
+                            - generic [ref=f149e462]:
+                              - generic [ref=f149e463]: "170"
+                              - generic [ref=f149e464]: Volume
+                            - generic [ref=f149e465]:
+                              - generic [ref=f149e466]: +30%
+                              - generic [ref=f149e467]: Growth
+                        - generic [ref=f149e471]:
+                          - generic [ref=f149e472]: Books authored by Black, Indigenous, and People of Color (BIPOC) that focus on themes such as cultural identity, activism, and socio-political issues. These works span various genres and aim to amplify the voices and experiences of BIPOC individuals, offering unique perspectives and narratives often underrepresented in mainstream literature. BIPOC books are particularly valuable for readers interested in diverse viewpoints and social justice topics.
+                          - generic [ref=f149e476]: Track Topic
+                  - link "Nettie Pickleball 170 Volume +2500% Growth A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment. Track Topic" [ref=f149e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nettie-pickleball
+                    - link "Nettie Pickleball 170 Volume +2500% Growth A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment. Track Topic" [ref=f149e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nettie-pickleball
+                      - generic [ref=f149e480]:
+                        - generic [ref=f149e481]:
+                          - generic [ref=f149e483]: Nettie Pickleball
+                          - generic [ref=f149e486]:
+                            - generic [ref=f149e487]:
+                              - generic [ref=f149e488]: "170"
+                              - generic [ref=f149e489]: Volume
+                            - generic [ref=f149e490]:
+                              - generic [ref=f149e491]: +2500%
+                              - generic [ref=f149e492]: Growth
+                        - generic [ref=f149e496]:
+                          - generic [ref=f149e497]: A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment.
+                          - generic [ref=f149e501]: Track Topic
+                  - link "Vr smell 170 Volume +4300% Growth Technology designed to add a sense of smell to virtual reality experiences, enhancing immersion and realism. It uses devices like olfactometers and electronic noses to sense, transmit, and release specific scents at precise moments during VR experiences. This technology primarily benefits users of VR content, such as gamers, movie watchers, and other digital media consumers, by providing a more immersive sensory experience. Track Topic" [ref=f149e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vr-smell
+                    - link "Vr smell 170 Volume +4300% Growth Technology designed to add a sense of smell to virtual reality experiences, enhancing immersion and realism. It uses devices like olfactometers and electronic noses to sense, transmit, and release specific scents at precise moments during VR experiences. This technology primarily benefits users of VR content, such as gamers, movie watchers, and other digital media consumers, by providing a more immersive sensory experience. Track Topic" [ref=f149e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vr-smell
+                      - generic [ref=f149e505]:
+                        - generic [ref=f149e506]:
+                          - generic [ref=f149e508]: Vr smell
+                          - generic [ref=f149e511]:
+                            - generic [ref=f149e512]:
+                              - generic [ref=f149e513]: "170"
+                              - generic [ref=f149e514]: Volume
+                            - generic [ref=f149e515]:
+                              - generic [ref=f149e516]: +4300%
+                              - generic [ref=f149e517]: Growth
+                        - generic [ref=f149e521]:
+                          - generic [ref=f149e522]: Technology designed to add a sense of smell to virtual reality experiences, enhancing immersion and realism. It uses devices like olfactometers and electronic noses to sense, transmit, and release specific scents at precise moments during VR experiences. This technology primarily benefits users of VR content, such as gamers, movie watchers, and other digital media consumers, by providing a more immersive sensory experience.
+                          - generic [ref=f149e526]: Track Topic
+                  - link "timekeep 230 Volume +41% Growth Timekeeping software designed to help employers manage employee time, accruals, leave, absences, and schedules efficiently. It offers a modern and intuitive interface that simplifies the tracking and management of workforce-related data, enhancing operational efficiency and compliance. Timekeep is particularly beneficial for HR departments and managers seeking to streamline time management processes and improve workforce productivity. Track Topic" [ref=f149e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/timekeep
+                    - link "timekeep 230 Volume +41% Growth Timekeeping software designed to help employers manage employee time, accruals, leave, absences, and schedules efficiently. It offers a modern and intuitive interface that simplifies the tracking and management of workforce-related data, enhancing operational efficiency and compliance. Timekeep is particularly beneficial for HR departments and managers seeking to streamline time management processes and improve workforce productivity. Track Topic" [ref=f149e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/timekeep
+                      - generic [ref=f149e530]:
+                        - generic [ref=f149e531]:
+                          - generic [ref=f149e533]: timekeep
+                          - generic [ref=f149e536]:
+                            - generic [ref=f149e537]:
+                              - generic [ref=f149e538]: "230"
+                              - generic [ref=f149e539]: Volume
+                            - generic [ref=f149e540]:
+                              - generic [ref=f149e541]: +41%
+                              - generic [ref=f149e542]: Growth
+                        - generic [ref=f149e546]:
+                          - generic [ref=f149e547]: Timekeeping software designed to help employers manage employee time, accruals, leave, absences, and schedules efficiently. It offers a modern and intuitive interface that simplifies the tracking and management of workforce-related data, enhancing operational efficiency and compliance. Timekeep is particularly beneficial for HR departments and managers seeking to streamline time management processes and improve workforce productivity.
+                          - generic [ref=f149e551]: Track Topic
+                  - link "Ai gaming monitor 260 Volume +2400% Growth Gaming monitors equipped with artificial intelligence technology aim to enhance the gaming experience by offering features such as adaptive brightness, image enhancement, and latency reduction. These monitors stand out by providing personalized settings and dynamic refresh rates, which adjust in real-time to optimize performance based on the game's requirements. AI gaming monitors are primarily targeted at gamers seeking an immersive and responsive gaming experience with advanced visual and performance enhancements. Track Topic" [ref=f149e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-gaming-monitor-bAapdJYE
+                    - link "Ai gaming monitor 260 Volume +2400% Growth Gaming monitors equipped with artificial intelligence technology aim to enhance the gaming experience by offering features such as adaptive brightness, image enhancement, and latency reduction. These monitors stand out by providing personalized settings and dynamic refresh rates, which adjust in real-time to optimize performance based on the game's requirements. AI gaming monitors are primarily targeted at gamers seeking an immersive and responsive gaming experience with advanced visual and performance enhancements. Track Topic" [ref=f149e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-gaming-monitor-bAapdJYE
+                      - generic [ref=f149e555]:
+                        - generic [ref=f149e556]:
+                          - generic [ref=f149e558]: Ai gaming monitor
+                          - generic [ref=f149e561]:
+                            - generic [ref=f149e562]:
+                              - generic [ref=f149e563]: "260"
+                              - generic [ref=f149e564]: Volume
+                            - generic [ref=f149e565]:
+                              - generic [ref=f149e566]: +2400%
+                              - generic [ref=f149e567]: Growth
+                        - generic [ref=f149e571]:
+                          - generic [ref=f149e572]: Gaming monitors equipped with artificial intelligence technology aim to enhance the gaming experience by offering features such as adaptive brightness, image enhancement, and latency reduction. These monitors stand out by providing personalized settings and dynamic refresh rates, which adjust in real-time to optimize performance based on the game's requirements. AI gaming monitors are primarily targeted at gamers seeking an immersive and responsive gaming experience with advanced visual and performance enhancements.
+                          - generic [ref=f149e576]: Track Topic
+                  - link "Smart boxing gloves 260 Volume +3600% Growth Interactive training tools that connect with an app to provide live and on-demand classes with professional trainers. These gloves enhance boxing workouts by offering guided sessions, tracking performance, and providing feedback, making them a convenient option for home training. They are particularly beneficial for individuals seeking an effective cardio workout and a structured training regimen without needing a physical coach. Track Topic" [ref=f149e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smart-boxing-gloves
+                    - link "Smart boxing gloves 260 Volume +3600% Growth Interactive training tools that connect with an app to provide live and on-demand classes with professional trainers. These gloves enhance boxing workouts by offering guided sessions, tracking performance, and providing feedback, making them a convenient option for home training. They are particularly beneficial for individuals seeking an effective cardio workout and a structured training regimen without needing a physical coach. Track Topic" [ref=f149e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-boxing-gloves
+                      - generic [ref=f149e580]:
+                        - generic [ref=f149e581]:
+                          - generic [ref=f149e583]: Smart boxing gloves
+                          - generic [ref=f149e586]:
+                            - generic [ref=f149e587]:
+                              - generic [ref=f149e588]: "260"
+                              - generic [ref=f149e589]: Volume
+                            - generic [ref=f149e590]:
+                              - generic [ref=f149e591]: +3600%
+                              - generic [ref=f149e592]: Growth
+                        - generic [ref=f149e596]:
+                          - generic [ref=f149e597]: Interactive training tools that connect with an app to provide live and on-demand classes with professional trainers. These gloves enhance boxing workouts by offering guided sessions, tracking performance, and providing feedback, making them a convenient option for home training. They are particularly beneficial for individuals seeking an effective cardio workout and a structured training regimen without needing a physical coach.
+                          - generic [ref=f149e601]: Track Topic
+                  - link "Smartphone wireless mic 320 Volume +2200% Growth A smartphone wireless microphone is a compact audio device designed to capture high-quality sound while offering the convenience of wireless connectivity. It typically features Bluetooth or dedicated transmitters, noise reduction technology, and compatibility with various smartphones and recording apps. This microphone is ideal for content creators, vloggers, and professionals who need portable and reliable audio solutions for videos, interviews, or live streaming. Track Topic" [ref=f149e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smartphone-wireless-mic
+                    - link "Smartphone wireless mic 320 Volume +2200% Growth A smartphone wireless microphone is a compact audio device designed to capture high-quality sound while offering the convenience of wireless connectivity. It typically features Bluetooth or dedicated transmitters, noise reduction technology, and compatibility with various smartphones and recording apps. This microphone is ideal for content creators, vloggers, and professionals who need portable and reliable audio solutions for videos, interviews, or live streaming. Track Topic" [ref=f149e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smartphone-wireless-mic
+                      - generic [ref=f149e605]:
+                        - generic [ref=f149e606]:
+                          - generic [ref=f149e608]: Smartphone wireless mic
+                          - generic [ref=f149e611]:
+                            - generic [ref=f149e612]:
+                              - generic [ref=f149e613]: "320"
+                              - generic [ref=f149e614]: Volume
+                            - generic [ref=f149e615]:
+                              - generic [ref=f149e616]: +2200%
+                              - generic [ref=f149e617]: Growth
+                        - generic [ref=f149e621]:
+                          - generic [ref=f149e622]: A smartphone wireless microphone is a compact audio device designed to capture high-quality sound while offering the convenience of wireless connectivity. It typically features Bluetooth or dedicated transmitters, noise reduction technology, and compatibility with various smartphones and recording apps. This microphone is ideal for content creators, vloggers, and professionals who need portable and reliable audio solutions for videos, interviews, or live streaming.
+                          - generic [ref=f149e626]: Track Topic
+                  - link "3D Book Nook 390 Volume +1400% Growth A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements. Track Topic" [ref=f149e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/3d-book-nook
+                    - link "3D Book Nook 390 Volume +1400% Growth A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements. Track Topic" [ref=f149e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/3d-book-nook
+                      - generic [ref=f149e630]:
+                        - generic [ref=f149e631]:
+                          - generic [ref=f149e633]: 3D Book Nook
+                          - generic [ref=f149e636]:
+                            - generic [ref=f149e637]:
+                              - generic [ref=f149e638]: "390"
+                              - generic [ref=f149e639]: Volume
+                            - generic [ref=f149e640]:
+                              - generic [ref=f149e641]: +1400%
+                              - generic [ref=f149e642]: Growth
+                        - generic [ref=f149e646]:
+                          - generic [ref=f149e647]: A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements.
+                          - generic [ref=f149e651]: Track Topic
+                  - link "Ai novel writing 480 Volume +5300% Growth The use of advanced AI tools and techniques to assist or automate the process of writing novels. These tools, such as Sudowrite, Rytr, and OpenAI's GPT-3, can help with drafting, brainstorming, overcoming writer's block, and editing, although they have limitations in creativity, context understanding, and ethical considerations. AI novel writing is particularly beneficial for authors and writers looking to enhance their productivity and creativity through technological assistance. Track Topic" [ref=f149e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-novel-writing
+                    - link "Ai novel writing 480 Volume +5300% Growth The use of advanced AI tools and techniques to assist or automate the process of writing novels. These tools, such as Sudowrite, Rytr, and OpenAI's GPT-3, can help with drafting, brainstorming, overcoming writer's block, and editing, although they have limitations in creativity, context understanding, and ethical considerations. AI novel writing is particularly beneficial for authors and writers looking to enhance their productivity and creativity through technological assistance. Track Topic" [ref=f149e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-novel-writing
+                      - generic [ref=f149e655]:
+                        - generic [ref=f149e656]:
+                          - generic [ref=f149e658]: Ai novel writing
+                          - generic [ref=f149e661]:
+                            - generic [ref=f149e662]:
+                              - generic [ref=f149e663]: "480"
+                              - generic [ref=f149e664]: Volume
+                            - generic [ref=f149e665]:
+                              - generic [ref=f149e666]: +5300%
+                              - generic [ref=f149e667]: Growth
+                        - generic [ref=f149e671]:
+                          - generic [ref=f149e672]: The use of advanced AI tools and techniques to assist or automate the process of writing novels. These tools, such as Sudowrite, Rytr, and OpenAI's GPT-3, can help with drafting, brainstorming, overcoming writer's block, and editing, although they have limitations in creativity, context understanding, and ethical considerations. AI novel writing is particularly beneficial for authors and writers looking to enhance their productivity and creativity through technological assistance.
+                          - generic [ref=f149e676]: Track Topic
+                  - link "Ai video filter 480 Volume +1700% Growth These filters utilize artificial intelligence to apply various effects and enhancements to video content, often used in social media, video editing, and live streaming. By leveraging machine learning algorithms, they can modify appearances, add creative effects, and enhance video quality, offering a dynamic and engaging visual experience. AI video filters are particularly popular among content creators, social media users, and video editors seeking to enhance their video content with innovative and customizable effects. Track Topic" [ref=f149e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-video-filter-bMCutGWJ
+                    - link "Ai video filter 480 Volume +1700% Growth These filters utilize artificial intelligence to apply various effects and enhancements to video content, often used in social media, video editing, and live streaming. By leveraging machine learning algorithms, they can modify appearances, add creative effects, and enhance video quality, offering a dynamic and engaging visual experience. AI video filters are particularly popular among content creators, social media users, and video editors seeking to enhance their video content with innovative and customizable effects. Track Topic" [ref=f149e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-video-filter-bMCutGWJ
+                      - generic [ref=f149e680]:
+                        - generic [ref=f149e681]:
+                          - generic [ref=f149e683]: Ai video filter
+                          - generic [ref=f149e686]:
+                            - generic [ref=f149e687]:
+                              - generic [ref=f149e688]: "480"
+                              - generic [ref=f149e689]: Volume
+                            - generic [ref=f149e690]:
+                              - generic [ref=f149e691]: +1700%
+                              - generic [ref=f149e692]: Growth
+                        - generic [ref=f149e696]:
+                          - generic [ref=f149e697]: These filters utilize artificial intelligence to apply various effects and enhancements to video content, often used in social media, video editing, and live streaming. By leveraging machine learning algorithms, they can modify appearances, add creative effects, and enhance video quality, offering a dynamic and engaging visual experience. AI video filters are particularly popular among content creators, social media users, and video editors seeking to enhance their video content with innovative and customizable effects.
+                          - generic [ref=f149e701]: Track Topic
+                  - link "Content creation studio 480 Volume +4800% Growth A facility or service that assists companies in developing and producing digital content for their clients. Content creation studios offer a range of services including video and audio production, social media copywriting, visual design, and paid media plan development, ensuring high-quality digital content to engage audiences and promote brands. These studios are essential for businesses aiming to enhance their digital presence and effectively communicate with their target audience. Track Topic" [ref=f149e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/content-creation-studio
+                    - link "Content creation studio 480 Volume +4800% Growth A facility or service that assists companies in developing and producing digital content for their clients. Content creation studios offer a range of services including video and audio production, social media copywriting, visual design, and paid media plan development, ensuring high-quality digital content to engage audiences and promote brands. These studios are essential for businesses aiming to enhance their digital presence and effectively communicate with their target audience. Track Topic" [ref=f149e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/content-creation-studio
+                      - generic [ref=f149e705]:
+                        - generic [ref=f149e706]:
+                          - generic [ref=f149e708]: Content creation studio
+                          - generic [ref=f149e711]:
+                            - generic [ref=f149e712]:
+                              - generic [ref=f149e713]: "480"
+                              - generic [ref=f149e714]: Volume
+                            - generic [ref=f149e715]:
+                              - generic [ref=f149e716]: +4800%
+                              - generic [ref=f149e717]: Growth
+                        - generic [ref=f149e721]:
+                          - generic [ref=f149e722]: A facility or service that assists companies in developing and producing digital content for their clients. Content creation studios offer a range of services including video and audio production, social media copywriting, visual design, and paid media plan development, ensuring high-quality digital content to engage audiences and promote brands. These studios are essential for businesses aiming to enhance their digital presence and effectively communicate with their target audience.
+                          - generic [ref=f149e726]: Track Topic
+                  - link "Dog ai images 480 Volume +1800% Growth Images of dogs that are generated, analyzed, or manipulated using artificial intelligence technologies. These images can be created to appear realistic, used to recognize and classify dog breeds, predict dog behaviors, or enhance and edit existing dog images through AI models. Dog AI images are particularly useful for researchers, pet owners, and developers working on pet-related applications and technologies. Track Topic" [ref=f149e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dog-ai-images
+                    - link "Dog ai images 480 Volume +1800% Growth Images of dogs that are generated, analyzed, or manipulated using artificial intelligence technologies. These images can be created to appear realistic, used to recognize and classify dog breeds, predict dog behaviors, or enhance and edit existing dog images through AI models. Dog AI images are particularly useful for researchers, pet owners, and developers working on pet-related applications and technologies. Track Topic" [ref=f149e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dog-ai-images
+                      - generic [ref=f149e730]:
+                        - generic [ref=f149e731]:
+                          - generic [ref=f149e733]: Dog ai images
+                          - generic [ref=f149e736]:
+                            - generic [ref=f149e737]:
+                              - generic [ref=f149e738]: "480"
+                              - generic [ref=f149e739]: Volume
+                            - generic [ref=f149e740]:
+                              - generic [ref=f149e741]: +1800%
+                              - generic [ref=f149e742]: Growth
+                        - generic [ref=f149e746]:
+                          - generic [ref=f149e747]: Images of dogs that are generated, analyzed, or manipulated using artificial intelligence technologies. These images can be created to appear realistic, used to recognize and classify dog breeds, predict dog behaviors, or enhance and edit existing dog images through AI models. Dog AI images are particularly useful for researchers, pet owners, and developers working on pet-related applications and technologies.
+                          - generic [ref=f149e751]: Track Topic
+                  - link "Transparent OLED tv 480 Volume +517% Growth A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design. Track Topic" [ref=f149e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/transparent-oled-tv
+                    - link "Transparent OLED tv 480 Volume +517% Growth A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design. Track Topic" [ref=f149e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/transparent-oled-tv
+                      - generic [ref=f149e755]:
+                        - generic [ref=f149e756]:
+                          - generic [ref=f149e758]: Transparent OLED tv
+                          - generic [ref=f149e761]:
+                            - generic [ref=f149e762]:
+                              - generic [ref=f149e763]: "480"
+                              - generic [ref=f149e764]: Volume
+                            - generic [ref=f149e765]:
+                              - generic [ref=f149e766]: +517%
+                              - generic [ref=f149e767]: Growth
+                        - generic [ref=f149e771]:
+                          - generic [ref=f149e772]: A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design.
+                          - generic [ref=f149e776]: Track Topic
+                  - link "Wooden Bear Puzzle 480 Volume +800% Growth A high-quality, durable puzzle known for its craftsmanship and appealing design. The Wooden Bear Puzzle is often appreciated for its aesthetic value and suitability as a thoughtful gift, making it a cherished item for puzzle enthusiasts and collectors. This puzzle is particularly popular among families and individuals who enjoy engaging in recreational activities that promote bonding and mental stimulation. Track Topic" [ref=f149e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wooden-bear-puzzle
+                    - link "Wooden Bear Puzzle 480 Volume +800% Growth A high-quality, durable puzzle known for its craftsmanship and appealing design. The Wooden Bear Puzzle is often appreciated for its aesthetic value and suitability as a thoughtful gift, making it a cherished item for puzzle enthusiasts and collectors. This puzzle is particularly popular among families and individuals who enjoy engaging in recreational activities that promote bonding and mental stimulation. Track Topic" [ref=f149e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wooden-bear-puzzle
+                      - generic [ref=f149e780]:
+                        - generic [ref=f149e781]:
+                          - generic [ref=f149e783]: Wooden Bear Puzzle
+                          - generic [ref=f149e786]:
+                            - generic [ref=f149e787]:
+                              - generic [ref=f149e788]: "480"
+                              - generic [ref=f149e789]: Volume
+                            - generic [ref=f149e790]:
+                              - generic [ref=f149e791]: +800%
+                              - generic [ref=f149e792]: Growth
+                        - generic [ref=f149e796]:
+                          - generic [ref=f149e797]: A high-quality, durable puzzle known for its craftsmanship and appealing design. The Wooden Bear Puzzle is often appreciated for its aesthetic value and suitability as a thoughtful gift, making it a cherished item for puzzle enthusiasts and collectors. This puzzle is particularly popular among families and individuals who enjoy engaging in recreational activities that promote bonding and mental stimulation.
+                          - generic [ref=f149e801]: Track Topic
+                  - link "unexplained disappearance 480 Volume +1500% Growth Unexplained disappearances refer to cases where individuals go missing under mysterious or unclear circumstances, and their whereabouts remain unknown despite investigations. These cases often involve extensive searches and media attention but remain unresolved, leaving families and authorities without closure. They primarily concern law enforcement agencies, families of the missing individuals, and the general public interested in true crime and mystery stories. Track Topic" [ref=f149e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/unexplained-disappearance
+                    - link "unexplained disappearance 480 Volume +1500% Growth Unexplained disappearances refer to cases where individuals go missing under mysterious or unclear circumstances, and their whereabouts remain unknown despite investigations. These cases often involve extensive searches and media attention but remain unresolved, leaving families and authorities without closure. They primarily concern law enforcement agencies, families of the missing individuals, and the general public interested in true crime and mystery stories. Track Topic" [ref=f149e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/unexplained-disappearance
+                      - generic [ref=f149e805]:
+                        - generic [ref=f149e806]:
+                          - generic [ref=f149e808]: unexplained disappearance
+                          - generic [ref=f149e811]:
+                            - generic [ref=f149e812]:
+                              - generic [ref=f149e813]: "480"
+                              - generic [ref=f149e814]: Volume
+                            - generic [ref=f149e815]:
+                              - generic [ref=f149e816]: +1500%
+                              - generic [ref=f149e817]: Growth
+                        - generic [ref=f149e821]:
+                          - generic [ref=f149e822]: Unexplained disappearances refer to cases where individuals go missing under mysterious or unclear circumstances, and their whereabouts remain unknown despite investigations. These cases often involve extensive searches and media attention but remain unresolved, leaving families and authorities without closure. They primarily concern law enforcement agencies, families of the missing individuals, and the general public interested in true crime and mystery stories.
+                          - generic [ref=f149e826]: Track Topic
+                  - link "Ai betting bot 590 Volume +2200% Growth An AI betting bot is a sophisticated tool designed to assist sports betting enthusiasts by providing insights and predictions for various sports events. It leverages artificial intelligence to analyze data and make informed predictions, thereby aiding users in making better betting decisions. This tool is primarily targeted at sports bettors looking to enhance their betting strategies through data-driven insights. Track Topic" [ref=f149e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-betting-bot-eravTaDM
+                    - link "Ai betting bot 590 Volume +2200% Growth An AI betting bot is a sophisticated tool designed to assist sports betting enthusiasts by providing insights and predictions for various sports events. It leverages artificial intelligence to analyze data and make informed predictions, thereby aiding users in making better betting decisions. This tool is primarily targeted at sports bettors looking to enhance their betting strategies through data-driven insights. Track Topic" [ref=f149e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-betting-bot-eravTaDM
+                      - generic [ref=f149e830]:
+                        - generic [ref=f149e831]:
+                          - generic [ref=f149e833]: Ai betting bot
+                          - generic [ref=f149e836]:
+                            - generic [ref=f149e837]:
+                              - generic [ref=f149e838]: "590"
+                              - generic [ref=f149e839]: Volume
+                            - generic [ref=f149e840]:
+                              - generic [ref=f149e841]: +2200%
+                              - generic [ref=f149e842]: Growth
+                        - generic [ref=f149e846]:
+                          - generic [ref=f149e847]: An AI betting bot is a sophisticated tool designed to assist sports betting enthusiasts by providing insights and predictions for various sports events. It leverages artificial intelligence to analyze data and make informed predictions, thereby aiding users in making better betting decisions. This tool is primarily targeted at sports bettors looking to enhance their betting strategies through data-driven insights.
+                          - generic [ref=f149e851]: Track Topic
+                  - link "Audiophile Style 590 Volume +167% Growth Audiophile Style is a community and website dedicated to high-fidelity audio systems, including two-channel and immersive HiFi. It provides product reviews, how-to articles, and other resources aimed at enhancing the audio experience for enthusiasts. The platform primarily serves audiophiles seeking reliable information and expert opinions on high-quality audio equipment. Track Topic" [ref=f149e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/audiophile-style
+                    - link "Audiophile Style 590 Volume +167% Growth Audiophile Style is a community and website dedicated to high-fidelity audio systems, including two-channel and immersive HiFi. It provides product reviews, how-to articles, and other resources aimed at enhancing the audio experience for enthusiasts. The platform primarily serves audiophiles seeking reliable information and expert opinions on high-quality audio equipment. Track Topic" [ref=f149e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/audiophile-style
+                      - generic [ref=f149e855]:
+                        - generic [ref=f149e856]:
+                          - generic [ref=f149e858]: Audiophile Style
+                          - generic [ref=f149e861]:
+                            - generic [ref=f149e862]:
+                              - generic [ref=f149e863]: "590"
+                              - generic [ref=f149e864]: Volume
+                            - generic [ref=f149e865]:
+                              - generic [ref=f149e866]: +167%
+                              - generic [ref=f149e867]: Growth
+                        - generic [ref=f149e871]:
+                          - generic [ref=f149e872]: Audiophile Style is a community and website dedicated to high-fidelity audio systems, including two-channel and immersive HiFi. It provides product reviews, how-to articles, and other resources aimed at enhancing the audio experience for enthusiasts. The platform primarily serves audiophiles seeking reliable information and expert opinions on high-quality audio equipment.
+                          - generic [ref=f149e876]: Track Topic
+                  - link "Light up princess dress 590 Volume +1100% Growth A children's costume that includes integrated lights, often LED, to create a glowing effect. These dresses are popular for events like Halloween, birthday parties, and other celebrations where children enjoy dressing up as their favorite princess characters. The lights are usually battery-operated and can be turned on or off as needed, making them appealing to young children who enjoy imaginative play and dressing up. Track Topic" [ref=f149e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/light-up-princess-dress
+                    - link "Light up princess dress 590 Volume +1100% Growth A children's costume that includes integrated lights, often LED, to create a glowing effect. These dresses are popular for events like Halloween, birthday parties, and other celebrations where children enjoy dressing up as their favorite princess characters. The lights are usually battery-operated and can be turned on or off as needed, making them appealing to young children who enjoy imaginative play and dressing up. Track Topic" [ref=f149e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/light-up-princess-dress
+                      - generic [ref=f149e880]:
+                        - generic [ref=f149e881]:
+                          - generic [ref=f149e883]: Light up princess dress
+                          - generic [ref=f149e886]:
+                            - generic [ref=f149e887]:
+                              - generic [ref=f149e888]: "590"
+                              - generic [ref=f149e889]: Volume
+                            - generic [ref=f149e890]:
+                              - generic [ref=f149e891]: +1100%
+                              - generic [ref=f149e892]: Growth
+                        - generic [ref=f149e896]:
+                          - generic [ref=f149e897]: A children's costume that includes integrated lights, often LED, to create a glowing effect. These dresses are popular for events like Halloween, birthday parties, and other celebrations where children enjoy dressing up as their favorite princess characters. The lights are usually battery-operated and can be turned on or off as needed, making them appealing to young children who enjoy imaginative play and dressing up.
+                          - generic [ref=f149e901]: Track Topic
+                  - link "Procedural content generation 590 Volume +2900% Growth Technique used in game development to create game content automatically through algorithmic means rather than manually. Procedural Content Generation (PCG) can include levels, maps, characters, stories, and other game elements, providing a unique experience for each player and efficiently generating large amounts of content. It is particularly beneficial for game developers looking to create expansive, dynamic, and replayable game worlds. Track Topic" [ref=f149e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/procedural-content-generation
+                    - link "Procedural content generation 590 Volume +2900% Growth Technique used in game development to create game content automatically through algorithmic means rather than manually. Procedural Content Generation (PCG) can include levels, maps, characters, stories, and other game elements, providing a unique experience for each player and efficiently generating large amounts of content. It is particularly beneficial for game developers looking to create expansive, dynamic, and replayable game worlds. Track Topic" [ref=f149e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/procedural-content-generation
+                      - generic [ref=f149e905]:
+                        - generic [ref=f149e906]:
+                          - generic [ref=f149e908]: Procedural content generation
+                          - generic [ref=f149e911]:
+                            - generic [ref=f149e912]:
+                              - generic [ref=f149e913]: "590"
+                              - generic [ref=f149e914]: Volume
+                            - generic [ref=f149e915]:
+                              - generic [ref=f149e916]: +2900%
+                              - generic [ref=f149e917]: Growth
+                        - generic [ref=f149e921]:
+                          - generic [ref=f149e922]: Technique used in game development to create game content automatically through algorithmic means rather than manually. Procedural Content Generation (PCG) can include levels, maps, characters, stories, and other game elements, providing a unique experience for each player and efficiently generating large amounts of content. It is particularly beneficial for game developers looking to create expansive, dynamic, and replayable game worlds.
+                          - generic [ref=f149e926]: Track Topic
+                  - link "Micro betting 720 Volume +5200% Growth Micro betting is a form of sports betting that focuses on very small, specific events within a game rather than the overall outcome. It allows bettors to place wagers on immediate outcomes, such as the result of the next play in a football game or the next pitch in a baseball game, providing a more granular and rapid betting experience. This type of betting is particularly appealing to users who enjoy constant action and real-time engagement during sporting events. Track Topic" [ref=f149e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/micro-betting
+                    - link "Micro betting 720 Volume +5200% Growth Micro betting is a form of sports betting that focuses on very small, specific events within a game rather than the overall outcome. It allows bettors to place wagers on immediate outcomes, such as the result of the next play in a football game or the next pitch in a baseball game, providing a more granular and rapid betting experience. This type of betting is particularly appealing to users who enjoy constant action and real-time engagement during sporting events. Track Topic" [ref=f149e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/micro-betting
+                      - generic [ref=f149e930]:
+                        - generic [ref=f149e931]:
+                          - generic [ref=f149e933]: Micro betting
+                          - generic [ref=f149e936]:
+                            - generic [ref=f149e937]:
+                              - generic [ref=f149e938]: "720"
+                              - generic [ref=f149e939]: Volume
+                            - generic [ref=f149e940]:
+                              - generic [ref=f149e941]: +5200%
+                              - generic [ref=f149e942]: Growth
+                        - generic [ref=f149e946]:
+                          - generic [ref=f149e947]: Micro betting is a form of sports betting that focuses on very small, specific events within a game rather than the overall outcome. It allows bettors to place wagers on immediate outcomes, such as the result of the next play in a football game or the next pitch in a baseball game, providing a more granular and rapid betting experience. This type of betting is particularly appealing to users who enjoy constant action and real-time engagement during sporting events.
+                          - generic [ref=f149e951]: Track Topic
+                  - link "Vr haptic vest 720 Volume +100% Growth Wearable devices designed to enhance the immersive experience of virtual reality by providing tactile feedback. These vests feature multiple vibro-tactile motors that deliver precise and powerful vibrations corresponding to in-game events, offering lag-free wireless connectivity and compatibility with various VR headsets and games. VR haptic vests are primarily targeted at VR enthusiasts and gamers seeking to significantly enhance the realism and immersion of their virtual reality experiences. Track Topic" [ref=f149e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vr-haptic-vest
+                    - link "Vr haptic vest 720 Volume +100% Growth Wearable devices designed to enhance the immersive experience of virtual reality by providing tactile feedback. These vests feature multiple vibro-tactile motors that deliver precise and powerful vibrations corresponding to in-game events, offering lag-free wireless connectivity and compatibility with various VR headsets and games. VR haptic vests are primarily targeted at VR enthusiasts and gamers seeking to significantly enhance the realism and immersion of their virtual reality experiences. Track Topic" [ref=f149e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vr-haptic-vest
+                      - generic [ref=f149e955]:
+                        - generic [ref=f149e956]:
+                          - generic [ref=f149e958]: Vr haptic vest
+                          - generic [ref=f149e961]:
+                            - generic [ref=f149e962]:
+                              - generic [ref=f149e963]: "720"
+                              - generic [ref=f149e964]: Volume
+                            - generic [ref=f149e965]:
+                              - generic [ref=f149e966]: +100%
+                              - generic [ref=f149e967]: Growth
+                        - generic [ref=f149e971]:
+                          - generic [ref=f149e972]: Wearable devices designed to enhance the immersive experience of virtual reality by providing tactile feedback. These vests feature multiple vibro-tactile motors that deliver precise and powerful vibrations corresponding to in-game events, offering lag-free wireless connectivity and compatibility with various VR headsets and games. VR haptic vests are primarily targeted at VR enthusiasts and gamers seeking to significantly enhance the realism and immersion of their virtual reality experiences.
+                          - generic [ref=f149e976]: Track Topic
+                  - link "Ai npcs 880 Volume +1900% Growth Non-playable characters in video games that utilize artificial intelligence to display responsive, adaptive, or intelligent behaviors. These AI-driven NPCs enhance the gaming experience by providing more realistic interactions, dynamic storylines, and challenging gameplay, differentiating them from traditional scripted NPCs. AI NPCs are primarily beneficial for gamers seeking immersive and engaging experiences in video games. Track Topic" [ref=f149e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-npcs
+                    - link "Ai npcs 880 Volume +1900% Growth Non-playable characters in video games that utilize artificial intelligence to display responsive, adaptive, or intelligent behaviors. These AI-driven NPCs enhance the gaming experience by providing more realistic interactions, dynamic storylines, and challenging gameplay, differentiating them from traditional scripted NPCs. AI NPCs are primarily beneficial for gamers seeking immersive and engaging experiences in video games. Track Topic" [ref=f149e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-npcs
+                      - generic [ref=f149e980]:
+                        - generic [ref=f149e981]:
+                          - generic [ref=f149e983]: Ai npcs
+                          - generic [ref=f149e986]:
+                            - generic [ref=f149e987]:
+                              - generic [ref=f149e988]: "880"
+                              - generic [ref=f149e989]: Volume
+                            - generic [ref=f149e990]:
+                              - generic [ref=f149e991]: +1900%
+                              - generic [ref=f149e992]: Growth
+                        - generic [ref=f149e996]:
+                          - generic [ref=f149e997]: Non-playable characters in video games that utilize artificial intelligence to display responsive, adaptive, or intelligent behaviors. These AI-driven NPCs enhance the gaming experience by providing more realistic interactions, dynamic storylines, and challenging gameplay, differentiating them from traditional scripted NPCs. AI NPCs are primarily beneficial for gamers seeking immersive and engaging experiences in video games.
+                          - generic [ref=f149e1001]: Track Topic
+                - generic [ref=f149e1003]:
+                  - generic [ref=f149e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f149e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f149e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f149e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f149e1008]
+              - contentinfo [ref=f149e1010]:
+                - paragraph [ref=f149e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f148e39]:
+          - list "유용한 링크" [ref=f148e41]:
+            - listitem [ref=f148e42]:
+              - link "쿠키 설정" [ref=f148e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f148e44]:
+              - link "법률 정보" [ref=f148e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f148e46]:
+              - link "문의하기" [ref=f148e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f148e48] [cursor=pointer]
+        - contentinfo [ref=f148e53]:
+          - generic [ref=f148e54]:
+            - generic [ref=f148e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f148e56]
+              - paragraph [ref=f148e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f148e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f148e59]:
+              - generic [ref=f148e60]:
+                - paragraph [ref=f148e61]: Semrush
+                - list [ref=f148e62]:
+                  - listitem [ref=f148e63]:
+                    - link "Semrush One" [ref=f148e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f148e65]:
+                    - link "기능" [ref=f148e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f148e67]:
+                    - link "가격" [ref=f148e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f148e69]:
+                    - link "Semrush 비교" [ref=f148e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f148e71]:
+                    - link "성공사례" [ref=f148e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f148e73]:
+                    - link "통계 자료 및 수치" [ref=f148e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f148e75]:
+                    - link "제휴 프로그램" [ref=f148e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f148e77]:
+                - paragraph [ref=f148e78]: 추가 도구
+                - list [ref=f148e79]:
+                  - listitem [ref=f148e80]:
+                    - link "엔터프라이즈 SEO" [ref=f148e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f148e82]:
+                    - link "엔터프라이즈 AIO" [ref=f148e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f148e84]:
+                    - link "엔터프라이즈 SI" [ref=f148e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f148e86]:
+                    - link "Insights24" [ref=f148e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f148e88]:
+                    - link "Mfour" [ref=f148e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f148e90]:
+                    - link "App Center" [ref=f148e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f148e92]:
+                    - link "상위 웹사이트" [ref=f148e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f148e94]:
+                    - link "무료 도구" [ref=f148e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f148e96]:
+                    - link "Sensor" [ref=f148e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f148e98]:
+                - paragraph [ref=f148e99]: 회사
+                - list [ref=f148e100]:
+                  - listitem [ref=f148e101]:
+                    - link "회사 정보" [ref=f148e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f148e103]:
+                    - link "뉴스" [ref=f148e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f148e105]:
+                    - link "지원 가능 직무" [ref=f148e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f148e107]:
+                    - link "파트너" [ref=f148e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f148e109]:
+                    - link "Semrush Select" [ref=f148e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f148e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f148e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f148e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f148e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f148e115]:
+                    - link "문의하기" [ref=f148e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f148e117]:
+                - generic [ref=f148e118]:
+                  - paragraph [ref=f148e119]: 지원
+                  - list [ref=f148e120]:
+                    - listitem [ref=f148e121]:
+                      - link "지식 베이스" [ref=f148e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f148e123]:
+                      - link "아카데미" [ref=f148e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f148e125]:
+                      - link "Semrush API" [ref=f148e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f148e127]:
+                  - paragraph [ref=f148e128]: 업계 뉴스
+                  - list [ref=f148e129]:
+                    - listitem [ref=f148e130]:
+                      - link "Semrush 블로그" [ref=f148e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f148e132]:
+                      - link "웨비나" [ref=f148e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f148e134]:
+                      - link "앰배서더 프로그램" [ref=f148e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f148e136]:
+              - list [ref=f148e137]:
+                - listitem [ref=f148e138]:
+                  - link "Semrush linkedin" [ref=f148e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f148e140]:
+                  - link "Semrush instagram" [ref=f148e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f148e142]:
+                  - link "Semrush tiktok" [ref=f148e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f148e144]:
+                  - link "Semrush youtube" [ref=f148e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f148e146]:
+                  - link "Semrush facebook" [ref=f148e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f148e148]:
+                  - link "Semrush twitter" [ref=f148e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f148e150]:
+                - link "Adobe" [ref=f148e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f148e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f148e154]:
+              - listitem [ref=f148e155]:
+                - link "개인정보처리방침" [ref=f148e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f148e157]:
+                - link "서비스 약관" [ref=f148e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f148e159]:
+                - link "쿠키 설정" [ref=f148e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f148e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f148e164]:
+    
+  - button "Open Intercom Messenger" [ref=f148e165] [cursor=pointer]:
+    - img [ref=f148e167]
+    - generic:
+      - img

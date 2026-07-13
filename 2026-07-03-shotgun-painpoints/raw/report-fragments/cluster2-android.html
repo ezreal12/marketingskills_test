@@ -1,0 +1,217 @@
+<div class="item">
+  <span class="item-id mono">C06</span>
+  <div>
+    <p class="item-title">구글 AICore가 "지원한다"는 기기인데 실제로 안 켜질 때 대안으로 자동전환하는 SDK</p>
+    <p class="item-reason">구글이 이미 자체 기능(ML Kit)으로 이 문제를 흡수했습니다.</p>
+    <details class="item-detail">
+      <summary>근거·출처 자세히 보기</summary>
+      <div class="detail-body">
+        <p><strong>원 문제(왜 이 아이디어가 나왔나)</strong> — Google AI 개발자포럼에서 Pixel 9 Pro XL 사용자 "Ryosuke"가 "AICore failed with error type 1-DOWNLOAD_ERROR and error code 0-UNKNOWN: Feature is unavailable"라고 보고(2025-02-03). Google 소속 답변자 Pannaga_J(2025-06-10)도 베타등록+개발자옵션 토글 같은 우회법만 제시했을 뿐 확정 해결책은 없었습니다. 2026-04-04에는 google-ai-edge/gallery 저장소 이슈#554에서 Pixel 10 Pro XL·Android 17 베타 사용자 "elschopi"가 "Gemini Nano 모델은 AICore 앱 안에서 정상 다운로드됐는데도 갤러리 앱의 'Try it out' 버튼이 계속 회색으로 비활성화"라고 보고 — 미해결 상태로 남아있습니다. 서로 다른 시점(2025-02 / 2026-04)·다른 사용자의 독립 제보로, 둘 다 구글 측 자기홍보 계정이 아닙니다.</p>
+        <p><strong>Method D 킬 근거 — Google ML Kit이 이미 흡수</strong> — Google 공식 문서가 정확히 이 아이디어("AICore 가용성 체크 + 자동폴백")를 1st-party 기능으로 이미 추상화해 제공 중임을 확인했습니다: "AICore manages model downloads, hardware acceleration (NPU, GPU, CPU fallback), and memory. You don't interact with AICore directly — the Prompt API abstracts it away." (ML Kit GenAI 공식문서 인용). 서드파티 블로그(buildmvpfast.com, 2026, Android 17 가이드)도 "Any feature built on Nano needs a fallback... route AI features through the cloud API with a provider-agnostic abstraction layer"라며 동일한 표준 패턴을 이미 안내 중이었습니다. 2026-04 발표된 Gemini Nano 4 AICore Developer Preview 로드맵도 "Gemma 4로 작성한 코드가 Gemini Nano 4 지원기기에서 자동으로 동작"한다고 밝혀, 가용성 문제 자체를 Google이 지속적으로 좁혀가는 중임을 보여줍니다.</p>
+        <p><strong>카브아웃 재검증(크로스플랫폼 통합 폴백) — 2026-07-04 재검증 완료, KILL</strong> — Google ML Kit은 Android 전용이고 Apple은 자체 Foundation Models 프레임워크를 쓰기 때문에(상호연동 없음), "Android+iOS를 하나의 SDK로 통합한 폴백 레이어"라는 카브아웃을 검토했습니다. 그러나 <strong>Nexa AI</strong>(Series A 누적 $16.5M — PitchBook 기준, Tracxn은 $8.75M로 다르게 보고, 투자자: Alumni Ventures/Maxitech/Plug and Play/Fusion Fund)의 크로스플랫폼 런타임 NexaML이 이미 "PC(Python/C++), 모바일(Android&amp;iOS 네이티브), Linux/IoT"를 하나의 SDK로 통합 제공하고 있었습니다. 기기의 가용 가속기(Apple Neural Engine/Snapdragon NPU/GPU/CPU)를 런타임에 자동 감지해 최적 백엔드로 라우팅하고, 구형 기기에서는 GPU/CPU로 자동 폴백 — 이 카브아웃이 요구하는 기능과 사실상 동일합니다. Qualcomm 공식 GitHub(qualcomm/nexa-sdk)에도 미러링되어 Qualcomm 파트너십 유통채널까지 확보한 상태라, 재검증 결과도 KILL로 확정됐습니다.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://discuss.ai.google.dev/t/gemini-nano-aicore-failed-with-error-type-1-download-error-and-error-code-0-unknown-feature-is-unavailable/64188">Google AI 개발자포럼 스레드(2025-02)</a> — 원 문제 1차 제보</li>
+            <li><a href="https://github.com/google-ai-edge/gallery/issues/554">google-ai-edge/gallery 이슈#554(2026-04)</a> — 원 문제 2차 제보, 미해결</li>
+            <li><a href="https://www.creativeworkline.at/blog/android-aicore-gemini-nano-binding-failure/">creativeworkline.at 블로그</a> — AICore 바인딩 실패 패턴 정리(2차 출처)</li>
+            <li><a href="https://developers.google.com/ml-kit/genai">ML Kit GenAI 공식문서</a> — "Prompt API abstracts away" 인용 출처</li>
+            <li><a href="https://developer.android.com/ai/gemini-nano">Gemini Nano 공식문서</a></li>
+            <li><a href="https://github.com/qualcomm/nexa-sdk">Qualcomm 공식 미러 저장소</a> — 카브아웃 KILL 핵심 근거</li>
+            <li><a href="https://sdk.nexa.ai/mobile">Nexa SDK 모바일 페이지</a></li>
+            <li><a href="https://docs.nexa.ai/en/nexa-sdk-android/overview">Nexa SDK Android 개요 문서</a></li>
+            <li><a href="https://www.qualcomm.com/developer/blog/2025/11/nexa-ai-for-android-simple-way-to-bring-on-device-ai-to-smartphones-with-snapdragon">Qualcomm 개발자블로그(2025-11)</a> — Nexa AI 파트너십 발표</li>
+            <li><span class="no-url">PitchBook / Tracxn — Nexa AI 펀딩 프로필(날짜 미상, 두 소스 간 금액 상이: $16.5M vs $8.75M)</span></li>
+            <li><span class="no-url">buildmvpfast.com(2026) — Android 17 가이드, 정확 URL 미기재</span></li>
+            <li><span class="no-url">Android Developers Blog(2026-04) — Gemini Nano 4 Developer Preview 발표, 정확 URL 미기재</span></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C07</span>
+  <div>
+    <p class="item-title">전용 칩(GPU/NPU)이 없으면 자동으로 일반 CPU로 전환해주는 안전장치</p>
+    <p class="item-reason">Nexa AI와 구글 자체 기술(LiteRT)이 이미 이 기능을 제공 중입니다.</p>
+    <details class="item-detail">
+      <summary>근거·출처 자세히 보기</summary>
+      <div class="detail-body">
+        <p><strong>원 문제</strong> — MediaPipe(google-ai-edge) 이슈#5305(2024-04-10, huazhusun)는 자체 컴파일한 Android ARM64 라이브러리가 "Failed to create session: INTERNAL: ; RET_CHECK failure...Backend==('cpu')"로 크래시(Maven 배포판 5.5MB는 정상 동작, 자체 컴파일 9.8MB는 GPU가속 실패)한다고 보고했습니다. 이슈#5363(2024-04-29, tc-wolf)은 "I only see mediapipe/tasks/cc/genai/inference/c/llm_inference_engine_cpu.cc for CPU inference"라며 GPU LLM 추론 인터페이스가 proto 정의만 있을 뿐 실제로는 미구현·미노출 상태임을 지적했습니다. ExecuTorch 이슈#16972(2026-01-28, carrycooldude, 미해결)는 Qualcomm QNN 백엔드에서 "the model generates gibberish output consisting primarily of raw token IDs"(출력 토큰의 약 60%가 placeholder)라고 보고했습니다. llama.cpp Discussion#14356(zhouwg, 독립 컨트리뷰터)은 "sometimes the same dsp codes can running well as expected on Snapdragon 8Elite based phone, but can't works as expected on other Snapdragon based phone"이라며 Hexagon NPU 백엔드의 기기간 불일치·연산결과 오류를 지적했습니다. 4명의 독립 제보자 + 2개 프레임워크(MediaPipe/ExecuTorch)+llama.cpp — 전부 벤더 자기홍보가 아닌 실사용 개발자의 제보입니다.</p>
+        <p><strong>Method D 킬 근거 — 이중 겹침</strong> — Nexa AI(Series A, PitchBook 기준 누적 $16.5M)의 GitHub 저장소 설명이 이 아이디어의 가치제안과 문자 그대로 일치합니다: "Run frontier LLMs and VLMs with day-0 model support across GPU, NPU, and CPU, with comprehensive runtime coverage for PC/mobile(Android&amp;iOS)/Linux-IoT." 동시에 Google 자체 프레임워크 <strong>LiteRT</strong>가 2025-12-08 발표에서 "LiteRT includes a robust fallback mechanism where you can specify GPU or CPU as secondary options, and LiteRT will automatically use them if the NPU is unavailable"라고 공식 발표했습니다. Meta의 <strong>ExecuTorch</strong>(PyTorch 공식 온디바이스 배포 솔루션, 12개+ 하드웨어 백엔드 지원, Instagram/WhatsApp/Quest3/Ray-Ban 등 Meta 자체 프로덕션에 사용 중)도 오픈소스 무료로 동일 기능을 제공합니다. AMD 후원 Lemonade SDK(3.7k★, 2026-05 기준)도 "auto-detects your hardware, selects the right backend"라며 무료 대안이 하나 더 있음을 확인했습니다.</p>
+        <p><strong>카브아웃 재검증(버티컬 전용 turnkey 패키지) — 2026-07-04 재검증 완료, KILL</strong> — 헬스케어/리테일/제조 등 특정 산업 맞춤형으로 좁히는 카브아웃을 검토했습니다. 그러나 경쟁사인 Nexa AI 자신이 이미 자사 파트너 페이지(partners.nexa.ai)에서 Financial Services, Healthcare, Government, Legal, Manufacturing, Defense, Field Services, Logistics, Maritime, Aviation을 명시적 타깃 버티컬로 마케팅 중이었고, "온프레미스 프라이버시·컴플라이언스" 앵글까지 이미 커버하고 있었습니다. 게다가 버티컬 turnkey 하드웨어+소프트웨어 솔루션 제공업체였던 <strong>Edge Impulse</strong>가 2025년 <strong>Qualcomm에 인수</strong>되며 빅테크가 이 버티컬 turnkey 시장에 직접 진입을 완료했습니다 — 카브아웃이 노렸던 "범용 vs 버티컬 특화" 차별화 자체가 무의미해졌습니다. (참고: 산업용 컴퓨터 대기업 ADLINK도 헬스케어·리테일向 GPU/NPU 엣지 플랫폼을 제공 중이나, 이는 하드웨어 통합업체라 순수 소프트웨어 폴백 SDK 판정에는 직접 영향 없음.)</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://github.com/google-ai-edge/mediapipe/issues/5305">MediaPipe 이슈#5305</a></li>
+            <li><a href="https://github.com/google-ai-edge/mediapipe/issues/5363">MediaPipe 이슈#5363</a></li>
+            <li><a href="https://github.com/pytorch/executorch/issues/16972">ExecuTorch 이슈#16972(2026-01)</a></li>
+            <li><a href="https://github.com/ggml-org/llama.cpp/discussions/14356">llama.cpp Discussion#14356</a></li>
+            <li><a href="https://github.com/NexaAI/nexa-sdk">Nexa AI SDK 저장소</a></li>
+            <li><a href="https://pitchbook.com/profiles/company/530794-99">PitchBook — Nexa AI 프로필</a></li>
+            <li><a href="https://huggingface.co/blog/rshemet">Hugging Face 블로그(ExecuTorch 관련)</a></li>
+            <li><a href="https://partners.nexa.ai/">Nexa AI 파트너 페이지</a> — 버티컬 GTM 마케팅 근거</li>
+            <li><a href="https://sdk.nexa.ai/mobile">Nexa SDK 모바일 페이지</a></li>
+            <li><a href="https://www.startus-insights.com/innovators-guide/edge-ai-companies/">startus-insights.com</a> — Edge Impulse Qualcomm 인수(2025) 언급</li>
+            <li><a href="https://www.adlinktech.com/en/adlink-gpu-solutions">ADLINK GPU 솔루션 페이지</a> — 참고용, 판정에 직접 영향 없음</li>
+            <li><span class="no-url">Google Developers Blog — MediaTek NPU/LiteRT 발표(2025-12-08, 정확 URL 미기재)</span></li>
+            <li><span class="no-url">InfoQ(2025-12) — ExecuTorch 관련 보도, URL 미기재</span></li>
+            <li><span class="no-url">GitHub lemonade-sdk(3.7k★, 2026-05) — 정확 저장소 경로 불확실</span></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C08</span>
+  <div>
+    <p class="item-title">AI모델 압축 시 계산 오류로 배포가 실패하는 걸 미리 잡아주는 검증 도구</p>
+    <p class="item-reason">우려했던 대형 경쟁사 인수는 실제로 무관했지만, 대신 메타(페이스북 회사)가 이미 비슷한 무료 도구를 제공 중이었습니다.</p>
+    <details class="item-detail">
+      <summary>근거·출처 자세히 보기</summary>
+      <div class="detail-body">
+        <p><strong>Method D 원판정(경계선 PASS)의 근거</strong> — Neural Magic(누적 $50M 펀딩, Red Hat에 인수완료)과 OctoML/OctoAI($85M 펀딩, NVIDIA에 $165–250M에 인수완료, 2024-09)는 펀딩 기준(각 $50M/$85M)은 충족했지만, 인수 후 독립 경쟁사로 활동하지 않고 타깃도 서버/클라우드 GPU 최적화라 "모바일 엣지 배포 전 양자화 안전성 검증"과는 세그먼트가 다르다는 이유로 최초엔 "PASS, 경계선" 판정을 받았습니다.</p>
+        <p><strong>Stage 3 재확인 — 로드맵 겹침은 없음, 그러나 신규 리스크 발견</strong> — Red Hat 공식 발표(2025-01 인수완료)와 "Predictable AI: January and February validated model batches"(2026-02, 최신) 로드맵을 재확인한 결과, Neural Magic/Red Hat의 초점은 "LLM Compressor(양자화 라이브러리)+lm-eval-harness로 vLLM 추론스택의 FP8/NVFP4 데이터센터 정확도 검증"이며 모바일 디바이스 배포 전 스케일값 사전검증과는 무관함을 확인했습니다. vllm-project/llm-compressor의 2026 Q1 로드맵(이슈#2262)도 "NVFP4/MXFP4 안정화·성능개선"에 집중할 뿐 모바일/엣지 언급이 전혀 없었습니다. OctoML도 핵심기술(OctoStack)이 NVIDIA 로드맵에 흡수돼 단종됐고 전 CEO Luis Ceze는 NVIDIA VP AI systems software로 합류 — NVIDIA의 2026년 모바일 양자화 로드맵 관련 자료는 검색상 확인되지 않았습니다(NVIDIA는 데이터센터/서버 GPU가 핵심사업).</p>
+        <p>다만 재확인 과정에서 <strong>Method D가 놓쳤던 신규 리스크</strong>를 발견했습니다: PyTorch 공식 Numeric Suite(양자화모델 vs float모델 SQNR 비교, torchao.quantization.utils.compute_error 제공)와 ExecuTorch Developer Tools(ETDump/ETRecord 프로파일러·인스펙터)가 이미 "정확도 저하 비교"를 무료 제공 중이었습니다. 다만 이 도구들은 "사후 정확도 비교"이지, C08이 겨냥한 "스케일값이 finite/normalized/positive라서 배포 시 크래시 없이 로드 가능한지"를 배포 전에 정적으로 검증하는 기능은 아니라 전면 흡수는 아닙니다(§5A 부분히트로 분류) — 다만 Meta/PyTorch 코어팀이 이 좁은 갭을 무료로 확장할 구조적 여력·동기를 이미 갖췄다는 점에서 장기 모트 리스크로 반영했습니다.</p>
+        <p><strong>스코프 대조표 핵심 항목</strong></p>
+        <ul>
+          <li>WTP — 이 직접 니치의 유료 선례는 없음, 인접 카테고리(Deepchecks, ML validation SaaS, Basic $1,000/월)만 증거로 확인.</li>
+          <li>유통/PLG — ExecuTorch 4,774★/1,059포크/904이슈(2026-07-01 기준) — 규칙상 ≥10,000★ 커뮤니티 기준 미달.</li>
+          <li>인프라복잡도 — 다중 백엔드(XNNPACK/CoreML/QNN/MediaPipe/TFLite/ONNX Runtime) 각각의 스케일/포맷 요구조건을 1인이 계속 추적·유지해야 하는 부담.</li>
+          <li>수요크로스체크 — Indeed "Deep Learning Quantization" 구인 639건(2026-05, Qualcomm/Tesla/NXP/XPENG 등)은 "회사가 내부인력을 고용"하는 신호일 뿐 "제3자 검증도구 구매의도"는 아님. G2/Capterra엔 "모바일 ML 배포 도구" 전용 카테고리 자체가 없음.</li>
+          <li>바텀업 TAM — ⚠️가정: 실질 타깃 팀 2,000~5,000개 추정(화이트리스트 출처 없음) × 침투율 1~5% × 월 $49~99 = 연 $11.8K~$297K. 탑다운 대조용 Statista/IBISWorld급 화이트리스트 보고서는 검색 0건.</li>
+        </ul>
+        <table class="score-table">
+          <thead><tr><th>차원</th><th class="num">가중치</th><th class="num">점수(1-10)</th><th>근거요약</th></tr></thead>
+          <tbody>
+            <tr><td>WTP</td><td class="num">25%</td><td class="num">5</td><td>인접(Deepchecks) 증거만, 직접니치 무</td></tr>
+            <tr><td>유통/PLG</td><td class="num">20%</td><td class="num">4</td><td>4,774★, ≥10k미달, PLG는 CI배지 정도(⚠️가정)</td></tr>
+            <tr><td>경쟁공백</td><td class="num">20%</td><td class="num">5</td><td>펀딩$10M+ 직접경쟁 없음이나 1st-party 부분히트</td></tr>
+            <tr><td>1인개발적합성</td><td class="num">15%</td><td class="num">8</td><td>양자화 내부수치 전문성 정확히 소구(구조적모트는 불완전)</td></tr>
+            <tr><td>타이밍</td><td class="num">10%</td><td class="num">5</td><td>MRS≈4.7(desk proxy borderline 하단)</td></tr>
+            <tr><td>페인빈도×강도</td><td class="num">10%</td><td class="num">6</td><td>Sweet Spot 근접, hair-on-fire는 아님</td></tr>
+          </tbody>
+        </table>
+        <div class="final-calc">
+          가중합 = 0.25×5 + 0.20×4 + 0.20×5 + 0.15×8 + 0.10×5 + 0.10×6 = 5.35/10 → 53.5/100<br>
+          감점: 니치협소(SOM 미달 위험) −10, 인프라복잡도(다중백엔드 유지보수) −10, §5A 부분히트(PyTorch 1st-party 인접툴) −10 → 합계 −30<br>
+          최종: 53.5 − 30 = 23.5 ≈ <strong>24/100 → REJECT (50점 미만)</strong>
+        </div>
+        <p><strong>결론</strong> — Method D 단계에서는 "PASS, 경계선"이었으나, opportunity-evaluation.md §1 전체 루브릭을 적용한 결과 24/100으로 REJECT 확정됐습니다. Method D가 펀딩$10M+ 경쟁사 유무만 확인했을 뿐, (a) PyTorch/Meta 1st-party 인접툴의 부분 흡수 위험, (b) 다중 백엔드 유지보수 인프라복잡도, (c) 바텀업 TAM이 SOM 기준에 미달할 가능성을 놓쳤다는 점에서 "Method D 통과 = Stage3 자동 PASS가 아니다"를 보여주는 사례입니다.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://www.redhat.com/en/about/press-releases/red-hat-acquire-neural-magic">Red Hat 공식 보도자료</a> — Neural Magic 인수(2025-01)</li>
+            <li><a href="https://www.deepchecks.com/pricing/">Deepchecks 가격 페이지</a> — 인접 WTP 증거</li>
+            <li><a href="https://github.com/pytorch/executorch">ExecuTorch GitHub 저장소</a> — 스타/포크/이슈 수치 출처</li>
+            <li><a href="https://g2.com/categories/mlops-platforms">G2 MLOps 플랫폼 카테고리</a> — 전용 카테고리 부재 확인</li>
+            <li><span class="no-url">Red Hat "Predictable AI" 2026-02 로드맵 블로그(redhat.com, 정확 하위경로 미기재)</span></li>
+            <li><span class="no-url">vllm-project/llm-compressor 이슈#2262(2026 Q1 로드맵 코멘트, URL 미기재)</span></li>
+            <li><span class="no-url">OctoML NVIDIA 인수 보도(MarketScreener/Forbes/HPCwire/CBInsights, 2024-09, URL 미기재)</span></li>
+            <li><span class="no-url">PyTorch Numeric Suite 공식 튜토리얼(docs.pytorch.org, 정확 경로 미기재)</span></li>
+            <li><span class="no-url">ExecuTorch Developer Tools 문서(docs.pytorch.org/executorch, 버전별 경로 상이, 단일 URL 미특정)</span></li>
+            <li><span class="no-url">Indeed "Deep Learning Quantization" 구인공고 639건(2026-05, URL 미기재)</span></li>
+            <li><span class="no-url">r/LocalLLaMA 2026년 봄 스레드(remio.ai 인용, 정확 경로 미기재)</span></li>
+            <li><span class="no-url">Qualcomm AI Hub / Workbench 가격정책 — 공식 페이지 자체가 비공개(문의폼만 존재), 규칙1 접근실패 체크리스트 대상</span></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill reject">탈락 · 24점</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C09</span>
+  <div>
+    <p class="item-title">삼성·샤오미 등 제조사가 배터리 절약 명목으로 앱을 강제종료하는 걸 피하는 도구</p>
+    <p class="item-reason">무료 대안만 있고 유료 경쟁사는 없어 경쟁 자체는 비어 있지만, 제조사마다 다르게 대응해야 해서 유지보수 부담이 큽니다. 삼성이 최근 정책을 바꾸겠다고 발표해 문제 일부가 스스로 줄어드는 중이기도 합니다.</p>
+    <details class="item-detail">
+      <summary>근거·출처 자세히 보기</summary>
+      <div class="detail-body">
+        <p><strong>원 문제(반복 고통 근거)</strong> — 개발자 stoyan_minchev가 dev.to에 직접 쓴 글 "What Android OEMs do to background apps, and the 11 layers I built to survive it"에서 자신이 실제로 11개 레이어를 직접 구축해서 OEM 강제종료를 우회했다고 서술했습니다 — 실질 고통의 1차 증거입니다. dontkillmyapp.com/general은 OEM별 배터리최적화 동작을 정리한 커뮤니티 카탈로그 사이트로 수년간 유지되고 있습니다. Samsung은 무활동 3일 후 앱킬+OTA 업데이트 시 배터리최적화 예외 리셋, Xiaomi(MIUI/HyperOS)는 백그라운드 서비스 공격적 킬+OTA 후 autostart 권한 리셋 — OnePlus/Redmi/POCO 등도 동일 패턴을 보입니다. GitHub urbandroid-team/dont-kill-my-app 저장소는 1.7k★/10k forks/181 open issues/871 commits(2026-07-04 WebFetch 확인) — CC-BY-4.0 완전 무료·오픈소스이며 상용화 흔적은 없습니다. 독립 리뷰사이트 PromptQuorum(2026-06-14 갱신)도 "OEM background-kill differences (Samsung Device Care sleeping apps, OnePlus battery optimization)"를 "the number one cause of 'the app stopped mid-response' reports"라고 지목해 동일 문제를 반복 확인시켜줍니다(단, PromptQuorum은 LLM 앱을 비교하는 상업적 이해관계가 있는 2차 코멘터리로, 벤더 자기홍보는 아니되 독립 1차 DP로는 취급하지 않음).</p>
+        <p><strong>Method D 판정 — PASS(경쟁사 없음)</strong> — "Android background process kill checkpoint resume inference mobile SDK startup funding" 검색 결과 관련 펀딩 스타트업이 확인되지 않았습니다(전부 공식문서/일반 개발블로그). Nexa AI/Cactus Compute(런타임·추론엔진이 본업)도 "OEM 배터리매니저의 공격적 백그라운드 킬 회피+추론 체크포인트 재개"라는 이 각도는 다루지 않습니다. RunAnywhere.ai(YC W26)도 모델 다운로드 재개 기능만 있을 뿐 추론 중단 재개는 다루지 않아 직접 경쟁자가 아닙니다. Google 자체 솔루션(WorkManager, Foreground Service)도 스톡 안드로이드 수준의 제약만 다룰 뿐 OEM 벤더별 비표준 동작은 구조적으로 커버하지 못합니다 — 두 킬 조건(펀딩$10M+ 경쟁사, 빅테크 로드맵 겹침) 모두 불성립해 PASS 판정을 받았습니다.</p>
+        <p><strong>Stage 3 재확인 — 플랫폼 리스크(§5A) 부분히트</strong> — Samsung이 One UI 6.0부터 "Android 14 타겟 앱의 foreground service는 정책 준수 시 정상 동작 보장"이라고 공식 발표했습니다 — OEM이 스스로 비표준 최적화를 걷어내는 방향이라, 이 아이디어의 "존재 이유"(OEM 표준위반) 자체가 축소될 수 있는 리스크입니다. 반면 <strong>Android 15</strong>는 dataSync/mediaProcessing 유형 FGS에 24시간당 6시간 제한+onTimeout() 콜백을 신규 도입했고, <strong>Android 16</strong>은 FGS발 백그라운드잡에도 JobScheduler 쿼터를 강화했습니다 — Google 스스로 "타임아웃 후 체크포인트 저장+재개" 패턴이 필요해지는 방향으로 가고 있어, 오래된 각도(OEM 비표준 회피)는 축소되지만 신규 각도(Android 자체 타임아웃 대응 체크포인트 재개)는 오히려 Google 로드맵과 정합됩니다 — 두 신호가 상반돼 §5A는 "부분히트, auto-reject 아님"으로 판정됐습니다.</p>
+        <p><strong>스코프 대조표 핵심 항목</strong></p>
+        <ul>
+          <li>WTP — 이 좁은 각도엔 유료 상용 SDK가 전무, 전부 무료 OSS+블로그 워크어라운드. ODI(중요도 高·만족도 低) 보정으로 +1 반영.</li>
+          <li>유통 — dont-kill-my-app 10k forks를 커뮤니티규모 대리지표로 사용(≥10k 기준 충족 가능성). r/androiddev 실제 회원수는 WebSearch 구조적 한계로 미확인(체크리스트 등록, browsermcp 재조사 필요).</li>
+          <li>1인개발적합성 — 안드로이드 백그라운드실행 내부지식+엣지LLM 체크포인트 상태관리 교차스킬 = 사용자의 "안드로이드+엣지AI" 스킬을 정확히 사용. 모트는 지속갱신되는 OEM별 행동DB(운영형 모트).</li>
+          <li>페인빈도×강도 — 반복도는 강함(OTA마다 리셋, OEM별 상시발생)이나 §4-2-4 독립DP 5개 기준은 미충족(GitHub 181 open issues는 집계지표일 뿐 개별원문 다수 확인 못함).</li>
+          <li>바텀업 TAM — Android 개발자 전세계 약 630만명(2026, report-mill류, 방향성 참고용) 중 온디바이스 LLM 빌드팀은 훨씬 작은 서브셋(⚠️가정, 수천~수만 팀). 구독 $49~99/월 × 300~1,000팀 = 연 $18만~$120만 ARR.</li>
+        </ul>
+        <table class="score-table">
+          <thead><tr><th>차원</th><th class="num">가중치</th><th class="num">점수(1-10)</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>WTP(+ODI보정)</td><td class="num">25%</td><td class="num">4</td><td>이 좁은 각도엔 유료 상용SDK 전무 — 전부 무료 OSS(dont-kill-my-app: 1.7k★/10k forks)+블로그 워크어라운드. ODI: 중요도 高·만족도 低라 +1 보정 반영</td></tr>
+            <tr><td>유통(Distribution)+PLG</td><td class="num">20%</td><td class="num">5</td><td>10k forks를 커뮤니티규모 대리지표로 사용. r/androiddev 실회원수 미확인(WebSearch 한계). PLG: SDK가 앱 내부에 숨어 자체확산 약함</td></tr>
+            <tr><td>경쟁공백(Competitive gap)</td><td class="num">20%</td><td class="num">7</td><td>이 좁은 각도에 펀딩$10M+ 경쟁사 없음(RunAnywhere/Nexa AI 모두 미제공, 재확인 완료) — 진짜 공백이나 상대가 "무료 크라우드소싱 위키"라 유료 전환 난이도 존재</td></tr>
+            <tr><td>1인개발적합성-구조적모트</td><td class="num">15%</td><td class="num">7</td><td>안드로이드 백그라운드실행+엣지LLM 체크포인트 상태관리 교차스킬. 모트는 지속갱신되는 OEM별 행동DB(운영형 모트)</td></tr>
+            <tr><td>타이밍(MRS 대리)</td><td class="num">10%</td><td class="num">6</td><td>Android15/16 신규 타임아웃 도입(체크포인트 수요 창출) vs Samsung One UI 6.0 비표준최적화 철회(문제 축소) — 상반 신호로 중간</td></tr>
+            <tr><td>페인빈도×강도</td><td class="num">10%</td><td class="num">6</td><td>반복도 강함(OTA마다 리셋)이나 §4-2-4 독립DP 5개 기준 미충족 — 잠정 배치, 확정 아님</td></tr>
+          </tbody>
+        </table>
+        <div class="final-calc">
+          가중합 = 0.25×4 + 0.20×5 + 0.20×7 + 0.15×7 + 0.10×6 + 0.10×6 = 1.0+1.0+1.4+1.05+0.6+0.6 = 5.65/10 → 56.5/100<br>
+          감점: 인프라복잡도(OEM/OS/OTA 조합을 1인이 지속 추적·검증해야 함 — dont-kill-my-app 자체가 "크라우드소싱 없이는 유지 불가능"함을 이미 증명) −15<br>
+          최종: 56.5 − 15 = <strong>41.5/100 → REJECT 밴드(&lt;50), 단 50점 경계에 근접한 경계선 사례</strong>
+        </div>
+        <p><strong>결론</strong> — HOLD에 가까운 REJECT(경계선). Method D는 통과했고 구조적 모트·타이밍 신호(Android15/16 타임아웃 변경)는 존재하나, WTP 직접증거 부재+인프라복잡도 랜드마인(OEM/OS/OTA 조합을 1인이 지속 추적해야 함)+독립DP 미충족이 겹쳐 41.5/100으로 딥다이브 우선순위(70+)에 못 미칩니다. 갭(독립DP 5개 확보, r/androiddev 실제 규모)이 해소되면 재점수화 대상으로 재검토될 여지가 있습니다.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://dev.to/stoyan_minchev/what-android-oems-do-to-background-apps-and-the-11-layers-i-built-to-survive-it-28bb">dev.to — stoyan_minchev, "11 layers I built to survive it"</a></li>
+            <li><a href="https://dontkillmyapp.com/general">dontkillmyapp.com/general</a> — OEM별 배터리최적화 카탈로그</li>
+            <li><a href="https://www.promptquorum.com/power-local-llm/best-local-llm-apps-android-2026">PromptQuorum(2026-06-14 갱신)</a> — OEM 백그라운드킬을 앱 중단의 1위 원인으로 지목(2차 코멘터리)</li>
+            <li><a href="https://xdaforums.com/t/android-system-intelligence-overheating-and-battery-drain.4596391/">XDA 포럼 스레드</a> — WebSearch 스니펫만 확보, 전체 fetch는 HTTP 403으로 차단됨</li>
+            <li><span class="no-url">androidpolice.com 기사(2020-07-18, "Phone makers are breaking your favorite apps...") — 6년 전 오래된 기사, 문제 지속성 근거로만 인용. 정확 URL 미기재</span></li>
+            <li><span class="no-url">GitHub urbandroid-team/dont-kill-my-app — 저장소 식별자만 확인(1.7k★/10k forks/181 open issues/871 commits, 2026-07-04 WebFetch), 전체 URL 문자열은 raw에 미기재</span></li>
+            <li><span class="no-url">RunAnywhere.ai(YC W26) — 도메인만 언급, 정확 페이지 경로 없음</span></li>
+            <li><span class="no-url">Samsung One UI 6.0 공식 발표 — 출처 URL 미기재</span></li>
+            <li><span class="no-url">developer.android.com — Android 15/16 FGS 타임아웃 공식문서, 정확 페이지 경로 미기재</span></li>
+            <li><span class="no-url">KORE1 / SecondTalent 채용가이드 — "Android 백그라운드서비스+배터리최적화" 스킬 수요 언급, URL 미기재</span></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill reject">탈락(경계선) · 41.5점</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C10</span>
+  <div>
+    <p class="item-title">휴대폰 성능에 따라 클라우드/기기내부 AI를 자동으로 오가는 기술</p>
+    <p class="item-reason">Perplexity가 2026년 6월 이미 똑같은 제품을 발표했습니다. <span class="followup">개발자용 SDK로 좁힌 버전도 Cactus라는 스타트업이 선점 중이었습니다.</span></p>
+    <details class="item-detail">
+      <summary>근거·출처 자세히 보기</summary>
+      <div class="detail-body">
+        <p><strong>Method D 킬 근거 — Perplexity가 2026-06 이미 발표</strong> — Perplexity AI가 2026-06 Computex에서 "hybrid local-server inference orchestrator"를 발표했습니다: "automatically route AI tasks between a user's local device and cloud-based frontier models without requiring the user to decide in advance." 이 아이디어의 가치제안과 문자 그대로 일치하는 제품입니다. Perplexity는 2025~2026 사이 $100M~$200M 라운드를 유치해 $18–20B 밸류에이션에 도달했습니다 — 펀딩 기준을 압도적으로 초과합니다. 동시에 Google Gemini(Android 공식가이드에 "For devices that don't support Nano, Gemini Pro (Cloud) can serve as a fallback"이 이미 문서화됨)와 Apple Intelligence의 Private Cloud Compute(온디바이스 우선+PCC 클라우드 폴백, 업계 공지사실로 확인)도 동일한 하이브리드 라우팅을 OS 레벨 1st-party 기능으로 이미 제공 중이라 — 이중으로 막힙니다.</p>
+        <p><strong>카브아웃 재검증(서드파티 개발자용 임베더블 SDK) — 2026-07-04 재검증 완료, KILL</strong> — Perplexity·Google·Apple의 하이브리드 라우팅은 전부 "자사 제품(검색앱/OS 어시스턴트)" 안에 갇혀있어, 제3자 안드로이드 앱 개발자가 자기 앱에 동일 로직을 넣을 수 있는 범용 SDK로 좁히는 카브아웃을 검토했습니다. 그러나 <strong>Cactus(Cactus Compute, Inc., YC S25 배치)</strong>가 이미 정확히 이 포지션을 상용 제공 중임을 확인했습니다. "오디오는 명료하면 온디바이스, 노이즈 심하면 클라우드로 자동 라우팅", "에이전트 명령은 복잡도 기반으로 온디바이스(단순)/클라우드(복잡) 라우팅"이라는 문구가 카브아웃이 묘사한 기능과 1:1 일치합니다. Python/React Native/Swift/Kotlin/Flutter/C++ SDK 바인딩을 제공하며 iOS/Android/macOS/웨어러블 크로스플랫폼을 지원 — 서드파티 개발자 임베드 목적이 명시적입니다. 투자자는 Y Combinator, Oxford Seed Fund, FCVC(Slack/Coinbase/GitLab/Instacart 포트폴리오), Google DeepMind 소속 엔젤 다수 — 단 정확한 펀딩 총액(달러)은 공개자료에서 확인되지 않아 §4-2-6의 "$10M+" 문턱을 100% 확정하진 못했습니다(갭). 다만 2025-12 v1 출시, GitHub 4.2k+★로 이미 트랙션을 확보한 라이브 제품이라 "경쟁 공백" 주장 자체가 성립하지 않는다고 판단해 KILL로 확정했습니다. Nexa AI는 재확인 결과 온디바이스 하드웨어 폴백만 제공하며 클라우드 라우팅 기능은 없음이 확인됐습니다 — C10과 겹치는 건 Cactus뿐이고, Nexa AI는 C06/C07 쪽 경쟁사임이 재확인됐습니다.</p>
+        <p><strong>갭</strong> — Cactus의 정확한 펀딩 총액(예: $10M+ 여부)은 미확인 상태입니다. 다만 제품·기능·타깃이 완전히 동일하고 YC 배치+GitHub 4.2k+★가 이미 확인된 이상, Method D의 취지("이 좁은 각도가 비어있는가")상 카브아웃 자체가 무효화된다고 판단했습니다.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://cactuscompute.com/">Cactus Compute 공식 사이트</a></li>
+            <li><a href="https://www.ycombinator.com/companies/cactus">Y Combinator — Cactus 회사 페이지</a></li>
+            <li><a href="https://github.com/cactus-compute/cactus">Cactus GitHub 저장소</a> — 4.2k+★</li>
+            <li><a href="https://news.ycombinator.com/item?id=45291024">Hacker News — Launch HN: Cactus (YC S25)</a></li>
+            <li><a href="https://antigravity.capital/portfolio/cactus-compute">Antigravity Capital — Cactus 포트폴리오 페이지</a></li>
+            <li><a href="https://sdk.nexa.ai/mobile">Nexa SDK 모바일 페이지</a> — 클라우드 라우팅 기능 없음 재확인용</li>
+            <li><span class="no-url">MarkTechPost(2026-06-05) — Perplexity Computex 하이브리드 라우팅 발표 보도, URL 미기재</span></li>
+            <li><span class="no-url">VentureBeat(2026) — Perplexity $18-20B 밸류에이션 보도, URL 미기재</span></li>
+            <li><span class="no-url">Google Android 공식가이드(developer.android.com, ml-kit 문서) — "Gemini Pro (Cloud) can serve as a fallback" 인용, 정확 페이지 경로 미기재</span></li>
+            <li><span class="no-url">Apple Intelligence Private Cloud Compute — 업계 공지사실로 확인, 검색 결과에 직접 등장하지 않음</span></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>

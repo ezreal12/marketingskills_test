@@ -1,0 +1,490 @@
+- generic [ref=f1412e1]:
+  - generic [ref=f1412e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1412e4]
+    - generic [ref=f1412e5]:
+      - main [ref=f1412e6]:
+        - generic [ref=f1412e8]:
+          - generic [ref=f1412e10]:
+            - generic [ref=f1412e11]:
+              - link "Go to Semrush home" [ref=f1412e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1412e13]
+              - navigation [ref=f1412e15]:
+                - link "My apps" [ref=f1412e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1412e18]: My apps
+                - link "Store" [ref=f1412e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1412e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1412e22]:
+              - link "Exploding Topics" [ref=f1412e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1412e25]: Exploding Topics
+            - generic [ref=f1412e26]:
+              - link "User manual" [ref=f1412e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1412e28]:
+                  - img
+                  - generic [ref=f1412e29]: User manual
+              - button "Send feedback" [ref=f1412e30] [cursor=pointer]:
+                - generic [ref=f1412e31]:
+                  - img
+                  - generic [ref=f1412e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1412e33] [cursor=pointer]:
+                - img [ref=f1412e35]
+          - iframe [active] [ref=f1412e38]:
+            - generic [ref=f1413e81]:
+              - generic [ref=f1413e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1413e83]:
+                  - link [ref=f1413e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1413e85]
+                  - link "Dashboard" [ref=f1413e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1413e105]
+                    - generic [ref=f1413e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1413e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1413e112]
+                    - generic [ref=f1413e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1413e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1413e123]
+                    - generic [ref=f1413e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1413e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1413e131]
+                    - generic [ref=f1413e135]: TikTok Insights
+                    - generic [ref=f1413e136]: BETA
+                  - link "Trend Analysis" [ref=f1413e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1413e139]
+                    - generic [ref=f1413e143]: Trend Analysis
+                    - img [ref=f1413e144]
+                  - link "Trending Startups" [ref=f1413e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1413e148]
+                    - generic [ref=f1413e151]: Trending Startups
+                  - link "Trending Products" [ref=f1413e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1413e154]
+                    - generic [ref=f1413e161]: Trending Products
+                  - link "Meta Trends" [ref=f1413e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1413e164]
+                    - generic [ref=f1413e168]: Meta Trends
+                  - link "Reports Library" [ref=f1413e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1413e171]
+                    - generic [ref=f1413e178]: Reports Library
+                  - link "API Access" [ref=f1413e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1413e181]
+                    - generic [ref=f1413e185]: API Access
+              - generic [ref=f1413e246]:
+                - generic [ref=f1413e187]:
+                  - generic [ref=f1413e188]: Trend Analysis
+                  - generic [ref=f1413e190]:
+                    - generic [ref=f1413e191] [cursor=pointer]:
+                      - img [ref=f1413e192]
+                      - button "Legal AI" [ref=f1413e245]:
+                        - textbox "Search for any topic" [ref=f1413e196]: Legal AI
+                    - generic [ref=f1413e197]:
+                      - button "Worldwide" [ref=f1413e199] [cursor=pointer]:
+                        - generic [ref=f1413e200]:
+                          - img [ref=f1413e201]
+                          - generic [ref=f1413e204]: Worldwide
+                        - img [ref=f1413e206]
+                      - generic [ref=f1413e207]: Search
+                  - generic [ref=f1413e282]:
+                    - generic [ref=f1413e283]: 495/500
+                    - paragraph [ref=f1413e284]: Analyses remaining
+                    - paragraph [ref=f1413e285]: Refreshes in 28 days
+                - generic [ref=f1413e248]:
+                  - generic [ref=f1413e286]:
+                    - link "Legal ai 5 years 49.5K Volume +5000% Growth The application of artificial intelligence technologies to the legal field involves using algorithms to learn the language and patterns in legal documents. This enables the recognition of key terms, phrases, and concepts, streamlining tasks such as document review, legal research, and contract analysis. Legal AI primarily benefits lawyers and legal professionals by allowing them to focus on more complex and high-value aspects of their work. regular Track Topic" [ref=f1413e290] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/legal-ai
+                      - generic [ref=f1413e291]:
+                        - generic [ref=f1413e292]:
+                          - generic [ref=f1413e294]: Legal ai
+                          - generic [ref=f1413e295]:
+                            - button "5 years" [ref=f1413e298]:
+                              - generic [ref=f1413e299]: 5 years
+                              - img [ref=f1413e300]
+                            - generic [ref=f1413e303]:
+                              - generic [ref=f1413e304]:
+                                - generic [ref=f1413e305]: 49.5K
+                                - generic [ref=f1413e306]: Volume
+                              - generic [ref=f1413e307]:
+                                - generic [ref=f1413e308]: +5000%
+                                - generic [ref=f1413e309]: Growth
+                        - generic [ref=f1413e313]:
+                          - generic [ref=f1413e314]: The application of artificial intelligence technologies to the legal field involves using algorithms to learn the language and patterns in legal documents. This enables the recognition of key terms, phrases, and concepts, streamlining tasks such as document review, legal research, and contract analysis. Legal AI primarily benefits lawyers and legal professionals by allowing them to focus on more complex and high-value aspects of their work.
+                          - generic [ref=f1413e315]:
+                            - generic [ref=f1413e319]: regular
+                            - generic [ref=f1413e322]: Track Topic
+                    - generic [ref=f1413e324]:
+                      - generic [ref=f1413e325]:
+                        - text: Channel Breakdown
+                        - img [ref=f1413e326]
+                      - generic [ref=f1413e329]:
+                        - img [ref=f1413e332]
+                        - img [ref=f1413e340]
+                        - img [ref=f1413e347]
+                        - img [ref=f1413e354]
+                        - img [ref=f1413e362]
+                        - img [ref=f1413e370]
+                        - img [ref=f1413e377]
+                        - img [ref=f1413e385]
+                  - generic [ref=f1413e391]:
+                    - generic [ref=f1413e392]:
+                      - generic [ref=f1413e393]:
+                        - img [ref=f1413e394]
+                        - generic [ref=f1413e399]: Related Trends
+                      - button "Export Related Trends Data" [ref=f1413e401] [cursor=pointer]:
+                        - img [ref=f1413e402]
+                        - text: Export Related Trends Data
+                    - generic [ref=f1413e405]:
+                      - table [ref=f1413e406]:
+                        - rowgroup [ref=f1413e407]:
+                          - row "Topic Growth (1 Year) Volume (1 Month) Track" [ref=f1413e408]:
+                            - columnheader "Topic" [ref=f1413e409]:
+                              - generic [ref=f1413e410]:
+                                - text: Topic
+                                - img [ref=f1413e413]
+                            - columnheader "Growth (1 Year)" [ref=f1413e415]:
+                              - generic [ref=f1413e417]:
+                                - generic [ref=f1413e420] [cursor=pointer]: Growth (1 Year)
+                                - img [ref=f1413e424]
+                                - button [ref=f1413e428] [cursor=pointer]:
+                                  - img [ref=f1413e430]
+                            - columnheader "Volume (1 Month)" [ref=f1413e431]:
+                              - generic [ref=f1413e433]:
+                                - generic [ref=f1413e436] [cursor=pointer]: Volume (1 Month)
+                                - img [ref=f1413e440]
+                                - button [ref=f1413e444] [cursor=pointer]:
+                                  - img [ref=f1413e446]
+                            - columnheader "Track" [ref=f1413e447]:
+                              - generic [ref=f1413e448]: Track
+                        - rowgroup [ref=f1413e449]:
+                          - row "legal ai tools +24% 3.6K Track Topic" [ref=f1413e450]:
+                            - cell "legal ai tools" [ref=f1413e451]:
+                              - generic [ref=f1413e452]: legal ai tools
+                            - cell "+24%" [ref=f1413e453]:
+                              - paragraph [ref=f1413e455]: +24%
+                            - cell "3.6K" [ref=f1413e458]:
+                              - generic [ref=f1413e459]: 3.6K
+                            - cell "Track Topic" [ref=f1413e460]:
+                              - generic [ref=f1413e463] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e464]
+                          - row "legal ai software +48% 1.3K Track Topic" [ref=f1413e466]:
+                            - cell "legal ai software" [ref=f1413e467]:
+                              - generic [ref=f1413e468]: legal ai software
+                            - cell "+48%" [ref=f1413e469]:
+                              - paragraph [ref=f1413e471]: +48%
+                            - cell "1.3K" [ref=f1413e474]:
+                              - generic [ref=f1413e475]: 1.3K
+                            - cell "Track Topic" [ref=f1413e476]:
+                              - generic [ref=f1413e479] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e480]
+                          - row "legal ai harvey +136% 260 Track Topic" [ref=f1413e482]:
+                            - cell "legal ai harvey" [ref=f1413e483]:
+                              - generic [ref=f1413e484]: legal ai harvey
+                            - cell "+136%" [ref=f1413e485]:
+                              - paragraph [ref=f1413e487]: +136%
+                            - cell "260" [ref=f1413e490]:
+                              - generic [ref=f1413e491]: "260"
+                            - cell "Track Topic" [ref=f1413e492]:
+                              - generic [ref=f1413e495] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e496]
+                          - row "legal ai app +86% 390 Track Topic" [ref=f1413e498]:
+                            - cell "legal ai app" [ref=f1413e499]:
+                              - generic [ref=f1413e500]: legal ai app
+                            - cell "+86%" [ref=f1413e501]:
+                              - paragraph [ref=f1413e503]: +86%
+                            - cell "390" [ref=f1413e506]:
+                              - generic [ref=f1413e507]: "390"
+                            - cell "Track Topic" [ref=f1413e508]:
+                              - generic [ref=f1413e511] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e512]
+                          - row "legal ai startup +23% 480 Track Topic" [ref=f1413e514]:
+                            - cell "legal ai startup" [ref=f1413e515]:
+                              - generic [ref=f1413e516]: legal ai startup
+                            - cell "+23%" [ref=f1413e517]:
+                              - paragraph [ref=f1413e519]: +23%
+                            - cell "480" [ref=f1413e522]:
+                              - generic [ref=f1413e523]: "480"
+                            - cell "Track Topic" [ref=f1413e524]:
+                              - generic [ref=f1413e527] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e528]
+                          - row "legal ai chatbot +23% 590 Track Topic" [ref=f1413e530]:
+                            - cell "legal ai chatbot" [ref=f1413e531]:
+                              - generic [ref=f1413e532]: legal ai chatbot
+                            - cell "+23%" [ref=f1413e533]:
+                              - paragraph [ref=f1413e535]: +23%
+                            - cell "590" [ref=f1413e538]:
+                              - generic [ref=f1413e539]: "590"
+                            - cell "Track Topic" [ref=f1413e540]:
+                              - generic [ref=f1413e543] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e544]
+                          - row "legal ai course +50% 210 Track Topic" [ref=f1413e546]:
+                            - cell "legal ai course" [ref=f1413e547]:
+                              - generic [ref=f1413e548]: legal ai course
+                            - cell "+50%" [ref=f1413e549]:
+                              - paragraph [ref=f1413e551]: +50%
+                            - cell "210" [ref=f1413e554]:
+                              - generic [ref=f1413e555]: "210"
+                            - cell "Track Topic" [ref=f1413e556]:
+                              - generic [ref=f1413e559] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e560]
+                          - row "legal ai lab +3900% 40 Track Topic" [ref=f1413e562]:
+                            - cell "legal ai lab" [ref=f1413e563]:
+                              - generic [ref=f1413e564]: legal ai lab
+                            - cell "+3900%" [ref=f1413e565]:
+                              - paragraph [ref=f1413e567]: +3900%
+                            - cell "40" [ref=f1413e570]:
+                              - generic [ref=f1413e571]: "40"
+                            - cell "Track Topic" [ref=f1413e572]:
+                              - generic [ref=f1413e575] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e576]
+                          - row "legal ai review +33% 40 Track Topic" [ref=f1413e578]:
+                            - cell "legal ai review" [ref=f1413e579]:
+                              - generic [ref=f1413e580]: legal ai review
+                            - cell "+33%" [ref=f1413e581]:
+                              - paragraph [ref=f1413e583]: +33%
+                            - cell "40" [ref=f1413e586]:
+                              - generic [ref=f1413e587]: "40"
+                            - cell "Track Topic" [ref=f1413e588]:
+                              - generic [ref=f1413e591] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e592]
+                          - row "legal aid santa clara +40% 70 Track Topic" [ref=f1413e594]:
+                            - cell "legal aid santa clara" [ref=f1413e595]:
+                              - generic [ref=f1413e596]: legal aid santa clara
+                            - cell "+40%" [ref=f1413e597]:
+                              - paragraph [ref=f1413e599]: +40%
+                            - cell "70" [ref=f1413e602]:
+                              - generic [ref=f1413e603]: "70"
+                            - cell "Track Topic" [ref=f1413e604]:
+                              - generic [ref=f1413e607] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e608]
+                          - row "legal aid nsw +22% 14.8K Track Topic" [ref=f1413e610]:
+                            - cell "legal aid nsw" [ref=f1413e611]:
+                              - generic [ref=f1413e612]: legal aid nsw
+                            - cell "+22%" [ref=f1413e613]:
+                              - paragraph [ref=f1413e615]: +22%
+                            - cell "14.8K" [ref=f1413e618]:
+                              - generic [ref=f1413e619]: 14.8K
+                            - cell "Track Topic" [ref=f1413e620]:
+                              - generic [ref=f1413e623] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e624]
+                          - row "ai legal assistant +21% 2.9K Track Topic" [ref=f1413e626]:
+                            - cell "ai legal assistant" [ref=f1413e627]:
+                              - generic [ref=f1413e628]: ai legal assistant
+                            - cell "+21%" [ref=f1413e629]:
+                              - paragraph [ref=f1413e631]: +21%
+                            - cell "2.9K" [ref=f1413e634]:
+                              - generic [ref=f1413e635]: 2.9K
+                            - cell "Track Topic" [ref=f1413e636]:
+                              - generic [ref=f1413e639] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e640]
+                          - row "law ai app +86% 390 Track Topic" [ref=f1413e642]:
+                            - cell "law ai app" [ref=f1413e643]:
+                              - generic [ref=f1413e644]: law ai app
+                            - cell "+86%" [ref=f1413e645]:
+                              - paragraph [ref=f1413e647]: +86%
+                            - cell "390" [ref=f1413e650]:
+                              - generic [ref=f1413e651]: "390"
+                            - cell "Track Topic" [ref=f1413e652]:
+                              - generic [ref=f1413e655] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1413e656]
+                      - generic [ref=f1413e658]:
+                        - generic [ref=f1413e659]: Page 1 of 18
+                        - generic [ref=f1413e660] [cursor=pointer]:
+                          - generic [ref=f1413e661]: Next
+                          - img [ref=f1413e662]
+              - contentinfo [ref=f1413e213]:
+                - paragraph [ref=f1413e214]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1412e39]:
+          - list "유용한 링크" [ref=f1412e41]:
+            - listitem [ref=f1412e42]:
+              - link "쿠키 설정" [ref=f1412e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1412e44]:
+              - link "법률 정보" [ref=f1412e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1412e46]:
+              - link "문의하기" [ref=f1412e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1412e48] [cursor=pointer]
+        - contentinfo [ref=f1412e53]:
+          - generic [ref=f1412e54]:
+            - generic [ref=f1412e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1412e56]
+              - paragraph [ref=f1412e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1412e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1412e59]:
+              - generic [ref=f1412e60]:
+                - paragraph [ref=f1412e61]: Semrush
+                - list [ref=f1412e62]:
+                  - listitem [ref=f1412e63]:
+                    - link "Semrush One" [ref=f1412e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1412e65]:
+                    - link "기능" [ref=f1412e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1412e67]:
+                    - link "가격" [ref=f1412e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1412e69]:
+                    - link "Semrush 비교" [ref=f1412e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1412e71]:
+                    - link "성공사례" [ref=f1412e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1412e73]:
+                    - link "통계 자료 및 수치" [ref=f1412e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1412e75]:
+                    - link "제휴 프로그램" [ref=f1412e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1412e77]:
+                - paragraph [ref=f1412e78]: 추가 도구
+                - list [ref=f1412e79]:
+                  - listitem [ref=f1412e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1412e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1412e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1412e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1412e84]:
+                    - link "엔터프라이즈 SI" [ref=f1412e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1412e86]:
+                    - link "Insights24" [ref=f1412e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1412e88]:
+                    - link "Mfour" [ref=f1412e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1412e90]:
+                    - link "App Center" [ref=f1412e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1412e92]:
+                    - link "상위 웹사이트" [ref=f1412e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1412e94]:
+                    - link "무료 도구" [ref=f1412e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1412e96]:
+                    - link "Sensor" [ref=f1412e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1412e98]:
+                - paragraph [ref=f1412e99]: 회사
+                - list [ref=f1412e100]:
+                  - listitem [ref=f1412e101]:
+                    - link "회사 정보" [ref=f1412e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1412e103]:
+                    - link "뉴스" [ref=f1412e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1412e105]:
+                    - link "지원 가능 직무" [ref=f1412e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1412e107]:
+                    - link "파트너" [ref=f1412e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1412e109]:
+                    - link "Semrush Select" [ref=f1412e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1412e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1412e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1412e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1412e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1412e115]:
+                    - link "문의하기" [ref=f1412e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1412e117]:
+                - generic [ref=f1412e118]:
+                  - paragraph [ref=f1412e119]: 지원
+                  - list [ref=f1412e120]:
+                    - listitem [ref=f1412e121]:
+                      - link "지식 베이스" [ref=f1412e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1412e123]:
+                      - link "아카데미" [ref=f1412e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1412e125]:
+                      - link "Semrush API" [ref=f1412e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1412e127]:
+                  - paragraph [ref=f1412e128]: 업계 뉴스
+                  - list [ref=f1412e129]:
+                    - listitem [ref=f1412e130]:
+                      - link "Semrush 블로그" [ref=f1412e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1412e132]:
+                      - link "웨비나" [ref=f1412e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1412e134]:
+                      - link "앰배서더 프로그램" [ref=f1412e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1412e136]:
+              - list [ref=f1412e137]:
+                - listitem [ref=f1412e138]:
+                  - link "Semrush linkedin" [ref=f1412e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1412e140]:
+                  - link "Semrush instagram" [ref=f1412e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1412e142]:
+                  - link "Semrush tiktok" [ref=f1412e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1412e144]:
+                  - link "Semrush youtube" [ref=f1412e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1412e146]:
+                  - link "Semrush facebook" [ref=f1412e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1412e148]:
+                  - link "Semrush twitter" [ref=f1412e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1412e150]:
+                - link "Adobe" [ref=f1412e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1412e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1412e154]:
+              - listitem [ref=f1412e155]:
+                - link "개인정보처리방침" [ref=f1412e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1412e157]:
+                - link "서비스 약관" [ref=f1412e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1412e159]:
+                - link "쿠키 설정" [ref=f1412e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1412e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1412e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1412e165] [cursor=pointer]:
+    - img [ref=f1412e167]
+    - generic:
+      - img

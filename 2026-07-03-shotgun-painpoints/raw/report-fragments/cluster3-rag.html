@@ -1,0 +1,297 @@
+<!-- Cluster: RAG (C11-C18) — detail blocks for candidates-report.html -->
+<!-- Source: candidates.md §RAG (Method D, 2026-07-04), raw/methodd-rag/C11-C18.md, raw/stage3-c13/stage3-deepdive.md, raw/rag/{reddit,hn,github}/ -->
+
+<div class="item">
+  <span class="item-id mono">C11</span>
+  <div>
+    <p class="item-title">AI 검색이 문서 버전을 구분 못해 옛날 답을 자신있게 내놓는 문제 해결</p>
+    <p class="item-reason">Pinecone·Weaviate·Glean 같은 대형 검색인프라 회사가 이미 기본기능으로 제공합니다.</p>
+    <details class="item-detail">
+      <summary>점수 근거 · 출처 상세</summary>
+      <div class="detail-body">
+        <p><strong>Method D 킬 사유(2026-07-04, WebSearch)</strong>: "메타데이터 필터+BM25+dense 하이브리드 검색"을 이미 코어 제품 기능으로 파는 펀딩 $10M+ 벤더가 3곳 이상 확인됨.</p>
+        <ul>
+          <li><strong>Pinecone</strong> — 누적 펀딩 $138M+, 2023년 Series B $100M 유치 시 밸류에이션 $750M+. 2026년 3월 기준 유료 고객 4,000개. 하이브리드 검색+메타데이터 필터링이 기본 제공 기능.</li>
+          <li><strong>Weaviate</strong> — 누적 펀딩 $67.7M, 2025-10 Series C $50M(밸류 $200M, Battery Ventures·Zetta 리드). BM25+벡터 하이브리드검색이 코어 기능.</li>
+          <li><strong>Qdrant</strong> — 2026-03 Series B $50M 클로징(원문 URL 미확보, 요약 인용).</li>
+          <li><strong>Glean</strong> — 밸류 $7.2B, Series F $150M, ARR $300M(2026-05 기준). 엔터프라이즈 검색에 하이브리드+메타데이터 필터링을 내장.</li>
+        </ul>
+        <p>판정: <strong>KILL</strong> — 펀딩 $10M 문턱을 훨씬 초과하는 인프라 벤더들이 이미 이 기능을 코어로 제공해 신규 진입 방어력 없음.</p>
+        <p>카브아웃 메모(미검증): "버전/날짜 인식" 좁은 각도(point-in-time 문서 복원 검색)는 감사·규제 맥락에서 별도 니즈일 수 있으나, C13(문서 staleness 감지)과 개념적으로 겹쳐 별도 카브아웃 대신 C13 조사 결과에 흡수해 판단함.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://news.crunchbase.com/ai-robotics/startup-venture-funding-database-pinecone/" target="_blank" rel="noopener">Pinecone 펀딩/밸류(Crunchbase News)</a> — 날짜 불명확, 2026 비교기사 인용</li>
+            <li><a href="https://tracxn.com" target="_blank" rel="noopener">Weaviate 펀딩 정보(Tracxn)</a> — 세부 페이지 URL 미확보, 도메인만 확인</li>
+            <li class="no-url">Qdrant Series B 클로징 — 원문 URL 미확보</li>
+            <li><a href="https://www.glean.com/blog/glean-series-f-announcement" target="_blank" rel="noopener">Glean Series F 공식 발표</a> — 2026-05, 최신</li>
+            <li class="no-url">TechCrunch Glean 보도(2026-05-28) — URL 잘림(검색 스니펫 경유), 미확인</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C12</span>
+  <div>
+    <p class="item-title">문서를 AI가 이해하기 좋게 자르는 방식을 더 똑똑하게 만드는 도구</p>
+    <p class="item-reason">Unstructured.io·LlamaIndex가 이미 상품으로 팔고 있습니다.</p>
+    <details class="item-detail">
+      <summary>점수 근거 · 출처 상세</summary>
+      <div class="detail-body">
+        <p><strong>Method D 킬 사유(2026-07-04, WebSearch)</strong>: "청킹 재설계"를 정면으로 코어 제품화한 펀딩 $10M+ 벤더 2곳이 빅테크 벤처arm 투자까지 확보한 상태.</p>
+        <ul>
+          <li><strong>Unstructured.io</strong>(Unstructured Technologies) — 누적 펀딩 $65M, 2024-03 Series B $40M(밸류 $230M, Menlo Ventures 리드, <strong>Databricks Ventures·IBM Ventures·NVentures(NVIDIA) 참여</strong>). 제품이 정확히 "extract, chunk, enrich, embed" 파이프라인 — C12와 직접 겹침.</li>
+          <li><strong>LlamaIndex/LlamaCloud</strong> — 누적 펀딩 $27.5M+(Series A $19M, Norwest Venture Partners 리드) + <strong>Databricks·KPMG 전략적 투자(2025-05)</strong>. LlamaParse가 문서 파싱+청킹을 담당, 5억+ 문서 처리·20만 LlamaCloud 유저.</li>
+        </ul>
+        <p>판정: <strong>KILL</strong> — 펀딩 $10M+ 경쟁사 2곳 확인 + Databricks/NVIDIA 등 빅테크 벤처arm 투자로 로드맵 겹침도 확인됨.</p>
+        <p>카브아웃(미검증): 법률계약서·의료기록처럼 도메인 구조가 특이한 문서 전용 버티컬 청커는 범용 도구가 얕게만 다루는 영역일 수 있으나, 검증에는 별도 버티컬 VOC 조사가 필요 — 이번 조사 범위 밖.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li class="no-url">Unstructured.io Series B 발표(BusinessWire, 2024-03-14) — URL 말줄임표로 잘려 원문 미확보(businesswire.com/news/home/20240314620374/…)</li>
+            <li class="no-url">LlamaIndex Series A 발표(PRNewswire) — URL 말줄임표로 잘려 원문 미확보</li>
+            <li>원 VOC 소싱(동일 스레드) — <a href="https://www.reddit.com/r/LangChain/comments/1tk8jcw/nobody_tells_you_that_rag_in_production_is_mostly/" target="_blank" rel="noopener">r/LangChain "nobody tells you RAG in production is mostly babysitting"</a>(72표, 2026-06경) — "chunking is the other one. fixed-size chunking will cut a sentence in half…"</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C13</span>
+  <div>
+    <p class="item-title">회사 문서가 바뀐 걸 AI 검색이 놓쳐서 옛날 정보로 답하는 문제 해결</p>
+    <p class="item-reason">단독으로 돈받고 파는 경쟁사는 없었지만, Ragie·Vectorize 같은 회사들이 이미 자기 종합상품에 "끼워서" 팔고 있어 단독 도구에 돈 낼 이유가 약했습니다.</p>
+    <details class="item-detail" open>
+      <summary>점수 근거 · 출처 상세 (Stage 3 전체 딥다이브)</summary>
+      <div class="detail-body">
+        <p><strong>Method D 원판정(2026-07-04): PASS.</strong> 킬조건 2가지(①단독 상품화된 펀딩$10M+ 경쟁사 ②빅테크 로드맵 겹침) 둘 다 이 시점 조사에서는 확인되지 않아 통과. 그러나 Stage 3 재조사에서 "문자 그대로는 PASS이나 실질 경쟁공백은 원판정보다 훨씬 좁다"는 사실이 드러남(아래 경쟁공백 항목 참조) — Ragie·Vectorize·CocoIndex 3곳이 이미 "신선도 유지"를 자사 완전관리형 RAG 플랫폼의 헤드라인 기능으로 판매 중이기 때문.</p>
+
+        <p><strong>Stage 3 딥다이브 6개 차원 가중 스코어(opportunity-evaluation.md §1 루브릭)</strong></p>
+        <table class="score-table">
+          <thead>
+            <tr><th>항목(가중치)</th><th class="num">점수(1-10)</th><th>근거 요약</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>WTP (25%)</td><td class="num">4</td><td>Ragie($5.5M시드)·Vectorize($3.6M시드)가 "실시간 프레시니스 유지"를 자사 완전관리형 RAG 플랫폼 헤드라인 기능으로 이미 $100~500/월에 판매 중. 스탠드얼론 애드온에 대한 독립 WTP 신호는 못 찾음 — 구매자는 애드온 대신 플랫폼 전환을 택할 수 있음.</td></tr>
+            <tr><td>유통/PLG (20%)</td><td class="num">5.5</td><td>r/LangChain 87k명 실재(§4A 기준 충족)이나 PLG 자가확산 없음(백엔드 인프라라 최종 산출물에 제품 노출 안 됨) — §4D "워크플로우 옆" 실패체크리스트에 해당.</td></tr>
+            <tr><td>경쟁공백 (20%)</td><td class="num">4</td><td>Method D 문자 판정(단독 $10M+ 경쟁사 없음)은 유지되나, Ragie·Vectorize·CocoIndex 3곳이 이미 번들 기능으로 판매 중이라 실질 경쟁공백은 훨씬 좁음. Databricks 소유 기술(Delta Lake) 활용 학술논문(arXiv:2601.05270)까지 존재.</td></tr>
+            <tr><td>1인개발적합성-구조적모트 (15%)</td><td class="num">4</td><td>RAG 파이프라인 스킬은 "좁은 구조적 모트"가 아니라 "넓은/커머디티 스킬"에 가까움 — Ragie/Vectorize/CocoIndex 전부 동일한 범용 RAG 스킬로 이미 구현. 구조적 모트 주장 근거 없음.</td></tr>
+            <tr><td>타이밍/MRS 데스크프록시 (10%)</td><td class="num">5.9</td><td>7신호 가중평균(검색트렌드5·펀딩속도4·경쟁밀도5·고객성숙도7·인프라성숙도7·미디어관심5·규제명확성8) — 이미 여러 관리형 플레이어가 움직이기 시작한 borderline 구간. 반증신호: "RAG is dead"(장문맥 LLM이 벡터DB를 대체) 논쟁.</td></tr>
+            <tr><td>페인빈도×강도 (10%)</td><td class="num">7</td><td>빈도高(문서는 지속 갱신)×강도高(침묵실패로 오답을 고신뢰도로 서빙, 1.2억벡터 재구축 18시간 장애 실사례) — Sweet Spot 배치.</td></tr>
+          </tbody>
+        </table>
+
+        <div class="final-calc">
+          가중합산(ADD) = (4×.25)+(5.5×.20)+(4×.20)+(4×.15)+(5.9×.10)+(7×.10) = 4.79 → ×10 = 47.9<br>
+          감점(SUBTRACT) = −15 [인프라복잡도 −10(CDC파이프라인·임베딩재계산잡·상시운영 부담) + 리스크게이트 파샬힛 −5(블랙스완②: Databricks/Glean/NVIDIA 엔터프라이즈 세그먼트 로드맵겹침, §5A에 따라 자동거부 아닌 차감)]<br>
+          <strong>최종 = 47.9 − 15 = 32.9 → 33/100 — 밴드: &lt;50 REJECT</strong>
+        </div>
+
+        <p><strong>리스크게이트(§5)</strong>: 완전 자동거부(Full hit) 없음. 파샬힛 1건 — 블랙스완②(빅테크 로드맵 겹침): Databricks(Delta Lake 소유)·Glean($7.2B)·NVIDIA RAG Blueprint가 "freshness"를 자사 로드맵에 흡수할 가능성. LiveVectorLake 학술논문(<strong>arXiv:2601.05270</strong>, 2026-01)이 SHA-256 콘텐츠 해시 기반 변경감지 + Delta Lake(Databricks 소유 기술) 콜드티어 버저닝을 결합한 아키텍처를 이미 논문화해, Databricks가 자사 Lakehouse RAG 레퍼런스아키텍처에 흡수할 구조적 여지를 구체화. §5A 기준대로 "엔터프라이즈/대형플랫폼 세그먼트(Databricks·Glean 고객)에만 해당, LangChain/LlamaIndex 직접구축 세그먼트는 상대적으로 덜 노출"되어 전체 종결 아닌 부분힛으로 분류 → 스코어 차감(−5)으로만 처리.</p>
+
+        <p><strong>경쟁 상세 — Ragie·Vectorize·CocoIndex</strong>: Ragie.ai는 RAG-as-a-Service로 "Automatic syncing keeps your data up-to-date"를 핵심 마케팅 문구로 내세우며 무료티어→$100/월(1만 페이지)→$500/월(6만 페이지)→3,000문서 초과시 엔터프라이즈 협의 가격 구조, 펀딩 $5.5M 시드(2024-08-12, Craft Ventures·Saga VC·Chapter One·Valor 리드). Vectorize.io는 "자동으로 실시간 프레시니스 유지"를 핵심 포지셔닝으로 광고하며 펀딩 $3.6M 시드(2024-10-08, True Ventures 리드, DIG Ventures 참여). CocoIndex는 "incremental processing… data freshness"가 핵심 포지셔닝이며 펀딩 라운드는 Crunchbase·Tracxn 모두 미확인(무펀딩 추정). 셋 다 개별로는 $10M 미만이라 Method D 문자 기준(≥$10M)은 피하지만, "이 문제까지 포함한 완전관리형 플랫폼"이라는 대체재를 이미 시장에 제공 중이라는 게 경쟁공백 4/10의 핵심 근거.</p>
+
+        <p><strong>바텀업 TAM(§7)</strong>: ICP 5,000~10,000개 기업(⚠️가정, DIY 파이프라인 직접구축 세그먼트) × $150/월 × SOM 1-3%(50~300개 유료고객) ≈ 연 <strong>$360,000 ARR</strong> — 스몰 프로핏터블 SaaS 수준, 벤처스케일 아님. 탑다운 대조(비화이트리스트, 참고용): RAG 시장 전체 $1.94B(2025)→$9.86B(2030, CAGR 38.4%, MarketsandMarkets 등 3개 독립 리포트 수렴치) 중 "신선도/재인덱싱" 레이어가 2-3% 차지한다 가정해도 2030년 약 $200-300M — 바텀업 SOM은 이 top-down 추정치의 0.1-0.2% 수준으로 상충 없음(방향성 정합).</p>
+
+        <p><strong>수요크로스체크(§6)</strong>: 부분확인 — G2 Glean 리뷰 1건("deprecated/outdated 콘텐츠를 검색결과에서 바로 플래그하고 싶다", 날짜 미상, 독립DP 1개뿐으로 §4-2-4 기준 5개 미달) + 구인공고에서 staleness 전담 직무 미발견(RAG 엔지니어 채용은 활발, 연봉 $130K-290K이나 전담 예산 배정 근거는 약함) + r/LangChain(87k명) 다크퍼널만 확인.</p>
+
+        <p><strong>갭(1차조사 필요, 비가역)</strong>: 스탠드얼론 애드온 vs 번들플랫폼 실제 WTP 격차는 데스크 리서치로 확정 불가 — fake-door/concierge 테스트가 필요(1차조사 영역).</p>
+
+        <p><strong>원 VOC 소싱</strong>: r/LangChain "nobody tells you RAG in production is mostly babysitting"(2026-06경, 72표) OP 본문 — "stale indexes too. update a doc, forget to re-index, users get confidently wrong answers until someone notices. not even a hard problem, just nobody mentions it exists."</p>
+
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://www.ragie.ai/pricing" target="_blank" rel="noopener">Ragie.ai 가격표</a></li>
+            <li><a href="https://www.ragie.ai/" target="_blank" rel="noopener">Ragie.ai 홈페이지("Automatic syncing" 문구)</a></li>
+            <li><a href="https://www.trysignalbase.com/news/funding/ragie-secures-5.5m-seed-funding-to-revolutionize-ai-developer-tools" target="_blank" rel="noopener">Ragie $5.5M 시드 펀딩(2024-08)</a></li>
+            <li><a href="https://siliconangle.com/2024/08/12/ragie-launches-5-5m-funding-ease-rag-application-development/" target="_blank" rel="noopener">Ragie 펀딩 보도(SiliconANGLE, 2024-08-12)</a></li>
+            <li><a href="https://www.finsmes.com/2024/10/vectorize-raises-3-6m-in-seed-funding.html" target="_blank" rel="noopener">Vectorize $3.6M 시드 펀딩(2024-10)</a></li>
+            <li class="no-url">Vectorize 펀딩 보도(GlobeNewswire, 2024-10-08) — URL 말줄임표로 잘려 미확보</li>
+            <li><a href="https://www.crunchbase.com/organization/cocoindex" target="_blank" rel="noopener">CocoIndex(Crunchbase, 펀딩 미확인)</a></li>
+            <li><a href="https://tracxn.com/d/companies/cocoindex" target="_blank" rel="noopener">CocoIndex(Tracxn, 펀딩 미확인)</a></li>
+            <li><a href="https://tianpan.co/blog/2026-04-10-rag-freshness-problem-stale-embeddings-silent-failure" target="_blank" rel="noopener">RAG freshness 침묵실패 사례(OAuth 문서, 1TB 재임베딩 $12,000/월)</a> — 2026-04, 최신</li>
+            <li><a href="https://www.rack2cloud.com/vector-database-rag-strategy-guide/" target="_blank" rel="noopener">1.2억 벡터 재구축 18시간 장애 사례</a> — 날짜 미상</li>
+            <li class="no-url">Air Canada 챗봇 유사판례 인용(edgetier.com) — 날짜 미상, 참고용</li>
+            <li><a href="https://gummysearch.com/r/LangChain/" target="_blank" rel="noopener">r/LangChain 87,000명 규모 확인(GummySearch)</a></li>
+            <li><a href="https://akitaonrails.com/en/2026/04/06/rag-is-dead-long-context/" target="_blank" rel="noopener">"RAG is dead" 반증신호 논쟁</a> — 2026-04, 최신</li>
+            <li><a href="https://research.contrary.com/company/langchain" target="_blank" rel="noopener">LangChain 5만+ 기업 빌드 중(Contrary Research)</a></li>
+            <li class="no-url">VentureBeat Fortune500 67% RAG 배포 서베이(2026) — URL 말줄임표로 잘려 미확보</li>
+            <li><a href="https://arxiv.org/abs/2601.05270" target="_blank" rel="noopener">LiveVectorLake(arXiv:2601.05270, 2026-01)</a></li>
+            <li><a href="https://www.reddit.com/r/LangChain/comments/1tk8jcw/nobody_tells_you_that_rag_in_production_is_mostly/" target="_blank" rel="noopener">원 VOC 소싱 — r/LangChain "nobody tells you RAG in production is mostly babysitting"</a>(72표)</li>
+            <li class="no-url">Method D 원조사 시 인용된 dev.to 블로그 — URL 말줄임표로 잘려 미확보</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill reject">탈락 · 33점</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C14</span>
+  <div>
+    <p class="item-title">AI 검색이 틀렸을 때 원인이 "검색"인지 "생성"인지 구분해주는 진단 도구</p>
+    <p class="item-reason">Galileo·Arize가 이미 상품화했습니다.</p>
+    <details class="item-detail">
+      <summary>점수 근거 · 출처 상세</summary>
+      <div class="detail-body">
+        <p><strong>Method D 킬 사유(2026-07-04, WebSearch)</strong>: 리트리벌 전용 메트릭·트레이싱을 이미 상용화한 펀딩 $10M+ 벤더 2곳 + 오픈소스 강자가 시장을 채우고 있음.</p>
+        <ul>
+          <li><strong>Galileo</strong> — 누적 펀딩 $68M, Series B $45M(Scale Venture Partners 리드, <strong>Databricks Ventures·ServiceNow Ventures·Amex Ventures·Citi Ventures</strong> 등 참여). Context Adherence·Chunk Attribution 등 <strong>리트리벌 전용 메트릭</strong>을 20+ 내장 메트릭 중 명시적으로 제공 — C14와 정확히 겹침.</li>
+          <li><strong>Arize AI</strong> — 누적 펀딩 $131M, 2025-02 Series C $70M(Adams Street Partners 리드, <strong>M12(Microsoft 벤처펀드)·Datadog·PagerDuty</strong> 참여). Arize Phoenix가 리트리벌 트레이싱·평가를 커버.</li>
+          <li><strong>TruLens</strong> — Snowflake 백킹, RAG 메트릭+OpenTelemetry 트레이싱 제공.</li>
+          <li><strong>RAGAS</strong> — YC(2024) 백킹, Discord 커뮤니티 1,300+명으로 무료 오픈소스 인지도 최상위.</li>
+        </ul>
+        <p>판정: <strong>KILL</strong> — 펀딩 $10M+ 경쟁사 2곳 이상(Galileo, Arize) + Microsoft(M12)·Databricks·ServiceNow 로드맵 겹침 확인.</p>
+        <p>카브아웃(약함): "생성과 완전히 분리된 순수 리트리벌 벤치마킹 하네스"(오프라인 IR 지표 nDCG/MRR 특화, LLM-judge 배제)는 플랫폼들의 LLM-judge 종합평가 추세와 다른 좁은 각도일 수 있으나, 이미 존재하는 오픈소스(BEIR, RAGAS 리트리벌 서브셋)와도 겹쳐 방어력 약함.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li class="no-url">Galileo 펀딩·기능 상세 — Method D 조사에서 URL 직접 인용 없음(요약 서술)</li>
+            <li class="no-url">Arize AI Series C 발표 — URL 말줄임표로 잘려 미확보(arize.com/blog/arize-ai-raises-70m-series-c…)</li>
+            <li>원 VOC 소싱 — <a href="https://github.com/deepset-ai/haystack/issues/8754" target="_blank" rel="noopener">deepset-ai/haystack #8754 "Retriever did not return any results. But correct answer gets generated"</a>(2025-01-20, ⚠️12개월 초과·오래됨)</li>
+            <li>원 VOC 소싱 — <a href="https://www.reddit.com/r/LangChain/comments/1s7lhm1/people_working_with_rag_what_changed_in_the_last/" target="_blank" rel="noopener">r/LangChain "People working with RAG — what changed?"</a>(86표) — a33ka("에이전틱 RAG의 audit 문제"), RoggeOhta("리트리벌 품질 측정 프레임워크 등장")</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C15</span>
+  <div>
+    <p class="item-title">쉬운 질문엔 싼 AI모델, 어려운 질문엔 비싼 모델을 자동 배정해 비용을 아끼는 도구</p>
+    <p class="item-reason">Martian·Portkey가 이미 하고 있습니다.</p>
+    <details class="item-detail">
+      <summary>점수 근거 · 출처 상세</summary>
+      <div class="detail-body">
+        <p><strong>Method D 킬 사유(2026-07-04, WebSearch)</strong>: 쿼리 복잡도 기반 모델 라우팅 시장에 초대형 펀딩 벤더 + 빅테크 인수 사례가 모두 존재.</p>
+        <ul>
+          <li><strong>Martian</strong> — 누적 펀딩 $32M+(시드 $9M, NEA·Prosus·Carya·General Catalyst), 최근 <strong>밸류에이션 $1.3B에 근접</strong> 중이라는 보도(신뢰도 중간, Medium 요약 경유·원출처 미확인). "최초의 LLM 라우터"로 포지셔닝, 쿼리 특성 기반 최적 모델 라우팅이 코어 제품.</li>
+          <li><strong>Portkey</strong> — 누적 펀딩 $18M(Series A $15M, Elevation Capital 리드, 2026-02-19 발표). <strong>2026-06-01 Palo Alto Networks(사이버보안 대기업)에 인수됨</strong> — AI 게이트웨이/라우팅 공간에 빅테크가 직접 진입한 사례.</li>
+          <li><strong>Not Diamond</strong> — $2.3M 프리시드, $10M 미만이라 단독으로는 킬 사유 아님.</li>
+        </ul>
+        <p>판정: <strong>KILL</strong> — Martian(펀딩$10M+ 초과, $1.3B 밸류 근접)이 코어 기능을 이미 제공하며, Portkey는 정확히 이 공간에서 활동하다 빅테크(Palo Alto Networks)에 인수돼 로드맵 겹침 조건도 충족.</p>
+        <p>카브아웃(약함): "RAG 리트리벌 신뢰도 점수(검색된 컨텍스트의 관련성/충분성)를 라우팅 신호로 쓰는" 방식은 프롬프트 텍스트 기반 라우팅과 다른 신호원이라는 점에서 이론상 차별화 여지가 있으나, 범용 라우터가 이 신호를 추가하는 데 특별한 장벽이 없어 방어력 약함.</p>
+        <p>규칙1 미확인 항목(원 raw 기록): Portkey의 Palo Alto Networks 인수 발표 원문(2026-06-01) — WebSearch 요약문만 확보, 원출처 URL 미열람.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://finance.yahoo.com/news/portkey-raises-15m-series-scale-170000953.html" target="_blank" rel="noopener">Portkey Series A $15M 발표(Yahoo Finance, 2026-02)</a></li>
+            <li class="no-url">Martian $1.3B 밸류 근접 보도 — Medium 요약 경유, 원출처 미확인</li>
+            <li class="no-url">Portkey → Palo Alto Networks 인수 발표 원문(2026-06-01) — 미확인, 규칙1 체크리스트 등록</li>
+            <li>원 VOC 소싱 — <a href="https://www.reddit.com/r/LangChain/comments/1pihi41/llm_costs_are_killing_my_side_project_how_are_you/" target="_blank" rel="noopener">r/LangChain "LLM costs are killing my side project"</a>(247표) — "How are you handling multi-model routing at scale?"</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C16</span>
+  <div>
+    <p class="item-title">"올해 얼마 썼지?" 같은 계산형 질문에 약한 AI 검색을 그래프로 보완하는 도구</p>
+    <p class="item-reason">Neo4j가 이걸 회사의 핵심 전략으로 직접 밀고 있습니다.</p>
+    <details class="item-detail">
+      <summary>점수 근거 · 출처 상세</summary>
+      <div class="detail-body">
+        <p><strong>Method D 킬 사유(2026-07-04, WebSearch)</strong>: 단독 스타트업 펀딩 기준은 미충족이지만, 그래프DB 시장을 지배하는 대형기업(Neo4j)과 빅테크(Databricks)의 로드맵 겹침이 뚜렷하게 확인됨.</p>
+        <ul>
+          <li><strong>Neo4j</strong> — 자체 GraphRAG 생태계(Neo4j Labs GraphRAG, neo4j-graphrag-python 오픈소스 SDK) 운영. 그래프+벡터 하이브리드 RAG를 자사 로드맵의 핵심 축으로 직접 추진 중. 비상장 대형기업(수억달러 규모 펀딩 이력, 데카콘급 밸류에이션 — 이번 세션에서 최신 수치를 별도 재확인하지는 않았으며 업계 공지 사실로 인용).</li>
+          <li><strong>Databricks</strong> — 자사 블로그에서 "Building, Improving, and Deploying Knowledge Graph RAG Systems on Databricks"를 직접 게시 — 빅테크가 이 정확한 패턴을 자사 플랫폼 네이티브 기능으로 문서화(레퍼런스 아키텍처화).</li>
+          <li><strong>WhyHow.AI</strong> — 누적 펀딩 $5.7M(Airtree Ventures·186 Ventures) — $10M 미만이라 단독으로는 킬조건 미충족.</li>
+        </ul>
+        <p>판정: <strong>KILL</strong> — 단독 스타트업 펀딩 기준(WhyHow.AI $5.7M)은 미충족이나, Neo4j(그래프DB 시장 지배적 대형기업)의 GraphRAG 핵심전략화 + Databricks의 레퍼런스아키텍처화로 빅테크 로드맵 겹침 조건이 뚜렷하게 충족.</p>
+        <p>카브아웃(약함): "특정 그래프DB에 종속되지 않는 벤더중립 하이브리드 라우팅 레이어"(여러 그래프DB·벡터DB를 넘나드는 미들웨어)는 Neo4j/Databricks의 자사 플랫폼 종속적 접근과 다른 각도일 수 있으나, 실제 수요(멀티 그래프DB 환경) 검증은 별도로 필요.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li class="no-url">Neo4j GraphRAG 전략(Neo4j Labs, neo4j-graphrag-python) — Method D 조사에서 URL 직접 인용 없음(업계 공지 사실로 서술)</li>
+            <li class="no-url">Databricks "Building, Improving, and Deploying Knowledge Graph RAG Systems" 블로그 — URL 미확보</li>
+            <li class="no-url">WhyHow.AI 펀딩 $5.7M — URL 미확보</li>
+            <li>원 VOC 소싱 — <a href="https://www.reddit.com/r/LangChain/comments/1s7lhm1/people_working_with_rag_what_changed_in_the_last/" target="_blank" rel="noopener">r/LangChain "People working with RAG — what changed?"</a>(86표) — Sad_Limit_3857·Akki007k6·lostminer10("aggregation/joins/암묵적 관계에서 RAG 실패, graph-RAG로 피벗")</li>
+            <li><a href="https://github.com/run-llama/llama_index/issues/14426" target="_blank" rel="noopener">run-llama/llama_index #14426 "Multi Document Retriever not retrieving all information"</a>(2024-06-27, ⚠️오래됨)</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C17</span>
+  <div>
+    <p class="item-title">AI가 왜 이런 답을 냈는지 추적 기록을 남기는 도구(규제산업용)</p>
+    <p class="item-reason">Galileo·Arthur AI 등이 이미 상품화. <span class="followup">→ 법률 아이디어와 결합돼 최종 생존 후보의 일부가 됨 (위 "법률검색+감사로그" 참조)</span></p>
+    <details class="item-detail">
+      <summary>점수 근거 · 출처 상세</summary>
+      <div class="detail-body">
+        <p><strong>Method D 킬 사유(2026-07-04, WebSearch)</strong>: 규제산업향 감사·거버넌스 공간은 펀딩$10M+ 경쟁사 다수 + 빅테크 M&A로 이미 통합기에 진입.</p>
+        <ul>
+          <li><strong>Galileo</strong> — 누적 펀딩 $68M. 자사 블로그(2025)에서 "AI Agent Compliance & Governance… Audit Trails & Risk Management"를 명시적으로 다룸 — C17과 정확히 겹치는 상품 방향.</li>
+          <li><strong>Credo AI</strong> — 2025-10 <strong>AuditBoard(감사/컴플라이언스 대기업 SaaS)에 인수됨</strong>. 인수 후 Agent Registry·shadow AI discovery·EU AI Act/NIST AI RMF/ISO 42001/SOC2 정책팩까지 제공.</li>
+          <li><strong>Fiddler</strong> — 2025-01 <strong>Apple에 인수됨</strong> — 창업팀이 Apple로 합류, 독립 상용 제품은 종료(winding down). 규제산업(금융/의료/보험/연방정부) 전문 관측·설명가능성 도구였음.</li>
+          <li><strong>Arthur AI</strong> — 누적 펀딩 $63M(2022 Series B $42M). LLMOps 모니터링에서 "Agentic Development Lifecycle 거버넌스"로 피벗 — 정책 집행·에이전트 행동추적·멀티에이전트 가드레일 제공.</li>
+        </ul>
+        <p>판정: <strong>KILL</strong> — 펀딩$10M+ 경쟁사 다수(Galileo $68M, Arthur AI $63M) + <strong>빅테크 로드맵 겹침 확정</strong>(Apple이 2025-01 Fiddler를 인수해 자사 생태계에 관측가능성/설명가능성 역량을 직접 내재화). 규제산업향 감사·거버넌스 공간이 이미 M&A로 대형 플레이어(AuditBoard, Apple)에 흡수되는 통합기 진행 중.</p>
+        <p><strong>법무 결합 후보와의 연결</strong>: 이 각도의 좁은 카브아웃(리트리벌 프로버넌스 — 어느 문서·어느 버전의 청크가 어느 답변에 기여했는지 전용 감사로그)은 Fiddler·Credo AI가 M&A로 흡수되며 생긴 빈틈일 수 있어, C29(법무 온프레미스 배포)·C34(AI 법률리서치)와 결합해 최종 생존 후보 #9(소형 로펌·솔로 변호사 전용 온프레미스 AI법률리서치+감사로그)의 일부로 재활용됨 — 단독으로는 KILL이나 결합 트랙에서 별도 생존.</p>
+        <p>카브아웃 참고: 다만 Galileo의 Chunk Attribution 메트릭이 이미 이 방향과 근접해 방어력은 제한적이라는 게 원 조사의 평가.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li class="no-url">Galileo 컴플라이언스/거버넌스 블로그(2025) — Method D 조사에서 URL 직접 인용 없음(요약 서술)</li>
+            <li class="no-url">Credo AI → AuditBoard 인수(2025-10) — URL 미확보</li>
+            <li class="no-url">Fiddler → Apple 인수(2025-01) — URL 미확보</li>
+            <li class="no-url">Arthur AI 펀딩·피벗 정보 — URL 미확보</li>
+            <li>원 VOC 소싱 — <a href="https://www.reddit.com/r/LangChain/comments/1s7lhm1/people_working_with_rag_what_changed_in_the_last/" target="_blank" rel="noopener">r/LangChain "People working with RAG — what changed?"</a>(86표) — a33ka("에이전틱 RAG의 audit 문제가 규제산업에서 dealbreaker")</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C18</span>
+  <div>
+    <p class="item-title">AI 검색 결과의 순서를 더 정확하게 재정렬해주는 도구</p>
+    <p class="item-reason">Cohere·Voyage AI가 이미 API로 팔고 있습니다.</p>
+    <details class="item-detail">
+      <summary>점수 근거 · 출처 상세</summary>
+      <div class="detail-body">
+        <p><strong>Method D 킬 사유(2026-07-04, WebSearch)</strong>: 리랭킹 모델 제공사가 이미 API로 상품화 완료 + 프레임워크 레벨에서 설정값으로 흡수됨.</p>
+        <ul>
+          <li><strong>Cohere</strong> — 누적 펀딩 $1.5B+, 최근 $500M 라운드로 밸류에이션 <strong>$6.8B</strong>(2026, Radical Ventures·Inovia 리드, <strong>AMD·NVIDIA·Salesforce Ventures</strong> 등 빅테크 벤처arm 참여). Cohere Rerank 4(2025-12 출시, 32K 컨텍스트, 100+ 언어, 셀프러닝) — 리랭킹 모델 자체를 API로 직접 판매.</li>
+          <li><strong>Voyage AI</strong> — 누적 펀딩 $28M, 2024-10 Series A $20M(CRV 리드, <strong>Snowflake·Databricks</strong> 참여). Voyage Rerank 2.5 제공.</li>
+          <li><strong>LangChain</strong>(누적 $260M)/<strong>LlamaIndex</strong>(누적 $27.5M+, Databricks·KPMG 전략투자)가 이미 리랭커 스왑을 파이프라인 설정값(config)으로 지원 — "튜닝 도구"가 필요한 지점을 프레임워크 레벨에서 흡수.</li>
+        </ul>
+        <p>판정: <strong>KILL</strong> — 리랭킹 모델 제공사(Cohere $1.5B+/Voyage $28M, 둘 다 펀딩$10M+ 초과, Cohere는 AMD·NVIDIA·Salesforce 빅테크 벤처arm 투자)가 이미 API로 직접 상품화했고, LangChain/LlamaIndex(빅테크 Databricks 투자 확보)가 리랭커 선택·구성을 프레임워크 설정으로 이미 지원.</p>
+        <p>카브아웃(약함): "여러 리랭커(Cohere/Voyage/오픈소스)를 프로덕션 피드백 루프로 자동 A/B 튜닝"하는 메타도구는 순수 리랭커 제공과는 다른 계층이나, C14의 카브아웃과 개념적으로 겹쳐 별도 독립 기회로 세우지 않음.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li class="no-url">Cohere 밸류에이션 $6.8B(2026) 및 Rerank 4 출시(2025-12) — Method D 조사에서 URL 직접 인용 없음(요약 서술)</li>
+            <li class="no-url">Voyage AI Series A $20M(2024-10) — URL 미확보</li>
+            <li>원 VOC 소싱 — <a href="https://www.reddit.com/r/LangChain/comments/1s7lhm1/people_working_with_rag_what_changed_in_the_last/" target="_blank" rel="noopener">r/LangChain "People working with RAG — what changed?"</a>(86표) — RoggeOhta("reranking going from nice to have to mandatory, 정확도 20% 개선")</li>
+            <li>원 VOC 소싱 — <a href="https://news.ycombinator.com/item?id=45645349" target="_blank" rel="noopener">HN "Production RAG: what I learned from processing 5M+ documents"</a>(551점) — jascha_eng("파인튜닝된 소형 리랭커가 GPT-5 호출보다 저렴·빠름")</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>

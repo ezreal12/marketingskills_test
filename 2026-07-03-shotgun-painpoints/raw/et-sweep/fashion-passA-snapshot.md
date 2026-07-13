@@ -1,0 +1,813 @@
+- generic [active] [ref=f159e1]:
+  - generic [ref=f159e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f159e4]
+    - generic [ref=f159e5]:
+      - main [ref=f159e6]:
+        - generic [ref=f159e8]:
+          - generic [ref=f159e10]:
+            - generic [ref=f159e11]:
+              - link "Go to Semrush home" [ref=f159e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f159e13]
+              - navigation [ref=f159e15]:
+                - link "My apps" [ref=f159e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f159e18]: My apps
+                - link "Store" [ref=f159e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f159e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f159e22]:
+              - link "Exploding Topics" [ref=f159e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f159e25]: Exploding Topics
+            - generic [ref=f159e26]:
+              - link "User manual" [ref=f159e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f159e28]:
+                  - img
+                  - generic [ref=f159e29]: User manual
+              - button "Send feedback" [ref=f159e30] [cursor=pointer]:
+                - generic [ref=f159e31]:
+                  - img
+                  - generic [ref=f159e32]: Send feedback
+              - button "Open the app settings menu" [ref=f159e33] [cursor=pointer]:
+                - img [ref=f159e35]
+          - iframe [ref=f159e38]:
+            - generic [ref=f160e81]:
+              - generic [ref=f160e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f160e83]:
+                  - link [ref=f160e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f160e85]
+                  - link "Dashboard" [ref=f160e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f160e105]
+                    - generic [ref=f160e109]: Dashboard
+                  - link "Trend Tracking" [ref=f160e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f160e112]
+                    - generic [ref=f160e120]: Trend Tracking
+                  - link "Trends Database" [ref=f160e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f160e123]
+                    - generic [ref=f160e128]: Trends Database
+                    - img [ref=f160e129]
+                  - link "TikTok Insights BETA" [ref=f160e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f160e133]
+                    - generic [ref=f160e137]: TikTok Insights
+                    - generic [ref=f160e138]: BETA
+                  - link "Trend Analysis" [ref=f160e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f160e141]
+                    - generic [ref=f160e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f160e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f160e148]
+                    - generic [ref=f160e151]: Trending Startups
+                  - link "Trending Products" [ref=f160e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f160e154]
+                    - generic [ref=f160e161]: Trending Products
+                  - link "Meta Trends" [ref=f160e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f160e164]
+                    - generic [ref=f160e168]: Meta Trends
+                  - link "Reports Library" [ref=f160e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f160e171]
+                    - generic [ref=f160e178]: Reports Library
+                  - link "API Access" [ref=f160e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f160e181]
+                    - generic [ref=f160e185]: API Access
+              - generic [ref=f160e186]:
+                - generic [ref=f160e187]:
+                  - link "Database" [ref=f160e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f160e189]: /
+                  - generic [ref=f160e190]: Fashion
+                - generic [ref=f160e191]:
+                  - generic [ref=f160e192]: Fashion Topics
+                  - button "Export Trend Data to CSV" [ref=f160e194] [cursor=pointer]:
+                    - img [ref=f160e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f160e199]:
+                  - generic [ref=f160e200]:
+                    - generic [ref=f160e201]: Sort By
+                    - generic [ref=f160e206] [cursor=pointer]:
+                      - generic [ref=f160e207]: Growth
+                      - img [ref=f160e208]
+                  - generic [ref=f160e210]:
+                    - generic [ref=f160e211]: Timeframe
+                    - generic [ref=f160e216] [cursor=pointer]:
+                      - generic [ref=f160e217]: 5 years
+                      - img [ref=f160e218]
+                  - generic [ref=f160e220]:
+                    - generic [ref=f160e221]: Growth
+                    - generic [ref=f160e226] [cursor=pointer]:
+                      - generic [ref=f160e227]: exploding
+                      - img [ref=f160e228]
+                  - generic [ref=f160e230]:
+                    - generic [ref=f160e231]: Type
+                    - generic [ref=f160e236] [cursor=pointer]:
+                      - generic [ref=f160e237]: brands
+                      - img [ref=f160e238]
+                  - generic [ref=f160e240]:
+                    - generic [ref=f160e241]: Volatility
+                    - generic [ref=f160e246] [cursor=pointer]:
+                      - generic [ref=f160e247]: Volatile + Stable
+                      - img [ref=f160e248]
+                - generic [ref=f160e251]:
+                  - link "AIApply 74K Volume +99X+ Growth AIapply is a technology platform designed to streamline and automate the job application process using artificial intelligence. It differentiates itself by offering tools that optimize resume matching, automate personalized cover letter generation, and enhance candidate tracking for recruiters. AIapply primarily targets job seekers looking to improve their chances of securing interviews and companies seeking efficient recruitment processes. Track Topic" [ref=f160e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/aiapply
+                    - link "AIApply 74K Volume +99X+ Growth AIapply is a technology platform designed to streamline and automate the job application process using artificial intelligence. It differentiates itself by offering tools that optimize resume matching, automate personalized cover letter generation, and enhance candidate tracking for recruiters. AIapply primarily targets job seekers looking to improve their chances of securing interviews and companies seeking efficient recruitment processes. Track Topic" [ref=f160e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/aiapply
+                      - generic [ref=f160e255]:
+                        - generic [ref=f160e256]:
+                          - generic [ref=f160e258]: AIApply
+                          - generic [ref=f160e261]:
+                            - generic [ref=f160e262]:
+                              - generic [ref=f160e263]: 74K
+                              - generic [ref=f160e264]: Volume
+                            - generic [ref=f160e265]:
+                              - generic [ref=f160e266]: +99X+
+                              - generic [ref=f160e267]: Growth
+                        - generic [ref=f160e271]:
+                          - generic [ref=f160e272]: AIapply is a technology platform designed to streamline and automate the job application process using artificial intelligence. It differentiates itself by offering tools that optimize resume matching, automate personalized cover letter generation, and enhance candidate tracking for recruiters. AIapply primarily targets job seekers looking to improve their chances of securing interviews and companies seeking efficient recruitment processes.
+                          - generic [ref=f160e276]: Track Topic
+                  - link "pudolla 880 Volume +8900% Growth Brand specializing in men's athletic wear, particularly running and workout shorts. Pudolla's products are designed to be lightweight, quick-drying, and often feature zipper pockets, differentiating them from competitors by focusing on functionality and convenience. The target demographic includes active men seeking durable and practical athletic wear for running and workouts. Track Topic" [ref=f160e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pudolla
+                    - link "pudolla 880 Volume +8900% Growth Brand specializing in men's athletic wear, particularly running and workout shorts. Pudolla's products are designed to be lightweight, quick-drying, and often feature zipper pockets, differentiating them from competitors by focusing on functionality and convenience. The target demographic includes active men seeking durable and practical athletic wear for running and workouts. Track Topic" [ref=f160e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pudolla
+                      - generic [ref=f160e280]:
+                        - generic [ref=f160e281]:
+                          - generic [ref=f160e283]: pudolla
+                          - generic [ref=f160e286]:
+                            - generic [ref=f160e287]:
+                              - generic [ref=f160e288]: "880"
+                              - generic [ref=f160e289]: Volume
+                            - generic [ref=f160e290]:
+                              - generic [ref=f160e291]: +8900%
+                              - generic [ref=f160e292]: Growth
+                        - generic [ref=f160e296]:
+                          - generic [ref=f160e297]: Brand specializing in men's athletic wear, particularly running and workout shorts. Pudolla's products are designed to be lightweight, quick-drying, and often feature zipper pockets, differentiating them from competitors by focusing on functionality and convenience. The target demographic includes active men seeking durable and practical athletic wear for running and workouts.
+                          - generic [ref=f160e301]: Track Topic
+                  - link "yeoreo 40.5K Volume +6700% Growth Brand specializing in women's gym wear, including leggings, shorts, tops, and other workout and yoga apparel. Yeoreo differentiates itself by promoting trendy and fashionable gym wear through its online store and social media presence, particularly on TikTok. The brand primarily targets women who are looking for stylish and functional workout clothing. Track Topic" [ref=f160e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yeoreo
+                    - link "yeoreo 40.5K Volume +6700% Growth Brand specializing in women's gym wear, including leggings, shorts, tops, and other workout and yoga apparel. Yeoreo differentiates itself by promoting trendy and fashionable gym wear through its online store and social media presence, particularly on TikTok. The brand primarily targets women who are looking for stylish and functional workout clothing. Track Topic" [ref=f160e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yeoreo
+                      - generic [ref=f160e305]:
+                        - generic [ref=f160e306]:
+                          - generic [ref=f160e308]: yeoreo
+                          - generic [ref=f160e311]:
+                            - generic [ref=f160e312]:
+                              - generic [ref=f160e313]: 40.5K
+                              - generic [ref=f160e314]: Volume
+                            - generic [ref=f160e315]:
+                              - generic [ref=f160e316]: +6700%
+                              - generic [ref=f160e317]: Growth
+                        - generic [ref=f160e321]:
+                          - generic [ref=f160e322]: Brand specializing in women's gym wear, including leggings, shorts, tops, and other workout and yoga apparel. Yeoreo differentiates itself by promoting trendy and fashionable gym wear through its online store and social media presence, particularly on TikTok. The brand primarily targets women who are looking for stylish and functional workout clothing.
+                          - generic [ref=f160e326]: Track Topic
+                  - link "Men's fragrance 60.5K Volume +4900% Growth Men's fragrances are scented products designed to enhance personal aroma, typically available in various forms such as colognes, aftershaves, and perfumes. These fragrances are crafted using a blend of aromatic compounds, essential oils, and solvents, offering a wide range of scent profiles from fresh citrus to deep woody notes, catering to diverse preferences and occasions. The target demographic for men's fragrances includes individuals seeking to express personal style and enhance their presence through scent, often appealing to men across various age groups and lifestyles. Track Topic" [ref=f160e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mens-fragrance
+                    - link "Men's fragrance 60.5K Volume +4900% Growth Men's fragrances are scented products designed to enhance personal aroma, typically available in various forms such as colognes, aftershaves, and perfumes. These fragrances are crafted using a blend of aromatic compounds, essential oils, and solvents, offering a wide range of scent profiles from fresh citrus to deep woody notes, catering to diverse preferences and occasions. The target demographic for men's fragrances includes individuals seeking to express personal style and enhance their presence through scent, often appealing to men across various age groups and lifestyles. Track Topic" [ref=f160e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mens-fragrance
+                      - generic [ref=f160e330]:
+                        - generic [ref=f160e331]:
+                          - generic [ref=f160e333]: Men's fragrance
+                          - generic [ref=f160e336]:
+                            - generic [ref=f160e337]:
+                              - generic [ref=f160e338]: 60.5K
+                              - generic [ref=f160e339]: Volume
+                            - generic [ref=f160e340]:
+                              - generic [ref=f160e341]: +4900%
+                              - generic [ref=f160e342]: Growth
+                        - generic [ref=f160e346]:
+                          - generic [ref=f160e347]: Men's fragrances are scented products designed to enhance personal aroma, typically available in various forms such as colognes, aftershaves, and perfumes. These fragrances are crafted using a blend of aromatic compounds, essential oils, and solvents, offering a wide range of scent profiles from fresh citrus to deep woody notes, catering to diverse preferences and occasions. The target demographic for men's fragrances includes individuals seeking to express personal style and enhance their presence through scent, often appealing to men across various age groups and lifestyles.
+                          - generic [ref=f160e351]: Track Topic
+                  - link "Commense 201K Volume +4650% Growth Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear. Track Topic" [ref=f160e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/commense
+                    - link "Commense 201K Volume +4650% Growth Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear. Track Topic" [ref=f160e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/commense
+                      - generic [ref=f160e355]:
+                        - generic [ref=f160e356]:
+                          - generic [ref=f160e358]: Commense
+                          - generic [ref=f160e361]:
+                            - generic [ref=f160e362]:
+                              - generic [ref=f160e363]: 201K
+                              - generic [ref=f160e364]: Volume
+                            - generic [ref=f160e365]:
+                              - generic [ref=f160e366]: +4650%
+                              - generic [ref=f160e367]: Growth
+                        - generic [ref=f160e371]:
+                          - generic [ref=f160e372]: Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear.
+                          - generic [ref=f160e376]: Track Topic
+                  - link "Raspberry AI 12.1K Volume +3600% Growth Raspberry AI is a generative AI platform tailored for fashion creatives, enabling users to transform sketches into photorealistic renderings, generate seamless prints, and produce AI-driven lifestyle photography. The platform offers tools such as precise editing, infinite colorways, technical drawings, and background generation, streamlining the design process and enhancing creative output. Raspberry AI primarily serves fashion designers, brands, and creative teams seeking to accelerate product design and visualization through advanced AI capabilities. Track Topic" [ref=f160e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/raspberry-ai
+                    - link "Raspberry AI 12.1K Volume +3600% Growth Raspberry AI is a generative AI platform tailored for fashion creatives, enabling users to transform sketches into photorealistic renderings, generate seamless prints, and produce AI-driven lifestyle photography. The platform offers tools such as precise editing, infinite colorways, technical drawings, and background generation, streamlining the design process and enhancing creative output. Raspberry AI primarily serves fashion designers, brands, and creative teams seeking to accelerate product design and visualization through advanced AI capabilities. Track Topic" [ref=f160e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/raspberry-ai
+                      - generic [ref=f160e380]:
+                        - generic [ref=f160e381]:
+                          - generic [ref=f160e383]: Raspberry AI
+                          - generic [ref=f160e386]:
+                            - generic [ref=f160e387]:
+                              - generic [ref=f160e388]: 12.1K
+                              - generic [ref=f160e389]: Volume
+                            - generic [ref=f160e390]:
+                              - generic [ref=f160e391]: +3600%
+                              - generic [ref=f160e392]: Growth
+                        - generic [ref=f160e396]:
+                          - generic [ref=f160e397]: Raspberry AI is a generative AI platform tailored for fashion creatives, enabling users to transform sketches into photorealistic renderings, generate seamless prints, and produce AI-driven lifestyle photography. The platform offers tools such as precise editing, infinite colorways, technical drawings, and background generation, streamlining the design process and enhancing creative output. Raspberry AI primarily serves fashion designers, brands, and creative teams seeking to accelerate product design and visualization through advanced AI capabilities.
+                          - generic [ref=f160e401]: Track Topic
+                  - link "Atolea 1.22M Volume +2800% Growth Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions. Track Topic" [ref=f160e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/atolea-JCAwQE5z
+                    - link "Atolea 1.22M Volume +2800% Growth Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions. Track Topic" [ref=f160e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/atolea-JCAwQE5z
+                      - generic [ref=f160e405]:
+                        - generic [ref=f160e406]:
+                          - generic [ref=f160e408]: Atolea
+                          - generic [ref=f160e411]:
+                            - generic [ref=f160e412]:
+                              - generic [ref=f160e413]: 1.22M
+                              - generic [ref=f160e414]: Volume
+                            - generic [ref=f160e415]:
+                              - generic [ref=f160e416]: +2800%
+                              - generic [ref=f160e417]: Growth
+                        - generic [ref=f160e421]:
+                          - generic [ref=f160e422]: Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions.
+                          - generic [ref=f160e426]: Track Topic
+                  - link "Brand New Vision 50 Volume +2150% Growth Brand New Vision (BNV) is a company that has developed an ecosystem centered around style, identity, and culture. It utilizes Fa$h Coin, an ERC20 token, as a utility token for its upcoming metaverse project, BNV World, which aims to integrate fashion and digital experiences. The primary audience for BNV includes fashion enthusiasts, digital culture aficionados, and users interested in the metaverse and blockchain technology. Track Topic" [ref=f160e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/brand-new-vision
+                    - link "Brand New Vision 50 Volume +2150% Growth Brand New Vision (BNV) is a company that has developed an ecosystem centered around style, identity, and culture. It utilizes Fa$h Coin, an ERC20 token, as a utility token for its upcoming metaverse project, BNV World, which aims to integrate fashion and digital experiences. The primary audience for BNV includes fashion enthusiasts, digital culture aficionados, and users interested in the metaverse and blockchain technology. Track Topic" [ref=f160e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/brand-new-vision
+                      - generic [ref=f160e430]:
+                        - generic [ref=f160e431]:
+                          - generic [ref=f160e433]: Brand New Vision
+                          - generic [ref=f160e436]:
+                            - generic [ref=f160e437]:
+                              - generic [ref=f160e438]: "50"
+                              - generic [ref=f160e439]: Volume
+                            - generic [ref=f160e440]:
+                              - generic [ref=f160e441]: +2150%
+                              - generic [ref=f160e442]: Growth
+                        - generic [ref=f160e446]:
+                          - generic [ref=f160e447]: Brand New Vision (BNV) is a company that has developed an ecosystem centered around style, identity, and culture. It utilizes Fa$h Coin, an ERC20 token, as a utility token for its upcoming metaverse project, BNV World, which aims to integrate fashion and digital experiences. The primary audience for BNV includes fashion enthusiasts, digital culture aficionados, and users interested in the metaverse and blockchain technology.
+                          - generic [ref=f160e451]: Track Topic
+                  - link "Coofandy 40.5K Volume +1900% Growth Brand offering a range of men's clothing items, including swim trunks, shirts, and sports sets. Coofandy differentiates itself by providing stylish and affordable options, often featuring promotions and a 30-day return policy, available on their official website and platforms like Amazon. The brand primarily targets men looking for fashionable and budget-friendly clothing options. Track Topic" [ref=f160e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/coofandy
+                    - link "Coofandy 40.5K Volume +1900% Growth Brand offering a range of men's clothing items, including swim trunks, shirts, and sports sets. Coofandy differentiates itself by providing stylish and affordable options, often featuring promotions and a 30-day return policy, available on their official website and platforms like Amazon. The brand primarily targets men looking for fashionable and budget-friendly clothing options. Track Topic" [ref=f160e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/coofandy
+                      - generic [ref=f160e455]:
+                        - generic [ref=f160e456]:
+                          - generic [ref=f160e458]: Coofandy
+                          - generic [ref=f160e461]:
+                            - generic [ref=f160e462]:
+                              - generic [ref=f160e463]: 40.5K
+                              - generic [ref=f160e464]: Volume
+                            - generic [ref=f160e465]:
+                              - generic [ref=f160e466]: +1900%
+                              - generic [ref=f160e467]: Growth
+                        - generic [ref=f160e471]:
+                          - generic [ref=f160e472]: Brand offering a range of men's clothing items, including swim trunks, shirts, and sports sets. Coofandy differentiates itself by providing stylish and affordable options, often featuring promotions and a 30-day return policy, available on their official website and platforms like Amazon. The brand primarily targets men looking for fashionable and budget-friendly clothing options.
+                          - generic [ref=f160e476]: Track Topic
+                  - link "Momanda 22.2K Volume +1880% Growth Brand specializing in chic and elevated maternity clothing, offering products like maternity rompers and high-waisted midi skirts. Momanda differentiates itself by combining comfort and style, ensuring that pregnant women can maintain a fashionable appearance without sacrificing comfort. The brand primarily targets expectant mothers looking for stylish and comfortable maternity wear. Track Topic" [ref=f160e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/momanda
+                    - link "Momanda 22.2K Volume +1880% Growth Brand specializing in chic and elevated maternity clothing, offering products like maternity rompers and high-waisted midi skirts. Momanda differentiates itself by combining comfort and style, ensuring that pregnant women can maintain a fashionable appearance without sacrificing comfort. The brand primarily targets expectant mothers looking for stylish and comfortable maternity wear. Track Topic" [ref=f160e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/momanda
+                      - generic [ref=f160e480]:
+                        - generic [ref=f160e481]:
+                          - generic [ref=f160e483]: Momanda
+                          - generic [ref=f160e486]:
+                            - generic [ref=f160e487]:
+                              - generic [ref=f160e488]: 22.2K
+                              - generic [ref=f160e489]: Volume
+                            - generic [ref=f160e490]:
+                              - generic [ref=f160e491]: +1880%
+                              - generic [ref=f160e492]: Growth
+                        - generic [ref=f160e496]:
+                          - generic [ref=f160e497]: Brand specializing in chic and elevated maternity clothing, offering products like maternity rompers and high-waisted midi skirts. Momanda differentiates itself by combining comfort and style, ensuring that pregnant women can maintain a fashionable appearance without sacrificing comfort. The brand primarily targets expectant mothers looking for stylish and comfortable maternity wear.
+                          - generic [ref=f160e501]: Track Topic
+                  - link "Nuuly 550K Volume +1775% Growth Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly. Track Topic" [ref=f160e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nuuly
+                    - link "Nuuly 550K Volume +1775% Growth Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly. Track Topic" [ref=f160e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nuuly
+                      - generic [ref=f160e505]:
+                        - generic [ref=f160e506]:
+                          - generic [ref=f160e508]: Nuuly
+                          - generic [ref=f160e511]:
+                            - generic [ref=f160e512]:
+                              - generic [ref=f160e513]: 550K
+                              - generic [ref=f160e514]: Volume
+                            - generic [ref=f160e515]:
+                              - generic [ref=f160e516]: +1775%
+                              - generic [ref=f160e517]: Growth
+                        - generic [ref=f160e521]:
+                          - generic [ref=f160e522]: Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly.
+                          - generic [ref=f160e526]: Track Topic
+                  - link "Nivoda 18.1K Volume +1525% Growth Company focused on addressing inefficiencies in diamond trading by streamlining the sourcing process. Nivoda differentiates itself by helping businesses increase sales and margins while removing the operational burden of sourcing diamonds, regardless of the business's size or location. The primary target demographic includes jewelry retailers and diamond traders seeking to optimize their supply chain and improve profitability. Track Topic" [ref=f160e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nivoda
+                    - link "Nivoda 18.1K Volume +1525% Growth Company focused on addressing inefficiencies in diamond trading by streamlining the sourcing process. Nivoda differentiates itself by helping businesses increase sales and margins while removing the operational burden of sourcing diamonds, regardless of the business's size or location. The primary target demographic includes jewelry retailers and diamond traders seeking to optimize their supply chain and improve profitability. Track Topic" [ref=f160e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nivoda
+                      - generic [ref=f160e530]:
+                        - generic [ref=f160e531]:
+                          - generic [ref=f160e533]: Nivoda
+                          - generic [ref=f160e536]:
+                            - generic [ref=f160e537]:
+                              - generic [ref=f160e538]: 18.1K
+                              - generic [ref=f160e539]: Volume
+                            - generic [ref=f160e540]:
+                              - generic [ref=f160e541]: +1525%
+                              - generic [ref=f160e542]: Growth
+                        - generic [ref=f160e546]:
+                          - generic [ref=f160e547]: Company focused on addressing inefficiencies in diamond trading by streamlining the sourcing process. Nivoda differentiates itself by helping businesses increase sales and margins while removing the operational burden of sourcing diamonds, regardless of the business's size or location. The primary target demographic includes jewelry retailers and diamond traders seeking to optimize their supply chain and improve profitability.
+                          - generic [ref=f160e551]: Track Topic
+                  - link "Edikted 1.5M Volume +1467% Growth Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok. Track Topic" [ref=f160e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/edikted
+                    - link "Edikted 1.5M Volume +1467% Growth Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok. Track Topic" [ref=f160e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/edikted
+                      - generic [ref=f160e555]:
+                        - generic [ref=f160e556]:
+                          - generic [ref=f160e558]: Edikted
+                          - generic [ref=f160e561]:
+                            - generic [ref=f160e562]:
+                              - generic [ref=f160e563]: 1.5M
+                              - generic [ref=f160e564]: Volume
+                            - generic [ref=f160e565]:
+                              - generic [ref=f160e566]: +1467%
+                              - generic [ref=f160e567]: Growth
+                        - generic [ref=f160e571]:
+                          - generic [ref=f160e572]: Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok.
+                          - generic [ref=f160e576]: Track Topic
+                  - link "Jean paul gaultier le beau 165K Volume +1425% Growth This fragrance is characterized by its woody scent profile, featuring notes of bergamot, coconut wood, and tonka bean. It is renowned for its ultra-sexy masculine appeal and distinctive bottle design, setting it apart in the fragrance market. The product primarily targets men seeking a bold and unique scent experience. Track Topic" [ref=f160e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jean-paul-gaultier-le-beau
+                    - link "Jean paul gaultier le beau 165K Volume +1425% Growth This fragrance is characterized by its woody scent profile, featuring notes of bergamot, coconut wood, and tonka bean. It is renowned for its ultra-sexy masculine appeal and distinctive bottle design, setting it apart in the fragrance market. The product primarily targets men seeking a bold and unique scent experience. Track Topic" [ref=f160e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jean-paul-gaultier-le-beau
+                      - generic [ref=f160e580]:
+                        - generic [ref=f160e581]:
+                          - generic [ref=f160e583]: Jean paul gaultier le beau
+                          - generic [ref=f160e586]:
+                            - generic [ref=f160e587]:
+                              - generic [ref=f160e588]: 165K
+                              - generic [ref=f160e589]: Volume
+                            - generic [ref=f160e590]:
+                              - generic [ref=f160e591]: +1425%
+                              - generic [ref=f160e592]: Growth
+                        - generic [ref=f160e596]:
+                          - generic [ref=f160e597]: This fragrance is characterized by its woody scent profile, featuring notes of bergamot, coconut wood, and tonka bean. It is renowned for its ultra-sexy masculine appeal and distinctive bottle design, setting it apart in the fragrance market. The product primarily targets men seeking a bold and unique scent experience.
+                          - generic [ref=f160e601]: Track Topic
+                  - link "Spark Paws 27.1K Volume +1300% Growth The company specializes in pet products, particularly known for their stylish and functional pet apparel and accessories. They offer a range of products including dog harnesses, leashes, collars, and clothing designed to be both comfortable and fashionable for pets. The brand is popular among pet owners who are looking for high-quality and aesthetically pleasing products for their pets. Track Topic" [ref=f160e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spark-paws
+                    - link "Spark Paws 27.1K Volume +1300% Growth The company specializes in pet products, particularly known for their stylish and functional pet apparel and accessories. They offer a range of products including dog harnesses, leashes, collars, and clothing designed to be both comfortable and fashionable for pets. The brand is popular among pet owners who are looking for high-quality and aesthetically pleasing products for their pets. Track Topic" [ref=f160e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spark-paws
+                      - generic [ref=f160e605]:
+                        - generic [ref=f160e606]:
+                          - generic [ref=f160e608]: Spark Paws
+                          - generic [ref=f160e611]:
+                            - generic [ref=f160e612]:
+                              - generic [ref=f160e613]: 27.1K
+                              - generic [ref=f160e614]: Volume
+                            - generic [ref=f160e615]:
+                              - generic [ref=f160e616]: +1300%
+                              - generic [ref=f160e617]: Growth
+                        - generic [ref=f160e621]:
+                          - generic [ref=f160e622]: The company specializes in pet products, particularly known for their stylish and functional pet apparel and accessories. They offer a range of products including dog harnesses, leashes, collars, and clothing designed to be both comfortable and fashionable for pets. The brand is popular among pet owners who are looking for high-quality and aesthetically pleasing products for their pets.
+                          - generic [ref=f160e626]: Track Topic
+                  - link "Cotton Heritage 4.4K Volume +1100% Growth A mill-direct, WRAP-Certified company specializing in producing ethically made garments with superior printability. Cotton Heritage offers premium quality apparel blanks, differentiating itself through its commitment to ethical production practices and high standards of garment quality. The company's products are primarily targeted at businesses and individuals seeking high-quality, ethically produced apparel for printing and customization. Track Topic" [ref=f160e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cotton-heritage
+                    - link "Cotton Heritage 4.4K Volume +1100% Growth A mill-direct, WRAP-Certified company specializing in producing ethically made garments with superior printability. Cotton Heritage offers premium quality apparel blanks, differentiating itself through its commitment to ethical production practices and high standards of garment quality. The company's products are primarily targeted at businesses and individuals seeking high-quality, ethically produced apparel for printing and customization. Track Topic" [ref=f160e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cotton-heritage
+                      - generic [ref=f160e630]:
+                        - generic [ref=f160e631]:
+                          - generic [ref=f160e633]: Cotton Heritage
+                          - generic [ref=f160e636]:
+                            - generic [ref=f160e637]:
+                              - generic [ref=f160e638]: 4.4K
+                              - generic [ref=f160e639]: Volume
+                            - generic [ref=f160e640]:
+                              - generic [ref=f160e641]: +1100%
+                              - generic [ref=f160e642]: Growth
+                        - generic [ref=f160e646]:
+                          - generic [ref=f160e647]: A mill-direct, WRAP-Certified company specializing in producing ethically made garments with superior printability. Cotton Heritage offers premium quality apparel blanks, differentiating itself through its commitment to ethical production practices and high standards of garment quality. The company's products are primarily targeted at businesses and individuals seeking high-quality, ethically produced apparel for printing and customization.
+                          - generic [ref=f160e651]: Track Topic
+                  - link "adidas Essentials 8.1K Volume +1100% Growth The adidas Essentials collection features clothes and shoes designed for comfort and performance. This collection includes sporty and stylish basics that cater to both your look and lifestyle, offering versatile options for everyday wear. The target demographic for adidas Essentials includes individuals seeking functional yet fashionable athletic wear for casual and active use. Track Topic" [ref=f160e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/adidas-essentials
+                    - link "adidas Essentials 8.1K Volume +1100% Growth The adidas Essentials collection features clothes and shoes designed for comfort and performance. This collection includes sporty and stylish basics that cater to both your look and lifestyle, offering versatile options for everyday wear. The target demographic for adidas Essentials includes individuals seeking functional yet fashionable athletic wear for casual and active use. Track Topic" [ref=f160e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/adidas-essentials
+                      - generic [ref=f160e655]:
+                        - generic [ref=f160e656]:
+                          - generic [ref=f160e658]: adidas Essentials
+                          - generic [ref=f160e661]:
+                            - generic [ref=f160e662]:
+                              - generic [ref=f160e663]: 8.1K
+                              - generic [ref=f160e664]: Volume
+                            - generic [ref=f160e665]:
+                              - generic [ref=f160e666]: +1100%
+                              - generic [ref=f160e667]: Growth
+                        - generic [ref=f160e671]:
+                          - generic [ref=f160e672]: The adidas Essentials collection features clothes and shoes designed for comfort and performance. This collection includes sporty and stylish basics that cater to both your look and lifestyle, offering versatile options for everyday wear. The target demographic for adidas Essentials includes individuals seeking functional yet fashionable athletic wear for casual and active use.
+                          - generic [ref=f160e676]: Track Topic
+                  - link "Adornia 2.4K Volume +1075% Growth Jewelry brand launched in 2012 by Mo as a home-based business, initially selling through trunk shows at various venues. Adornia specializes in trendy, high-quality, and affordable fashion jewelry, aiming to empower individuals through its unique designs. The brand primarily targets fashion-conscious individuals seeking stylish and affordable jewelry options. Track Topic" [ref=f160e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/adornia
+                    - link "Adornia 2.4K Volume +1075% Growth Jewelry brand launched in 2012 by Mo as a home-based business, initially selling through trunk shows at various venues. Adornia specializes in trendy, high-quality, and affordable fashion jewelry, aiming to empower individuals through its unique designs. The brand primarily targets fashion-conscious individuals seeking stylish and affordable jewelry options. Track Topic" [ref=f160e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/adornia
+                      - generic [ref=f160e680]:
+                        - generic [ref=f160e681]:
+                          - generic [ref=f160e683]: Adornia
+                          - generic [ref=f160e686]:
+                            - generic [ref=f160e687]:
+                              - generic [ref=f160e688]: 2.4K
+                              - generic [ref=f160e689]: Volume
+                            - generic [ref=f160e690]:
+                              - generic [ref=f160e691]: +1075%
+                              - generic [ref=f160e692]: Growth
+                        - generic [ref=f160e696]:
+                          - generic [ref=f160e697]: Jewelry brand launched in 2012 by Mo as a home-based business, initially selling through trunk shows at various venues. Adornia specializes in trendy, high-quality, and affordable fashion jewelry, aiming to empower individuals through its unique designs. The brand primarily targets fashion-conscious individuals seeking stylish and affordable jewelry options.
+                          - generic [ref=f160e701]: Track Topic
+                  - link "Saguaro shoes 33.1K Volume +1040% Growth Saguaro is a footwear brand specializing in barefoot and minimalist shoes designed to promote natural foot movement and comfort. Their product line includes various styles such as classic barefoot shoes, casual designs, water shoes, and sandals for men, women, and children, emphasizing flexibility and a close-to-the-ground feel. Saguaro primarily caters to individuals seeking footwear that supports a natural walking experience, including outdoor enthusiasts, athletes, and those interested in foot health and minimalist lifestyles. Track Topic" [ref=f160e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/saguaro-shoes-bzQPn9ub
+                    - link "Saguaro shoes 33.1K Volume +1040% Growth Saguaro is a footwear brand specializing in barefoot and minimalist shoes designed to promote natural foot movement and comfort. Their product line includes various styles such as classic barefoot shoes, casual designs, water shoes, and sandals for men, women, and children, emphasizing flexibility and a close-to-the-ground feel. Saguaro primarily caters to individuals seeking footwear that supports a natural walking experience, including outdoor enthusiasts, athletes, and those interested in foot health and minimalist lifestyles. Track Topic" [ref=f160e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/saguaro-shoes-bzQPn9ub
+                      - generic [ref=f160e705]:
+                        - generic [ref=f160e706]:
+                          - generic [ref=f160e708]: Saguaro shoes
+                          - generic [ref=f160e711]:
+                            - generic [ref=f160e712]:
+                              - generic [ref=f160e713]: 33.1K
+                              - generic [ref=f160e714]: Volume
+                            - generic [ref=f160e715]:
+                              - generic [ref=f160e716]: +1040%
+                              - generic [ref=f160e717]: Growth
+                        - generic [ref=f160e721]:
+                          - generic [ref=f160e722]: Saguaro is a footwear brand specializing in barefoot and minimalist shoes designed to promote natural foot movement and comfort. Their product line includes various styles such as classic barefoot shoes, casual designs, water shoes, and sandals for men, women, and children, emphasizing flexibility and a close-to-the-ground feel. Saguaro primarily caters to individuals seeking footwear that supports a natural walking experience, including outdoor enthusiasts, athletes, and those interested in foot health and minimalist lifestyles.
+                          - generic [ref=f160e726]: Track Topic
+                  - link "Truewerk 74K Volume +1020% Growth Clothing company founded in 2014 in Denver, Colorado, specializing in comfortable and environmentally friendly workwear. Truewerk differentiates itself by using clean, natural, and recycled materials to produce a wide range of products, starting from a four-piece winter collection to nearly 60 items designed for various types of work. The brand primarily targets professionals in demanding work environments who prioritize comfort, durability, and sustainability in their clothing choices. Track Topic" [ref=f160e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/truewerk
+                    - link "Truewerk 74K Volume +1020% Growth Clothing company founded in 2014 in Denver, Colorado, specializing in comfortable and environmentally friendly workwear. Truewerk differentiates itself by using clean, natural, and recycled materials to produce a wide range of products, starting from a four-piece winter collection to nearly 60 items designed for various types of work. The brand primarily targets professionals in demanding work environments who prioritize comfort, durability, and sustainability in their clothing choices. Track Topic" [ref=f160e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/truewerk
+                      - generic [ref=f160e730]:
+                        - generic [ref=f160e731]:
+                          - generic [ref=f160e733]: Truewerk
+                          - generic [ref=f160e736]:
+                            - generic [ref=f160e737]:
+                              - generic [ref=f160e738]: 74K
+                              - generic [ref=f160e739]: Volume
+                            - generic [ref=f160e740]:
+                              - generic [ref=f160e741]: +1020%
+                              - generic [ref=f160e742]: Growth
+                        - generic [ref=f160e746]:
+                          - generic [ref=f160e747]: Clothing company founded in 2014 in Denver, Colorado, specializing in comfortable and environmentally friendly workwear. Truewerk differentiates itself by using clean, natural, and recycled materials to produce a wide range of products, starting from a four-piece winter collection to nearly 60 items designed for various types of work. The brand primarily targets professionals in demanding work environments who prioritize comfort, durability, and sustainability in their clothing choices.
+                          - generic [ref=f160e751]: Track Topic
+                  - link "Vivaia 246K Volume +1017% Growth Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear. Track Topic" [ref=f160e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vivaia
+                    - link "Vivaia 246K Volume +1017% Growth Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear. Track Topic" [ref=f160e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vivaia
+                      - generic [ref=f160e755]:
+                        - generic [ref=f160e756]:
+                          - generic [ref=f160e758]: Vivaia
+                          - generic [ref=f160e761]:
+                            - generic [ref=f160e762]:
+                              - generic [ref=f160e763]: 246K
+                              - generic [ref=f160e764]: Volume
+                            - generic [ref=f160e765]:
+                              - generic [ref=f160e766]: +1017%
+                              - generic [ref=f160e767]: Growth
+                        - generic [ref=f160e771]:
+                          - generic [ref=f160e772]: Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear.
+                          - generic [ref=f160e776]: Track Topic
+                  - link "MUSINSA 201K Volume +1011% Growth A prominent fashion brand and retailer based in Seoul, South Korea, founded in 2001. It operates as an online shopping mall, fashion magazine, and online promotion service, while also incubating smaller brands and offering its own fashion line. The company primarily targets fashion-conscious consumers and e-commerce shoppers, with a significant presence both online and offline, particularly in the Hongdae area of Seoul. Track Topic" [ref=f160e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/musinsa
+                    - link "MUSINSA 201K Volume +1011% Growth A prominent fashion brand and retailer based in Seoul, South Korea, founded in 2001. It operates as an online shopping mall, fashion magazine, and online promotion service, while also incubating smaller brands and offering its own fashion line. The company primarily targets fashion-conscious consumers and e-commerce shoppers, with a significant presence both online and offline, particularly in the Hongdae area of Seoul. Track Topic" [ref=f160e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/musinsa
+                      - generic [ref=f160e780]:
+                        - generic [ref=f160e781]:
+                          - generic [ref=f160e783]: MUSINSA
+                          - generic [ref=f160e786]:
+                            - generic [ref=f160e787]:
+                              - generic [ref=f160e788]: 201K
+                              - generic [ref=f160e789]: Volume
+                            - generic [ref=f160e790]:
+                              - generic [ref=f160e791]: +1011%
+                              - generic [ref=f160e792]: Growth
+                        - generic [ref=f160e796]:
+                          - generic [ref=f160e797]: A prominent fashion brand and retailer based in Seoul, South Korea, founded in 2001. It operates as an online shopping mall, fashion magazine, and online promotion service, while also incubating smaller brands and offering its own fashion line. The company primarily targets fashion-conscious consumers and e-commerce shoppers, with a significant presence both online and offline, particularly in the Hongdae area of Seoul.
+                          - generic [ref=f160e801]: Track Topic
+                  - link "StrapsCo 22.2K Volume +925% Growth An ecommerce startup specializing in premium watch bands and watch parts for high-end timepieces. The company sources products from distributors and manufactures its own, offering a variety of watch bands including leather and metal options, aiming to become the largest online watch band retailer. StrapsCo primarily targets watch enthusiasts and owners of high-end timepieces seeking quality and variety in watch accessories. Track Topic" [ref=f160e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/strapsco
+                    - link "StrapsCo 22.2K Volume +925% Growth An ecommerce startup specializing in premium watch bands and watch parts for high-end timepieces. The company sources products from distributors and manufactures its own, offering a variety of watch bands including leather and metal options, aiming to become the largest online watch band retailer. StrapsCo primarily targets watch enthusiasts and owners of high-end timepieces seeking quality and variety in watch accessories. Track Topic" [ref=f160e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/strapsco
+                      - generic [ref=f160e805]:
+                        - generic [ref=f160e806]:
+                          - generic [ref=f160e808]: StrapsCo
+                          - generic [ref=f160e811]:
+                            - generic [ref=f160e812]:
+                              - generic [ref=f160e813]: 22.2K
+                              - generic [ref=f160e814]: Volume
+                            - generic [ref=f160e815]:
+                              - generic [ref=f160e816]: +925%
+                              - generic [ref=f160e817]: Growth
+                        - generic [ref=f160e821]:
+                          - generic [ref=f160e822]: An ecommerce startup specializing in premium watch bands and watch parts for high-end timepieces. The company sources products from distributors and manufactures its own, offering a variety of watch bands including leather and metal options, aiming to become the largest online watch band retailer. StrapsCo primarily targets watch enthusiasts and owners of high-end timepieces seeking quality and variety in watch accessories.
+                          - generic [ref=f160e826]: Track Topic
+                  - link "Underoutfit 33.1K Volume +757% Growth Company founded in 2020 that specializes in fashionable and affordable clothing. The company designs and fits its products in New York City and partners with ethical factories around the world, using high-quality materials to ensure both style and sustainability. Underoutfit primarily targets fashion-conscious consumers looking for affordable yet stylish clothing options made with ethical practices. Track Topic" [ref=f160e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/underoutfit
+                    - link "Underoutfit 33.1K Volume +757% Growth Company founded in 2020 that specializes in fashionable and affordable clothing. The company designs and fits its products in New York City and partners with ethical factories around the world, using high-quality materials to ensure both style and sustainability. Underoutfit primarily targets fashion-conscious consumers looking for affordable yet stylish clothing options made with ethical practices. Track Topic" [ref=f160e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/underoutfit
+                      - generic [ref=f160e830]:
+                        - generic [ref=f160e831]:
+                          - generic [ref=f160e833]: Underoutfit
+                          - generic [ref=f160e836]:
+                            - generic [ref=f160e837]:
+                              - generic [ref=f160e838]: 33.1K
+                              - generic [ref=f160e839]: Volume
+                            - generic [ref=f160e840]:
+                              - generic [ref=f160e841]: +757%
+                              - generic [ref=f160e842]: Growth
+                        - generic [ref=f160e846]:
+                          - generic [ref=f160e847]: Company founded in 2020 that specializes in fashionable and affordable clothing. The company designs and fits its products in New York City and partners with ethical factories around the world, using high-quality materials to ensure both style and sustainability. Underoutfit primarily targets fashion-conscious consumers looking for affordable yet stylish clothing options made with ethical practices.
+                          - generic [ref=f160e851]: Track Topic
+                  - link "LTK 165K Volume +756% Growth Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content. Track Topic" [ref=f160e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ltk
+                    - link "LTK 165K Volume +756% Growth Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content. Track Topic" [ref=f160e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ltk
+                      - generic [ref=f160e855]:
+                        - generic [ref=f160e856]:
+                          - generic [ref=f160e858]: LTK
+                          - generic [ref=f160e861]:
+                            - generic [ref=f160e862]:
+                              - generic [ref=f160e863]: 165K
+                              - generic [ref=f160e864]: Volume
+                            - generic [ref=f160e865]:
+                              - generic [ref=f160e866]: +756%
+                              - generic [ref=f160e867]: Growth
+                        - generic [ref=f160e871]:
+                          - generic [ref=f160e872]: Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content.
+                          - generic [ref=f160e876]: Track Topic
+                  - link "Satisfy running 74K Volume +700% Growth Satisfy Running is a brand that designs and prototypes all its products in a creative studio in Paris, focusing on essentialism in its design philosophy. The brand develops its fabrics in France, Switzerland, Italy, and Japan, and produces its collections in Europe to ensure quality and sustainability, distinguishing itself with iconic running shorts and high-quality running apparel. Satisfy Running primarily targets runners and athletes who value premium, sustainable, and well-designed sportswear. Track Topic" [ref=f160e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/satisfy-running
+                    - link "Satisfy running 74K Volume +700% Growth Satisfy Running is a brand that designs and prototypes all its products in a creative studio in Paris, focusing on essentialism in its design philosophy. The brand develops its fabrics in France, Switzerland, Italy, and Japan, and produces its collections in Europe to ensure quality and sustainability, distinguishing itself with iconic running shorts and high-quality running apparel. Satisfy Running primarily targets runners and athletes who value premium, sustainable, and well-designed sportswear. Track Topic" [ref=f160e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/satisfy-running
+                      - generic [ref=f160e880]:
+                        - generic [ref=f160e881]:
+                          - generic [ref=f160e883]: Satisfy running
+                          - generic [ref=f160e886]:
+                            - generic [ref=f160e887]:
+                              - generic [ref=f160e888]: 74K
+                              - generic [ref=f160e889]: Volume
+                            - generic [ref=f160e890]:
+                              - generic [ref=f160e891]: +700%
+                              - generic [ref=f160e892]: Growth
+                        - generic [ref=f160e896]:
+                          - generic [ref=f160e897]: Satisfy Running is a brand that designs and prototypes all its products in a creative studio in Paris, focusing on essentialism in its design philosophy. The brand develops its fabrics in France, Switzerland, Italy, and Japan, and produces its collections in Europe to ensure quality and sustainability, distinguishing itself with iconic running shorts and high-quality running apparel. Satisfy Running primarily targets runners and athletes who value premium, sustainable, and well-designed sportswear.
+                          - generic [ref=f160e901]: Track Topic
+                  - link "Bumpsuit 14.8K Volume +571% Growth Maternity brand that focuses on redefining pregnancy style with its range of products. The brand offers buttery soft, double-lined silhouettes designed to provide comfort and style for expecting mothers, including full jersey bodysuits, maternity lounge pants, and off-the-shoulder soft mesh dresses. Bumpsuit primarily targets pregnant women seeking stylish and comfortable clothing options. Track Topic" [ref=f160e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bumpsuit
+                    - link "Bumpsuit 14.8K Volume +571% Growth Maternity brand that focuses on redefining pregnancy style with its range of products. The brand offers buttery soft, double-lined silhouettes designed to provide comfort and style for expecting mothers, including full jersey bodysuits, maternity lounge pants, and off-the-shoulder soft mesh dresses. Bumpsuit primarily targets pregnant women seeking stylish and comfortable clothing options. Track Topic" [ref=f160e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bumpsuit
+                      - generic [ref=f160e905]:
+                        - generic [ref=f160e906]:
+                          - generic [ref=f160e908]: Bumpsuit
+                          - generic [ref=f160e911]:
+                            - generic [ref=f160e912]:
+                              - generic [ref=f160e913]: 14.8K
+                              - generic [ref=f160e914]: Volume
+                            - generic [ref=f160e915]:
+                              - generic [ref=f160e916]: +571%
+                              - generic [ref=f160e917]: Growth
+                        - generic [ref=f160e921]:
+                          - generic [ref=f160e922]: Maternity brand that focuses on redefining pregnancy style with its range of products. The brand offers buttery soft, double-lined silhouettes designed to provide comfort and style for expecting mothers, including full jersey bodysuits, maternity lounge pants, and off-the-shoulder soft mesh dresses. Bumpsuit primarily targets pregnant women seeking stylish and comfortable clothing options.
+                          - generic [ref=f160e926]: Track Topic
+                  - link "Extreme cashmere 14.8K Volume +567% Growth Brand offering high-quality cashmere clothing with minimalist and timeless designs. Their product range includes sweaters and jumpers, often blended with materials like cotton and spandex, providing both comfort and durability. The brand primarily targets fashion-conscious individuals seeking luxurious yet versatile wardrobe staples. Track Topic" [ref=f160e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/extreme-cashmere
+                    - link "Extreme cashmere 14.8K Volume +567% Growth Brand offering high-quality cashmere clothing with minimalist and timeless designs. Their product range includes sweaters and jumpers, often blended with materials like cotton and spandex, providing both comfort and durability. The brand primarily targets fashion-conscious individuals seeking luxurious yet versatile wardrobe staples. Track Topic" [ref=f160e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/extreme-cashmere
+                      - generic [ref=f160e930]:
+                        - generic [ref=f160e931]:
+                          - generic [ref=f160e933]: Extreme cashmere
+                          - generic [ref=f160e936]:
+                            - generic [ref=f160e937]:
+                              - generic [ref=f160e938]: 14.8K
+                              - generic [ref=f160e939]: Volume
+                            - generic [ref=f160e940]:
+                              - generic [ref=f160e941]: +567%
+                              - generic [ref=f160e942]: Growth
+                        - generic [ref=f160e946]:
+                          - generic [ref=f160e947]: Brand offering high-quality cashmere clothing with minimalist and timeless designs. Their product range includes sweaters and jumpers, often blended with materials like cotton and spandex, providing both comfort and durability. The brand primarily targets fashion-conscious individuals seeking luxurious yet versatile wardrobe staples.
+                          - generic [ref=f160e951]: Track Topic
+                  - link "X-Large 450K Volume +550% Growth American streetwear brand and clothing store based in Los Angeles, California, founded in 1991 by Eli Bonerz and Adam Silverman. Known for its bold graphics and urban style, X-Large has expanded its presence to cities like New York City, Tokyo, Seattle, and Toronto, differentiating itself with a blend of hip-hop and skate culture influences. The brand primarily targets young, fashion-forward individuals who are interested in streetwear and urban fashion trends. Track Topic" [ref=f160e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/x-large
+                    - link "X-Large 450K Volume +550% Growth American streetwear brand and clothing store based in Los Angeles, California, founded in 1991 by Eli Bonerz and Adam Silverman. Known for its bold graphics and urban style, X-Large has expanded its presence to cities like New York City, Tokyo, Seattle, and Toronto, differentiating itself with a blend of hip-hop and skate culture influences. The brand primarily targets young, fashion-forward individuals who are interested in streetwear and urban fashion trends. Track Topic" [ref=f160e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/x-large
+                      - generic [ref=f160e955]:
+                        - generic [ref=f160e956]:
+                          - generic [ref=f160e958]: X-Large
+                          - generic [ref=f160e961]:
+                            - generic [ref=f160e962]:
+                              - generic [ref=f160e963]: 450K
+                              - generic [ref=f160e964]: Volume
+                            - generic [ref=f160e965]:
+                              - generic [ref=f160e966]: +550%
+                              - generic [ref=f160e967]: Growth
+                        - generic [ref=f160e971]:
+                          - generic [ref=f160e972]: American streetwear brand and clothing store based in Los Angeles, California, founded in 1991 by Eli Bonerz and Adam Silverman. Known for its bold graphics and urban style, X-Large has expanded its presence to cities like New York City, Tokyo, Seattle, and Toronto, differentiating itself with a blend of hip-hop and skate culture influences. The brand primarily targets young, fashion-forward individuals who are interested in streetwear and urban fashion trends.
+                          - generic [ref=f160e976]: Track Topic
+                  - link "Brunt workwear 60.5K Volume +544% Growth Company specializing in durable and comfortable work boots designed for demanding work environments. Brunt workwear differentiates itself by offering high-quality products such as The Marin and The Bolduc, which are available in both Comp Toe and Soft Toe variants, and are well-reviewed for their performance and comfort. The primary target demographic includes construction workers, tradespeople, and individuals requiring reliable and comfortable footwear for physically demanding jobs. Track Topic" [ref=f160e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/brunt-workwear
+                    - link "Brunt workwear 60.5K Volume +544% Growth Company specializing in durable and comfortable work boots designed for demanding work environments. Brunt workwear differentiates itself by offering high-quality products such as The Marin and The Bolduc, which are available in both Comp Toe and Soft Toe variants, and are well-reviewed for their performance and comfort. The primary target demographic includes construction workers, tradespeople, and individuals requiring reliable and comfortable footwear for physically demanding jobs. Track Topic" [ref=f160e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/brunt-workwear
+                      - generic [ref=f160e980]:
+                        - generic [ref=f160e981]:
+                          - generic [ref=f160e983]: Brunt workwear
+                          - generic [ref=f160e986]:
+                            - generic [ref=f160e987]:
+                              - generic [ref=f160e988]: 60.5K
+                              - generic [ref=f160e989]: Volume
+                            - generic [ref=f160e990]:
+                              - generic [ref=f160e991]: +544%
+                              - generic [ref=f160e992]: Growth
+                        - generic [ref=f160e996]:
+                          - generic [ref=f160e997]: Company specializing in durable and comfortable work boots designed for demanding work environments. Brunt workwear differentiates itself by offering high-quality products such as The Marin and The Bolduc, which are available in both Comp Toe and Soft Toe variants, and are well-reviewed for their performance and comfort. The primary target demographic includes construction workers, tradespeople, and individuals requiring reliable and comfortable footwear for physically demanding jobs.
+                          - generic [ref=f160e1001]: Track Topic
+                - generic [ref=f160e1003]:
+                  - generic [ref=f160e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f160e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/fashion-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f160e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/fashion-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f160e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/fashion-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f160e1008]
+              - contentinfo [ref=f160e1010]:
+                - paragraph [ref=f160e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f159e39]:
+          - list "유용한 링크" [ref=f159e41]:
+            - listitem [ref=f159e42]:
+              - link "쿠키 설정" [ref=f159e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f159e44]:
+              - link "법률 정보" [ref=f159e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f159e46]:
+              - link "문의하기" [ref=f159e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f159e48] [cursor=pointer]
+        - contentinfo [ref=f159e53]:
+          - generic [ref=f159e54]:
+            - generic [ref=f159e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f159e56]
+              - paragraph [ref=f159e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f159e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f159e59]:
+              - generic [ref=f159e60]:
+                - paragraph [ref=f159e61]: Semrush
+                - list [ref=f159e62]:
+                  - listitem [ref=f159e63]:
+                    - link "Semrush One" [ref=f159e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f159e65]:
+                    - link "기능" [ref=f159e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f159e67]:
+                    - link "가격" [ref=f159e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f159e69]:
+                    - link "Semrush 비교" [ref=f159e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f159e71]:
+                    - link "성공사례" [ref=f159e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f159e73]:
+                    - link "통계 자료 및 수치" [ref=f159e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f159e75]:
+                    - link "제휴 프로그램" [ref=f159e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f159e77]:
+                - paragraph [ref=f159e78]: 추가 도구
+                - list [ref=f159e79]:
+                  - listitem [ref=f159e80]:
+                    - link "엔터프라이즈 SEO" [ref=f159e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f159e82]:
+                    - link "엔터프라이즈 AIO" [ref=f159e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f159e84]:
+                    - link "엔터프라이즈 SI" [ref=f159e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f159e86]:
+                    - link "Insights24" [ref=f159e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f159e88]:
+                    - link "Mfour" [ref=f159e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f159e90]:
+                    - link "App Center" [ref=f159e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f159e92]:
+                    - link "상위 웹사이트" [ref=f159e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f159e94]:
+                    - link "무료 도구" [ref=f159e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f159e96]:
+                    - link "Sensor" [ref=f159e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f159e98]:
+                - paragraph [ref=f159e99]: 회사
+                - list [ref=f159e100]:
+                  - listitem [ref=f159e101]:
+                    - link "회사 정보" [ref=f159e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f159e103]:
+                    - link "뉴스" [ref=f159e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f159e105]:
+                    - link "지원 가능 직무" [ref=f159e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f159e107]:
+                    - link "파트너" [ref=f159e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f159e109]:
+                    - link "Semrush Select" [ref=f159e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f159e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f159e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f159e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f159e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f159e115]:
+                    - link "문의하기" [ref=f159e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f159e117]:
+                - generic [ref=f159e118]:
+                  - paragraph [ref=f159e119]: 지원
+                  - list [ref=f159e120]:
+                    - listitem [ref=f159e121]:
+                      - link "지식 베이스" [ref=f159e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f159e123]:
+                      - link "아카데미" [ref=f159e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f159e125]:
+                      - link "Semrush API" [ref=f159e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f159e127]:
+                  - paragraph [ref=f159e128]: 업계 뉴스
+                  - list [ref=f159e129]:
+                    - listitem [ref=f159e130]:
+                      - link "Semrush 블로그" [ref=f159e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f159e132]:
+                      - link "웨비나" [ref=f159e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f159e134]:
+                      - link "앰배서더 프로그램" [ref=f159e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f159e136]:
+              - list [ref=f159e137]:
+                - listitem [ref=f159e138]:
+                  - link "Semrush linkedin" [ref=f159e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f159e140]:
+                  - link "Semrush instagram" [ref=f159e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f159e142]:
+                  - link "Semrush tiktok" [ref=f159e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f159e144]:
+                  - link "Semrush youtube" [ref=f159e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f159e146]:
+                  - link "Semrush facebook" [ref=f159e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f159e148]:
+                  - link "Semrush twitter" [ref=f159e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f159e150]:
+                - link "Adobe" [ref=f159e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f159e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f159e154]:
+              - listitem [ref=f159e155]:
+                - link "개인정보처리방침" [ref=f159e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f159e157]:
+                - link "서비스 약관" [ref=f159e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f159e159]:
+                - link "쿠키 설정" [ref=f159e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f159e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f159e164]:
+    
+  - button "Open Intercom Messenger" [ref=f159e165] [cursor=pointer]:
+    - img [ref=f159e167]
+    - generic:
+      - img

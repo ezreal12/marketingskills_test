@@ -1,0 +1,337 @@
+- generic [active] [ref=f1280e1]:
+  - generic [ref=f1280e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1280e4]
+    - generic [ref=f1280e5]:
+      - main [ref=f1280e6]:
+        - generic [ref=f1280e8]:
+          - generic [ref=f1280e10]:
+            - generic [ref=f1280e11]:
+              - link "Go to Semrush home" [ref=f1280e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1280e13]
+              - navigation [ref=f1280e15]:
+                - link "My apps" [ref=f1280e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1280e18]: My apps
+                - link "Store" [ref=f1280e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1280e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1280e22]:
+              - link "Exploding Topics" [ref=f1280e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1280e25]: Exploding Topics
+            - generic [ref=f1280e26]:
+              - link "User manual" [ref=f1280e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1280e28]:
+                  - img
+                  - generic [ref=f1280e29]: User manual
+              - button "Send feedback" [ref=f1280e30] [cursor=pointer]:
+                - generic [ref=f1280e31]:
+                  - img
+                  - generic [ref=f1280e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1280e33] [cursor=pointer]:
+                - img [ref=f1280e35]
+          - iframe [ref=f1280e38]:
+            - generic [ref=f1281e81]:
+              - generic [ref=f1281e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1281e83]:
+                  - link [ref=f1281e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1281e85]
+                  - link "Dashboard" [ref=f1281e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1281e105]
+                    - generic [ref=f1281e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1281e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1281e112]
+                    - generic [ref=f1281e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1281e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1281e123]
+                    - generic [ref=f1281e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1281e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1281e131]
+                    - generic [ref=f1281e135]: TikTok Insights
+                    - generic [ref=f1281e136]: BETA
+                  - link "Trend Analysis" [ref=f1281e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1281e139]
+                    - generic [ref=f1281e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f1281e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1281e146]
+                    - generic [ref=f1281e149]: Trending Startups
+                  - link "Trending Products" [ref=f1281e150] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1281e152]
+                    - generic [ref=f1281e159]: Trending Products
+                  - link "Meta Trends" [ref=f1281e160] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1281e162]
+                    - generic [ref=f1281e166]: Meta Trends
+                    - img [ref=f1281e167]
+                  - link "Reports Library" [ref=f1281e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1281e171]
+                    - generic [ref=f1281e178]: Reports Library
+                  - link "API Access" [ref=f1281e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1281e181]
+                    - generic [ref=f1281e185]: API Access
+              - generic [ref=f1281e186]:
+                - generic [ref=f1281e187]:
+                  - link "All Meta Trends" [ref=f1281e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                  - generic [ref=f1281e189]: /
+                  - generic [ref=f1281e190]: The Smart Kitchen Revolution
+                - generic [ref=f1281e191]:
+                  - text: The Smart Kitchen Revolution
+                  - generic [ref=f1281e192]:
+                    - generic [ref=f1281e197]:
+                      - generic [ref=f1281e198]: Inner Ring
+                      - img [ref=f1281e200]
+                    - generic [ref=f1281e203]:
+                      - generic [ref=f1281e204]: Outer Ring
+                      - img [ref=f1281e206]
+                - generic [ref=f1281e208]:
+                  - generic [ref=f1281e209]:
+                    - generic [ref=f1281e210]:
+                      - generic [ref=f1281e212]: Background & Analysis
+                      - generic [ref=f1281e213]:
+                        - paragraph [ref=f1281e214]: Smart ovens, refrigerators, air fryers, coffee makers, and countertop cooking systems are increasingly equipped with Wi-Fi connectivity, AI-powered cooking assistance, and app-based controls.
+                        - paragraph [ref=f1281e215]: In 2025, the global smart kitchen appliance market is estimated to exceed $35B, fueled by demand for energy efficiency and time-saving meal preparation. Brands like Samsung, LG, and Ninja are expanding their smart appliance ecosystems, while startups are introducing AI-guided cooking devices and automated meal systems.
+                        - paragraph [ref=f1281e216]: Consumer interest is also being driven by integration with voice assistants and smart home platforms. Air fryers alone saw double-digit annual sales growth over the past three years, highlighting continued demand for multifunctional kitchen technology that simplifies everyday cooking.
+                      - button "Read More" [ref=f1281e217] [cursor=pointer]:
+                        - generic [ref=f1281e218]: Read More
+                        - img [ref=f1281e220]
+                    - generic [ref=f1281e223]:
+                      - generic [ref=f1281e225]: Related Meta Trends
+                      - generic [ref=f1281e226]:
+                        - generic [ref=f1281e227]:
+                          - link "Home Office Perfection" [ref=f1281e228] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/home-office-perfection
+                            - heading "Home Office Perfection" [level=4] [ref=f1281e229]
+                          - link "View Trend" [ref=f1281e230] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/home-office-perfection
+                            - generic [ref=f1281e231]: View Trend
+                            - img [ref=f1281e232]
+                        - generic [ref=f1281e234]:
+                          - link "Sustainable Home Finds" [ref=f1281e235] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/sustainable-home-finds
+                            - heading "Sustainable Home Finds" [level=4] [ref=f1281e236]
+                          - link "View Trend" [ref=f1281e237] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/sustainable-home-finds
+                            - generic [ref=f1281e238]: View Trend
+                            - img [ref=f1281e239]
+                        - generic [ref=f1281e241]:
+                          - link "Home Decor" [ref=f1281e242] [cursor=pointer]:
+                            - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/home-decor "
+                            - heading "Home Decor" [level=4] [ref=f1281e243]
+                          - link "View Trend" [ref=f1281e244] [cursor=pointer]:
+                            - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/home-decor "
+                            - generic [ref=f1281e245]: View Trend
+                            - img [ref=f1281e246]
+                  - generic [ref=f1281e250]:
+                    - img
+                    - generic [ref=f1281e251]:
+                      - generic [ref=f1281e252]: The Smart Kitchen Revolution
+                      - generic [ref=f1281e253]:
+                        - generic [ref=f1281e255] [cursor=pointer]: AI microwave
+                        - generic [ref=f1281e257] [cursor=pointer]: AI dishwasher
+                        - generic [ref=f1281e259] [cursor=pointer]: Smart Oven Air Fryer
+                        - generic [ref=f1281e261] [cursor=pointer]: Smart food processor
+                        - generic [ref=f1281e263] [cursor=pointer]: Robot cooker
+                        - generic [ref=f1281e265] [cursor=pointer]: Smart Sous Vide
+                        - generic [ref=f1281e267] [cursor=pointer]: Ai Fridge
+                        - generic [ref=f1281e269] [cursor=pointer]: Connected air fryer
+                        - generic [ref=f1281e271] [cursor=pointer]: Smart coffee maker
+                        - generic [ref=f1281e273] [cursor=pointer]: Smart Pressure Cooker
+                        - generic [ref=f1281e275] [cursor=pointer]: Smart oven
+                      - generic [ref=f1281e276]:
+                        - generic [ref=f1281e278] [cursor=pointer]: AI Air Fryer
+                        - generic [ref=f1281e280] [cursor=pointer]: Smart Blender
+                        - generic [ref=f1281e282] [cursor=pointer]: AI vacuum
+                        - generic [ref=f1281e284] [cursor=pointer]: Smart Milk Frother
+                        - generic [ref=f1281e286] [cursor=pointer]: Smart trash cans
+                        - generic [ref=f1281e288] [cursor=pointer]: AI Oven
+                        - generic [ref=f1281e290] [cursor=pointer]: Smart dishwasher
+                        - generic [ref=f1281e292] [cursor=pointer]: Smart Dehydrator
+                        - generic [ref=f1281e294] [cursor=pointer]: Smart cutting board
+                        - generic [ref=f1281e296] [cursor=pointer]: Smart mug
+                        - generic [ref=f1281e298] [cursor=pointer]: Self Cleaning Blender
+              - contentinfo [ref=f1281e299]:
+                - paragraph [ref=f1281e300]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1280e39]:
+          - list "유용한 링크" [ref=f1280e41]:
+            - listitem [ref=f1280e42]:
+              - link "쿠키 설정" [ref=f1280e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1280e44]:
+              - link "법률 정보" [ref=f1280e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1280e46]:
+              - link "문의하기" [ref=f1280e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1280e48] [cursor=pointer]
+        - contentinfo [ref=f1280e53]:
+          - generic [ref=f1280e54]:
+            - generic [ref=f1280e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1280e56]
+              - paragraph [ref=f1280e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1280e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1280e59]:
+              - generic [ref=f1280e60]:
+                - paragraph [ref=f1280e61]: Semrush
+                - list [ref=f1280e62]:
+                  - listitem [ref=f1280e63]:
+                    - link "Semrush One" [ref=f1280e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1280e65]:
+                    - link "기능" [ref=f1280e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1280e67]:
+                    - link "가격" [ref=f1280e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1280e69]:
+                    - link "Semrush 비교" [ref=f1280e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1280e71]:
+                    - link "성공사례" [ref=f1280e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1280e73]:
+                    - link "통계 자료 및 수치" [ref=f1280e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1280e75]:
+                    - link "제휴 프로그램" [ref=f1280e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1280e77]:
+                - paragraph [ref=f1280e78]: 추가 도구
+                - list [ref=f1280e79]:
+                  - listitem [ref=f1280e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1280e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1280e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1280e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1280e84]:
+                    - link "엔터프라이즈 SI" [ref=f1280e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1280e86]:
+                    - link "Insights24" [ref=f1280e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1280e88]:
+                    - link "Mfour" [ref=f1280e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1280e90]:
+                    - link "App Center" [ref=f1280e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1280e92]:
+                    - link "상위 웹사이트" [ref=f1280e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1280e94]:
+                    - link "무료 도구" [ref=f1280e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1280e96]:
+                    - link "Sensor" [ref=f1280e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1280e98]:
+                - paragraph [ref=f1280e99]: 회사
+                - list [ref=f1280e100]:
+                  - listitem [ref=f1280e101]:
+                    - link "회사 정보" [ref=f1280e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1280e103]:
+                    - link "뉴스" [ref=f1280e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1280e105]:
+                    - link "지원 가능 직무" [ref=f1280e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1280e107]:
+                    - link "파트너" [ref=f1280e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1280e109]:
+                    - link "Semrush Select" [ref=f1280e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1280e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1280e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1280e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1280e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1280e115]:
+                    - link "문의하기" [ref=f1280e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1280e117]:
+                - generic [ref=f1280e118]:
+                  - paragraph [ref=f1280e119]: 지원
+                  - list [ref=f1280e120]:
+                    - listitem [ref=f1280e121]:
+                      - link "지식 베이스" [ref=f1280e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1280e123]:
+                      - link "아카데미" [ref=f1280e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1280e125]:
+                      - link "Semrush API" [ref=f1280e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1280e127]:
+                  - paragraph [ref=f1280e128]: 업계 뉴스
+                  - list [ref=f1280e129]:
+                    - listitem [ref=f1280e130]:
+                      - link "Semrush 블로그" [ref=f1280e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1280e132]:
+                      - link "웨비나" [ref=f1280e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1280e134]:
+                      - link "앰배서더 프로그램" [ref=f1280e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1280e136]:
+              - list [ref=f1280e137]:
+                - listitem [ref=f1280e138]:
+                  - link "Semrush linkedin" [ref=f1280e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1280e140]:
+                  - link "Semrush instagram" [ref=f1280e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1280e142]:
+                  - link "Semrush tiktok" [ref=f1280e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1280e144]:
+                  - link "Semrush youtube" [ref=f1280e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1280e146]:
+                  - link "Semrush facebook" [ref=f1280e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1280e148]:
+                  - link "Semrush twitter" [ref=f1280e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1280e150]:
+                - link "Adobe" [ref=f1280e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1280e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1280e154]:
+              - listitem [ref=f1280e155]:
+                - link "개인정보처리방침" [ref=f1280e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1280e157]:
+                - link "서비스 약관" [ref=f1280e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1280e159]:
+                - link "쿠키 설정" [ref=f1280e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1280e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1280e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1280e165] [cursor=pointer]:
+    - img [ref=f1280e167]
+    - generic:
+      - img
