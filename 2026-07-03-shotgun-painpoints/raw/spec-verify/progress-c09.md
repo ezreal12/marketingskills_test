@@ -1,0 +1,24 @@
+- [x] 착수 — C09 명세 적대적 검증 — 2026-07-05 14:58
+- [x] candidates.md C09 섹션 재독 — 완료 — 2026-07-05
+- [x] SPEC-DRAFT.md 전문 재독 — 완료 — 2026-07-05
+- [x] competitor-research.md/progress.md 재독 — 완료 — 2026-07-05
+- [x] 독립 WebFetch dontkillmyapp.com/problem — 완료(일치 확인) — 2026-07-05
+- [x] 독립 WebFetch docs.runanywhere.ai — 완료(일치 확인) — 2026-07-05
+- [x] 독립 WebSearch Android15 onTimeout 메커니즘 — 완료(일치 확인) — 2026-07-05
+- [x] 독립 WebFetch GitHub issue #1142 — 완료(일치 확인) — 2026-07-05
+- [x] §4-2B 8항목 판정 — 완료 — backup: verify-c09.md — 2026-07-05
+- [x] 최종 판정: FAIL — 완료 — 2026-07-05
+
+## 라운드3 (독립 신규 에이전트, 2026-07-05)
+- [x] 착수 — C09 명세 적대적 검증 라운드3 — 2026-07-05
+- [x] CLAUDE.md 전문 재독(규칙4 §4-2B/§4-3/§4-1) — 완료 — 2026-07-05
+- [x] verify-c09-round2.md 재독 — 완료 — 2026-07-05
+- [x] ROUND2-FIXES.md 재독 — 완료 — 2026-07-05
+- [x] SPEC-DRAFT.md 전문 재독 — 완료 — 2026-07-05
+- [x] competitor-research.md 전문 재독(§5-3 포함) — 완료 — 2026-07-05
+- [x] 독립 WebFetch https://www.bugsnag.com/pricing — 완료(라운드2 정정 내용과 일치 확인, 결함 없음) — 2026-07-05
+- [x] 독립 WebFetch https://www.luciq.ai/pricing — 완료(라운드2 정정 내용과 일치 확인, 결함 없음) — 2026-07-05
+- [x] 독립 WebFetch https://firebase.google.com/pricing — 완료(Crashlytics $0 확인, SPEC 서술과 일치) — 2026-07-05
+- [x] 독립 WebFetch https://embrace.io/pricing/ — 완료(신규 결함 발견: SPEC이 "공개 $ 없음"이라 서술한 Embrace Pro가 실제로는 "$0.80/1,000 sessions, $80/mo 최소과금"을 공식 페이지에 명시 — SPEC §5·§7·§8-6과 불일치) — 2026-07-05
+- [x] §4-2B 8항목 전체 재확인 — 완료 — backup: verify-c09-round3.md — 2026-07-05
+- [x] 최종 판정: FAIL (신규 결함 1건 — Embrace 가격 앵커 미검증/부정확) — 완료 — backup: verify-c09-round3.md — 2026-07-05 16:20

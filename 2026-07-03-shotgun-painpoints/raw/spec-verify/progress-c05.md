@@ -1,0 +1,4 @@
+- [ ] verify-c05 started — 착수 — 2026-07-05 14:58
+- [x] SPEC-DRAFT.md / candidates.md C05 섹션 / competitor-research.md / research-notes.md 전문 Read — 완료 — 2026-07-05
+- [x] §4-2B 8개 항목 검증 — 완료 — backup: raw/spec-verify/verify-c05.md — 2026-07-05
+- [x] 최종 판정 FAIL 확정, 결함 3건 + 보강방법 기록 — 완료 — 2026-07-05

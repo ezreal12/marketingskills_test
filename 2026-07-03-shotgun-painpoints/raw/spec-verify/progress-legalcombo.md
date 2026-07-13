@@ -1,0 +1,9 @@
+- [x] 작업 착수 — 파일 확인 시작 — 2026-07-05 14:58
+- [x] candidates.md #9 요약 섹션(896-905행) 확인 — 완료 — 2026-07-05
+- [x] SPEC-DRAFT.md 전문 확인 — 완료 — 2026-07-05
+- [x] competitor-research.md 확인 — 완료 — 2026-07-05
+- [x] stage3-legal-combo/findings.md, gpsolo-reverify.md 확인 — 완료 — 2026-07-05
+- [x] air-gapped/legal-privilege-court-cases-reverify.md 확인 — 완료 — 2026-07-05
+- [x] candidates.md Stage3 딥다이브 결과 #9 전문(676-799행) 확인 — 완료 — 2026-07-05
+- [x] §4-2B 8항목 판정 완료, verify-legalcombo.md 작성 — 완료 — 2026-07-05
+- [x] 최종 판정 FAIL, verify-legalcombo.md에 8항목 + 실행항목 저장 완료 — 2026-07-05
