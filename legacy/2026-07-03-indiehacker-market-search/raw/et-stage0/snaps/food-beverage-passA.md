@@ -1,0 +1,813 @@
+- generic [active] [ref=f47e1]:
+  - generic [ref=f47e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f47e4]
+    - generic [ref=f47e5]:
+      - main [ref=f47e6]:
+        - generic [ref=f47e8]:
+          - generic [ref=f47e10]:
+            - generic [ref=f47e11]:
+              - link "Go to Semrush home" [ref=f47e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f47e13]
+              - navigation [ref=f47e15]:
+                - link "My apps" [ref=f47e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f47e18]: My apps
+                - link "Store" [ref=f47e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f47e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f47e22]:
+              - link "Exploding Topics" [ref=f47e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f47e25]: Exploding Topics
+            - generic [ref=f47e26]:
+              - link "User manual" [ref=f47e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f47e28]:
+                  - img
+                  - generic [ref=f47e29]: User manual
+              - button "Send feedback" [ref=f47e30] [cursor=pointer]:
+                - generic [ref=f47e31]:
+                  - img
+                  - generic [ref=f47e32]: Send feedback
+              - button "Open the app settings menu" [ref=f47e33] [cursor=pointer]:
+                - img [ref=f47e35]
+          - iframe [ref=f47e38]:
+            - generic [ref=f48e81]:
+              - generic [ref=f48e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f48e83]:
+                  - link [ref=f48e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f48e85]
+                  - link "Dashboard" [ref=f48e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f48e105]
+                    - generic [ref=f48e109]: Dashboard
+                  - link "Trend Tracking" [ref=f48e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f48e112]
+                    - generic [ref=f48e120]: Trend Tracking
+                  - link "Trends Database" [ref=f48e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f48e123]
+                    - generic [ref=f48e128]: Trends Database
+                    - img [ref=f48e129]
+                  - link "TikTok Insights BETA" [ref=f48e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f48e133]
+                    - generic [ref=f48e137]: TikTok Insights
+                    - generic [ref=f48e138]: BETA
+                  - link "Trend Analysis" [ref=f48e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f48e141]
+                    - generic [ref=f48e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f48e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f48e148]
+                    - generic [ref=f48e151]: Trending Startups
+                  - link "Trending Products" [ref=f48e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f48e154]
+                    - generic [ref=f48e161]: Trending Products
+                  - link "Meta Trends" [ref=f48e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f48e164]
+                    - generic [ref=f48e168]: Meta Trends
+                  - link "Reports Library" [ref=f48e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f48e171]
+                    - generic [ref=f48e178]: Reports Library
+                  - link "API Access" [ref=f48e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f48e181]
+                    - generic [ref=f48e185]: API Access
+              - generic [ref=f48e186]:
+                - generic [ref=f48e187]:
+                  - link "Database" [ref=f48e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f48e189]: /
+                  - generic [ref=f48e190]: Food & Beverage
+                - generic [ref=f48e191]:
+                  - generic [ref=f48e192]: Food & Beverage Topics
+                  - button "Export Trend Data to CSV" [ref=f48e194] [cursor=pointer]:
+                    - img [ref=f48e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f48e199]:
+                  - generic [ref=f48e200]:
+                    - generic [ref=f48e201]: Sort By
+                    - generic [ref=f48e206] [cursor=pointer]:
+                      - generic [ref=f48e207]: Highest Volume
+                      - img [ref=f48e208]
+                  - generic [ref=f48e210]:
+                    - generic [ref=f48e211]: Timeframe
+                    - generic [ref=f48e216] [cursor=pointer]:
+                      - generic [ref=f48e217]: 5 years
+                      - img [ref=f48e218]
+                  - generic [ref=f48e220]:
+                    - generic [ref=f48e221]: Growth
+                    - generic [ref=f48e226] [cursor=pointer]:
+                      - generic [ref=f48e227]: exploding
+                      - img [ref=f48e228]
+                  - generic [ref=f48e230]:
+                    - generic [ref=f48e231]: Type
+                    - generic [ref=f48e236] [cursor=pointer]:
+                      - generic [ref=f48e237]: brands
+                      - img [ref=f48e238]
+                  - generic [ref=f48e240]:
+                    - generic [ref=f48e241]: Volatility
+                    - generic [ref=f48e246] [cursor=pointer]:
+                      - generic [ref=f48e247]: Volatile + Stable
+                      - img [ref=f48e248]
+                - generic [ref=f48e251]:
+                  - link "Goodles 414M Volume +8000% Growth Goodles is a brand that offers gluten-free and vegan-friendly noodle products, particularly focusing on mac and cheese. Their products are designed to mimic the taste and texture of classic mac and cheese while providing added nutritional benefits, such as being enriched with protein, fiber, and plant-based nutrients. Goodles primarily targets health-conscious consumers, including those with dietary restrictions, who seek nutritious and convenient meal options. Track Topic" [ref=f48e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/goodles
+                    - link "Goodles 414M Volume +8000% Growth Goodles is a brand that offers gluten-free and vegan-friendly noodle products, particularly focusing on mac and cheese. Their products are designed to mimic the taste and texture of classic mac and cheese while providing added nutritional benefits, such as being enriched with protein, fiber, and plant-based nutrients. Goodles primarily targets health-conscious consumers, including those with dietary restrictions, who seek nutritious and convenient meal options. Track Topic" [ref=f48e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/goodles
+                      - generic [ref=f48e255]:
+                        - generic [ref=f48e256]:
+                          - generic [ref=f48e258]: Goodles
+                          - generic [ref=f48e261]:
+                            - generic [ref=f48e262]:
+                              - generic [ref=f48e263]: 414M
+                              - generic [ref=f48e264]: Volume
+                            - generic [ref=f48e265]:
+                              - generic [ref=f48e266]: +8000%
+                              - generic [ref=f48e267]: Growth
+                        - generic [ref=f48e271]:
+                          - generic [ref=f48e272]: Goodles is a brand that offers gluten-free and vegan-friendly noodle products, particularly focusing on mac and cheese. Their products are designed to mimic the taste and texture of classic mac and cheese while providing added nutritional benefits, such as being enriched with protein, fiber, and plant-based nutrients. Goodles primarily targets health-conscious consumers, including those with dietary restrictions, who seek nutritious and convenient meal options.
+                          - generic [ref=f48e276]: Track Topic
+                  - link "jow 6.12M Volume +62% Growth Traditional herbal liniment used in Chinese households and martial arts for treating ailments such as bruises and arthritis pain. It contains a variety of Chinese herbs, fungi, and insects, and its recipes are often closely guarded and passed down through families. Dit Da Jow is primarily used by martial artists and individuals seeking natural remedies for pain relief and healing. Track Topic" [ref=f48e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jow
+                    - link "jow 6.12M Volume +62% Growth Traditional herbal liniment used in Chinese households and martial arts for treating ailments such as bruises and arthritis pain. It contains a variety of Chinese herbs, fungi, and insects, and its recipes are often closely guarded and passed down through families. Dit Da Jow is primarily used by martial artists and individuals seeking natural remedies for pain relief and healing. Track Topic" [ref=f48e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jow
+                      - generic [ref=f48e280]:
+                        - generic [ref=f48e281]:
+                          - generic [ref=f48e283]: jow
+                          - generic [ref=f48e286]:
+                            - generic [ref=f48e287]:
+                              - generic [ref=f48e288]: 6.12M
+                              - generic [ref=f48e289]: Volume
+                            - generic [ref=f48e290]:
+                              - generic [ref=f48e291]: +62%
+                              - generic [ref=f48e292]: Growth
+                        - generic [ref=f48e296]:
+                          - generic [ref=f48e297]: Traditional herbal liniment used in Chinese households and martial arts for treating ailments such as bruises and arthritis pain. It contains a variety of Chinese herbs, fungi, and insects, and its recipes are often closely guarded and passed down through families. Dit Da Jow is primarily used by martial artists and individuals seeking natural remedies for pain relief and healing.
+                          - generic [ref=f48e301]: Track Topic
+                  - link "in-n-out 1.5M Volume +138% Growth American regional chain of fast food restaurants primarily located in the Southwest and Pacific coast. Known for its simple menu featuring burgers, fries, and shakes, In-N-Out Burger differentiates itself with high-quality ingredients and a 'secret menu' that includes items like 'Animal Style' burgers and fries. The chain appeals to fast food enthusiasts who value fresh ingredients and a straightforward dining experience. Track Topic" [ref=f48e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/in-n-out
+                    - link "in-n-out 1.5M Volume +138% Growth American regional chain of fast food restaurants primarily located in the Southwest and Pacific coast. Known for its simple menu featuring burgers, fries, and shakes, In-N-Out Burger differentiates itself with high-quality ingredients and a 'secret menu' that includes items like 'Animal Style' burgers and fries. The chain appeals to fast food enthusiasts who value fresh ingredients and a straightforward dining experience. Track Topic" [ref=f48e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/in-n-out
+                      - generic [ref=f48e305]:
+                        - generic [ref=f48e306]:
+                          - generic [ref=f48e308]: in-n-out
+                          - generic [ref=f48e311]:
+                            - generic [ref=f48e312]:
+                              - generic [ref=f48e313]: 1.5M
+                              - generic [ref=f48e314]: Volume
+                            - generic [ref=f48e315]:
+                              - generic [ref=f48e316]: +138%
+                              - generic [ref=f48e317]: Growth
+                        - generic [ref=f48e321]:
+                          - generic [ref=f48e322]: American regional chain of fast food restaurants primarily located in the Southwest and Pacific coast. Known for its simple menu featuring burgers, fries, and shakes, In-N-Out Burger differentiates itself with high-quality ingredients and a 'secret menu' that includes items like 'Animal Style' burgers and fries. The chain appeals to fast food enthusiasts who value fresh ingredients and a straightforward dining experience.
+                          - generic [ref=f48e326]: Track Topic
+                  - link "hotpot 1.22M Volume +285% Growth Popular communal dining experience originating from China, where diners cook a variety of ingredients in a simmering pot of broth at the table. The ingredients typically include thinly sliced meats, seafood, vegetables, tofu, and noodles, with the broth being flavored in various ways, ranging from mild to spicy. Hotpot is enjoyed by individuals who appreciate interactive dining experiences and diverse flavors, often shared among family and friends. Track Topic" [ref=f48e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hotpot
+                    - link "hotpot 1.22M Volume +285% Growth Popular communal dining experience originating from China, where diners cook a variety of ingredients in a simmering pot of broth at the table. The ingredients typically include thinly sliced meats, seafood, vegetables, tofu, and noodles, with the broth being flavored in various ways, ranging from mild to spicy. Hotpot is enjoyed by individuals who appreciate interactive dining experiences and diverse flavors, often shared among family and friends. Track Topic" [ref=f48e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hotpot
+                      - generic [ref=f48e330]:
+                        - generic [ref=f48e331]:
+                          - generic [ref=f48e333]: hotpot
+                          - generic [ref=f48e336]:
+                            - generic [ref=f48e337]:
+                              - generic [ref=f48e338]: 1.22M
+                              - generic [ref=f48e339]: Volume
+                            - generic [ref=f48e340]:
+                              - generic [ref=f48e341]: +285%
+                              - generic [ref=f48e342]: Growth
+                        - generic [ref=f48e346]:
+                          - generic [ref=f48e347]: Popular communal dining experience originating from China, where diners cook a variety of ingredients in a simmering pot of broth at the table. The ingredients typically include thinly sliced meats, seafood, vegetables, tofu, and noodles, with the broth being flavored in various ways, ranging from mild to spicy. Hotpot is enjoyed by individuals who appreciate interactive dining experiences and diverse flavors, often shared among family and friends.
+                          - generic [ref=f48e351]: Track Topic
+                  - link "Ube 1M Volume +133% Growth A type of purple yam commonly used in Filipino cuisine, known for its vibrant purple color and sweet, nutty flavor. Ube is often utilized in desserts such as ice cream, cakes, and pastries, providing both visual appeal and a unique taste. It is particularly popular among those seeking nutritious ingredients rich in vitamins, minerals, and antioxidants. Track Topic" [ref=f48e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ube
+                    - link "Ube 1M Volume +133% Growth A type of purple yam commonly used in Filipino cuisine, known for its vibrant purple color and sweet, nutty flavor. Ube is often utilized in desserts such as ice cream, cakes, and pastries, providing both visual appeal and a unique taste. It is particularly popular among those seeking nutritious ingredients rich in vitamins, minerals, and antioxidants. Track Topic" [ref=f48e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ube
+                      - generic [ref=f48e355]:
+                        - generic [ref=f48e356]:
+                          - generic [ref=f48e358]: Ube
+                          - generic [ref=f48e361]:
+                            - generic [ref=f48e362]:
+                              - generic [ref=f48e363]: 1M
+                              - generic [ref=f48e364]: Volume
+                            - generic [ref=f48e365]:
+                              - generic [ref=f48e366]: +133%
+                              - generic [ref=f48e367]: Growth
+                        - generic [ref=f48e371]:
+                          - generic [ref=f48e372]: A type of purple yam commonly used in Filipino cuisine, known for its vibrant purple color and sweet, nutty flavor. Ube is often utilized in desserts such as ice cream, cakes, and pastries, providing both visual appeal and a unique taste. It is particularly popular among those seeking nutritious ingredients rich in vitamins, minerals, and antioxidants.
+                          - generic [ref=f48e376]: Track Topic
+                  - link "Kinder's 673K Volume +671% Growth Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings. Track Topic" [ref=f48e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kinders
+                    - link "Kinder's 673K Volume +671% Growth Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings. Track Topic" [ref=f48e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kinders
+                      - generic [ref=f48e380]:
+                        - generic [ref=f48e381]:
+                          - generic [ref=f48e383]: Kinder's
+                          - generic [ref=f48e386]:
+                            - generic [ref=f48e387]:
+                              - generic [ref=f48e388]: 673K
+                              - generic [ref=f48e389]: Volume
+                            - generic [ref=f48e390]:
+                              - generic [ref=f48e391]: +671%
+                              - generic [ref=f48e392]: Growth
+                        - generic [ref=f48e396]:
+                          - generic [ref=f48e397]: Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings.
+                          - generic [ref=f48e401]: Track Topic
+                  - link "Toss 673K Volume +58% Growth Toss Payments Co., Ltd is a financial services company offering a range of services including brokerage, investment banking, asset management, research, and securities consulting. The company differentiates itself by providing comprehensive financial solutions tailored to meet the diverse needs of its clients, leveraging advanced technology and expert insights. Toss Payments primarily serves individual investors, businesses, and institutions seeking reliable and innovative financial services. Track Topic" [ref=f48e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/toss
+                    - link "Toss 673K Volume +58% Growth Toss Payments Co., Ltd is a financial services company offering a range of services including brokerage, investment banking, asset management, research, and securities consulting. The company differentiates itself by providing comprehensive financial solutions tailored to meet the diverse needs of its clients, leveraging advanced technology and expert insights. Toss Payments primarily serves individual investors, businesses, and institutions seeking reliable and innovative financial services. Track Topic" [ref=f48e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/toss
+                      - generic [ref=f48e405]:
+                        - generic [ref=f48e406]:
+                          - generic [ref=f48e408]: Toss
+                          - generic [ref=f48e411]:
+                            - generic [ref=f48e412]:
+                              - generic [ref=f48e413]: 673K
+                              - generic [ref=f48e414]: Volume
+                            - generic [ref=f48e415]:
+                              - generic [ref=f48e416]: +58%
+                              - generic [ref=f48e417]: Growth
+                        - generic [ref=f48e421]:
+                          - generic [ref=f48e422]: Toss Payments Co., Ltd is a financial services company offering a range of services including brokerage, investment banking, asset management, research, and securities consulting. The company differentiates itself by providing comprehensive financial solutions tailored to meet the diverse needs of its clients, leveraging advanced technology and expert insights. Toss Payments primarily serves individual investors, businesses, and institutions seeking reliable and innovative financial services.
+                          - generic [ref=f48e426]: Track Topic
+                  - link "Kettl 550K Volume +175% Growth US-based Japanese tea company fully incorporated in Japan, with an office in Fukuoka. The company is committed to the future of Japanese tea and focuses on providing fresh tea products, differentiating itself by sourcing directly from Japanese tea farmers to ensure quality and authenticity. Kettl primarily targets tea enthusiasts and consumers seeking high-quality, authentic Japanese tea experiences. Track Topic" [ref=f48e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kettl
+                    - link "Kettl 550K Volume +175% Growth US-based Japanese tea company fully incorporated in Japan, with an office in Fukuoka. The company is committed to the future of Japanese tea and focuses on providing fresh tea products, differentiating itself by sourcing directly from Japanese tea farmers to ensure quality and authenticity. Kettl primarily targets tea enthusiasts and consumers seeking high-quality, authentic Japanese tea experiences. Track Topic" [ref=f48e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kettl
+                      - generic [ref=f48e430]:
+                        - generic [ref=f48e431]:
+                          - generic [ref=f48e433]: Kettl
+                          - generic [ref=f48e436]:
+                            - generic [ref=f48e437]:
+                              - generic [ref=f48e438]: 550K
+                              - generic [ref=f48e439]: Volume
+                            - generic [ref=f48e440]:
+                              - generic [ref=f48e441]: +175%
+                              - generic [ref=f48e442]: Growth
+                        - generic [ref=f48e446]:
+                          - generic [ref=f48e447]: US-based Japanese tea company fully incorporated in Japan, with an office in Fukuoka. The company is committed to the future of Japanese tea and focuses on providing fresh tea products, differentiating itself by sourcing directly from Japanese tea farmers to ensure quality and authenticity. Kettl primarily targets tea enthusiasts and consumers seeking high-quality, authentic Japanese tea experiences.
+                          - generic [ref=f48e451]: Track Topic
+                  - link "Mana 510K Volume +104% Growth Concept that represents a spiritual life force or healing power in Oceanian cultures, and is also used in various other contexts. In Mandaeism, it is equivalent to 'nous', while in religious texts like the Bible and Quran, it refers to an edible substance. In gaming and fantasy literature, mana is commonly used as a resource for magical abilities, appealing to gamers and fantasy enthusiasts. Track Topic" [ref=f48e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mana
+                    - link "Mana 510K Volume +104% Growth Concept that represents a spiritual life force or healing power in Oceanian cultures, and is also used in various other contexts. In Mandaeism, it is equivalent to 'nous', while in religious texts like the Bible and Quran, it refers to an edible substance. In gaming and fantasy literature, mana is commonly used as a resource for magical abilities, appealing to gamers and fantasy enthusiasts. Track Topic" [ref=f48e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mana
+                      - generic [ref=f48e455]:
+                        - generic [ref=f48e456]:
+                          - generic [ref=f48e458]: Mana
+                          - generic [ref=f48e461]:
+                            - generic [ref=f48e462]:
+                              - generic [ref=f48e463]: 510K
+                              - generic [ref=f48e464]: Volume
+                            - generic [ref=f48e465]:
+                              - generic [ref=f48e466]: +104%
+                              - generic [ref=f48e467]: Growth
+                        - generic [ref=f48e471]:
+                          - generic [ref=f48e472]: Concept that represents a spiritual life force or healing power in Oceanian cultures, and is also used in various other contexts. In Mandaeism, it is equivalent to 'nous', while in religious texts like the Bible and Quran, it refers to an edible substance. In gaming and fantasy literature, mana is commonly used as a resource for magical abilities, appealing to gamers and fantasy enthusiasts.
+                          - generic [ref=f48e476]: Track Topic
+                  - link "Tru Fru 368K Volume +446% Growth Brand offering frozen fruit snacks, particularly fruits coated in chocolate, such as strawberries covered in white and milk chocolate and dark chocolate-covered coconut. Known for their quality and taste, Tru Fru differentiates itself by providing a unique combination of fruit and chocolate that appeals to health-conscious consumers seeking indulgent yet nutritious snacks. The target demographic includes individuals looking for premium, convenient, and healthier snack options available at various retailers. Track Topic" [ref=f48e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tru-fru
+                    - link "Tru Fru 368K Volume +446% Growth Brand offering frozen fruit snacks, particularly fruits coated in chocolate, such as strawberries covered in white and milk chocolate and dark chocolate-covered coconut. Known for their quality and taste, Tru Fru differentiates itself by providing a unique combination of fruit and chocolate that appeals to health-conscious consumers seeking indulgent yet nutritious snacks. The target demographic includes individuals looking for premium, convenient, and healthier snack options available at various retailers. Track Topic" [ref=f48e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tru-fru
+                      - generic [ref=f48e480]:
+                        - generic [ref=f48e481]:
+                          - generic [ref=f48e483]: Tru Fru
+                          - generic [ref=f48e486]:
+                            - generic [ref=f48e487]:
+                              - generic [ref=f48e488]: 368K
+                              - generic [ref=f48e489]: Volume
+                            - generic [ref=f48e490]:
+                              - generic [ref=f48e491]: +446%
+                              - generic [ref=f48e492]: Growth
+                        - generic [ref=f48e496]:
+                          - generic [ref=f48e497]: Brand offering frozen fruit snacks, particularly fruits coated in chocolate, such as strawberries covered in white and milk chocolate and dark chocolate-covered coconut. Known for their quality and taste, Tru Fru differentiates itself by providing a unique combination of fruit and chocolate that appeals to health-conscious consumers seeking indulgent yet nutritious snacks. The target demographic includes individuals looking for premium, convenient, and healthier snack options available at various retailers.
+                          - generic [ref=f48e501]: Track Topic
+                  - link "LMNT 301K Volume +775% Growth Brand offering zero-sugar electrolyte drinks and hydration powder packets designed to provide essential electrolytes without added sugars. These products are suitable for keto and paleo diets, differentiating themselves by avoiding dodgy ingredients and offering various forms such as powder packets and carbonated drinks. LMNT primarily targets health-conscious individuals, athletes, and those following specific dietary regimens like keto and paleo. Track Topic" [ref=f48e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lmnt
+                    - link "LMNT 301K Volume +775% Growth Brand offering zero-sugar electrolyte drinks and hydration powder packets designed to provide essential electrolytes without added sugars. These products are suitable for keto and paleo diets, differentiating themselves by avoiding dodgy ingredients and offering various forms such as powder packets and carbonated drinks. LMNT primarily targets health-conscious individuals, athletes, and those following specific dietary regimens like keto and paleo. Track Topic" [ref=f48e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lmnt
+                      - generic [ref=f48e505]:
+                        - generic [ref=f48e506]:
+                          - generic [ref=f48e508]: LMNT
+                          - generic [ref=f48e511]:
+                            - generic [ref=f48e512]:
+                              - generic [ref=f48e513]: 301K
+                              - generic [ref=f48e514]: Volume
+                            - generic [ref=f48e515]:
+                              - generic [ref=f48e516]: +775%
+                              - generic [ref=f48e517]: Growth
+                        - generic [ref=f48e521]:
+                          - generic [ref=f48e522]: Brand offering zero-sugar electrolyte drinks and hydration powder packets designed to provide essential electrolytes without added sugars. These products are suitable for keto and paleo diets, differentiating themselves by avoiding dodgy ingredients and offering various forms such as powder packets and carbonated drinks. LMNT primarily targets health-conscious individuals, athletes, and those following specific dietary regimens like keto and paleo.
+                          - generic [ref=f48e526]: Track Topic
+                  - link "Cure, Inc. 246K Volume +23% Growth Female-founded company specializing in hydration products. Cure, Inc. differentiates itself by offering a range of hydration solutions that are accessible through their website, Amazon, Thrive Market, and over 13,000 retail locations including CVS, Walgreens, Sprouts, and Kroger. The target demographic includes health-conscious consumers seeking convenient and effective hydration options. Track Topic" [ref=f48e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cure-inc
+                    - link "Cure, Inc. 246K Volume +23% Growth Female-founded company specializing in hydration products. Cure, Inc. differentiates itself by offering a range of hydration solutions that are accessible through their website, Amazon, Thrive Market, and over 13,000 retail locations including CVS, Walgreens, Sprouts, and Kroger. The target demographic includes health-conscious consumers seeking convenient and effective hydration options. Track Topic" [ref=f48e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cure-inc
+                      - generic [ref=f48e530]:
+                        - generic [ref=f48e531]:
+                          - generic [ref=f48e533]: Cure, Inc.
+                          - generic [ref=f48e536]:
+                            - generic [ref=f48e537]:
+                              - generic [ref=f48e538]: 246K
+                              - generic [ref=f48e539]: Volume
+                            - generic [ref=f48e540]:
+                              - generic [ref=f48e541]: +23%
+                              - generic [ref=f48e542]: Growth
+                        - generic [ref=f48e546]:
+                          - generic [ref=f48e547]: Female-founded company specializing in hydration products. Cure, Inc. differentiates itself by offering a range of hydration solutions that are accessible through their website, Amazon, Thrive Market, and over 13,000 retail locations including CVS, Walgreens, Sprouts, and Kroger. The target demographic includes health-conscious consumers seeking convenient and effective hydration options.
+                          - generic [ref=f48e551]: Track Topic
+                  - link "Poppi 246K Volume +369% Growth Beverage brand that produces drinks combining fruit juice, apple cider vinegar, and inulin prebiotics aimed at promoting health. Poppi differentiates itself by offering a unique blend of ingredients that support digestive health and overall wellness, setting it apart from traditional soft drinks. The target demographic includes health-conscious consumers looking for functional beverages that provide both taste and health benefits. Track Topic" [ref=f48e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/poppi
+                    - link "Poppi 246K Volume +369% Growth Beverage brand that produces drinks combining fruit juice, apple cider vinegar, and inulin prebiotics aimed at promoting health. Poppi differentiates itself by offering a unique blend of ingredients that support digestive health and overall wellness, setting it apart from traditional soft drinks. The target demographic includes health-conscious consumers looking for functional beverages that provide both taste and health benefits. Track Topic" [ref=f48e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/poppi
+                      - generic [ref=f48e555]:
+                        - generic [ref=f48e556]:
+                          - generic [ref=f48e558]: Poppi
+                          - generic [ref=f48e561]:
+                            - generic [ref=f48e562]:
+                              - generic [ref=f48e563]: 246K
+                              - generic [ref=f48e564]: Volume
+                            - generic [ref=f48e565]:
+                              - generic [ref=f48e566]: +369%
+                              - generic [ref=f48e567]: Growth
+                        - generic [ref=f48e571]:
+                          - generic [ref=f48e572]: Beverage brand that produces drinks combining fruit juice, apple cider vinegar, and inulin prebiotics aimed at promoting health. Poppi differentiates itself by offering a unique blend of ingredients that support digestive health and overall wellness, setting it apart from traditional soft drinks. The target demographic includes health-conscious consumers looking for functional beverages that provide both taste and health benefits.
+                          - generic [ref=f48e576]: Track Topic
+                  - link "Bori 201K Volume +42% Growth Pre-Islamic traditional religion of the Hausa people of West Africa, involving practices such as magic and spirit possession. This form of animism, also known as Maguzanci, plays a significant cultural and religious role among the Hausa people, emphasizing the interaction with spirits and the supernatural. Bori primarily benefits the Hausa community by preserving their cultural heritage and providing a spiritual framework for understanding the world. Track Topic" [ref=f48e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bori
+                    - link "Bori 201K Volume +42% Growth Pre-Islamic traditional religion of the Hausa people of West Africa, involving practices such as magic and spirit possession. This form of animism, also known as Maguzanci, plays a significant cultural and religious role among the Hausa people, emphasizing the interaction with spirits and the supernatural. Bori primarily benefits the Hausa community by preserving their cultural heritage and providing a spiritual framework for understanding the world. Track Topic" [ref=f48e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bori
+                      - generic [ref=f48e580]:
+                        - generic [ref=f48e581]:
+                          - generic [ref=f48e583]: Bori
+                          - generic [ref=f48e586]:
+                            - generic [ref=f48e587]:
+                              - generic [ref=f48e588]: 201K
+                              - generic [ref=f48e589]: Volume
+                            - generic [ref=f48e590]:
+                              - generic [ref=f48e591]: +42%
+                              - generic [ref=f48e592]: Growth
+                        - generic [ref=f48e596]:
+                          - generic [ref=f48e597]: Pre-Islamic traditional religion of the Hausa people of West Africa, involving practices such as magic and spirit possession. This form of animism, also known as Maguzanci, plays a significant cultural and religious role among the Hausa people, emphasizing the interaction with spirits and the supernatural. Bori primarily benefits the Hausa community by preserving their cultural heritage and providing a spiritual framework for understanding the world.
+                          - generic [ref=f48e601]: Track Topic
+                  - link "Cando 201K Volume +100% Growth Centralized online resource offering hard-to-find products, services, and information for people with mobility disabilities. Cando aims to inspire independence and improve daily living by providing specialized resources that are often difficult to locate, setting it apart from general marketplaces. The primary beneficiaries are individuals with mobility disabilities and their support services seeking tailored solutions to enhance their quality of life. Track Topic" [ref=f48e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cando
+                    - link "Cando 201K Volume +100% Growth Centralized online resource offering hard-to-find products, services, and information for people with mobility disabilities. Cando aims to inspire independence and improve daily living by providing specialized resources that are often difficult to locate, setting it apart from general marketplaces. The primary beneficiaries are individuals with mobility disabilities and their support services seeking tailored solutions to enhance their quality of life. Track Topic" [ref=f48e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cando
+                      - generic [ref=f48e605]:
+                        - generic [ref=f48e606]:
+                          - generic [ref=f48e608]: Cando
+                          - generic [ref=f48e611]:
+                            - generic [ref=f48e612]:
+                              - generic [ref=f48e613]: 201K
+                              - generic [ref=f48e614]: Volume
+                            - generic [ref=f48e615]:
+                              - generic [ref=f48e616]: +100%
+                              - generic [ref=f48e617]: Growth
+                        - generic [ref=f48e621]:
+                          - generic [ref=f48e622]: Centralized online resource offering hard-to-find products, services, and information for people with mobility disabilities. Cando aims to inspire independence and improve daily living by providing specialized resources that are often difficult to locate, setting it apart from general marketplaces. The primary beneficiaries are individuals with mobility disabilities and their support services seeking tailored solutions to enhance their quality of life.
+                          - generic [ref=f48e626]: Track Topic
+                  - link "Coco Fresh Tea & Juice 201K Volume +132% Growth Premium bubble tea brand with a global presence, offering fresh and naturally made bubble tea and juice. Coco Fresh Tea & Juice differentiates itself by providing high-quality ingredients and a variety of options, including dine-in, takeout, and delivery services. The brand primarily targets bubble tea enthusiasts and health-conscious consumers looking for fresh, natural beverage options. Track Topic" [ref=f48e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/coco-fresh-tea-and-juice
+                    - link "Coco Fresh Tea & Juice 201K Volume +132% Growth Premium bubble tea brand with a global presence, offering fresh and naturally made bubble tea and juice. Coco Fresh Tea & Juice differentiates itself by providing high-quality ingredients and a variety of options, including dine-in, takeout, and delivery services. The brand primarily targets bubble tea enthusiasts and health-conscious consumers looking for fresh, natural beverage options. Track Topic" [ref=f48e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/coco-fresh-tea-and-juice
+                      - generic [ref=f48e630]:
+                        - generic [ref=f48e631]:
+                          - generic [ref=f48e633]: Coco Fresh Tea & Juice
+                          - generic [ref=f48e636]:
+                            - generic [ref=f48e637]:
+                              - generic [ref=f48e638]: 201K
+                              - generic [ref=f48e639]: Volume
+                            - generic [ref=f48e640]:
+                              - generic [ref=f48e641]: +132%
+                              - generic [ref=f48e642]: Growth
+                        - generic [ref=f48e646]:
+                          - generic [ref=f48e647]: Premium bubble tea brand with a global presence, offering fresh and naturally made bubble tea and juice. Coco Fresh Tea & Juice differentiates itself by providing high-quality ingredients and a variety of options, including dine-in, takeout, and delivery services. The brand primarily targets bubble tea enthusiasts and health-conscious consumers looking for fresh, natural beverage options.
+                          - generic [ref=f48e651]: Track Topic
+                  - link "OLIPOP 201K Volume +520% Growth A beverage designed to taste like traditional soda while supporting microbiome and digestive health. It contains plant fiber, prebiotics, botanicals, and other ingredients aimed at making it a healthier and more delicious alternative to conventional sodas. OLIPOP is targeted at health-conscious consumers looking for a tasty yet beneficial drink option. Track Topic" [ref=f48e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/olipop-inc
+                    - link "OLIPOP 201K Volume +520% Growth A beverage designed to taste like traditional soda while supporting microbiome and digestive health. It contains plant fiber, prebiotics, botanicals, and other ingredients aimed at making it a healthier and more delicious alternative to conventional sodas. OLIPOP is targeted at health-conscious consumers looking for a tasty yet beneficial drink option. Track Topic" [ref=f48e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/olipop-inc
+                      - generic [ref=f48e655]:
+                        - generic [ref=f48e656]:
+                          - generic [ref=f48e658]: OLIPOP
+                          - generic [ref=f48e661]:
+                            - generic [ref=f48e662]:
+                              - generic [ref=f48e663]: 201K
+                              - generic [ref=f48e664]: Volume
+                            - generic [ref=f48e665]:
+                              - generic [ref=f48e666]: +520%
+                              - generic [ref=f48e667]: Growth
+                        - generic [ref=f48e671]:
+                          - generic [ref=f48e672]: A beverage designed to taste like traditional soda while supporting microbiome and digestive health. It contains plant fiber, prebiotics, botanicals, and other ingredients aimed at making it a healthier and more delicious alternative to conventional sodas. OLIPOP is targeted at health-conscious consumers looking for a tasty yet beneficial drink option.
+                          - generic [ref=f48e676]: Track Topic
+                  - link "Fishwife 165K Volume +713% Growth An archaic term that originally referred to a woman who sells or works with fish, essentially a female fishmonger. Over time, it has also taken on a derogatory meaning, describing a vulgar, abusive, or nagging woman with a loud, unpleasant voice. In some regional dialects, such as Geordie, it can also refer to a person, especially a woman, with poor personal hygiene. Track Topic" [ref=f48e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fishwife
+                    - link "Fishwife 165K Volume +713% Growth An archaic term that originally referred to a woman who sells or works with fish, essentially a female fishmonger. Over time, it has also taken on a derogatory meaning, describing a vulgar, abusive, or nagging woman with a loud, unpleasant voice. In some regional dialects, such as Geordie, it can also refer to a person, especially a woman, with poor personal hygiene. Track Topic" [ref=f48e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fishwife
+                      - generic [ref=f48e680]:
+                        - generic [ref=f48e681]:
+                          - generic [ref=f48e683]: Fishwife
+                          - generic [ref=f48e686]:
+                            - generic [ref=f48e687]:
+                              - generic [ref=f48e688]: 165K
+                              - generic [ref=f48e689]: Volume
+                            - generic [ref=f48e690]:
+                              - generic [ref=f48e691]: +713%
+                              - generic [ref=f48e692]: Growth
+                        - generic [ref=f48e696]:
+                          - generic [ref=f48e697]: An archaic term that originally referred to a woman who sells or works with fish, essentially a female fishmonger. Over time, it has also taken on a derogatory meaning, describing a vulgar, abusive, or nagging woman with a loud, unpleasant voice. In some regional dialects, such as Geordie, it can also refer to a person, especially a woman, with poor personal hygiene.
+                          - generic [ref=f48e701]: Track Topic
+                  - link "Chomps 135K Volume +288% Growth Brand founded by Pete Maldonado and Rashid Ali in 2012, specializing in high-quality, great-tasting meat snacks. Chomps differentiates itself by being minority-owned and operated, focusing on providing nutritious and flavorful snack options made from sustainably sourced ingredients. The brand primarily targets health-conscious consumers and individuals seeking convenient, protein-rich snack alternatives. Track Topic" [ref=f48e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/chomps
+                    - link "Chomps 135K Volume +288% Growth Brand founded by Pete Maldonado and Rashid Ali in 2012, specializing in high-quality, great-tasting meat snacks. Chomps differentiates itself by being minority-owned and operated, focusing on providing nutritious and flavorful snack options made from sustainably sourced ingredients. The brand primarily targets health-conscious consumers and individuals seeking convenient, protein-rich snack alternatives. Track Topic" [ref=f48e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/chomps
+                      - generic [ref=f48e705]:
+                        - generic [ref=f48e706]:
+                          - generic [ref=f48e708]: Chomps
+                          - generic [ref=f48e711]:
+                            - generic [ref=f48e712]:
+                              - generic [ref=f48e713]: 135K
+                              - generic [ref=f48e714]: Volume
+                            - generic [ref=f48e715]:
+                              - generic [ref=f48e716]: +288%
+                              - generic [ref=f48e717]: Growth
+                        - generic [ref=f48e721]:
+                          - generic [ref=f48e722]: Brand founded by Pete Maldonado and Rashid Ali in 2012, specializing in high-quality, great-tasting meat snacks. Chomps differentiates itself by being minority-owned and operated, focusing on providing nutritious and flavorful snack options made from sustainably sourced ingredients. The brand primarily targets health-conscious consumers and individuals seeking convenient, protein-rich snack alternatives.
+                          - generic [ref=f48e726]: Track Topic
+                  - link "Grana 135K Volume +8% Growth Stacks of structures called thylakoids found within chloroplasts in plant cells. These thylakoids are membrane-bound compartments where the light-dependent reactions of photosynthesis occur, and their stacking into grana increases the surface area, thereby maximizing the efficiency of photosynthesis. Grana are essential for plants and other photosynthetic organisms to efficiently convert light energy into chemical energy. Track Topic" [ref=f48e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grana
+                    - link "Grana 135K Volume +8% Growth Stacks of structures called thylakoids found within chloroplasts in plant cells. These thylakoids are membrane-bound compartments where the light-dependent reactions of photosynthesis occur, and their stacking into grana increases the surface area, thereby maximizing the efficiency of photosynthesis. Grana are essential for plants and other photosynthetic organisms to efficiently convert light energy into chemical energy. Track Topic" [ref=f48e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grana
+                      - generic [ref=f48e730]:
+                        - generic [ref=f48e731]:
+                          - generic [ref=f48e733]: Grana
+                          - generic [ref=f48e736]:
+                            - generic [ref=f48e737]:
+                              - generic [ref=f48e738]: 135K
+                              - generic [ref=f48e739]: Volume
+                            - generic [ref=f48e740]:
+                              - generic [ref=f48e741]: +8%
+                              - generic [ref=f48e742]: Growth
+                        - generic [ref=f48e746]:
+                          - generic [ref=f48e747]: Stacks of structures called thylakoids found within chloroplasts in plant cells. These thylakoids are membrane-bound compartments where the light-dependent reactions of photosynthesis occur, and their stacking into grana increases the surface area, thereby maximizing the efficiency of photosynthesis. Grana are essential for plants and other photosynthetic organisms to efficiently convert light energy into chemical energy.
+                          - generic [ref=f48e751]: Track Topic
+                  - link "Monin 135K Volume +70% Growth A well-known brand recognized for its wide range of flavored syrups, commonly used in beverages such as coffee, cocktails, and sodas. Founded in 1912 by Georges Monin in Bourges, France, the company offers a variety of products including syrups, fruit purees, gourmet sauces, and concentrates, distinguishing itself with high-quality ingredients and diverse flavor options. Monin's products are popular in both commercial and home settings for adding flavor to drinks and culinary creations. Track Topic" [ref=f48e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/monin
+                    - link "Monin 135K Volume +70% Growth A well-known brand recognized for its wide range of flavored syrups, commonly used in beverages such as coffee, cocktails, and sodas. Founded in 1912 by Georges Monin in Bourges, France, the company offers a variety of products including syrups, fruit purees, gourmet sauces, and concentrates, distinguishing itself with high-quality ingredients and diverse flavor options. Monin's products are popular in both commercial and home settings for adding flavor to drinks and culinary creations. Track Topic" [ref=f48e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/monin
+                      - generic [ref=f48e755]:
+                        - generic [ref=f48e756]:
+                          - generic [ref=f48e758]: Monin
+                          - generic [ref=f48e761]:
+                            - generic [ref=f48e762]:
+                              - generic [ref=f48e763]: 135K
+                              - generic [ref=f48e764]: Volume
+                            - generic [ref=f48e765]:
+                              - generic [ref=f48e766]: +70%
+                              - generic [ref=f48e767]: Growth
+                        - generic [ref=f48e771]:
+                          - generic [ref=f48e772]: A well-known brand recognized for its wide range of flavored syrups, commonly used in beverages such as coffee, cocktails, and sodas. Founded in 1912 by Georges Monin in Bourges, France, the company offers a variety of products including syrups, fruit purees, gourmet sauces, and concentrates, distinguishing itself with high-quality ingredients and diverse flavor options. Monin's products are popular in both commercial and home settings for adding flavor to drinks and culinary creations.
+                          - generic [ref=f48e776]: Track Topic
+                  - link "Primo Water 135K Volume +138% Growth Leading North America-focused pure-play water solutions provider offering a range of water solutions, including water dispensers, exchange services, and refill stations. Primo Water operates largely under a recurring revenue model in the large format water category, which is defined as containers of 3 gallons or greater, differentiating itself through its extensive service network and product variety. The company caters to both residential and commercial customers seeking convenient and reliable water solutions. Track Topic" [ref=f48e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/primo-water
+                    - link "Primo Water 135K Volume +138% Growth Leading North America-focused pure-play water solutions provider offering a range of water solutions, including water dispensers, exchange services, and refill stations. Primo Water operates largely under a recurring revenue model in the large format water category, which is defined as containers of 3 gallons or greater, differentiating itself through its extensive service network and product variety. The company caters to both residential and commercial customers seeking convenient and reliable water solutions. Track Topic" [ref=f48e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/primo-water
+                      - generic [ref=f48e780]:
+                        - generic [ref=f48e781]:
+                          - generic [ref=f48e783]: Primo Water
+                          - generic [ref=f48e786]:
+                            - generic [ref=f48e787]:
+                              - generic [ref=f48e788]: 135K
+                              - generic [ref=f48e789]: Volume
+                            - generic [ref=f48e790]:
+                              - generic [ref=f48e791]: +138%
+                              - generic [ref=f48e792]: Growth
+                        - generic [ref=f48e796]:
+                          - generic [ref=f48e797]: Leading North America-focused pure-play water solutions provider offering a range of water solutions, including water dispensers, exchange services, and refill stations. Primo Water operates largely under a recurring revenue model in the large format water category, which is defined as containers of 3 gallons or greater, differentiating itself through its extensive service network and product variety. The company caters to both residential and commercial customers seeking convenient and reliable water solutions.
+                          - generic [ref=f48e801]: Track Topic
+                  - link "Clean simple eats 110K Volume +1200% Growth Clean Simple Eats is a health and wellness brand that offers macro-balanced meal plans, recipes, protein powders, and supplements. Founded by Erika and JJ, the company aims to promote clean eating and fitness through its products and services. Their offerings cater to individuals seeking nutritious meal options and high-quality supplements to support a healthy lifestyle Track Topic" [ref=f48e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clean-simple-eats-Zv454Cmn
+                    - link "Clean simple eats 110K Volume +1200% Growth Clean Simple Eats is a health and wellness brand that offers macro-balanced meal plans, recipes, protein powders, and supplements. Founded by Erika and JJ, the company aims to promote clean eating and fitness through its products and services. Their offerings cater to individuals seeking nutritious meal options and high-quality supplements to support a healthy lifestyle Track Topic" [ref=f48e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clean-simple-eats-Zv454Cmn
+                      - generic [ref=f48e805]:
+                        - generic [ref=f48e806]:
+                          - generic [ref=f48e808]: Clean simple eats
+                          - generic [ref=f48e811]:
+                            - generic [ref=f48e812]:
+                              - generic [ref=f48e813]: 110K
+                              - generic [ref=f48e814]: Volume
+                            - generic [ref=f48e815]:
+                              - generic [ref=f48e816]: +1200%
+                              - generic [ref=f48e817]: Growth
+                        - generic [ref=f48e821]:
+                          - generic [ref=f48e822]: Clean Simple Eats is a health and wellness brand that offers macro-balanced meal plans, recipes, protein powders, and supplements. Founded by Erika and JJ, the company aims to promote clean eating and fitness through its products and services. Their offerings cater to individuals seeking nutritious meal options and high-quality supplements to support a healthy lifestyle
+                          - generic [ref=f48e826]: Track Topic
+                  - link "Tinned sardines 110K Volume +318% Growth Canned small, oily fish known for their rich flavor and nutritional benefits, including omega-3 fatty acids and protein. These fish are typically packed in oil, water, or sauce, offering convenience and a long shelf life, making them a versatile pantry staple. Tinned sardines are popular among health-conscious consumers and those seeking quick, nutritious meal options. Track Topic" [ref=f48e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tinned-sardines
+                    - link "Tinned sardines 110K Volume +318% Growth Canned small, oily fish known for their rich flavor and nutritional benefits, including omega-3 fatty acids and protein. These fish are typically packed in oil, water, or sauce, offering convenience and a long shelf life, making them a versatile pantry staple. Tinned sardines are popular among health-conscious consumers and those seeking quick, nutritious meal options. Track Topic" [ref=f48e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tinned-sardines
+                      - generic [ref=f48e830]:
+                        - generic [ref=f48e831]:
+                          - generic [ref=f48e833]: Tinned sardines
+                          - generic [ref=f48e836]:
+                            - generic [ref=f48e837]:
+                              - generic [ref=f48e838]: 110K
+                              - generic [ref=f48e839]: Volume
+                            - generic [ref=f48e840]:
+                              - generic [ref=f48e841]: +318%
+                              - generic [ref=f48e842]: Growth
+                        - generic [ref=f48e846]:
+                          - generic [ref=f48e847]: Canned small, oily fish known for their rich flavor and nutritional benefits, including omega-3 fatty acids and protein. These fish are typically packed in oil, water, or sauce, offering convenience and a long shelf life, making them a versatile pantry staple. Tinned sardines are popular among health-conscious consumers and those seeking quick, nutritious meal options.
+                          - generic [ref=f48e851]: Track Topic
+                  - link "TÖST 110K Volume +99X+ Growth An all-natural, dry, sparkling non-alcoholic beverage made with white tea, white cranberry, and ginger. It provides a refreshing and meaningful alternative to alcoholic drinks, differentiating itself with its unique blend of ingredients that offer a sophisticated taste experience. TÖST is targeted at individuals seeking a non-alcoholic option for social occasions, including those who prefer a healthier lifestyle or are abstaining from alcohol. Track Topic" [ref=f48e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tost
+                    - link "TÖST 110K Volume +99X+ Growth An all-natural, dry, sparkling non-alcoholic beverage made with white tea, white cranberry, and ginger. It provides a refreshing and meaningful alternative to alcoholic drinks, differentiating itself with its unique blend of ingredients that offer a sophisticated taste experience. TÖST is targeted at individuals seeking a non-alcoholic option for social occasions, including those who prefer a healthier lifestyle or are abstaining from alcohol. Track Topic" [ref=f48e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tost
+                      - generic [ref=f48e855]:
+                        - generic [ref=f48e856]:
+                          - generic [ref=f48e858]: TÖST
+                          - generic [ref=f48e861]:
+                            - generic [ref=f48e862]:
+                              - generic [ref=f48e863]: 110K
+                              - generic [ref=f48e864]: Volume
+                            - generic [ref=f48e865]:
+                              - generic [ref=f48e866]: +99X+
+                              - generic [ref=f48e867]: Growth
+                        - generic [ref=f48e871]:
+                          - generic [ref=f48e872]: An all-natural, dry, sparkling non-alcoholic beverage made with white tea, white cranberry, and ginger. It provides a refreshing and meaningful alternative to alcoholic drinks, differentiating itself with its unique blend of ingredients that offer a sophisticated taste experience. TÖST is targeted at individuals seeking a non-alcoholic option for social occasions, including those who prefer a healthier lifestyle or are abstaining from alcohol.
+                          - generic [ref=f48e876]: Track Topic
+                  - link "pitboss 110K Volume +32% Growth A supervisory position in a casino responsible for overseeing the actions of both dealers and players in a section of table games. Their duties include ensuring that money is handled correctly, monitoring players for signs of cheating or card counting, watching for dealer fatigue, and overseeing transactions to prevent errors. Pitbosses play a crucial role in maintaining the integrity and smooth operation of the casino's gaming floor, benefiting both the casino and its patrons. Track Topic" [ref=f48e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pitboss
+                    - link "pitboss 110K Volume +32% Growth A supervisory position in a casino responsible for overseeing the actions of both dealers and players in a section of table games. Their duties include ensuring that money is handled correctly, monitoring players for signs of cheating or card counting, watching for dealer fatigue, and overseeing transactions to prevent errors. Pitbosses play a crucial role in maintaining the integrity and smooth operation of the casino's gaming floor, benefiting both the casino and its patrons. Track Topic" [ref=f48e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pitboss
+                      - generic [ref=f48e880]:
+                        - generic [ref=f48e881]:
+                          - generic [ref=f48e883]: pitboss
+                          - generic [ref=f48e886]:
+                            - generic [ref=f48e887]:
+                              - generic [ref=f48e888]: 110K
+                              - generic [ref=f48e889]: Volume
+                            - generic [ref=f48e890]:
+                              - generic [ref=f48e891]: +32%
+                              - generic [ref=f48e892]: Growth
+                        - generic [ref=f48e896]:
+                          - generic [ref=f48e897]: A supervisory position in a casino responsible for overseeing the actions of both dealers and players in a section of table games. Their duties include ensuring that money is handled correctly, monitoring players for signs of cheating or card counting, watching for dealer fatigue, and overseeing transactions to prevent errors. Pitbosses play a crucial role in maintaining the integrity and smooth operation of the casino's gaming floor, benefiting both the casino and its patrons.
+                          - generic [ref=f48e901]: Track Topic
+                  - link "Rinse 90.5K Volume +117% Growth Rinse, Inc. is an American on-demand laundry and dry cleaning services company headquartered in San Francisco, California. The company differentiates itself by offering convenient clothing pickup and delivery services, operating in several major cities including Austin, Boston, Chicago, Dallas, Los Angeles, New Jersey, New York City, the San Francisco Bay Area, Seattle, and Washington D.C. Rinse primarily targets busy urban professionals and individuals seeking a hassle-free solution for their laundry and dry cleaning needs. Track Topic" [ref=f48e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rinse
+                    - link "Rinse 90.5K Volume +117% Growth Rinse, Inc. is an American on-demand laundry and dry cleaning services company headquartered in San Francisco, California. The company differentiates itself by offering convenient clothing pickup and delivery services, operating in several major cities including Austin, Boston, Chicago, Dallas, Los Angeles, New Jersey, New York City, the San Francisco Bay Area, Seattle, and Washington D.C. Rinse primarily targets busy urban professionals and individuals seeking a hassle-free solution for their laundry and dry cleaning needs. Track Topic" [ref=f48e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rinse
+                      - generic [ref=f48e905]:
+                        - generic [ref=f48e906]:
+                          - generic [ref=f48e908]: Rinse
+                          - generic [ref=f48e911]:
+                            - generic [ref=f48e912]:
+                              - generic [ref=f48e913]: 90.5K
+                              - generic [ref=f48e914]: Volume
+                            - generic [ref=f48e915]:
+                              - generic [ref=f48e916]: +117%
+                              - generic [ref=f48e917]: Growth
+                        - generic [ref=f48e921]:
+                          - generic [ref=f48e922]: Rinse, Inc. is an American on-demand laundry and dry cleaning services company headquartered in San Francisco, California. The company differentiates itself by offering convenient clothing pickup and delivery services, operating in several major cities including Austin, Boston, Chicago, Dallas, Los Angeles, New Jersey, New York City, the San Francisco Bay Area, Seattle, and Washington D.C. Rinse primarily targets busy urban professionals and individuals seeking a hassle-free solution for their laundry and dry cleaning needs.
+                          - generic [ref=f48e926]: Track Topic
+                  - link "ancho 90.5K Volume +74% Growth Type of dried chili pepper, specifically the dried form of the poblano pepper. It has a mild to medium heat level and is known for its rich, smoky flavor with sweet undertones, making it a versatile ingredient in various dishes. Ancho chilies are commonly used in Mexican cuisine, particularly in sauces, salsas, and traditional dishes like mole, appealing to culinary enthusiasts and chefs specializing in Mexican cooking. Track Topic" [ref=f48e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ancho
+                    - link "ancho 90.5K Volume +74% Growth Type of dried chili pepper, specifically the dried form of the poblano pepper. It has a mild to medium heat level and is known for its rich, smoky flavor with sweet undertones, making it a versatile ingredient in various dishes. Ancho chilies are commonly used in Mexican cuisine, particularly in sauces, salsas, and traditional dishes like mole, appealing to culinary enthusiasts and chefs specializing in Mexican cooking. Track Topic" [ref=f48e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ancho
+                      - generic [ref=f48e930]:
+                        - generic [ref=f48e931]:
+                          - generic [ref=f48e933]: ancho
+                          - generic [ref=f48e936]:
+                            - generic [ref=f48e937]:
+                              - generic [ref=f48e938]: 90.5K
+                              - generic [ref=f48e939]: Volume
+                            - generic [ref=f48e940]:
+                              - generic [ref=f48e941]: +74%
+                              - generic [ref=f48e942]: Growth
+                        - generic [ref=f48e946]:
+                          - generic [ref=f48e947]: Type of dried chili pepper, specifically the dried form of the poblano pepper. It has a mild to medium heat level and is known for its rich, smoky flavor with sweet undertones, making it a versatile ingredient in various dishes. Ancho chilies are commonly used in Mexican cuisine, particularly in sauces, salsas, and traditional dishes like mole, appealing to culinary enthusiasts and chefs specializing in Mexican cooking.
+                          - generic [ref=f48e951]: Track Topic
+                  - link "Everyday dose 74K Volume +1320% Growth Everyday Dose is a wellness brand that offers a product called 'The Mushroom Latte,' which is a coffee extract formulated with ingredients such as grass-fed collagen, Lion's Mane, Chaga, and L-Theanine. This product aims to enhance focus, energy, digestion, and immunity, differentiating itself from traditional coffee by incorporating functional mushrooms and other health-boosting components. The target demographic includes health-conscious individuals seeking a nutritious alternative to regular coffee that supports overall well-being. Track Topic" [ref=f48e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/everyday-dose
+                    - link "Everyday dose 74K Volume +1320% Growth Everyday Dose is a wellness brand that offers a product called 'The Mushroom Latte,' which is a coffee extract formulated with ingredients such as grass-fed collagen, Lion's Mane, Chaga, and L-Theanine. This product aims to enhance focus, energy, digestion, and immunity, differentiating itself from traditional coffee by incorporating functional mushrooms and other health-boosting components. The target demographic includes health-conscious individuals seeking a nutritious alternative to regular coffee that supports overall well-being. Track Topic" [ref=f48e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/everyday-dose
+                      - generic [ref=f48e955]:
+                        - generic [ref=f48e956]:
+                          - generic [ref=f48e958]: Everyday dose
+                          - generic [ref=f48e961]:
+                            - generic [ref=f48e962]:
+                              - generic [ref=f48e963]: 74K
+                              - generic [ref=f48e964]: Volume
+                            - generic [ref=f48e965]:
+                              - generic [ref=f48e966]: +1320%
+                              - generic [ref=f48e967]: Growth
+                        - generic [ref=f48e971]:
+                          - generic [ref=f48e972]: Everyday Dose is a wellness brand that offers a product called 'The Mushroom Latte,' which is a coffee extract formulated with ingredients such as grass-fed collagen, Lion's Mane, Chaga, and L-Theanine. This product aims to enhance focus, energy, digestion, and immunity, differentiating itself from traditional coffee by incorporating functional mushrooms and other health-boosting components. The target demographic includes health-conscious individuals seeking a nutritious alternative to regular coffee that supports overall well-being.
+                          - generic [ref=f48e976]: Track Topic
+                  - link "Gozney 74K Volume +577% Growth A company that manufactures portable, built-in, and freestanding outdoor ovens. These ovens are designed for both home and restaurant use, enabling customers to create wood-fired pizzas and other dishes with ease. Gozney primarily targets culinary enthusiasts and professional chefs seeking high-quality, versatile outdoor cooking solutions. Track Topic" [ref=f48e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gozney
+                    - link "Gozney 74K Volume +577% Growth A company that manufactures portable, built-in, and freestanding outdoor ovens. These ovens are designed for both home and restaurant use, enabling customers to create wood-fired pizzas and other dishes with ease. Gozney primarily targets culinary enthusiasts and professional chefs seeking high-quality, versatile outdoor cooking solutions. Track Topic" [ref=f48e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gozney
+                      - generic [ref=f48e980]:
+                        - generic [ref=f48e981]:
+                          - generic [ref=f48e983]: Gozney
+                          - generic [ref=f48e986]:
+                            - generic [ref=f48e987]:
+                              - generic [ref=f48e988]: 74K
+                              - generic [ref=f48e989]: Volume
+                            - generic [ref=f48e990]:
+                              - generic [ref=f48e991]: +577%
+                              - generic [ref=f48e992]: Growth
+                        - generic [ref=f48e996]:
+                          - generic [ref=f48e997]: A company that manufactures portable, built-in, and freestanding outdoor ovens. These ovens are designed for both home and restaurant use, enabling customers to create wood-fired pizzas and other dishes with ease. Gozney primarily targets culinary enthusiasts and professional chefs seeking high-quality, versatile outdoor cooking solutions.
+                          - generic [ref=f48e1001]: Track Topic
+                - generic [ref=f48e1003]:
+                  - generic [ref=f48e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f48e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/food-beverage-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f48e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/food-beverage-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f48e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/food-beverage-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f48e1008]
+              - contentinfo [ref=f48e1010]:
+                - paragraph [ref=f48e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f47e39]:
+          - list "유용한 링크" [ref=f47e41]:
+            - listitem [ref=f47e42]:
+              - link "쿠키 설정" [ref=f47e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f47e44]:
+              - link "법률 정보" [ref=f47e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f47e46]:
+              - link "문의하기" [ref=f47e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f47e48] [cursor=pointer]
+        - contentinfo [ref=f47e53]:
+          - generic [ref=f47e54]:
+            - generic [ref=f47e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f47e56]
+              - paragraph [ref=f47e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f47e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f47e59]:
+              - generic [ref=f47e60]:
+                - paragraph [ref=f47e61]: Semrush
+                - list [ref=f47e62]:
+                  - listitem [ref=f47e63]:
+                    - link "Semrush One" [ref=f47e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f47e65]:
+                    - link "기능" [ref=f47e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f47e67]:
+                    - link "가격" [ref=f47e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f47e69]:
+                    - link "Semrush 비교" [ref=f47e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f47e71]:
+                    - link "성공사례" [ref=f47e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f47e73]:
+                    - link "통계 자료 및 수치" [ref=f47e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f47e75]:
+                    - link "제휴 프로그램" [ref=f47e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f47e77]:
+                - paragraph [ref=f47e78]: 추가 도구
+                - list [ref=f47e79]:
+                  - listitem [ref=f47e80]:
+                    - link "엔터프라이즈 SEO" [ref=f47e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f47e82]:
+                    - link "엔터프라이즈 AIO" [ref=f47e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f47e84]:
+                    - link "엔터프라이즈 SI" [ref=f47e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f47e86]:
+                    - link "Insights24" [ref=f47e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f47e88]:
+                    - link "Mfour" [ref=f47e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f47e90]:
+                    - link "App Center" [ref=f47e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f47e92]:
+                    - link "상위 웹사이트" [ref=f47e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f47e94]:
+                    - link "무료 도구" [ref=f47e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f47e96]:
+                    - link "Sensor" [ref=f47e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f47e98]:
+                - paragraph [ref=f47e99]: 회사
+                - list [ref=f47e100]:
+                  - listitem [ref=f47e101]:
+                    - link "회사 정보" [ref=f47e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f47e103]:
+                    - link "뉴스" [ref=f47e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f47e105]:
+                    - link "지원 가능 직무" [ref=f47e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f47e107]:
+                    - link "파트너" [ref=f47e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f47e109]:
+                    - link "Semrush Select" [ref=f47e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f47e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f47e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f47e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f47e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f47e115]:
+                    - link "문의하기" [ref=f47e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f47e117]:
+                - generic [ref=f47e118]:
+                  - paragraph [ref=f47e119]: 지원
+                  - list [ref=f47e120]:
+                    - listitem [ref=f47e121]:
+                      - link "지식 베이스" [ref=f47e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f47e123]:
+                      - link "아카데미" [ref=f47e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f47e125]:
+                      - link "Semrush API" [ref=f47e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f47e127]:
+                  - paragraph [ref=f47e128]: 업계 뉴스
+                  - list [ref=f47e129]:
+                    - listitem [ref=f47e130]:
+                      - link "Semrush 블로그" [ref=f47e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f47e132]:
+                      - link "웨비나" [ref=f47e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f47e134]:
+                      - link "앰배서더 프로그램" [ref=f47e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f47e136]:
+              - list [ref=f47e137]:
+                - listitem [ref=f47e138]:
+                  - link "Semrush linkedin" [ref=f47e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f47e140]:
+                  - link "Semrush instagram" [ref=f47e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f47e142]:
+                  - link "Semrush tiktok" [ref=f47e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f47e144]:
+                  - link "Semrush youtube" [ref=f47e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f47e146]:
+                  - link "Semrush facebook" [ref=f47e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f47e148]:
+                  - link "Semrush twitter" [ref=f47e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f47e150]:
+                - link "Adobe" [ref=f47e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f47e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f47e154]:
+              - listitem [ref=f47e155]:
+                - link "개인정보처리방침" [ref=f47e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f47e157]:
+                - link "서비스 약관" [ref=f47e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f47e159]:
+                - link "쿠키 설정" [ref=f47e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f47e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f47e164]:
+    
+  - button "Open Intercom Messenger" [ref=f47e165] [cursor=pointer]:
+    - img [ref=f47e167]
+    - generic:
+      - img

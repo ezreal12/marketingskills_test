@@ -1,0 +1,813 @@
+- generic [active] [ref=f14e1]:
+  - generic [ref=f14e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f14e4]
+    - generic [ref=f14e5]:
+      - main [ref=f14e6]:
+        - generic [ref=f14e8]:
+          - generic [ref=f14e10]:
+            - generic [ref=f14e11]:
+              - link "Go to Semrush home" [ref=f14e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f14e13]
+              - navigation [ref=f14e15]:
+                - link "My apps" [ref=f14e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f14e18]: My apps
+                - link "Store" [ref=f14e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f14e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f14e22]:
+              - link "Exploding Topics" [ref=f14e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f14e25]: Exploding Topics
+            - generic [ref=f14e26]:
+              - link "User manual" [ref=f14e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f14e28]:
+                  - img
+                  - generic [ref=f14e29]: User manual
+              - button "Send feedback" [ref=f14e30] [cursor=pointer]:
+                - generic [ref=f14e31]:
+                  - img
+                  - generic [ref=f14e32]: Send feedback
+              - button "Open the app settings menu" [ref=f14e33] [cursor=pointer]:
+                - img [ref=f14e35]
+          - iframe [ref=f14e38]:
+            - generic [ref=f15e81]:
+              - generic [ref=f15e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f15e83]:
+                  - link [ref=f15e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f15e85]
+                  - link "Dashboard" [ref=f15e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f15e105]
+                    - generic [ref=f15e109]: Dashboard
+                  - link "Trend Tracking" [ref=f15e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f15e112]
+                    - generic [ref=f15e120]: Trend Tracking
+                  - link "Trends Database" [ref=f15e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f15e123]
+                    - generic [ref=f15e128]: Trends Database
+                    - img [ref=f15e129]
+                  - link "TikTok Insights BETA" [ref=f15e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f15e133]
+                    - generic [ref=f15e137]: TikTok Insights
+                    - generic [ref=f15e138]: BETA
+                  - link "Trend Analysis" [ref=f15e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f15e141]
+                    - generic [ref=f15e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f15e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f15e148]
+                    - generic [ref=f15e151]: Trending Startups
+                  - link "Trending Products" [ref=f15e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f15e154]
+                    - generic [ref=f15e161]: Trending Products
+                  - link "Meta Trends" [ref=f15e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f15e164]
+                    - generic [ref=f15e168]: Meta Trends
+                  - link "Reports Library" [ref=f15e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f15e171]
+                    - generic [ref=f15e178]: Reports Library
+                  - link "API Access" [ref=f15e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f15e181]
+                    - generic [ref=f15e185]: API Access
+              - generic [ref=f15e186]:
+                - generic [ref=f15e187]:
+                  - link "Database" [ref=f15e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f15e189]: /
+                  - generic [ref=f15e190]: Home
+                - generic [ref=f15e191]:
+                  - generic [ref=f15e192]: Home Topics
+                  - button "Export Trend Data to CSV" [ref=f15e194] [cursor=pointer]:
+                    - img [ref=f15e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f15e199]:
+                  - generic [ref=f15e200]:
+                    - generic [ref=f15e201]: Sort By
+                    - generic [ref=f15e206] [cursor=pointer]:
+                      - generic [ref=f15e207]: Lowest Volume
+                      - img [ref=f15e208]
+                  - generic [ref=f15e210]:
+                    - generic [ref=f15e211]: Timeframe
+                    - generic [ref=f15e216] [cursor=pointer]:
+                      - generic [ref=f15e217]: 5 years
+                      - img [ref=f15e218]
+                  - generic [ref=f15e220]:
+                    - generic [ref=f15e221]: Growth
+                    - generic [ref=f15e226] [cursor=pointer]:
+                      - generic [ref=f15e227]: regular
+                      - img [ref=f15e228]
+                  - generic [ref=f15e230]:
+                    - generic [ref=f15e231]: Type
+                    - generic [ref=f15e236] [cursor=pointer]:
+                      - generic [ref=f15e237]: non-brands
+                      - img [ref=f15e238]
+                  - generic [ref=f15e240]:
+                    - generic [ref=f15e241]: Volatility
+                    - generic [ref=f15e246] [cursor=pointer]:
+                      - generic [ref=f15e247]: Volatile + Stable
+                      - img [ref=f15e248]
+                - generic [ref=f15e251]:
+                  - link "Arenti baby monitor 0-100 Volume +6500% Growth This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children. Track Topic" [ref=f15e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arenti-baby-monitor-DwZhfXtd
+                    - link "Arenti baby monitor 0-100 Volume +6500% Growth This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children. Track Topic" [ref=f15e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arenti-baby-monitor-DwZhfXtd
+                      - generic [ref=f15e255]:
+                        - generic [ref=f15e256]:
+                          - generic [ref=f15e258]: Arenti baby monitor
+                          - generic [ref=f15e261]:
+                            - generic [ref=f15e262]:
+                              - generic [ref=f15e263]: 0-100
+                              - generic [ref=f15e264]: Volume
+                            - generic [ref=f15e265]:
+                              - generic [ref=f15e266]: +6500%
+                              - generic [ref=f15e267]: Growth
+                        - generic [ref=f15e271]:
+                          - generic [ref=f15e272]: This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children.
+                          - generic [ref=f15e276]: Track Topic
+                  - link "Backseat net 10 Volume +3400% Growth Cargo net used in vehicles to secure items in the backseat, preventing them from shifting during transit. It enhances safety by keeping objects from moving around and potentially distracting the driver, offering a practical solution for organizing and securing belongings. The backseat net is particularly useful for drivers who frequently transport loose items and want to maintain a tidy and safe vehicle interior. Track Topic" [ref=f15e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/backseat-net
+                    - link "Backseat net 10 Volume +3400% Growth Cargo net used in vehicles to secure items in the backseat, preventing them from shifting during transit. It enhances safety by keeping objects from moving around and potentially distracting the driver, offering a practical solution for organizing and securing belongings. The backseat net is particularly useful for drivers who frequently transport loose items and want to maintain a tidy and safe vehicle interior. Track Topic" [ref=f15e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/backseat-net
+                      - generic [ref=f15e280]:
+                        - generic [ref=f15e281]:
+                          - generic [ref=f15e283]: Backseat net
+                          - generic [ref=f15e286]:
+                            - generic [ref=f15e287]:
+                              - generic [ref=f15e288]: "10"
+                              - generic [ref=f15e289]: Volume
+                            - generic [ref=f15e290]:
+                              - generic [ref=f15e291]: +3400%
+                              - generic [ref=f15e292]: Growth
+                        - generic [ref=f15e296]:
+                          - generic [ref=f15e297]: Cargo net used in vehicles to secure items in the backseat, preventing them from shifting during transit. It enhances safety by keeping objects from moving around and potentially distracting the driver, offering a practical solution for organizing and securing belongings. The backseat net is particularly useful for drivers who frequently transport loose items and want to maintain a tidy and safe vehicle interior.
+                          - generic [ref=f15e301]: Track Topic
+                  - link "Connected air fryer 10 Volume +2700% Growth A kitchen appliance that combines the functionality of a traditional air fryer with smart technology, allowing remote control and monitoring via smartphone and WiFi connectivity. This device offers features such as pre-programmed cooking settings, real-time notifications, and the ability to adjust cooking times and temperatures from a mobile device, with some models integrating with voice assistants for hands-free operation. Connected air fryers are particularly beneficial for individuals seeking convenience, precision in cooking, and the ability to multitask more effectively in the kitchen. Track Topic" [ref=f15e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/connected-air-fryer
+                    - link "Connected air fryer 10 Volume +2700% Growth A kitchen appliance that combines the functionality of a traditional air fryer with smart technology, allowing remote control and monitoring via smartphone and WiFi connectivity. This device offers features such as pre-programmed cooking settings, real-time notifications, and the ability to adjust cooking times and temperatures from a mobile device, with some models integrating with voice assistants for hands-free operation. Connected air fryers are particularly beneficial for individuals seeking convenience, precision in cooking, and the ability to multitask more effectively in the kitchen. Track Topic" [ref=f15e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/connected-air-fryer
+                      - generic [ref=f15e305]:
+                        - generic [ref=f15e306]:
+                          - generic [ref=f15e308]: Connected air fryer
+                          - generic [ref=f15e311]:
+                            - generic [ref=f15e312]:
+                              - generic [ref=f15e313]: "10"
+                              - generic [ref=f15e314]: Volume
+                            - generic [ref=f15e315]:
+                              - generic [ref=f15e316]: +2700%
+                              - generic [ref=f15e317]: Growth
+                        - generic [ref=f15e321]:
+                          - generic [ref=f15e322]: A kitchen appliance that combines the functionality of a traditional air fryer with smart technology, allowing remote control and monitoring via smartphone and WiFi connectivity. This device offers features such as pre-programmed cooking settings, real-time notifications, and the ability to adjust cooking times and temperatures from a mobile device, with some models integrating with voice assistants for hands-free operation. Connected air fryers are particularly beneficial for individuals seeking convenience, precision in cooking, and the ability to multitask more effectively in the kitchen.
+                          - generic [ref=f15e326]: Track Topic
+                  - link "Portable led table 10 Volume +2300% Growth A versatile piece of furniture that incorporates LED lighting into its design, offering both functionality and aesthetic appeal. Portable LED tables are commonly used in events, trade shows, and home decor to create dynamic atmospheres with customizable lighting options, and they often feature rechargeable batteries for ease of use. These tables are particularly beneficial for event organizers, exhibitors, and homeowners looking to enhance their spaces with modern, illuminated furniture. Track Topic" [ref=f15e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/portable-led-table
+                    - link "Portable led table 10 Volume +2300% Growth A versatile piece of furniture that incorporates LED lighting into its design, offering both functionality and aesthetic appeal. Portable LED tables are commonly used in events, trade shows, and home decor to create dynamic atmospheres with customizable lighting options, and they often feature rechargeable batteries for ease of use. These tables are particularly beneficial for event organizers, exhibitors, and homeowners looking to enhance their spaces with modern, illuminated furniture. Track Topic" [ref=f15e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/portable-led-table
+                      - generic [ref=f15e330]:
+                        - generic [ref=f15e331]:
+                          - generic [ref=f15e333]: Portable led table
+                          - generic [ref=f15e336]:
+                            - generic [ref=f15e337]:
+                              - generic [ref=f15e338]: "10"
+                              - generic [ref=f15e339]: Volume
+                            - generic [ref=f15e340]:
+                              - generic [ref=f15e341]: +2300%
+                              - generic [ref=f15e342]: Growth
+                        - generic [ref=f15e346]:
+                          - generic [ref=f15e347]: A versatile piece of furniture that incorporates LED lighting into its design, offering both functionality and aesthetic appeal. Portable LED tables are commonly used in events, trade shows, and home decor to create dynamic atmospheres with customizable lighting options, and they often feature rechargeable batteries for ease of use. These tables are particularly beneficial for event organizers, exhibitors, and homeowners looking to enhance their spaces with modern, illuminated furniture.
+                          - generic [ref=f15e351]: Track Topic
+                  - link "Filtered showerhead 20 Volume +4000% Growth A device designed to reduce skin irritants such as chlorine and chloramines in shower water. Filtered showerheads achieve this by passing the water through a filtration media, such as KDF (Kinetic Degradation Fluxion), which helps to remove these harmful substances, resulting in softer skin and hair, and a more pleasant showering experience. They are particularly beneficial for individuals with sensitive skin or those looking to improve the quality of their shower water. Track Topic" [ref=f15e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/filtered-showerhead
+                    - link "Filtered showerhead 20 Volume +4000% Growth A device designed to reduce skin irritants such as chlorine and chloramines in shower water. Filtered showerheads achieve this by passing the water through a filtration media, such as KDF (Kinetic Degradation Fluxion), which helps to remove these harmful substances, resulting in softer skin and hair, and a more pleasant showering experience. They are particularly beneficial for individuals with sensitive skin or those looking to improve the quality of their shower water. Track Topic" [ref=f15e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/filtered-showerhead
+                      - generic [ref=f15e355]:
+                        - generic [ref=f15e356]:
+                          - generic [ref=f15e358]: Filtered showerhead
+                          - generic [ref=f15e361]:
+                            - generic [ref=f15e362]:
+                              - generic [ref=f15e363]: "20"
+                              - generic [ref=f15e364]: Volume
+                            - generic [ref=f15e365]:
+                              - generic [ref=f15e366]: +4000%
+                              - generic [ref=f15e367]: Growth
+                        - generic [ref=f15e371]:
+                          - generic [ref=f15e372]: A device designed to reduce skin irritants such as chlorine and chloramines in shower water. Filtered showerheads achieve this by passing the water through a filtration media, such as KDF (Kinetic Degradation Fluxion), which helps to remove these harmful substances, resulting in softer skin and hair, and a more pleasant showering experience. They are particularly beneficial for individuals with sensitive skin or those looking to improve the quality of their shower water.
+                          - generic [ref=f15e376]: Track Topic
+                  - link "Specialty drip coffee maker 20 Volume +1100% Growth High-quality coffee machines certified by the Specialty Coffee Association, designed to brew coffee with precision and consistency. These machines often feature smart technology, including WiFi and voice-to-brew capabilities, and come in various models with different carafe options. Specialty drip coffee makers are ideal for coffee enthusiasts who seek a premium brewing experience and advanced technological features. Track Topic" [ref=f15e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/specialty-drip-coffee-maker
+                    - link "Specialty drip coffee maker 20 Volume +1100% Growth High-quality coffee machines certified by the Specialty Coffee Association, designed to brew coffee with precision and consistency. These machines often feature smart technology, including WiFi and voice-to-brew capabilities, and come in various models with different carafe options. Specialty drip coffee makers are ideal for coffee enthusiasts who seek a premium brewing experience and advanced technological features. Track Topic" [ref=f15e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/specialty-drip-coffee-maker
+                      - generic [ref=f15e380]:
+                        - generic [ref=f15e381]:
+                          - generic [ref=f15e383]: Specialty drip coffee maker
+                          - generic [ref=f15e386]:
+                            - generic [ref=f15e387]:
+                              - generic [ref=f15e388]: "20"
+                              - generic [ref=f15e389]: Volume
+                            - generic [ref=f15e390]:
+                              - generic [ref=f15e391]: +1100%
+                              - generic [ref=f15e392]: Growth
+                        - generic [ref=f15e396]:
+                          - generic [ref=f15e397]: High-quality coffee machines certified by the Specialty Coffee Association, designed to brew coffee with precision and consistency. These machines often feature smart technology, including WiFi and voice-to-brew capabilities, and come in various models with different carafe options. Specialty drip coffee makers are ideal for coffee enthusiasts who seek a premium brewing experience and advanced technological features.
+                          - generic [ref=f15e401]: Track Topic
+                  - link "In-wash scent beads 50 Volume +2000% Growth Dissolvable beads or crystals used in washing machines to enhance and extend the fragrance of clothes, towels, and bedding. They come in a variety of fragrances and help provide a long-lasting scent after washing, differentiating them from traditional fabric softeners and dryer sheets. In-wash scent beads are particularly popular among individuals seeking to maintain a fresh scent in their laundry for an extended period. Track Topic" [ref=f15e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/in-wash-scent-beads
+                    - link "In-wash scent beads 50 Volume +2000% Growth Dissolvable beads or crystals used in washing machines to enhance and extend the fragrance of clothes, towels, and bedding. They come in a variety of fragrances and help provide a long-lasting scent after washing, differentiating them from traditional fabric softeners and dryer sheets. In-wash scent beads are particularly popular among individuals seeking to maintain a fresh scent in their laundry for an extended period. Track Topic" [ref=f15e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/in-wash-scent-beads
+                      - generic [ref=f15e405]:
+                        - generic [ref=f15e406]:
+                          - generic [ref=f15e408]: In-wash scent beads
+                          - generic [ref=f15e411]:
+                            - generic [ref=f15e412]:
+                              - generic [ref=f15e413]: "50"
+                              - generic [ref=f15e414]: Volume
+                            - generic [ref=f15e415]:
+                              - generic [ref=f15e416]: +2000%
+                              - generic [ref=f15e417]: Growth
+                        - generic [ref=f15e421]:
+                          - generic [ref=f15e422]: Dissolvable beads or crystals used in washing machines to enhance and extend the fragrance of clothes, towels, and bedding. They come in a variety of fragrances and help provide a long-lasting scent after washing, differentiating them from traditional fabric softeners and dryer sheets. In-wash scent beads are particularly popular among individuals seeking to maintain a fresh scent in their laundry for an extended period.
+                          - generic [ref=f15e426]: Track Topic
+                  - link "Stick ice tray 70 Volume +111% Growth A kitchen tool designed to create long, narrow ice sticks that fit into water bottles and sports bottles. Often made from silicone for easy release, these trays may also come with lids to prevent spills, making them convenient for creating ice sticks for various beverages. Stick ice trays are particularly useful for individuals who frequently use water bottles or sports bottles and prefer their drinks to be chilled without the hassle of traditional ice cubes. Track Topic" [ref=f15e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stick-ice-tray
+                    - link "Stick ice tray 70 Volume +111% Growth A kitchen tool designed to create long, narrow ice sticks that fit into water bottles and sports bottles. Often made from silicone for easy release, these trays may also come with lids to prevent spills, making them convenient for creating ice sticks for various beverages. Stick ice trays are particularly useful for individuals who frequently use water bottles or sports bottles and prefer their drinks to be chilled without the hassle of traditional ice cubes. Track Topic" [ref=f15e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stick-ice-tray
+                      - generic [ref=f15e430]:
+                        - generic [ref=f15e431]:
+                          - generic [ref=f15e433]: Stick ice tray
+                          - generic [ref=f15e436]:
+                            - generic [ref=f15e437]:
+                              - generic [ref=f15e438]: "70"
+                              - generic [ref=f15e439]: Volume
+                            - generic [ref=f15e440]:
+                              - generic [ref=f15e441]: +111%
+                              - generic [ref=f15e442]: Growth
+                        - generic [ref=f15e446]:
+                          - generic [ref=f15e447]: A kitchen tool designed to create long, narrow ice sticks that fit into water bottles and sports bottles. Often made from silicone for easy release, these trays may also come with lids to prevent spills, making them convenient for creating ice sticks for various beverages. Stick ice trays are particularly useful for individuals who frequently use water bottles or sports bottles and prefer their drinks to be chilled without the hassle of traditional ice cubes.
+                          - generic [ref=f15e451]: Track Topic
+                  - link "Acrylic magnetic calendar 90 Volume +800% Growth Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders. Track Topic" [ref=f15e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/acrylic-magnetic-calendar
+                    - link "Acrylic magnetic calendar 90 Volume +800% Growth Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders. Track Topic" [ref=f15e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/acrylic-magnetic-calendar
+                      - generic [ref=f15e455]:
+                        - generic [ref=f15e456]:
+                          - generic [ref=f15e458]: Acrylic magnetic calendar
+                          - generic [ref=f15e461]:
+                            - generic [ref=f15e462]:
+                              - generic [ref=f15e463]: "90"
+                              - generic [ref=f15e464]: Volume
+                            - generic [ref=f15e465]:
+                              - generic [ref=f15e466]: +800%
+                              - generic [ref=f15e467]: Growth
+                        - generic [ref=f15e471]:
+                          - generic [ref=f15e472]: Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders.
+                          - generic [ref=f15e476]: Track Topic
+                  - link "Shoulder relaxer 90 Volume +160% Growth A cervical traction device designed to relieve TMJ pain and aid in cervical spine alignment. The RESTCLOUD Neck and Shoulder Relaxer, also known as a chiropractic pillow neck stretcher, helps to alleviate tension and discomfort in the neck and shoulder area by gently stretching and supporting the cervical spine. This product is particularly beneficial for individuals suffering from TMJ pain, neck stiffness, or poor cervical alignment. Track Topic" [ref=f15e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shoulder-relaxer
+                    - link "Shoulder relaxer 90 Volume +160% Growth A cervical traction device designed to relieve TMJ pain and aid in cervical spine alignment. The RESTCLOUD Neck and Shoulder Relaxer, also known as a chiropractic pillow neck stretcher, helps to alleviate tension and discomfort in the neck and shoulder area by gently stretching and supporting the cervical spine. This product is particularly beneficial for individuals suffering from TMJ pain, neck stiffness, or poor cervical alignment. Track Topic" [ref=f15e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shoulder-relaxer
+                      - generic [ref=f15e480]:
+                        - generic [ref=f15e481]:
+                          - generic [ref=f15e483]: Shoulder relaxer
+                          - generic [ref=f15e486]:
+                            - generic [ref=f15e487]:
+                              - generic [ref=f15e488]: "90"
+                              - generic [ref=f15e489]: Volume
+                            - generic [ref=f15e490]:
+                              - generic [ref=f15e491]: +160%
+                              - generic [ref=f15e492]: Growth
+                        - generic [ref=f15e496]:
+                          - generic [ref=f15e497]: A cervical traction device designed to relieve TMJ pain and aid in cervical spine alignment. The RESTCLOUD Neck and Shoulder Relaxer, also known as a chiropractic pillow neck stretcher, helps to alleviate tension and discomfort in the neck and shoulder area by gently stretching and supporting the cervical spine. This product is particularly beneficial for individuals suffering from TMJ pain, neck stiffness, or poor cervical alignment.
+                          - generic [ref=f15e501]: Track Topic
+                  - link "Touchless technology 110 Volume +223% Growth Systems that allow users to interact without any physical input. Examples include using voice commands to navigate digital menus or employing sensors to detect gestures, providing enhanced convenience and hygiene by reducing physical contact. Touchless technology is particularly beneficial for environments where minimizing physical interaction is crucial, such as healthcare settings and public spaces. Track Topic" [ref=f15e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/touchless-technology
+                    - link "Touchless technology 110 Volume +223% Growth Systems that allow users to interact without any physical input. Examples include using voice commands to navigate digital menus or employing sensors to detect gestures, providing enhanced convenience and hygiene by reducing physical contact. Touchless technology is particularly beneficial for environments where minimizing physical interaction is crucial, such as healthcare settings and public spaces. Track Topic" [ref=f15e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/touchless-technology
+                      - generic [ref=f15e505]:
+                        - generic [ref=f15e506]:
+                          - generic [ref=f15e508]: Touchless technology
+                          - generic [ref=f15e511]:
+                            - generic [ref=f15e512]:
+                              - generic [ref=f15e513]: "110"
+                              - generic [ref=f15e514]: Volume
+                            - generic [ref=f15e515]:
+                              - generic [ref=f15e516]: +223%
+                              - generic [ref=f15e517]: Growth
+                        - generic [ref=f15e521]:
+                          - generic [ref=f15e522]: Systems that allow users to interact without any physical input. Examples include using voice commands to navigate digital menus or employing sensors to detect gestures, providing enhanced convenience and hygiene by reducing physical contact. Touchless technology is particularly beneficial for environments where minimizing physical interaction is crucial, such as healthcare settings and public spaces.
+                          - generic [ref=f15e526]: Track Topic
+                  - link "Grass seed cat litter 120 Volume +50% Growth Grass seed cat litter is an eco-friendly cat litter option made from grass seeds, offering a compostable and non-toxic alternative to traditional clay-based litters. It provides benefits such as biodegradability, effective odor control, and cost efficiency compared to other natural litters. This type of cat litter is particularly suitable for environmentally conscious pet owners seeking sustainable and safe options for their cats. Track Topic" [ref=f15e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grass-seed-cat-litter
+                    - link "Grass seed cat litter 120 Volume +50% Growth Grass seed cat litter is an eco-friendly cat litter option made from grass seeds, offering a compostable and non-toxic alternative to traditional clay-based litters. It provides benefits such as biodegradability, effective odor control, and cost efficiency compared to other natural litters. This type of cat litter is particularly suitable for environmentally conscious pet owners seeking sustainable and safe options for their cats. Track Topic" [ref=f15e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grass-seed-cat-litter
+                      - generic [ref=f15e530]:
+                        - generic [ref=f15e531]:
+                          - generic [ref=f15e533]: Grass seed cat litter
+                          - generic [ref=f15e536]:
+                            - generic [ref=f15e537]:
+                              - generic [ref=f15e538]: "120"
+                              - generic [ref=f15e539]: Volume
+                            - generic [ref=f15e540]:
+                              - generic [ref=f15e541]: +50%
+                              - generic [ref=f15e542]: Growth
+                        - generic [ref=f15e546]:
+                          - generic [ref=f15e547]: Grass seed cat litter is an eco-friendly cat litter option made from grass seeds, offering a compostable and non-toxic alternative to traditional clay-based litters. It provides benefits such as biodegradability, effective odor control, and cost efficiency compared to other natural litters. This type of cat litter is particularly suitable for environmentally conscious pet owners seeking sustainable and safe options for their cats.
+                          - generic [ref=f15e551]: Track Topic
+                  - link "Can colander 210 Volume +243% Growth A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes. Track Topic" [ref=f15e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/can-colander
+                    - link "Can colander 210 Volume +243% Growth A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes. Track Topic" [ref=f15e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/can-colander
+                      - generic [ref=f15e555]:
+                        - generic [ref=f15e556]:
+                          - generic [ref=f15e558]: Can colander
+                          - generic [ref=f15e561]:
+                            - generic [ref=f15e562]:
+                              - generic [ref=f15e563]: "210"
+                              - generic [ref=f15e564]: Volume
+                            - generic [ref=f15e565]:
+                              - generic [ref=f15e566]: +243%
+                              - generic [ref=f15e567]: Growth
+                        - generic [ref=f15e571]:
+                          - generic [ref=f15e572]: A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes.
+                          - generic [ref=f15e576]: Track Topic
+                  - link "Air fryer tongs 260 Volume +300% Growth Specialized kitchen tools designed for handling hot dishes from air fryers, microwaves, and ovens. These tongs are typically made from heat-resistant materials like stainless steel and silicone, often featuring locking mechanisms for easy storage and available in various sizes such as 9-inch and 12-inch. They are particularly useful for home cooks and culinary enthusiasts who frequently use air fryers and need a safe and efficient way to handle hot food items. Track Topic" [ref=f15e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/air-fryer-tongs
+                    - link "Air fryer tongs 260 Volume +300% Growth Specialized kitchen tools designed for handling hot dishes from air fryers, microwaves, and ovens. These tongs are typically made from heat-resistant materials like stainless steel and silicone, often featuring locking mechanisms for easy storage and available in various sizes such as 9-inch and 12-inch. They are particularly useful for home cooks and culinary enthusiasts who frequently use air fryers and need a safe and efficient way to handle hot food items. Track Topic" [ref=f15e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/air-fryer-tongs
+                      - generic [ref=f15e580]:
+                        - generic [ref=f15e581]:
+                          - generic [ref=f15e583]: Air fryer tongs
+                          - generic [ref=f15e586]:
+                            - generic [ref=f15e587]:
+                              - generic [ref=f15e588]: "260"
+                              - generic [ref=f15e589]: Volume
+                            - generic [ref=f15e590]:
+                              - generic [ref=f15e591]: +300%
+                              - generic [ref=f15e592]: Growth
+                        - generic [ref=f15e596]:
+                          - generic [ref=f15e597]: Specialized kitchen tools designed for handling hot dishes from air fryers, microwaves, and ovens. These tongs are typically made from heat-resistant materials like stainless steel and silicone, often featuring locking mechanisms for easy storage and available in various sizes such as 9-inch and 12-inch. They are particularly useful for home cooks and culinary enthusiasts who frequently use air fryers and need a safe and efficient way to handle hot food items.
+                          - generic [ref=f15e601]: Track Topic
+                  - link "Smart Standing Desk 260 Volume +1900% Growth A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture. Track Topic" [ref=f15e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smart-standing-desk
+                    - link "Smart Standing Desk 260 Volume +1900% Growth A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture. Track Topic" [ref=f15e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-standing-desk
+                      - generic [ref=f15e605]:
+                        - generic [ref=f15e606]:
+                          - generic [ref=f15e608]: Smart Standing Desk
+                          - generic [ref=f15e611]:
+                            - generic [ref=f15e612]:
+                              - generic [ref=f15e613]: "260"
+                              - generic [ref=f15e614]: Volume
+                            - generic [ref=f15e615]:
+                              - generic [ref=f15e616]: +1900%
+                              - generic [ref=f15e617]: Growth
+                        - generic [ref=f15e621]:
+                          - generic [ref=f15e622]: A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture.
+                          - generic [ref=f15e626]: Track Topic
+                  - link "Air fryer grill pan 320 Volume +150% Growth An air fryer grill pan is an accessory designed to enhance the cooking capabilities of air fryers by allowing for grilling, crisping, and cooking with minimal oil. These grill pans are compatible with various air fryer brands, feature non-stick surfaces, and are often dishwasher safe, providing convenience and versatility in cooking. They are particularly beneficial for health-conscious individuals looking to prepare grilled foods with reduced oil usage. Track Topic" [ref=f15e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/air-fryer-grill-pan
+                    - link "Air fryer grill pan 320 Volume +150% Growth An air fryer grill pan is an accessory designed to enhance the cooking capabilities of air fryers by allowing for grilling, crisping, and cooking with minimal oil. These grill pans are compatible with various air fryer brands, feature non-stick surfaces, and are often dishwasher safe, providing convenience and versatility in cooking. They are particularly beneficial for health-conscious individuals looking to prepare grilled foods with reduced oil usage. Track Topic" [ref=f15e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/air-fryer-grill-pan
+                      - generic [ref=f15e630]:
+                        - generic [ref=f15e631]:
+                          - generic [ref=f15e633]: Air fryer grill pan
+                          - generic [ref=f15e636]:
+                            - generic [ref=f15e637]:
+                              - generic [ref=f15e638]: "320"
+                              - generic [ref=f15e639]: Volume
+                            - generic [ref=f15e640]:
+                              - generic [ref=f15e641]: +150%
+                              - generic [ref=f15e642]: Growth
+                        - generic [ref=f15e646]:
+                          - generic [ref=f15e647]: An air fryer grill pan is an accessory designed to enhance the cooking capabilities of air fryers by allowing for grilling, crisping, and cooking with minimal oil. These grill pans are compatible with various air fryer brands, feature non-stick surfaces, and are often dishwasher safe, providing convenience and versatility in cooking. They are particularly beneficial for health-conscious individuals looking to prepare grilled foods with reduced oil usage.
+                          - generic [ref=f15e651]: Track Topic
+                  - link "No Spill Bowl 320 Volume +65% Growth A type of bowl designed to prevent spills, available for both pets and children. The pet version is typically used for water and is priced around $41.95, while the children's version, known as a Gyro Bowl, is used for food and is priced around $9.49. This product is particularly beneficial for pet owners and parents seeking to minimize messes during feeding times. Track Topic" [ref=f15e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/no-spill-bowl
+                    - link "No Spill Bowl 320 Volume +65% Growth A type of bowl designed to prevent spills, available for both pets and children. The pet version is typically used for water and is priced around $41.95, while the children's version, known as a Gyro Bowl, is used for food and is priced around $9.49. This product is particularly beneficial for pet owners and parents seeking to minimize messes during feeding times. Track Topic" [ref=f15e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/no-spill-bowl
+                      - generic [ref=f15e655]:
+                        - generic [ref=f15e656]:
+                          - generic [ref=f15e658]: No Spill Bowl
+                          - generic [ref=f15e661]:
+                            - generic [ref=f15e662]:
+                              - generic [ref=f15e663]: "320"
+                              - generic [ref=f15e664]: Volume
+                            - generic [ref=f15e665]:
+                              - generic [ref=f15e666]: +65%
+                              - generic [ref=f15e667]: Growth
+                        - generic [ref=f15e671]:
+                          - generic [ref=f15e672]: A type of bowl designed to prevent spills, available for both pets and children. The pet version is typically used for water and is priced around $41.95, while the children's version, known as a Gyro Bowl, is used for food and is priced around $9.49. This product is particularly beneficial for pet owners and parents seeking to minimize messes during feeding times.
+                          - generic [ref=f15e676]: Track Topic
+                  - link "3D Book Nook 390 Volume +1400% Growth A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements. Track Topic" [ref=f15e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/3d-book-nook
+                    - link "3D Book Nook 390 Volume +1400% Growth A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements. Track Topic" [ref=f15e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/3d-book-nook
+                      - generic [ref=f15e680]:
+                        - generic [ref=f15e681]:
+                          - generic [ref=f15e683]: 3D Book Nook
+                          - generic [ref=f15e686]:
+                            - generic [ref=f15e687]:
+                              - generic [ref=f15e688]: "390"
+                              - generic [ref=f15e689]: Volume
+                            - generic [ref=f15e690]:
+                              - generic [ref=f15e691]: +1400%
+                              - generic [ref=f15e692]: Growth
+                        - generic [ref=f15e696]:
+                          - generic [ref=f15e697]: A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements.
+                          - generic [ref=f15e701]: Track Topic
+                  - link "Plufl bed 390 Volume +600% Growth A human-sized dog bed designed to provide comfort and relaxation for people. The Plufl bed offers a unique lounging experience with its soft, cushioned design and is available in various colors, setting it apart from traditional furniture. It is particularly appealing to individuals seeking a cozy and unconventional way to relax, often used by those who enjoy pet-like comfort and novelty in their living spaces. Track Topic" [ref=f15e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plufl-bed
+                    - link "Plufl bed 390 Volume +600% Growth A human-sized dog bed designed to provide comfort and relaxation for people. The Plufl bed offers a unique lounging experience with its soft, cushioned design and is available in various colors, setting it apart from traditional furniture. It is particularly appealing to individuals seeking a cozy and unconventional way to relax, often used by those who enjoy pet-like comfort and novelty in their living spaces. Track Topic" [ref=f15e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plufl-bed
+                      - generic [ref=f15e705]:
+                        - generic [ref=f15e706]:
+                          - generic [ref=f15e708]: Plufl bed
+                          - generic [ref=f15e711]:
+                            - generic [ref=f15e712]:
+                              - generic [ref=f15e713]: "390"
+                              - generic [ref=f15e714]: Volume
+                            - generic [ref=f15e715]:
+                              - generic [ref=f15e716]: +600%
+                              - generic [ref=f15e717]: Growth
+                        - generic [ref=f15e721]:
+                          - generic [ref=f15e722]: A human-sized dog bed designed to provide comfort and relaxation for people. The Plufl bed offers a unique lounging experience with its soft, cushioned design and is available in various colors, setting it apart from traditional furniture. It is particularly appealing to individuals seeking a cozy and unconventional way to relax, often used by those who enjoy pet-like comfort and novelty in their living spaces.
+                          - generic [ref=f15e726]: Track Topic
+                  - link "Dog calm bed 480 Volume +350% Growth Dog calm beds are designed to provide comfort and reduce anxiety in dogs by creating a secure and cozy environment. These beds often feature soft, plush materials and shapes that promote a sense of security, helping to soothe and relax anxious pets. They are particularly beneficial for dogs that experience stress or anxiety, offering a comforting space for rest and relaxation. Track Topic" [ref=f15e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dog-calm-bed
+                    - link "Dog calm bed 480 Volume +350% Growth Dog calm beds are designed to provide comfort and reduce anxiety in dogs by creating a secure and cozy environment. These beds often feature soft, plush materials and shapes that promote a sense of security, helping to soothe and relax anxious pets. They are particularly beneficial for dogs that experience stress or anxiety, offering a comforting space for rest and relaxation. Track Topic" [ref=f15e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dog-calm-bed
+                      - generic [ref=f15e730]:
+                        - generic [ref=f15e731]:
+                          - generic [ref=f15e733]: Dog calm bed
+                          - generic [ref=f15e736]:
+                            - generic [ref=f15e737]:
+                              - generic [ref=f15e738]: "480"
+                              - generic [ref=f15e739]: Volume
+                            - generic [ref=f15e740]:
+                              - generic [ref=f15e741]: +350%
+                              - generic [ref=f15e742]: Growth
+                        - generic [ref=f15e746]:
+                          - generic [ref=f15e747]: Dog calm beds are designed to provide comfort and reduce anxiety in dogs by creating a secure and cozy environment. These beds often feature soft, plush materials and shapes that promote a sense of security, helping to soothe and relax anxious pets. They are particularly beneficial for dogs that experience stress or anxiety, offering a comforting space for rest and relaxation.
+                          - generic [ref=f15e751]: Track Topic
+                  - link "Ergonomic mug 480 Volume +2800% Growth A drinking vessel designed to fit the natural curve of the hand, providing enhanced comfort and grip. This design reduces strain on the hand and minimizes the risk of slips and accidental spills, making it easier and more comfortable to hold. Ergonomic mugs are particularly beneficial for individuals who experience hand fatigue or have conditions such as arthritis, as well as anyone seeking a more comfortable drinking experience. Track Topic" [ref=f15e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ergonomic-mug
+                    - link "Ergonomic mug 480 Volume +2800% Growth A drinking vessel designed to fit the natural curve of the hand, providing enhanced comfort and grip. This design reduces strain on the hand and minimizes the risk of slips and accidental spills, making it easier and more comfortable to hold. Ergonomic mugs are particularly beneficial for individuals who experience hand fatigue or have conditions such as arthritis, as well as anyone seeking a more comfortable drinking experience. Track Topic" [ref=f15e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ergonomic-mug
+                      - generic [ref=f15e755]:
+                        - generic [ref=f15e756]:
+                          - generic [ref=f15e758]: Ergonomic mug
+                          - generic [ref=f15e761]:
+                            - generic [ref=f15e762]:
+                              - generic [ref=f15e763]: "480"
+                              - generic [ref=f15e764]: Volume
+                            - generic [ref=f15e765]:
+                              - generic [ref=f15e766]: +2800%
+                              - generic [ref=f15e767]: Growth
+                        - generic [ref=f15e771]:
+                          - generic [ref=f15e772]: A drinking vessel designed to fit the natural curve of the hand, providing enhanced comfort and grip. This design reduces strain on the hand and minimizes the risk of slips and accidental spills, making it easier and more comfortable to hold. Ergonomic mugs are particularly beneficial for individuals who experience hand fatigue or have conditions such as arthritis, as well as anyone seeking a more comfortable drinking experience.
+                          - generic [ref=f15e776]: Track Topic
+                  - link "Stacked book lamp 480 Volume +700% Growth A lamp designed to resemble a stack of books, often used as a decorative piece to add a literary or whimsical touch to a room. These lamps come in various styles, from modern to vintage, and can be made from materials such as resin, wood, or metal, with some designs incorporating actual books into the structure. They are popular among book lovers, interior decorators, and individuals looking to add a unique element to their home decor. Track Topic" [ref=f15e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stacked-book-lamp
+                    - link "Stacked book lamp 480 Volume +700% Growth A lamp designed to resemble a stack of books, often used as a decorative piece to add a literary or whimsical touch to a room. These lamps come in various styles, from modern to vintage, and can be made from materials such as resin, wood, or metal, with some designs incorporating actual books into the structure. They are popular among book lovers, interior decorators, and individuals looking to add a unique element to their home decor. Track Topic" [ref=f15e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stacked-book-lamp
+                      - generic [ref=f15e780]:
+                        - generic [ref=f15e781]:
+                          - generic [ref=f15e783]: Stacked book lamp
+                          - generic [ref=f15e786]:
+                            - generic [ref=f15e787]:
+                              - generic [ref=f15e788]: "480"
+                              - generic [ref=f15e789]: Volume
+                            - generic [ref=f15e790]:
+                              - generic [ref=f15e791]: +700%
+                              - generic [ref=f15e792]: Growth
+                        - generic [ref=f15e796]:
+                          - generic [ref=f15e797]: A lamp designed to resemble a stack of books, often used as a decorative piece to add a literary or whimsical touch to a room. These lamps come in various styles, from modern to vintage, and can be made from materials such as resin, wood, or metal, with some designs incorporating actual books into the structure. They are popular among book lovers, interior decorators, and individuals looking to add a unique element to their home decor.
+                          - generic [ref=f15e801]: Track Topic
+                  - link "Transparent OLED tv 480 Volume +517% Growth A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design. Track Topic" [ref=f15e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/transparent-oled-tv
+                    - link "Transparent OLED tv 480 Volume +517% Growth A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design. Track Topic" [ref=f15e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/transparent-oled-tv
+                      - generic [ref=f15e805]:
+                        - generic [ref=f15e806]:
+                          - generic [ref=f15e808]: Transparent OLED tv
+                          - generic [ref=f15e811]:
+                            - generic [ref=f15e812]:
+                              - generic [ref=f15e813]: "480"
+                              - generic [ref=f15e814]: Volume
+                            - generic [ref=f15e815]:
+                              - generic [ref=f15e816]: +517%
+                              - generic [ref=f15e817]: Growth
+                        - generic [ref=f15e821]:
+                          - generic [ref=f15e822]: A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design.
+                          - generic [ref=f15e826]: Track Topic
+                  - link "Water Chiller For Cold Plunge 480 Volume +3600% Growth A water chiller for cold plunge is a device designed to cool water to low temperatures for use in cold plunge therapy, which is often utilized for recovery and therapeutic purposes. These chillers come with various features such as Wi-Fi connectivity, different power capacities, and additional accessories, catering to both at-home and commercial use. The primary users of water chillers for cold plunge are athletes, fitness enthusiasts, and individuals seeking therapeutic benefits from cold water immersion. Track Topic" [ref=f15e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/water-chiller-for-cold-plunge
+                    - link "Water Chiller For Cold Plunge 480 Volume +3600% Growth A water chiller for cold plunge is a device designed to cool water to low temperatures for use in cold plunge therapy, which is often utilized for recovery and therapeutic purposes. These chillers come with various features such as Wi-Fi connectivity, different power capacities, and additional accessories, catering to both at-home and commercial use. The primary users of water chillers for cold plunge are athletes, fitness enthusiasts, and individuals seeking therapeutic benefits from cold water immersion. Track Topic" [ref=f15e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/water-chiller-for-cold-plunge
+                      - generic [ref=f15e830]:
+                        - generic [ref=f15e831]:
+                          - generic [ref=f15e833]: Water Chiller For Cold Plunge
+                          - generic [ref=f15e836]:
+                            - generic [ref=f15e837]:
+                              - generic [ref=f15e838]: "480"
+                              - generic [ref=f15e839]: Volume
+                            - generic [ref=f15e840]:
+                              - generic [ref=f15e841]: +3600%
+                              - generic [ref=f15e842]: Growth
+                        - generic [ref=f15e846]:
+                          - generic [ref=f15e847]: A water chiller for cold plunge is a device designed to cool water to low temperatures for use in cold plunge therapy, which is often utilized for recovery and therapeutic purposes. These chillers come with various features such as Wi-Fi connectivity, different power capacities, and additional accessories, catering to both at-home and commercial use. The primary users of water chillers for cold plunge are athletes, fitness enthusiasts, and individuals seeking therapeutic benefits from cold water immersion.
+                          - generic [ref=f15e851]: Track Topic
+                  - link "Wooden Bear Puzzle 480 Volume +800% Growth A high-quality, durable puzzle known for its craftsmanship and appealing design. The Wooden Bear Puzzle is often appreciated for its aesthetic value and suitability as a thoughtful gift, making it a cherished item for puzzle enthusiasts and collectors. This puzzle is particularly popular among families and individuals who enjoy engaging in recreational activities that promote bonding and mental stimulation. Track Topic" [ref=f15e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wooden-bear-puzzle
+                    - link "Wooden Bear Puzzle 480 Volume +800% Growth A high-quality, durable puzzle known for its craftsmanship and appealing design. The Wooden Bear Puzzle is often appreciated for its aesthetic value and suitability as a thoughtful gift, making it a cherished item for puzzle enthusiasts and collectors. This puzzle is particularly popular among families and individuals who enjoy engaging in recreational activities that promote bonding and mental stimulation. Track Topic" [ref=f15e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wooden-bear-puzzle
+                      - generic [ref=f15e855]:
+                        - generic [ref=f15e856]:
+                          - generic [ref=f15e858]: Wooden Bear Puzzle
+                          - generic [ref=f15e861]:
+                            - generic [ref=f15e862]:
+                              - generic [ref=f15e863]: "480"
+                              - generic [ref=f15e864]: Volume
+                            - generic [ref=f15e865]:
+                              - generic [ref=f15e866]: +800%
+                              - generic [ref=f15e867]: Growth
+                        - generic [ref=f15e871]:
+                          - generic [ref=f15e872]: A high-quality, durable puzzle known for its craftsmanship and appealing design. The Wooden Bear Puzzle is often appreciated for its aesthetic value and suitability as a thoughtful gift, making it a cherished item for puzzle enthusiasts and collectors. This puzzle is particularly popular among families and individuals who enjoy engaging in recreational activities that promote bonding and mental stimulation.
+                          - generic [ref=f15e876]: Track Topic
+                  - link "Scalloped pillow 590 Volume +4900% Growth Decorative cushion featuring a scalloped edge design, characterized by its curved or wavy borders. This design element adds a touch of elegance and can enhance various interior styles, such as coastal, modern, or minimalist themes. Scalloped pillows are popular among homeowners and interior decorators looking to add a sophisticated and stylish accent to their living spaces. Track Topic" [ref=f15e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalloped-pillow-AkYXEHu5
+                    - link "Scalloped pillow 590 Volume +4900% Growth Decorative cushion featuring a scalloped edge design, characterized by its curved or wavy borders. This design element adds a touch of elegance and can enhance various interior styles, such as coastal, modern, or minimalist themes. Scalloped pillows are popular among homeowners and interior decorators looking to add a sophisticated and stylish accent to their living spaces. Track Topic" [ref=f15e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalloped-pillow-AkYXEHu5
+                      - generic [ref=f15e880]:
+                        - generic [ref=f15e881]:
+                          - generic [ref=f15e883]: Scalloped pillow
+                          - generic [ref=f15e886]:
+                            - generic [ref=f15e887]:
+                              - generic [ref=f15e888]: "590"
+                              - generic [ref=f15e889]: Volume
+                            - generic [ref=f15e890]:
+                              - generic [ref=f15e891]: +4900%
+                              - generic [ref=f15e892]: Growth
+                        - generic [ref=f15e896]:
+                          - generic [ref=f15e897]: Decorative cushion featuring a scalloped edge design, characterized by its curved or wavy borders. This design element adds a touch of elegance and can enhance various interior styles, such as coastal, modern, or minimalist themes. Scalloped pillows are popular among homeowners and interior decorators looking to add a sophisticated and stylish accent to their living spaces.
+                          - generic [ref=f15e901]: Track Topic
+                  - link "Tufted bath mat 590 Volume +2400% Growth A tufted bath mat is a soft and absorbent floor covering typically made from cotton, designed for use in bathrooms. These mats are known for their plush texture and ability to quickly soak up water, providing comfort and safety by reducing the risk of slipping on wet floors. Tufted bath mats are popular among homeowners seeking both functionality and aesthetic appeal in their bathroom decor. Track Topic" [ref=f15e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tufted-bath-mat
+                    - link "Tufted bath mat 590 Volume +2400% Growth A tufted bath mat is a soft and absorbent floor covering typically made from cotton, designed for use in bathrooms. These mats are known for their plush texture and ability to quickly soak up water, providing comfort and safety by reducing the risk of slipping on wet floors. Tufted bath mats are popular among homeowners seeking both functionality and aesthetic appeal in their bathroom decor. Track Topic" [ref=f15e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tufted-bath-mat
+                      - generic [ref=f15e905]:
+                        - generic [ref=f15e906]:
+                          - generic [ref=f15e908]: Tufted bath mat
+                          - generic [ref=f15e911]:
+                            - generic [ref=f15e912]:
+                              - generic [ref=f15e913]: "590"
+                              - generic [ref=f15e914]: Volume
+                            - generic [ref=f15e915]:
+                              - generic [ref=f15e916]: +2400%
+                              - generic [ref=f15e917]: Growth
+                        - generic [ref=f15e921]:
+                          - generic [ref=f15e922]: A tufted bath mat is a soft and absorbent floor covering typically made from cotton, designed for use in bathrooms. These mats are known for their plush texture and ability to quickly soak up water, providing comfort and safety by reducing the risk of slipping on wet floors. Tufted bath mats are popular among homeowners seeking both functionality and aesthetic appeal in their bathroom decor.
+                          - generic [ref=f15e926]: Track Topic
+                  - link "Automatic composter 720 Volume +104% Growth Devices that automate the composting process, making it faster and more convenient. These composters come in various sizes and capacities, featuring odor control, automated mixing, and temperature regulation, which differentiate them from traditional composting methods. They are suitable for both indoor and outdoor use, primarily targeting environmentally conscious individuals and households looking for efficient waste management solutions. Track Topic" [ref=f15e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/automatic-composter
+                    - link "Automatic composter 720 Volume +104% Growth Devices that automate the composting process, making it faster and more convenient. These composters come in various sizes and capacities, featuring odor control, automated mixing, and temperature regulation, which differentiate them from traditional composting methods. They are suitable for both indoor and outdoor use, primarily targeting environmentally conscious individuals and households looking for efficient waste management solutions. Track Topic" [ref=f15e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/automatic-composter
+                      - generic [ref=f15e930]:
+                        - generic [ref=f15e931]:
+                          - generic [ref=f15e933]: Automatic composter
+                          - generic [ref=f15e936]:
+                            - generic [ref=f15e937]:
+                              - generic [ref=f15e938]: "720"
+                              - generic [ref=f15e939]: Volume
+                            - generic [ref=f15e940]:
+                              - generic [ref=f15e941]: +104%
+                              - generic [ref=f15e942]: Growth
+                        - generic [ref=f15e946]:
+                          - generic [ref=f15e947]: Devices that automate the composting process, making it faster and more convenient. These composters come in various sizes and capacities, featuring odor control, automated mixing, and temperature regulation, which differentiate them from traditional composting methods. They are suitable for both indoor and outdoor use, primarily targeting environmentally conscious individuals and households looking for efficient waste management solutions.
+                          - generic [ref=f15e951]: Track Topic
+                  - link "Citronella diffuser 720 Volume +4% Growth A device that disperses citronella oil into the air to repel mosquitoes and other biting insects. It releases the citronella fragrance, which can keep insects at bay for an extended period, often up to 60 days, while also adding a pleasant scent to the environment. This product is particularly useful for individuals seeking to create a bug-free outdoor area during the summer months. Track Topic" [ref=f15e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/citronella-diffuser
+                    - link "Citronella diffuser 720 Volume +4% Growth A device that disperses citronella oil into the air to repel mosquitoes and other biting insects. It releases the citronella fragrance, which can keep insects at bay for an extended period, often up to 60 days, while also adding a pleasant scent to the environment. This product is particularly useful for individuals seeking to create a bug-free outdoor area during the summer months. Track Topic" [ref=f15e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/citronella-diffuser
+                      - generic [ref=f15e955]:
+                        - generic [ref=f15e956]:
+                          - generic [ref=f15e958]: Citronella diffuser
+                          - generic [ref=f15e961]:
+                            - generic [ref=f15e962]:
+                              - generic [ref=f15e963]: "720"
+                              - generic [ref=f15e964]: Volume
+                            - generic [ref=f15e965]:
+                              - generic [ref=f15e966]: +4%
+                              - generic [ref=f15e967]: Growth
+                        - generic [ref=f15e971]:
+                          - generic [ref=f15e972]: A device that disperses citronella oil into the air to repel mosquitoes and other biting insects. It releases the citronella fragrance, which can keep insects at bay for an extended period, often up to 60 days, while also adding a pleasant scent to the environment. This product is particularly useful for individuals seeking to create a bug-free outdoor area during the summer months.
+                          - generic [ref=f15e976]: Track Topic
+                  - link "Keyboard cleaning gel 720 Volume +525% Growth Sticky, malleable substance used to clean keyboards and other electronic devices. It works by pressing the gel against the keyboard surface and then pulling it up slowly, which allows it to pick up dust, debris, and other particles from the surface and crevices. This product is particularly useful for individuals who want to maintain the cleanliness and functionality of their electronic devices without using liquid cleaners. Track Topic" [ref=f15e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/keyboard-cleaning-gel
+                    - link "Keyboard cleaning gel 720 Volume +525% Growth Sticky, malleable substance used to clean keyboards and other electronic devices. It works by pressing the gel against the keyboard surface and then pulling it up slowly, which allows it to pick up dust, debris, and other particles from the surface and crevices. This product is particularly useful for individuals who want to maintain the cleanliness and functionality of their electronic devices without using liquid cleaners. Track Topic" [ref=f15e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/keyboard-cleaning-gel
+                      - generic [ref=f15e980]:
+                        - generic [ref=f15e981]:
+                          - generic [ref=f15e983]: Keyboard cleaning gel
+                          - generic [ref=f15e986]:
+                            - generic [ref=f15e987]:
+                              - generic [ref=f15e988]: "720"
+                              - generic [ref=f15e989]: Volume
+                            - generic [ref=f15e990]:
+                              - generic [ref=f15e991]: +525%
+                              - generic [ref=f15e992]: Growth
+                        - generic [ref=f15e996]:
+                          - generic [ref=f15e997]: Sticky, malleable substance used to clean keyboards and other electronic devices. It works by pressing the gel against the keyboard surface and then pulling it up slowly, which allows it to pick up dust, debris, and other particles from the surface and crevices. This product is particularly useful for individuals who want to maintain the cleanliness and functionality of their electronic devices without using liquid cleaners.
+                          - generic [ref=f15e1001]: Track Topic
+                - generic [ref=f15e1003]:
+                  - generic [ref=f15e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f15e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f15e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f15e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f15e1008]
+              - contentinfo [ref=f15e1010]:
+                - paragraph [ref=f15e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f14e39]:
+          - list "유용한 링크" [ref=f14e41]:
+            - listitem [ref=f14e42]:
+              - link "쿠키 설정" [ref=f14e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f14e44]:
+              - link "법률 정보" [ref=f14e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f14e46]:
+              - link "문의하기" [ref=f14e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f14e48] [cursor=pointer]
+        - contentinfo [ref=f14e53]:
+          - generic [ref=f14e54]:
+            - generic [ref=f14e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f14e56]
+              - paragraph [ref=f14e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f14e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f14e59]:
+              - generic [ref=f14e60]:
+                - paragraph [ref=f14e61]: Semrush
+                - list [ref=f14e62]:
+                  - listitem [ref=f14e63]:
+                    - link "Semrush One" [ref=f14e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f14e65]:
+                    - link "기능" [ref=f14e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f14e67]:
+                    - link "가격" [ref=f14e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f14e69]:
+                    - link "Semrush 비교" [ref=f14e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f14e71]:
+                    - link "성공사례" [ref=f14e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f14e73]:
+                    - link "통계 자료 및 수치" [ref=f14e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f14e75]:
+                    - link "제휴 프로그램" [ref=f14e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f14e77]:
+                - paragraph [ref=f14e78]: 추가 도구
+                - list [ref=f14e79]:
+                  - listitem [ref=f14e80]:
+                    - link "엔터프라이즈 SEO" [ref=f14e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e82]:
+                    - link "엔터프라이즈 AIO" [ref=f14e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f14e84]:
+                    - link "엔터프라이즈 SI" [ref=f14e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f14e86]:
+                    - link "Insights24" [ref=f14e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e88]:
+                    - link "Mfour" [ref=f14e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e90]:
+                    - link "App Center" [ref=f14e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e92]:
+                    - link "상위 웹사이트" [ref=f14e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e94]:
+                    - link "무료 도구" [ref=f14e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e96]:
+                    - link "Sensor" [ref=f14e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f14e98]:
+                - paragraph [ref=f14e99]: 회사
+                - list [ref=f14e100]:
+                  - listitem [ref=f14e101]:
+                    - link "회사 정보" [ref=f14e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f14e103]:
+                    - link "뉴스" [ref=f14e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f14e105]:
+                    - link "지원 가능 직무" [ref=f14e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f14e107]:
+                    - link "파트너" [ref=f14e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f14e109]:
+                    - link "Semrush Select" [ref=f14e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f14e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f14e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f14e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f14e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f14e115]:
+                    - link "문의하기" [ref=f14e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f14e117]:
+                - generic [ref=f14e118]:
+                  - paragraph [ref=f14e119]: 지원
+                  - list [ref=f14e120]:
+                    - listitem [ref=f14e121]:
+                      - link "지식 베이스" [ref=f14e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f14e123]:
+                      - link "아카데미" [ref=f14e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f14e125]:
+                      - link "Semrush API" [ref=f14e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f14e127]:
+                  - paragraph [ref=f14e128]: 업계 뉴스
+                  - list [ref=f14e129]:
+                    - listitem [ref=f14e130]:
+                      - link "Semrush 블로그" [ref=f14e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f14e132]:
+                      - link "웨비나" [ref=f14e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f14e134]:
+                      - link "앰배서더 프로그램" [ref=f14e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f14e136]:
+              - list [ref=f14e137]:
+                - listitem [ref=f14e138]:
+                  - link "Semrush linkedin" [ref=f14e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f14e140]:
+                  - link "Semrush instagram" [ref=f14e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f14e142]:
+                  - link "Semrush tiktok" [ref=f14e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f14e144]:
+                  - link "Semrush youtube" [ref=f14e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f14e146]:
+                  - link "Semrush facebook" [ref=f14e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f14e148]:
+                  - link "Semrush twitter" [ref=f14e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f14e150]:
+                - link "Adobe" [ref=f14e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f14e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f14e154]:
+              - listitem [ref=f14e155]:
+                - link "개인정보처리방침" [ref=f14e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f14e157]:
+                - link "서비스 약관" [ref=f14e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f14e159]:
+                - link "쿠키 설정" [ref=f14e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f14e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f14e164]:
+    
+  - button "Open Intercom Messenger" [ref=f14e165] [cursor=pointer]:
+    - img [ref=f14e167]
+    - generic:
+      - img

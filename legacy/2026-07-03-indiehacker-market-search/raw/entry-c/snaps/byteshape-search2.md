@@ -1,0 +1,761 @@
+- generic [active] [ref=f383e1]:
+  - link "메인 콘텐츠로 바로가기" [ref=f383e2] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=f383e4]: 메인 콘텐츠로 바로가기
+  - generic [ref=f383e6]:
+    - generic:
+      - generic [ref=f383e7]:
+        - generic: ByteShape - Reddit 검색 결과!
+      - banner [ref=f383e10]:
+        - navigation [ref=f383e11]:
+          - link "홈" [ref=f383e15] [cursor=pointer]:
+            - /url: https://www.reddit.com/
+            - img [ref=f383e17]
+          - search [ref=f383e33]:
+            - generic [ref=f383e35]:
+              - img [ref=f383e38]
+              - generic [ref=f383e41]:
+                - 'button "현재 검색 범위: r/LocalLLaMA" [ref=f383e42] [cursor=pointer]':
+                  - generic [ref=f383e50]: r/LocalLLaMA
+                  - generic [ref=f383e51]:
+                    - generic: "현재 검색 범위: r/LocalLLaMA"
+                - button "r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다" [ref=f383e53] [cursor=pointer]:
+                  - img [ref=f383e56]
+                  - generic [ref=f383e58]:
+                    - generic: r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다
+              - 'textbox "현재 검색 범위: r/LocalLLaMA r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다 검색 초기화" [ref=f383e61]':
+                - /placeholder: "검색 범위: ⁨r/LocalLLaMA⁩"
+                - text: ByteShape
+              - button "검색 초기화" [ref=f383e63] [cursor=pointer]:
+                - img [ref=f383e66]
+                - generic [ref=f383e69]:
+                  - generic: 검색 초기화
+          - generic [ref=f383e70]:
+            - generic [ref=f383e71]:
+              - link "Reddit에서 광고합니다" [ref=f383e77] [cursor=pointer]:
+                - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=nav_cta
+                - img [ref=f383e80]
+                - generic [ref=f383e82]:
+                  - generic: Reddit에서 광고합니다
+              - button "채팅 열기" [ref=f383e88] [cursor=pointer]:
+                - img [ref=f383e91]
+                - generic [ref=f383e93]:
+                  - generic: 채팅 열기
+              - link "게시물 만들기" [ref=f383e98] [cursor=pointer]:
+                - /url: /r/LocalLLaMA/submit/
+                - generic [ref=f383e99]:
+                  - img [ref=f383e101]
+                  - generic [ref=f383e103]: 만들기
+                - generic [ref=f383e104]:
+                  - generic: 게시물 만들기
+              - generic [ref=f383e106]:
+                - link "받은 편지함 열기" [ref=f383e109] [cursor=pointer]:
+                  - /url: /notifications
+                  - img [ref=f383e112]
+                  - generic [ref=f383e114]:
+                    - generic: 받은 편지함 열기
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: "1"
+            - button "사용자 아바타 사용자 메뉴 펼치기" [ref=f383e119] [cursor=pointer]:
+              - img "사용자 아바타" [ref=f383e127]
+              - generic [ref=f383e129]:
+                - generic: 사용자 메뉴 펼치기
+      - generic "ByteShape - Reddit 검색 결과!"
+      - generic [ref=f383e133]:
+        - generic [ref=f383e134]:
+          - generic [ref=f383e136]:
+            - generic [ref=f383e139]:
+              - tablist [ref=f383e140]:
+                - tab "게시물" [selected] [ref=f383e141]:
+                  - button "게시물" [ref=f383e142] [cursor=pointer]:
+                    - generic [ref=f383e146]: 게시물
+                - tab "댓글" [ref=f383e147]:
+                  - link "댓글" [ref=f383e148] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/search/?q=ByteShape&type=comments&iId=2b76e05c-de70-4789-ac10-067fd5da9c86
+                    - generic [ref=f383e153]: 댓글
+                - tab "미디어" [ref=f383e154]:
+                  - link "미디어" [ref=f383e155] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/search/?q=ByteShape&type=media&iId=2b76e05c-de70-4789-ac10-067fd5da9c86
+                    - generic [ref=f383e160]: 미디어
+              - button "forward" [ref=f383e162] [cursor=pointer]:
+                - img [ref=f383e165]
+                - generic [ref=f383e167]:
+                  - generic: forward
+              - button "back" [ref=f383e169] [cursor=pointer]:
+                - img [ref=f383e172]
+                - generic [ref=f383e174]:
+                  - generic: back
+            - generic:
+              - generic:
+                - tabpanel
+            - generic [ref=f383e175]:
+              - button "관련성순" [ref=f383e179] [cursor=pointer]:
+                - generic [ref=f383e182]: 관련성순
+              - button "전체 기간" [ref=f383e188] [cursor=pointer]:
+                - generic [ref=f383e191]: 전체 기간
+              - button "안심 검색 꺼짐" [ref=f383e197] [cursor=pointer]:
+                - generic [ref=f383e200]: 안심 검색 꺼짐
+          - generic [ref=f383e204]:
+            - generic:
+              - generic:
+                - link "탐색 메뉴 바로가기" [ref=f383e205] [cursor=pointer]:
+                  - /url: "#left-sidebar-container"
+                - link "오른쪽 사이드바 바로가기" [ref=f383e206] [cursor=pointer]:
+                  - /url: "#right-sidebar-container"
+          - generic [ref=f383e207]:
+            - main [ref=f383e208]:
+              - generic [ref=f383e209]:
+                - paragraph [ref=f383e212]:
+                  - text: 혹시
+                  - link "Byte Shape" [ref=f383e214] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/search/?q=Byte+Shape&sort=relevance&t=all&referrer=spellcheck&iId=9f756d01-980e-45d1-bf3c-842e02f9698e
+                  - text: 을(를) 찾으셨나요?
+                - paragraph [ref=f383e217]:
+                  - link "Reddit 전체" [ref=f383e219] [cursor=pointer]:
+                    - /url: /search/?q=ByteShape
+                  - text: 의 결과 표시
+                  - img [ref=f383e221]
+                - generic [ref=f383e224]:
+                  - generic:
+                    - 'heading "ByteShape Qwen3.6-35B-A3B: 30% faster than Unsloth IQ on 6GB VRAM laptop" [level=2]':
+                      - 'link "ByteShape Qwen3.6-35B-A3B: 30% faster than Unsloth IQ on 6GB VRAM laptop" [ref=f383e225] [cursor=pointer]':
+                        - /url: /r/LocalLLaMA/comments/1tknjcx/byteshape_qwen3635ba3b_30_faster_than_unsloth_iq/
+                        - generic [ref=f383e226]:
+                          - generic: "ByteShape Qwen3.6-35B-A3B: 30% faster than Unsloth IQ on 6GB VRAM laptop"
+                  - generic [ref=f383e227]:
+                    - generic [ref=f383e230]:
+                      - link "r/LocalLLaMA" [ref=f383e233] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e237]: r/LocalLLaMA
+                      - generic [ref=f383e238]: ·
+                      - time [ref=f383e240]: 1개월 전
+                    - 'link "ByteShape Qwen3.6-35B-A3B: 30% faster than Unsloth IQ on 6GB VRAM laptop" [ref=f383e241] [cursor=pointer]':
+                      - /url: /r/LocalLLaMA/comments/1tknjcx/byteshape_qwen3635ba3b_30_faster_than_unsloth_iq/
+                    - generic [ref=f383e242]:
+                      - generic [ref=f383e243]:
+                        - text: 투표
+                        - generic [ref=f383e244]: "110"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e245]:
+                        - text: 댓글
+                        - generic [ref=f383e246]: "53"
+                        - text: 개
+                - separator [ref=f383e247]
+                - generic [ref=f383e249]:
+                  - generic:
+                    - heading "I got inspiration from ByteShape" [level=2]:
+                      - link "I got inspiration from ByteShape" [ref=f383e250] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1qwcnwe/i_got_inspiration_from_byteshape/
+                        - generic [ref=f383e251]:
+                          - generic: I got inspiration from ByteShape
+                  - generic [ref=f383e252]:
+                    - generic [ref=f383e255]:
+                      - link "r/LocalLLaMA" [ref=f383e258] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e262]: r/LocalLLaMA
+                      - generic [ref=f383e263]: ·
+                      - time [ref=f383e265]: 5개월 전
+                    - link "I got inspiration from ByteShape" [ref=f383e266] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1qwcnwe/i_got_inspiration_from_byteshape/
+                    - generic [ref=f383e267]:
+                      - generic [ref=f383e268]:
+                        - text: 투표
+                        - generic [ref=f383e269]: "4"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e270]:
+                        - text: 댓글
+                        - generic [ref=f383e271]: "1"
+                        - text: 개
+                - separator [ref=f383e272]
+                - generic [ref=f383e274]:
+                  - generic:
+                    - heading "My personal experience with running small scale open source models on my own PC." [level=2]:
+                      - link "My personal experience with running small scale open source models on my own PC." [ref=f383e275] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1r72kb7/my_personal_experience_with_running_small_scale/
+                        - generic [ref=f383e276]:
+                          - generic: My personal experience with running small scale open source models on my own PC.
+                  - generic [ref=f383e277]:
+                    - generic [ref=f383e280]:
+                      - link "r/LocalLLaMA" [ref=f383e283] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e287]: r/LocalLLaMA
+                      - generic [ref=f383e288]: ·
+                      - time [ref=f383e290]: 5개월 전
+                    - link "My personal experience with running small scale open source models on my own PC." [ref=f383e291] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1r72kb7/my_personal_experience_with_running_small_scale/
+                    - generic [ref=f383e292]:
+                      - generic [ref=f383e293]:
+                        - text: 투표
+                        - generic [ref=f383e294]: "0"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e295]:
+                        - text: 댓글
+                        - generic [ref=f383e296]: "13"
+                        - text: 개
+                - separator [ref=f383e297]
+                - generic [ref=f383e299]:
+                  - generic:
+                    - heading "Is there any promising alternative to Transformers?" [level=2]:
+                      - link "Is there any promising alternative to Transformers?" [ref=f383e300] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1m3amtu/is_there_any_promising_alternative_to_transformers/
+                        - generic [ref=f383e301]:
+                          - generic: Is there any promising alternative to Transformers?
+                  - generic [ref=f383e302]:
+                    - generic [ref=f383e305]:
+                      - link "r/LocalLLaMA" [ref=f383e308] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e312]: r/LocalLLaMA
+                      - generic [ref=f383e313]: ·
+                      - time [ref=f383e315]: 1년 전
+                    - link "Is there any promising alternative to Transformers?" [ref=f383e316] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1m3amtu/is_there_any_promising_alternative_to_transformers/
+                    - generic [ref=f383e317]:
+                      - generic [ref=f383e318]:
+                        - text: 투표
+                        - generic [ref=f383e319]: "162"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e320]:
+                        - text: 댓글
+                        - generic [ref=f383e321]: "68"
+                        - text: 개
+                - separator [ref=f383e322]
+                - generic [ref=f383e324]:
+                  - generic:
+                    - heading "Benchmarked 18 models that I can run on my RTX 5080 16GB using Nick Lothian's SQL benchmark" [level=2]:
+                      - link "Benchmarked 18 models that I can run on my RTX 5080 16GB using Nick Lothian's SQL benchmark" [ref=f383e325] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1s9mkm1/benchmarked_18_models_that_i_can_run_on_my_rtx/
+                        - generic [ref=f383e326]:
+                          - generic: Benchmarked 18 models that I can run on my RTX 5080 16GB using Nick Lothian's SQL benchmark
+                  - generic [ref=f383e327]:
+                    - generic [ref=f383e330]:
+                      - link "r/LocalLLaMA" [ref=f383e333] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e337]: r/LocalLLaMA
+                      - generic [ref=f383e338]: ·
+                      - time [ref=f383e340]: 3개월 전
+                    - link "Benchmarked 18 models that I can run on my RTX 5080 16GB using Nick Lothian's SQL benchmark" [ref=f383e341] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1s9mkm1/benchmarked_18_models_that_i_can_run_on_my_rtx/
+                    - generic [ref=f383e342]:
+                      - generic [ref=f383e343]:
+                        - text: 투표
+                        - generic [ref=f383e344]: "88"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e345]:
+                        - text: 댓글
+                        - generic [ref=f383e346]: "90"
+                        - text: 개
+                - separator [ref=f383e347]
+                - generic [ref=f383e349]:
+                  - generic:
+                    - heading "bytedance released an open source model that attempts to do just about anything with only 3b parameters" [level=2]:
+                      - link "bytedance released an open source model that attempts to do just about anything with only 3b parameters" [ref=f383e350] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1thkwgk/bytedance_released_an_open_source_model_that/
+                        - generic [ref=f383e351]:
+                          - generic: bytedance released an open source model that attempts to do just about anything with only 3b parameters
+                  - generic [ref=f383e352]:
+                    - generic [ref=f383e355]:
+                      - link "r/LocalLLaMA" [ref=f383e358] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e362]: r/LocalLLaMA
+                      - generic [ref=f383e363]: ·
+                      - time [ref=f383e365]: 2개월 전
+                    - link "bytedance released an open source model that attempts to do just about anything with only 3b parameters" [ref=f383e366] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1thkwgk/bytedance_released_an_open_source_model_that/
+                    - generic [ref=f383e367]:
+                      - generic [ref=f383e368]:
+                        - text: 투표
+                        - generic [ref=f383e369]: "670"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e370]:
+                        - text: 댓글
+                        - generic [ref=f383e371]: "93"
+                        - text: 개
+                  - link "bytedance released an open source model that attempts to do just about anything with only 3b parameters 썸네일 이미지" [ref=f383e373] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/comments/1thkwgk/bytedance_released_an_open_source_model_that/
+                - separator [ref=f383e378]
+                - generic [ref=f383e380]:
+                  - generic:
+                    - heading "Using NPU for something useful" [level=2]:
+                      - link "Using NPU for something useful" [ref=f383e381] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1sjlqm0/using_npu_for_something_useful/
+                        - generic [ref=f383e382]:
+                          - generic: Using NPU for something useful
+                  - generic [ref=f383e383]:
+                    - generic [ref=f383e386]:
+                      - link "r/LocalLLaMA" [ref=f383e389] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e393]: r/LocalLLaMA
+                      - generic [ref=f383e394]: ·
+                      - time [ref=f383e396]: 3개월 전
+                    - link "Using NPU for something useful" [ref=f383e397] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1sjlqm0/using_npu_for_something_useful/
+                    - generic [ref=f383e398]:
+                      - generic [ref=f383e399]:
+                        - text: 투표
+                        - generic [ref=f383e400]: "6"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e401]:
+                        - text: 댓글
+                        - generic [ref=f383e402]: "0"
+                        - text: 개
+                  - link "Using NPU for something useful 썸네일 이미지" [ref=f383e404] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/comments/1sjlqm0/using_npu_for_something_useful/
+                    - img "Using NPU for something useful" [ref=f383e409]
+                - separator [ref=f383e410]
+                - generic [ref=f383e847]:
+                  - generic:
+                    - 'heading "Vector database : pgvector vs milvus vs weaviate." [level=2]':
+                      - 'link "Vector database : pgvector vs milvus vs weaviate." [ref=f383e848] [cursor=pointer]':
+                        - /url: /r/LocalLLaMA/comments/1e63m16/vector_database_pgvector_vs_milvus_vs_weaviate/
+                        - generic [ref=f383e849]:
+                          - generic: "Vector database : pgvector vs milvus vs weaviate."
+                  - generic [ref=f383e850]:
+                    - generic [ref=f383e853]:
+                      - link "r/LocalLLaMA" [ref=f383e856] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e860]: r/LocalLLaMA
+                      - generic [ref=f383e861]: ·
+                      - time [ref=f383e863]: 2년 전
+                    - 'link "Vector database : pgvector vs milvus vs weaviate." [ref=f383e864] [cursor=pointer]':
+                      - /url: /r/LocalLLaMA/comments/1e63m16/vector_database_pgvector_vs_milvus_vs_weaviate/
+                    - generic [ref=f383e865]:
+                      - generic [ref=f383e866]:
+                        - text: 투표
+                        - generic [ref=f383e867]: "28"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e868]:
+                        - text: 댓글
+                        - generic [ref=f383e869]: "48"
+                        - text: 개
+                - separator [ref=f383e870]
+                - generic [ref=f383e872]:
+                  - generic:
+                    - heading "Want to learn RAG, embeddings, and vector databases best practical resources?" [level=2]:
+                      - link "Want to learn RAG, embeddings, and vector databases best practical resources?" [ref=f383e873] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1ncc4ym/want_to_learn_rag_embeddings_and_vector_databases/
+                        - generic [ref=f383e874]:
+                          - generic: Want to learn RAG, embeddings, and vector databases best practical resources?
+                  - generic [ref=f383e875]:
+                    - generic [ref=f383e878]:
+                      - link "r/LocalLLaMA" [ref=f383e881] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e885]: r/LocalLLaMA
+                      - generic [ref=f383e886]: ·
+                      - time [ref=f383e888]: 10개월 전
+                    - link "Want to learn RAG, embeddings, and vector databases best practical resources?" [ref=f383e889] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1ncc4ym/want_to_learn_rag_embeddings_and_vector_databases/
+                    - generic [ref=f383e890]:
+                      - generic [ref=f383e891]:
+                        - text: 투표
+                        - generic [ref=f383e892]: "12"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e893]:
+                        - text: 댓글
+                        - generic [ref=f383e894]: "7"
+                        - text: 개
+                - separator [ref=f383e895]
+                - generic [ref=f383e897]:
+                  - generic:
+                    - 'heading "Qwen3.6-35B-A3B tool calling benchmark: ByteShape vs. Unsloth GGUFs, KV cache quants & long context performance" [level=2]':
+                      - 'link "Qwen3.6-35B-A3B tool calling benchmark: ByteShape vs. Unsloth GGUFs, KV cache quants & long context performance" [ref=f383e898] [cursor=pointer]':
+                        - /url: /r/LocalLLaMA/comments/1u0isbo/qwen3635ba3b_tool_calling_benchmark_byteshape_vs/
+                        - generic [ref=f383e899]:
+                          - generic: "Qwen3.6-35B-A3B tool calling benchmark: ByteShape vs. Unsloth GGUFs, KV cache quants & long context performance"
+                  - generic [ref=f383e900]:
+                    - generic [ref=f383e903]:
+                      - link "r/LocalLLaMA" [ref=f383e906] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e910]: r/LocalLLaMA
+                      - generic [ref=f383e911]: ·
+                      - time [ref=f383e913]: 25일 전
+                    - 'link "Qwen3.6-35B-A3B tool calling benchmark: ByteShape vs. Unsloth GGUFs, KV cache quants & long context performance" [ref=f383e914] [cursor=pointer]':
+                      - /url: /r/LocalLLaMA/comments/1u0isbo/qwen3635ba3b_tool_calling_benchmark_byteshape_vs/
+                    - generic [ref=f383e915]:
+                      - generic [ref=f383e916]:
+                        - text: 투표
+                        - generic [ref=f383e917]: "69"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e918]:
+                        - text: 댓글
+                        - generic [ref=f383e919]: "13"
+                        - text: 개
+                  - 'link "Qwen3.6-35B-A3B tool calling benchmark: ByteShape vs. Unsloth GGUFs, KV cache quants & long context performance 썸네일 이미지" [ref=f383e921] [cursor=pointer]':
+                    - /url: /r/LocalLLaMA/comments/1u0isbo/qwen3635ba3b_tool_calling_benchmark_byteshape_vs/
+                - separator [ref=f383e926]
+                - generic [ref=f383e928]:
+                  - generic:
+                    - heading "I am looking for a good online course on building LLM based apps. Can you suggest something?" [level=2]:
+                      - link "I am looking for a good online course on building LLM based apps. Can you suggest something?" [ref=f383e929] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/17m8d1w/i_am_looking_for_a_good_online_course_on_building/
+                        - generic [ref=f383e930]:
+                          - generic: I am looking for a good online course on building LLM based apps. Can you suggest something?
+                  - generic [ref=f383e931]:
+                    - generic [ref=f383e934]:
+                      - link "r/LocalLLaMA" [ref=f383e937] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e941]: r/LocalLLaMA
+                      - generic [ref=f383e942]: ·
+                      - time [ref=f383e944]: 3년 전
+                    - link "I am looking for a good online course on building LLM based apps. Can you suggest something?" [ref=f383e945] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/17m8d1w/i_am_looking_for_a_good_online_course_on_building/
+                    - generic [ref=f383e946]:
+                      - generic [ref=f383e947]:
+                        - text: 투표
+                        - generic [ref=f383e948]: "17"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e949]:
+                        - text: 댓글
+                        - generic [ref=f383e950]: "8"
+                        - text: 개
+                - separator [ref=f383e951]
+                - generic [ref=f383e953]:
+                  - generic:
+                    - heading "Alternative to Transformer architecture LLMs" [level=2]:
+                      - link "Alternative to Transformer architecture LLMs" [ref=f383e954] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1nk58yc/alternative_to_transformer_architecture_llms/
+                        - generic [ref=f383e955]:
+                          - generic: Alternative to Transformer architecture LLMs
+                  - generic [ref=f383e956]:
+                    - generic [ref=f383e959]:
+                      - link "r/LocalLLaMA" [ref=f383e962] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e966]: r/LocalLLaMA
+                      - generic [ref=f383e967]: ·
+                      - time [ref=f383e969]: 10개월 전
+                    - link "Alternative to Transformer architecture LLMs" [ref=f383e970] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1nk58yc/alternative_to_transformer_architecture_llms/
+                    - generic [ref=f383e971]:
+                      - generic [ref=f383e972]:
+                        - text: 투표
+                        - generic [ref=f383e973]: "6"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e974]:
+                        - text: 댓글
+                        - generic [ref=f383e975]: "5"
+                        - text: 개
+                - separator [ref=f383e976]
+                - generic [ref=f383e978]:
+                  - generic:
+                    - heading "What would you use for local coding assist on a \"weak\" machine (6GB VRAM 32 GB RAM) - light FE coding, no architecture. is QWEN3 good enough?" [level=2]:
+                      - link "What would you use for local coding assist on a \"weak\" machine (6GB VRAM 32 GB RAM) - light FE coding, no architecture. is QWEN3 good enough?" [ref=f383e979] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1sg1caj/what_would_you_use_for_local_coding_assist_on_a/
+                        - generic [ref=f383e980]:
+                          - generic: What would you use for local coding assist on a "weak" machine (6GB VRAM 32 GB RAM) - light FE coding, no architecture. is QWEN3 good enough?
+                  - generic [ref=f383e981]:
+                    - generic [ref=f383e984]:
+                      - link "r/LocalLLaMA" [ref=f383e987] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e991]: r/LocalLLaMA
+                      - generic [ref=f383e992]: ·
+                      - time [ref=f383e994]: 3개월 전
+                    - link "What would you use for local coding assist on a \"weak\" machine (6GB VRAM 32 GB RAM) - light FE coding, no architecture. is QWEN3 good enough?" [ref=f383e995] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1sg1caj/what_would_you_use_for_local_coding_assist_on_a/
+                    - generic [ref=f383e996]:
+                      - generic [ref=f383e997]:
+                        - text: 투표
+                        - generic [ref=f383e998]: "3"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e999]:
+                        - text: 댓글
+                        - generic [ref=f383e1000]: "4"
+                        - text: 개
+                - separator [ref=f383e1001]
+                - generic [ref=f383e1003]:
+                  - generic:
+                    - 'heading "ByteShape Qwen 3.5 9B: A Guide to Picking the Best Quant for Your Hardware" [level=2]':
+                      - 'link "ByteShape Qwen 3.5 9B: A Guide to Picking the Best Quant for Your Hardware" [ref=f383e1004] [cursor=pointer]':
+                        - /url: /r/LocalLLaMA/comments/1s8weo2/byteshape_qwen_35_9b_a_guide_to_picking_the_best/
+                        - generic [ref=f383e1005]:
+                          - generic: "ByteShape Qwen 3.5 9B: A Guide to Picking the Best Quant for Your Hardware"
+                  - generic [ref=f383e1006]:
+                    - generic [ref=f383e1009]:
+                      - link "r/LocalLLaMA" [ref=f383e1012] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f383e1016]: r/LocalLLaMA
+                      - generic [ref=f383e1017]: ·
+                      - time [ref=f383e1019]: 3개월 전
+                    - 'link "ByteShape Qwen 3.5 9B: A Guide to Picking the Best Quant for Your Hardware" [ref=f383e1020] [cursor=pointer]':
+                      - /url: /r/LocalLLaMA/comments/1s8weo2/byteshape_qwen_35_9b_a_guide_to_picking_the_best/
+                    - generic [ref=f383e1021]:
+                      - generic [ref=f383e1022]:
+                        - text: 투표
+                        - generic [ref=f383e1023]: "134"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f383e1024]:
+                        - text: 댓글
+                        - generic [ref=f383e1025]: "41"
+                        - text: 개
+                  - 'link "ByteShape Qwen 3.5 9B: A Guide to Picking the Best Quant for Your Hardware 썸네일 이미지" [ref=f383e1027] [cursor=pointer]':
+                    - /url: /r/LocalLLaMA/comments/1s8weo2/byteshape_qwen_35_9b_a_guide_to_picking_the_best/
+                - separator [ref=f383e1032]
+            - generic [ref=f383e452]:
+              - generic [ref=f383e457]:
+                - heading "커뮤니티 정보 섹션" [level=1] [ref=f383e458]
+                - generic [ref=f383e459]:
+                  - generic [ref=f383e460]: LocalLlama
+                  - generic [ref=f383e461]: Subreddit to discuss locally hostable AI.
+                  - generic [ref=f383e462]:
+                    - generic [ref=f383e464]:
+                      - img [ref=f383e465]
+                      - text: "생성일: 2023년 3월 10일"
+                    - generic [ref=f383e468]:
+                      - img [ref=f383e469]
+                      - text: 공개
+                - generic [ref=f383e471]:
+                  - generic [ref=f383e472]:
+                    - strong [ref=f383e474]:
+                      - generic: 92만
+                    - generic [ref=f383e475]: 주간 방문자 수
+                  - generic [ref=f383e476]:
+                    - strong [ref=f383e478]:
+                      - generic: 1.9만
+                    - generic [ref=f383e479]: 주간 기여 수
+              - list [ref=f383e481]:
+                - listitem [ref=f383e482]:
+                  - link "Reddit 콘텐츠 규정" [ref=f383e484] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                - listitem [ref=f383e485]:
+                  - link "개인정보 처리방침" [ref=f383e487] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                - listitem [ref=f383e488]:
+                  - link "이용 약관" [ref=f383e490] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                - listitem [ref=f383e491]:
+                  - link "접근성" [ref=f383e493] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                - listitem [ref=f383e494]:
+                  - link "Reddit, Inc. © 2026. All rights reserved." [ref=f383e495] [cursor=pointer]:
+                    - /url: https://redditinc.com
+        - generic [ref=f383e497]:
+          - button "탐색 메뉴 접기" [ref=f383e500] [cursor=pointer]:
+            - img [ref=f383e503]
+            - generic [ref=f383e505]:
+              - generic: 탐색 메뉴 접기
+          - navigation "기본" [ref=f383e510]:
+            - generic [ref=f383e512]:
+              - link "홈" [ref=f383e514] [cursor=pointer]:
+                - /url: https://www.reddit.com/?feed=home
+                - generic [ref=f383e515]:
+                  - img [ref=f383e517]
+                  - generic [ref=f383e520]: 홈
+              - link "인기" [ref=f383e522] [cursor=pointer]:
+                - /url: https://www.reddit.com/r/popular/
+                - generic [ref=f383e523]:
+                  - img [ref=f383e525]
+                  - generic [ref=f383e528]: 인기
+              - link "뉴스" [ref=f383e529] [cursor=pointer]:
+                - /url: https://www.reddit.com/news/
+                - generic [ref=f383e530]:
+                  - img [ref=f383e532]
+                  - generic [ref=f383e536]: 뉴스
+              - link "둘러보기" [ref=f383e538] [cursor=pointer]:
+                - /url: https://www.reddit.com/explore/
+                - generic [ref=f383e539]:
+                  - img [ref=f383e541]
+                  - generic [ref=f383e544]: 둘러보기
+              - button "커뮤니티 만들기" [ref=f383e545] [cursor=pointer]:
+                - generic [ref=f383e546]:
+                  - img [ref=f383e548]
+                  - generic [ref=f383e551]: 커뮤니티 만들기
+            - separator [ref=f383e552]
+            - group [ref=f383e556]:
+              - generic "REDDIT 게임" [ref=f383e557] [cursor=pointer]:
+                - generic [ref=f383e558]:
+                  - generic [ref=f383e563]:
+                    - generic: REDDIT 게임
+                  - img [ref=f383e566]
+              - generic [ref=f383e569]:
+                - link "추천 게임" [ref=f383e573] [cursor=pointer]:
+                  - /url: https://www.reddit.com/r/ColorPuzzleGame/comments/1ulxfmr?entry_point=games_drawer_featured_game
+                  - generic [ref=f383e575]:
+                    - generic [ref=f383e579]:
+                      - heading "Color Puzzle" [level=3] [ref=f383e580]
+                      - paragraph [ref=f383e581]: Stack the colors to win!
+                      - paragraph [ref=f383e582]:
+                        - text: 월간 플레이어
+                        - generic [ref=f383e583]: 78만
+                        - text: 명
+                    - generic [ref=f383e585]:
+                      - generic: 신규
+                - generic [ref=f383e1037]:
+                  - link "Kaboom" [ref=f383e1039] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/kaboom_game/comments/1ry7zkq?entry_point=games_drawer_personalized_game
+                    - generic [ref=f383e1040]:
+                      - img [ref=f383e1045]
+                      - generic [ref=f383e1049]: Kaboom
+                  - 'link "Path of Baa: Flocklands" [ref=f383e1051] [cursor=pointer]':
+                    - /url: https://www.reddit.com/r/PathOfBaa/comments/1um4kia?entry_point=games_drawer_personalized_game
+                    - generic [ref=f383e1052]:
+                      - img [ref=f383e1057]
+                      - generic [ref=f383e1061]: "Path of Baa: Flocklands"
+                  - link "Spell Royale" [ref=f383e1063] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/SpellRoyale/comments/1tcwbwa?entry_point=games_drawer_personalized_game
+                    - generic [ref=f383e1064]:
+                      - img [ref=f383e1069]
+                      - generic [ref=f383e1073]: Spell Royale
+                - link "더 둘러보기" [ref=f383e587] [cursor=pointer]:
+                  - /url: /r/GamesOnReddit
+                  - generic [ref=f383e588]:
+                    - img [ref=f383e590]
+                    - generic [ref=f383e594]: 더 둘러보기
+            - separator [ref=f383e595]
+            - group [ref=f383e597]:
+              - generic "REDDIT PRO" [ref=f383e598] [cursor=pointer]:
+                - generic [ref=f383e599]:
+                  - generic [ref=f383e602]: REDDIT PRO
+                  - img [ref=f383e605]
+              - generic [ref=f383e608]:
+                - link "대시보드" [ref=f383e610] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/dashboard/
+                  - generic [ref=f383e611]:
+                    - img [ref=f383e613]
+                    - generic [ref=f383e617]: 대시보드
+                - link "성과" [ref=f383e619] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/performance/
+                  - generic [ref=f383e620]:
+                    - img [ref=f383e622]
+                    - generic [ref=f383e626]: 성과
+                - link "트렌드" [ref=f383e628] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/trends/
+                  - generic [ref=f383e629]:
+                    - img [ref=f383e631]
+                    - generic [ref=f383e635]: 트렌드
+                - link "링크 신규" [ref=f383e637] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/links/
+                  - generic [ref=f383e638]:
+                    - img [ref=f383e640]
+                    - generic [ref=f383e645]:
+                      - text: 링크
+                      - generic [ref=f383e646]: 신규
+            - separator [ref=f383e647]
+            - group [ref=f383e1075]:
+              - generic "CUSTOM FEEDS" [ref=f383e1076] [cursor=pointer]:
+                - generic [ref=f383e1078]:
+                  - generic [ref=f383e1081]: CUSTOM FEEDS
+                  - img [ref=f383e1084]
+              - button "맞춤 피드 만들기" [ref=f383e1090] [cursor=pointer]:
+                - generic [ref=f383e1091]:
+                  - img [ref=f383e1093]
+                  - generic [ref=f383e1096]: 맞춤 피드 만들기
+            - separator [ref=f383e1097]
+            - group [ref=f383e650]:
+              - generic "최근 방문" [ref=f383e651] [cursor=pointer]:
+                - generic [ref=f383e652]:
+                  - generic [ref=f383e655]: 최근 방문
+                  - img [ref=f383e658]
+              - generic [ref=f383e661]:
+                - link "r/nondestructivetesting" [ref=f383e662] [cursor=pointer]:
+                  - /url: /r/nondestructivetesting/
+                  - generic [ref=f383e663]:
+                    - img [ref=f383e668]
+                    - generic [ref=f383e671]: r/nondestructivetesting
+                - link "r/PriorAuthorization" [ref=f383e672] [cursor=pointer]:
+                  - /url: /r/PriorAuthorization/
+                  - generic [ref=f383e673]:
+                    - img [ref=f383e678]
+                    - generic [ref=f383e681]: r/PriorAuthorization
+            - group [ref=f383e683]:
+              - generic "커뮤니티" [ref=f383e684] [cursor=pointer]:
+                - generic [ref=f383e686]:
+                  - generic [ref=f383e689]: 커뮤니티
+                  - img [ref=f383e692]
+              - link "커뮤니티 관리" [ref=f383e696] [cursor=pointer]:
+                - /url: /user/Lower-Annual-9429/communities
+                - generic [ref=f383e697]:
+                  - img [ref=f383e699]
+                  - generic [ref=f383e702]: 커뮤니티 관리
+            - separator [ref=f383e703]
+            - navigation "Reddit 리소스" [ref=f383e704]:
+              - group [ref=f383e706]:
+                - generic "리소스" [ref=f383e707] [cursor=pointer]:
+                  - generic [ref=f383e709]:
+                    - generic [ref=f383e712]: 리소스
+                    - img [ref=f383e715]
+                - generic [ref=f383e718]:
+                  - link "Reddit 소개" [ref=f383e720] [cursor=pointer]:
+                    - /url: https://www.redditinc.com
+                    - generic [ref=f383e721]:
+                      - img [ref=f383e723]
+                      - generic [ref=f383e727]: Reddit 소개
+                  - link "광고" [ref=f383e729] [cursor=pointer]:
+                    - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=left_nav_cta
+                    - generic [ref=f383e730]:
+                      - img [ref=f383e732]
+                      - generic [ref=f383e736]: 광고
+                  - link "개발자 플랫폼" [ref=f383e738] [cursor=pointer]:
+                    - /url: https://developers.reddit.com/?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=f383e739]:
+                      - img [ref=f383e741]
+                      - generic [ref=f383e745]: 개발자 플랫폼
+                  - link "Reddit Pro 베타" [ref=f383e747] [cursor=pointer]:
+                    - /url: /reddit-pro?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=f383e748]:
+                      - img [ref=f383e750]
+                      - generic [ref=f383e754]:
+                        - generic [ref=f383e755]: Reddit Pro
+                        - generic [ref=f383e756]: 베타
+                  - link "도움말" [ref=f383e758] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc?utm_source=reddit&utm_medium=footer&utm_campaign=evergreen
+                    - generic [ref=f383e759]:
+                      - img [ref=f383e761]
+                      - generic [ref=f383e765]: 도움말
+                  - link "블로그" [ref=f383e767] [cursor=pointer]:
+                    - /url: https://redditblog.com/
+                    - generic [ref=f383e768]:
+                      - img [ref=f383e770]
+                      - generic [ref=f383e774]: 블로그
+                  - link "채용" [ref=f383e776] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/careers
+                    - generic [ref=f383e777]:
+                      - img [ref=f383e779]
+                      - generic [ref=f383e783]: 채용
+                  - link "보도 자료" [ref=f383e785] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/press
+                    - generic [ref=f383e786]:
+                      - img [ref=f383e788]
+                      - generic [ref=f383e792]: 보도 자료
+                  - separator [ref=f383e793]
+                  - link "Reddit 베스트 콘텐츠" [ref=f383e795] [cursor=pointer]:
+                    - /url: https://www.reddit.com/posts/2026/global/
+                    - generic [ref=f383e796]:
+                      - img [ref=f383e798]
+                      - generic [ref=f383e803]: Reddit 베스트 콘텐츠
+                  - separator [ref=f383e804]
+                  - link "Reddit 콘텐츠 규정" [ref=f383e806] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                    - generic [ref=f383e807]:
+                      - img [ref=f383e809]
+                      - generic [ref=f383e813]: Reddit 콘텐츠 규정
+                  - link "개인정보 처리방침" [ref=f383e815] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                    - generic [ref=f383e816]:
+                      - img [ref=f383e818]
+                      - generic [ref=f383e822]: 개인정보 처리방침
+                  - link "이용 약관" [ref=f383e824] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                    - generic [ref=f383e825]:
+                      - img [ref=f383e827]
+                      - generic [ref=f383e831]: 이용 약관
+                  - link "접근성" [ref=f383e833] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                    - generic [ref=f383e834]:
+                      - img [ref=f383e836]
+                      - generic [ref=f383e841]: 접근성
+            - link "Reddit, Inc. © 2026. All rights reserved." [ref=f383e843] [cursor=pointer]:
+              - /url: https://redditinc.com

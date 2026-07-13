@@ -1,0 +1,813 @@
+- generic [active] [ref=f66e1]:
+  - generic [ref=f66e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f66e4]
+    - generic [ref=f66e5]:
+      - main [ref=f66e6]:
+        - generic [ref=f66e8]:
+          - generic [ref=f66e10]:
+            - generic [ref=f66e11]:
+              - link "Go to Semrush home" [ref=f66e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f66e13]
+              - navigation [ref=f66e15]:
+                - link "My apps" [ref=f66e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f66e18]: My apps
+                - link "Store" [ref=f66e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f66e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f66e22]:
+              - link "Exploding Topics" [ref=f66e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f66e25]: Exploding Topics
+            - generic [ref=f66e26]:
+              - link "User manual" [ref=f66e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f66e28]:
+                  - img
+                  - generic [ref=f66e29]: User manual
+              - button "Send feedback" [ref=f66e30] [cursor=pointer]:
+                - generic [ref=f66e31]:
+                  - img
+                  - generic [ref=f66e32]: Send feedback
+              - button "Open the app settings menu" [ref=f66e33] [cursor=pointer]:
+                - img [ref=f66e35]
+          - iframe [ref=f66e38]:
+            - generic [ref=f67e81]:
+              - generic [ref=f67e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f67e83]:
+                  - link [ref=f67e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f67e85]
+                  - link "Dashboard" [ref=f67e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f67e105]
+                    - generic [ref=f67e109]: Dashboard
+                  - link "Trend Tracking" [ref=f67e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f67e112]
+                    - generic [ref=f67e120]: Trend Tracking
+                  - link "Trends Database" [ref=f67e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f67e123]
+                    - generic [ref=f67e128]: Trends Database
+                    - img [ref=f67e129]
+                  - link "TikTok Insights BETA" [ref=f67e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f67e133]
+                    - generic [ref=f67e137]: TikTok Insights
+                    - generic [ref=f67e138]: BETA
+                  - link "Trend Analysis" [ref=f67e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f67e141]
+                    - generic [ref=f67e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f67e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f67e148]
+                    - generic [ref=f67e151]: Trending Startups
+                  - link "Trending Products" [ref=f67e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f67e154]
+                    - generic [ref=f67e161]: Trending Products
+                  - link "Meta Trends" [ref=f67e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f67e164]
+                    - generic [ref=f67e168]: Meta Trends
+                  - link "Reports Library" [ref=f67e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f67e171]
+                    - generic [ref=f67e178]: Reports Library
+                  - link "API Access" [ref=f67e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f67e181]
+                    - generic [ref=f67e185]: API Access
+              - generic [ref=f67e186]:
+                - generic [ref=f67e187]:
+                  - link "Database" [ref=f67e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f67e189]: /
+                  - generic [ref=f67e190]: Industry
+                - generic [ref=f67e191]:
+                  - generic [ref=f67e192]: Industry Topics
+                  - button "Export Trend Data to CSV" [ref=f67e194] [cursor=pointer]:
+                    - img [ref=f67e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f67e199]:
+                  - generic [ref=f67e200]:
+                    - generic [ref=f67e201]: Sort By
+                    - generic [ref=f67e206] [cursor=pointer]:
+                      - generic [ref=f67e207]: Lowest Volume
+                      - img [ref=f67e208]
+                  - generic [ref=f67e210]:
+                    - generic [ref=f67e211]: Timeframe
+                    - generic [ref=f67e216] [cursor=pointer]:
+                      - generic [ref=f67e217]: 5 years
+                      - img [ref=f67e218]
+                  - generic [ref=f67e220]:
+                    - generic [ref=f67e221]: Growth
+                    - generic [ref=f67e226] [cursor=pointer]:
+                      - generic [ref=f67e227]: regular
+                      - img [ref=f67e228]
+                  - generic [ref=f67e230]:
+                    - generic [ref=f67e231]: Type
+                    - generic [ref=f67e236] [cursor=pointer]:
+                      - generic [ref=f67e237]: non-brands
+                      - img [ref=f67e238]
+                  - generic [ref=f67e240]:
+                    - generic [ref=f67e241]: Volatility
+                    - generic [ref=f67e246] [cursor=pointer]:
+                      - generic [ref=f67e247]: Volatile + Stable
+                      - img [ref=f67e248]
+                - generic [ref=f67e251]:
+                  - link "3d printed health 0-100 Volume +3200% Growth The use of 3D printing technology in healthcare to create customized and patient-specific medical devices, prosthetics, implants, and anatomical models. This technology enables the production of complex structures tailored to individual patients' needs, improving comfort, functionality, and surgical outcomes. It primarily benefits patients requiring personalized medical solutions, surgeons, and healthcare providers seeking advanced tools for treatment and planning. Track Topic" [ref=f67e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/3d-printed-health
+                    - link "3d printed health 0-100 Volume +3200% Growth The use of 3D printing technology in healthcare to create customized and patient-specific medical devices, prosthetics, implants, and anatomical models. This technology enables the production of complex structures tailored to individual patients' needs, improving comfort, functionality, and surgical outcomes. It primarily benefits patients requiring personalized medical solutions, surgeons, and healthcare providers seeking advanced tools for treatment and planning. Track Topic" [ref=f67e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/3d-printed-health
+                      - generic [ref=f67e255]:
+                        - generic [ref=f67e256]:
+                          - generic [ref=f67e258]: 3d printed health
+                          - generic [ref=f67e261]:
+                            - generic [ref=f67e262]:
+                              - generic [ref=f67e263]: 0-100
+                              - generic [ref=f67e264]: Volume
+                            - generic [ref=f67e265]:
+                              - generic [ref=f67e266]: +3200%
+                              - generic [ref=f67e267]: Growth
+                        - generic [ref=f67e271]:
+                          - generic [ref=f67e272]: The use of 3D printing technology in healthcare to create customized and patient-specific medical devices, prosthetics, implants, and anatomical models. This technology enables the production of complex structures tailored to individual patients' needs, improving comfort, functionality, and surgical outcomes. It primarily benefits patients requiring personalized medical solutions, surgeons, and healthcare providers seeking advanced tools for treatment and planning.
+                          - generic [ref=f67e276]: Track Topic
+                  - link "Business sustainability platform 0-100 Volume +5000% Growth A software tool that businesses use to collect and analyze emissions data. This helps them develop effective strategies to reduce their environmental footprint, comply with regulations, and achieve their sustainability goals. The platform is primarily targeted at companies looking to enhance their sustainability practices and meet regulatory requirements. Track Topic" [ref=f67e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/business-sustainability-platform
+                    - link "Business sustainability platform 0-100 Volume +5000% Growth A software tool that businesses use to collect and analyze emissions data. This helps them develop effective strategies to reduce their environmental footprint, comply with regulations, and achieve their sustainability goals. The platform is primarily targeted at companies looking to enhance their sustainability practices and meet regulatory requirements. Track Topic" [ref=f67e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/business-sustainability-platform
+                      - generic [ref=f67e280]:
+                        - generic [ref=f67e281]:
+                          - generic [ref=f67e283]: Business sustainability platform
+                          - generic [ref=f67e286]:
+                            - generic [ref=f67e287]:
+                              - generic [ref=f67e288]: 0-100
+                              - generic [ref=f67e289]: Volume
+                            - generic [ref=f67e290]:
+                              - generic [ref=f67e291]: +5000%
+                              - generic [ref=f67e292]: Growth
+                        - generic [ref=f67e296]:
+                          - generic [ref=f67e297]: A software tool that businesses use to collect and analyze emissions data. This helps them develop effective strategies to reduce their environmental footprint, comply with regulations, and achieve their sustainability goals. The platform is primarily targeted at companies looking to enhance their sustainability practices and meet regulatory requirements.
+                          - generic [ref=f67e301]: Track Topic
+                  - link "Construction colombia 0-100 Volume +2200% Growth The construction industry in Colombia in 2023 is valued at $55.1 billion. It is expected to grow at an average annual growth rate (AAGR) of more than 5% during the period from 2025 to 2028, driven primarily by investments in transport and energy projects. This sector benefits investors, construction companies, and the Colombian economy by enhancing infrastructure and energy capabilities. Track Topic" [ref=f67e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-colombia
+                    - link "Construction colombia 0-100 Volume +2200% Growth The construction industry in Colombia in 2023 is valued at $55.1 billion. It is expected to grow at an average annual growth rate (AAGR) of more than 5% during the period from 2025 to 2028, driven primarily by investments in transport and energy projects. This sector benefits investors, construction companies, and the Colombian economy by enhancing infrastructure and energy capabilities. Track Topic" [ref=f67e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-colombia
+                      - generic [ref=f67e305]:
+                        - generic [ref=f67e306]:
+                          - generic [ref=f67e308]: Construction colombia
+                          - generic [ref=f67e311]:
+                            - generic [ref=f67e312]:
+                              - generic [ref=f67e313]: 0-100
+                              - generic [ref=f67e314]: Volume
+                            - generic [ref=f67e315]:
+                              - generic [ref=f67e316]: +2200%
+                              - generic [ref=f67e317]: Growth
+                        - generic [ref=f67e321]:
+                          - generic [ref=f67e322]: The construction industry in Colombia in 2023 is valued at $55.1 billion. It is expected to grow at an average annual growth rate (AAGR) of more than 5% during the period from 2025 to 2028, driven primarily by investments in transport and energy projects. This sector benefits investors, construction companies, and the Colombian economy by enhancing infrastructure and energy capabilities.
+                          - generic [ref=f67e326]: Track Topic
+                  - link "Thca roll 0-100 Volume +6800% Growth Pre-rolled cannabis products containing fresh ground indoor buds from strains high in THCA, CBG, and CBD. These rolls offer a variety of flavors and are designed to provide an authentic cannabis experience while preserving the non-psychoactive properties of THCA. They are primarily targeted at cannabis users seeking the therapeutic benefits of cannabinoids without the psychoactive effects. Track Topic" [ref=f67e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/thca-roll
+                    - link "Thca roll 0-100 Volume +6800% Growth Pre-rolled cannabis products containing fresh ground indoor buds from strains high in THCA, CBG, and CBD. These rolls offer a variety of flavors and are designed to provide an authentic cannabis experience while preserving the non-psychoactive properties of THCA. They are primarily targeted at cannabis users seeking the therapeutic benefits of cannabinoids without the psychoactive effects. Track Topic" [ref=f67e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/thca-roll
+                      - generic [ref=f67e330]:
+                        - generic [ref=f67e331]:
+                          - generic [ref=f67e333]: Thca roll
+                          - generic [ref=f67e336]:
+                            - generic [ref=f67e337]:
+                              - generic [ref=f67e338]: 0-100
+                              - generic [ref=f67e339]: Volume
+                            - generic [ref=f67e340]:
+                              - generic [ref=f67e341]: +6800%
+                              - generic [ref=f67e342]: Growth
+                        - generic [ref=f67e346]:
+                          - generic [ref=f67e347]: Pre-rolled cannabis products containing fresh ground indoor buds from strains high in THCA, CBG, and CBD. These rolls offer a variety of flavors and are designed to provide an authentic cannabis experience while preserving the non-psychoactive properties of THCA. They are primarily targeted at cannabis users seeking the therapeutic benefits of cannabinoids without the psychoactive effects.
+                          - generic [ref=f67e351]: Track Topic
+                  - link "efforti 0-100 Volume +3000% Growth Evaluation Framework for Promoting Gender Equality in Research and Innovation (EFFORTI) is an initiative aimed at assessing the impact of gender equality measures in research and innovation sectors. It provides tools and methodologies to evaluate how gender equality initiatives influence research outcomes, innovation processes, and organizational practices, thereby promoting more inclusive and effective research environments. EFFORTI primarily benefits policymakers, research institutions, and organizations committed to advancing gender equality in scientific and technological fields. Track Topic" [ref=f67e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/efforti
+                    - link "efforti 0-100 Volume +3000% Growth Evaluation Framework for Promoting Gender Equality in Research and Innovation (EFFORTI) is an initiative aimed at assessing the impact of gender equality measures in research and innovation sectors. It provides tools and methodologies to evaluate how gender equality initiatives influence research outcomes, innovation processes, and organizational practices, thereby promoting more inclusive and effective research environments. EFFORTI primarily benefits policymakers, research institutions, and organizations committed to advancing gender equality in scientific and technological fields. Track Topic" [ref=f67e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/efforti
+                      - generic [ref=f67e355]:
+                        - generic [ref=f67e356]:
+                          - generic [ref=f67e358]: efforti
+                          - generic [ref=f67e361]:
+                            - generic [ref=f67e362]:
+                              - generic [ref=f67e363]: 0-100
+                              - generic [ref=f67e364]: Volume
+                            - generic [ref=f67e365]:
+                              - generic [ref=f67e366]: +3000%
+                              - generic [ref=f67e367]: Growth
+                        - generic [ref=f67e371]:
+                          - generic [ref=f67e372]: Evaluation Framework for Promoting Gender Equality in Research and Innovation (EFFORTI) is an initiative aimed at assessing the impact of gender equality measures in research and innovation sectors. It provides tools and methodologies to evaluate how gender equality initiatives influence research outcomes, innovation processes, and organizational practices, thereby promoting more inclusive and effective research environments. EFFORTI primarily benefits policymakers, research institutions, and organizations committed to advancing gender equality in scientific and technological fields.
+                          - generic [ref=f67e376]: Track Topic
+                  - link "Backseat net 10 Volume +3400% Growth Cargo net used in vehicles to secure items in the backseat, preventing them from shifting during transit. It enhances safety by keeping objects from moving around and potentially distracting the driver, offering a practical solution for organizing and securing belongings. The backseat net is particularly useful for drivers who frequently transport loose items and want to maintain a tidy and safe vehicle interior. Track Topic" [ref=f67e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/backseat-net
+                    - link "Backseat net 10 Volume +3400% Growth Cargo net used in vehicles to secure items in the backseat, preventing them from shifting during transit. It enhances safety by keeping objects from moving around and potentially distracting the driver, offering a practical solution for organizing and securing belongings. The backseat net is particularly useful for drivers who frequently transport loose items and want to maintain a tidy and safe vehicle interior. Track Topic" [ref=f67e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/backseat-net
+                      - generic [ref=f67e380]:
+                        - generic [ref=f67e381]:
+                          - generic [ref=f67e383]: Backseat net
+                          - generic [ref=f67e386]:
+                            - generic [ref=f67e387]:
+                              - generic [ref=f67e388]: "10"
+                              - generic [ref=f67e389]: Volume
+                            - generic [ref=f67e390]:
+                              - generic [ref=f67e391]: +3400%
+                              - generic [ref=f67e392]: Growth
+                        - generic [ref=f67e396]:
+                          - generic [ref=f67e397]: Cargo net used in vehicles to secure items in the backseat, preventing them from shifting during transit. It enhances safety by keeping objects from moving around and potentially distracting the driver, offering a practical solution for organizing and securing belongings. The backseat net is particularly useful for drivers who frequently transport loose items and want to maintain a tidy and safe vehicle interior.
+                          - generic [ref=f67e401]: Track Topic
+                  - link "Quantum app development 10 Volume +179% Growth Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances. Track Topic" [ref=f67e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/quantum-app-development
+                    - link "Quantum app development 10 Volume +179% Growth Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances. Track Topic" [ref=f67e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/quantum-app-development
+                      - generic [ref=f67e405]:
+                        - generic [ref=f67e406]:
+                          - generic [ref=f67e408]: Quantum app development
+                          - generic [ref=f67e411]:
+                            - generic [ref=f67e412]:
+                              - generic [ref=f67e413]: "10"
+                              - generic [ref=f67e414]: Volume
+                            - generic [ref=f67e415]:
+                              - generic [ref=f67e416]: +179%
+                              - generic [ref=f67e417]: Growth
+                        - generic [ref=f67e421]:
+                          - generic [ref=f67e422]: Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances.
+                          - generic [ref=f67e426]: Track Topic
+                  - link "Counter misinformation 20 Volume +4400% Growth Countering misinformation involves strategies and techniques aimed at reducing the spread and impact of false information. Key methods include debunking false information with evidence-based facts, prebunking to build resilience, media literacy education, fact-checking, algorithmic solutions, collaboration among stakeholders, and promoting transparency. These efforts benefit the general public by maintaining an informed society and reducing the influence of false information. Track Topic" [ref=f67e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/counter-misinformation
+                    - link "Counter misinformation 20 Volume +4400% Growth Countering misinformation involves strategies and techniques aimed at reducing the spread and impact of false information. Key methods include debunking false information with evidence-based facts, prebunking to build resilience, media literacy education, fact-checking, algorithmic solutions, collaboration among stakeholders, and promoting transparency. These efforts benefit the general public by maintaining an informed society and reducing the influence of false information. Track Topic" [ref=f67e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/counter-misinformation
+                      - generic [ref=f67e430]:
+                        - generic [ref=f67e431]:
+                          - generic [ref=f67e433]: Counter misinformation
+                          - generic [ref=f67e436]:
+                            - generic [ref=f67e437]:
+                              - generic [ref=f67e438]: "20"
+                              - generic [ref=f67e439]: Volume
+                            - generic [ref=f67e440]:
+                              - generic [ref=f67e441]: +4400%
+                              - generic [ref=f67e442]: Growth
+                        - generic [ref=f67e446]:
+                          - generic [ref=f67e447]: Countering misinformation involves strategies and techniques aimed at reducing the spread and impact of false information. Key methods include debunking false information with evidence-based facts, prebunking to build resilience, media literacy education, fact-checking, algorithmic solutions, collaboration among stakeholders, and promoting transparency. These efforts benefit the general public by maintaining an informed society and reducing the influence of false information.
+                          - generic [ref=f67e451]: Track Topic
+                  - link "Automatic image annotation 50 Volume +100% Growth Process in computer vision and machine learning where a system automatically assigns metadata or labels to an image. This facilitates image retrieval, organization, and understanding by using algorithms to analyze the content of an image and generate descriptive tags or annotations. It is particularly beneficial for applications like image search engines, digital asset management, and enhancing accessibility for visually impaired users. Track Topic" [ref=f67e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/automatic-image-annotation
+                    - link "Automatic image annotation 50 Volume +100% Growth Process in computer vision and machine learning where a system automatically assigns metadata or labels to an image. This facilitates image retrieval, organization, and understanding by using algorithms to analyze the content of an image and generate descriptive tags or annotations. It is particularly beneficial for applications like image search engines, digital asset management, and enhancing accessibility for visually impaired users. Track Topic" [ref=f67e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/automatic-image-annotation
+                      - generic [ref=f67e455]:
+                        - generic [ref=f67e456]:
+                          - generic [ref=f67e458]: Automatic image annotation
+                          - generic [ref=f67e461]:
+                            - generic [ref=f67e462]:
+                              - generic [ref=f67e463]: "50"
+                              - generic [ref=f67e464]: Volume
+                            - generic [ref=f67e465]:
+                              - generic [ref=f67e466]: +100%
+                              - generic [ref=f67e467]: Growth
+                        - generic [ref=f67e471]:
+                          - generic [ref=f67e472]: Process in computer vision and machine learning where a system automatically assigns metadata or labels to an image. This facilitates image retrieval, organization, and understanding by using algorithms to analyze the content of an image and generate descriptive tags or annotations. It is particularly beneficial for applications like image search engines, digital asset management, and enhancing accessibility for visually impaired users.
+                          - generic [ref=f67e476]: Track Topic
+                  - link "Construction job costing software 50 Volume +4800% Growth Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency. Track Topic" [ref=f67e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-job-costing-software
+                    - link "Construction job costing software 50 Volume +4800% Growth Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency. Track Topic" [ref=f67e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-job-costing-software
+                      - generic [ref=f67e480]:
+                        - generic [ref=f67e481]:
+                          - generic [ref=f67e483]: Construction job costing software
+                          - generic [ref=f67e486]:
+                            - generic [ref=f67e487]:
+                              - generic [ref=f67e488]: "50"
+                              - generic [ref=f67e489]: Volume
+                            - generic [ref=f67e490]:
+                              - generic [ref=f67e491]: +4800%
+                              - generic [ref=f67e492]: Growth
+                        - generic [ref=f67e496]:
+                          - generic [ref=f67e497]: Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency.
+                          - generic [ref=f67e501]: Track Topic
+                  - link "Automated speech recognition 70 Volume +2300% Growth Technology that converts spoken language into text, enabling various applications such as virtual assistants, transcription services, and voice-controlled systems. It involves several key components including audio input, preprocessing, feature extraction, acoustic models, language models, and decoders to generate accurate text output. ASR is widely used across industries to improve accessibility, enhance user experience, and automate speech-related tasks. Track Topic" [ref=f67e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/automated-speech-recognition
+                    - link "Automated speech recognition 70 Volume +2300% Growth Technology that converts spoken language into text, enabling various applications such as virtual assistants, transcription services, and voice-controlled systems. It involves several key components including audio input, preprocessing, feature extraction, acoustic models, language models, and decoders to generate accurate text output. ASR is widely used across industries to improve accessibility, enhance user experience, and automate speech-related tasks. Track Topic" [ref=f67e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/automated-speech-recognition
+                      - generic [ref=f67e505]:
+                        - generic [ref=f67e506]:
+                          - generic [ref=f67e508]: Automated speech recognition
+                          - generic [ref=f67e511]:
+                            - generic [ref=f67e512]:
+                              - generic [ref=f67e513]: "70"
+                              - generic [ref=f67e514]: Volume
+                            - generic [ref=f67e515]:
+                              - generic [ref=f67e516]: +2300%
+                              - generic [ref=f67e517]: Growth
+                        - generic [ref=f67e521]:
+                          - generic [ref=f67e522]: Technology that converts spoken language into text, enabling various applications such as virtual assistants, transcription services, and voice-controlled systems. It involves several key components including audio input, preprocessing, feature extraction, acoustic models, language models, and decoders to generate accurate text output. ASR is widely used across industries to improve accessibility, enhance user experience, and automate speech-related tasks.
+                          - generic [ref=f67e526]: Track Topic
+                  - link "Concomitant drug 70 Volume +100% Growth Medications that are taken simultaneously with other drugs. The interactions between these drugs can affect the efficacy and safety of treatments, necessitating careful management by healthcare providers to mitigate potential side effects and ensure optimal therapeutic outcomes. Concomitant drugs are particularly relevant for patients undergoing complex treatment regimens involving multiple medications. Track Topic" [ref=f67e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/concomitant-drug
+                    - link "Concomitant drug 70 Volume +100% Growth Medications that are taken simultaneously with other drugs. The interactions between these drugs can affect the efficacy and safety of treatments, necessitating careful management by healthcare providers to mitigate potential side effects and ensure optimal therapeutic outcomes. Concomitant drugs are particularly relevant for patients undergoing complex treatment regimens involving multiple medications. Track Topic" [ref=f67e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/concomitant-drug
+                      - generic [ref=f67e530]:
+                        - generic [ref=f67e531]:
+                          - generic [ref=f67e533]: Concomitant drug
+                          - generic [ref=f67e536]:
+                            - generic [ref=f67e537]:
+                              - generic [ref=f67e538]: "70"
+                              - generic [ref=f67e539]: Volume
+                            - generic [ref=f67e540]:
+                              - generic [ref=f67e541]: +100%
+                              - generic [ref=f67e542]: Growth
+                        - generic [ref=f67e546]:
+                          - generic [ref=f67e547]: Medications that are taken simultaneously with other drugs. The interactions between these drugs can affect the efficacy and safety of treatments, necessitating careful management by healthcare providers to mitigate potential side effects and ensure optimal therapeutic outcomes. Concomitant drugs are particularly relevant for patients undergoing complex treatment regimens involving multiple medications.
+                          - generic [ref=f67e551]: Track Topic
+                  - link "DNA Batteries 70 Volume +2100% Growth Biodegradable batteries that utilize DNA molecules for energy storage, developed through a collaboration involving Touchlight, the Minteer group, the UK Defence Science and Technology Laboratory (Dstl), and the Office of Naval Research (ONR) from the US Department of Defense. These batteries aim to provide a sustainable and biodegradable alternative to conventional batteries, such as lithium batteries, thereby reducing environmental impact. DNA bio-batteries are particularly beneficial for applications requiring eco-friendly energy solutions, including military and other specialized uses. Track Topic" [ref=f67e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dna-batteries
+                    - link "DNA Batteries 70 Volume +2100% Growth Biodegradable batteries that utilize DNA molecules for energy storage, developed through a collaboration involving Touchlight, the Minteer group, the UK Defence Science and Technology Laboratory (Dstl), and the Office of Naval Research (ONR) from the US Department of Defense. These batteries aim to provide a sustainable and biodegradable alternative to conventional batteries, such as lithium batteries, thereby reducing environmental impact. DNA bio-batteries are particularly beneficial for applications requiring eco-friendly energy solutions, including military and other specialized uses. Track Topic" [ref=f67e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dna-batteries
+                      - generic [ref=f67e555]:
+                        - generic [ref=f67e556]:
+                          - generic [ref=f67e558]: DNA Batteries
+                          - generic [ref=f67e561]:
+                            - generic [ref=f67e562]:
+                              - generic [ref=f67e563]: "70"
+                              - generic [ref=f67e564]: Volume
+                            - generic [ref=f67e565]:
+                              - generic [ref=f67e566]: +2100%
+                              - generic [ref=f67e567]: Growth
+                        - generic [ref=f67e571]:
+                          - generic [ref=f67e572]: Biodegradable batteries that utilize DNA molecules for energy storage, developed through a collaboration involving Touchlight, the Minteer group, the UK Defence Science and Technology Laboratory (Dstl), and the Office of Naval Research (ONR) from the US Department of Defense. These batteries aim to provide a sustainable and biodegradable alternative to conventional batteries, such as lithium batteries, thereby reducing environmental impact. DNA bio-batteries are particularly beneficial for applications requiring eco-friendly energy solutions, including military and other specialized uses.
+                          - generic [ref=f67e576]: Track Topic
+                  - link "Hybrid event technology 70 Volume +233% Growth This technology integrates live in-person events with virtual online components, allowing for synchronized content and engagement features. It ensures that both in-person and online attendees can have a similar and cohesive experience by leveraging various platforms and tools to facilitate interactions, presentations, and networking opportunities across both physical and digital spaces. Hybrid event technology is particularly beneficial for event organizers and businesses looking to expand their reach and provide flexible attendance options. Track Topic" [ref=f67e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hybrid-event-technology
+                    - link "Hybrid event technology 70 Volume +233% Growth This technology integrates live in-person events with virtual online components, allowing for synchronized content and engagement features. It ensures that both in-person and online attendees can have a similar and cohesive experience by leveraging various platforms and tools to facilitate interactions, presentations, and networking opportunities across both physical and digital spaces. Hybrid event technology is particularly beneficial for event organizers and businesses looking to expand their reach and provide flexible attendance options. Track Topic" [ref=f67e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hybrid-event-technology
+                      - generic [ref=f67e580]:
+                        - generic [ref=f67e581]:
+                          - generic [ref=f67e583]: Hybrid event technology
+                          - generic [ref=f67e586]:
+                            - generic [ref=f67e587]:
+                              - generic [ref=f67e588]: "70"
+                              - generic [ref=f67e589]: Volume
+                            - generic [ref=f67e590]:
+                              - generic [ref=f67e591]: +233%
+                              - generic [ref=f67e592]: Growth
+                        - generic [ref=f67e596]:
+                          - generic [ref=f67e597]: This technology integrates live in-person events with virtual online components, allowing for synchronized content and engagement features. It ensures that both in-person and online attendees can have a similar and cohesive experience by leveraging various platforms and tools to facilitate interactions, presentations, and networking opportunities across both physical and digital spaces. Hybrid event technology is particularly beneficial for event organizers and businesses looking to expand their reach and provide flexible attendance options.
+                          - generic [ref=f67e601]: Track Topic
+                  - link "Boat rental marketplace 90 Volume +336% Growth A service that allows customers to rent boats from private owners for leisure or recreational purposes. This marketplace provides a platform for boat owners to list their vessels and for renters to find and book boats, often offering a more flexible and personalized experience compared to traditional boat rental companies. The target demographic includes individuals and groups seeking recreational boating experiences, such as tourists, families, and water sports enthusiasts. Track Topic" [ref=f67e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boat-rental-marketplace
+                    - link "Boat rental marketplace 90 Volume +336% Growth A service that allows customers to rent boats from private owners for leisure or recreational purposes. This marketplace provides a platform for boat owners to list their vessels and for renters to find and book boats, often offering a more flexible and personalized experience compared to traditional boat rental companies. The target demographic includes individuals and groups seeking recreational boating experiences, such as tourists, families, and water sports enthusiasts. Track Topic" [ref=f67e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boat-rental-marketplace
+                      - generic [ref=f67e605]:
+                        - generic [ref=f67e606]:
+                          - generic [ref=f67e608]: Boat rental marketplace
+                          - generic [ref=f67e611]:
+                            - generic [ref=f67e612]:
+                              - generic [ref=f67e613]: "90"
+                              - generic [ref=f67e614]: Volume
+                            - generic [ref=f67e615]:
+                              - generic [ref=f67e616]: +336%
+                              - generic [ref=f67e617]: Growth
+                        - generic [ref=f67e621]:
+                          - generic [ref=f67e622]: A service that allows customers to rent boats from private owners for leisure or recreational purposes. This marketplace provides a platform for boat owners to list their vessels and for renters to find and book boats, often offering a more flexible and personalized experience compared to traditional boat rental companies. The target demographic includes individuals and groups seeking recreational boating experiences, such as tourists, families, and water sports enthusiasts.
+                          - generic [ref=f67e626]: Track Topic
+                  - link "Ethyl eicosapentaenoic acid 90 Volume +2600% Growth Ethyl eicosapentaenoic acid is a medication used to treat dyslipidemia and hypertriglyceridemia. It is often prescribed alongside dietary changes to help reduce triglyceride levels in adults with hypertriglyceridemia, particularly when triglyceride levels are 150 mg/dL or higher. This medication is primarily targeted at adults with elevated triglyceride levels who are at risk of cardiovascular diseases. Track Topic" [ref=f67e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ethyl-eicosapentaenoic-acid
+                    - link "Ethyl eicosapentaenoic acid 90 Volume +2600% Growth Ethyl eicosapentaenoic acid is a medication used to treat dyslipidemia and hypertriglyceridemia. It is often prescribed alongside dietary changes to help reduce triglyceride levels in adults with hypertriglyceridemia, particularly when triglyceride levels are 150 mg/dL or higher. This medication is primarily targeted at adults with elevated triglyceride levels who are at risk of cardiovascular diseases. Track Topic" [ref=f67e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ethyl-eicosapentaenoic-acid
+                      - generic [ref=f67e630]:
+                        - generic [ref=f67e631]:
+                          - generic [ref=f67e633]: Ethyl eicosapentaenoic acid
+                          - generic [ref=f67e636]:
+                            - generic [ref=f67e637]:
+                              - generic [ref=f67e638]: "90"
+                              - generic [ref=f67e639]: Volume
+                            - generic [ref=f67e640]:
+                              - generic [ref=f67e641]: +2600%
+                              - generic [ref=f67e642]: Growth
+                        - generic [ref=f67e646]:
+                          - generic [ref=f67e647]: Ethyl eicosapentaenoic acid is a medication used to treat dyslipidemia and hypertriglyceridemia. It is often prescribed alongside dietary changes to help reduce triglyceride levels in adults with hypertriglyceridemia, particularly when triglyceride levels are 150 mg/dL or higher. This medication is primarily targeted at adults with elevated triglyceride levels who are at risk of cardiovascular diseases.
+                          - generic [ref=f67e651]: Track Topic
+                  - link "Portable hyperbaric bag 90 Volume +2700% Growth A portable hyperbaric bag is a lightweight, inflatable device used for emergency treatment of severe cases of acute mountain sickness (AMS), high altitude pulmonary edema (HAPE), and high altitude cerebral edema (HACE). It is pressurized using hand or foot pumps, creating a high-pressure environment that simulates lower altitudes, thereby alleviating symptoms. This device is particularly beneficial for mountaineers, trekkers, and high-altitude expedition teams who need immediate relief from altitude-related illnesses. Track Topic" [ref=f67e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/portable-hyperbaric-bag
+                    - link "Portable hyperbaric bag 90 Volume +2700% Growth A portable hyperbaric bag is a lightweight, inflatable device used for emergency treatment of severe cases of acute mountain sickness (AMS), high altitude pulmonary edema (HAPE), and high altitude cerebral edema (HACE). It is pressurized using hand or foot pumps, creating a high-pressure environment that simulates lower altitudes, thereby alleviating symptoms. This device is particularly beneficial for mountaineers, trekkers, and high-altitude expedition teams who need immediate relief from altitude-related illnesses. Track Topic" [ref=f67e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/portable-hyperbaric-bag
+                      - generic [ref=f67e655]:
+                        - generic [ref=f67e656]:
+                          - generic [ref=f67e658]: Portable hyperbaric bag
+                          - generic [ref=f67e661]:
+                            - generic [ref=f67e662]:
+                              - generic [ref=f67e663]: "90"
+                              - generic [ref=f67e664]: Volume
+                            - generic [ref=f67e665]:
+                              - generic [ref=f67e666]: +2700%
+                              - generic [ref=f67e667]: Growth
+                        - generic [ref=f67e671]:
+                          - generic [ref=f67e672]: A portable hyperbaric bag is a lightweight, inflatable device used for emergency treatment of severe cases of acute mountain sickness (AMS), high altitude pulmonary edema (HAPE), and high altitude cerebral edema (HACE). It is pressurized using hand or foot pumps, creating a high-pressure environment that simulates lower altitudes, thereby alleviating symptoms. This device is particularly beneficial for mountaineers, trekkers, and high-altitude expedition teams who need immediate relief from altitude-related illnesses.
+                          - generic [ref=f67e676]: Track Topic
+                  - link "Income inequity 110 Volume +1200% Growth Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development. Track Topic" [ref=f67e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/income-inequity
+                    - link "Income inequity 110 Volume +1200% Growth Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development. Track Topic" [ref=f67e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/income-inequity
+                      - generic [ref=f67e680]:
+                        - generic [ref=f67e681]:
+                          - generic [ref=f67e683]: Income inequity
+                          - generic [ref=f67e686]:
+                            - generic [ref=f67e687]:
+                              - generic [ref=f67e688]: "110"
+                              - generic [ref=f67e689]: Volume
+                            - generic [ref=f67e690]:
+                              - generic [ref=f67e691]: +1200%
+                              - generic [ref=f67e692]: Growth
+                        - generic [ref=f67e696]:
+                          - generic [ref=f67e697]: Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development.
+                          - generic [ref=f67e701]: Track Topic
+                  - link "Touchless technology 110 Volume +223% Growth Systems that allow users to interact without any physical input. Examples include using voice commands to navigate digital menus or employing sensors to detect gestures, providing enhanced convenience and hygiene by reducing physical contact. Touchless technology is particularly beneficial for environments where minimizing physical interaction is crucial, such as healthcare settings and public spaces. Track Topic" [ref=f67e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/touchless-technology
+                    - link "Touchless technology 110 Volume +223% Growth Systems that allow users to interact without any physical input. Examples include using voice commands to navigate digital menus or employing sensors to detect gestures, providing enhanced convenience and hygiene by reducing physical contact. Touchless technology is particularly beneficial for environments where minimizing physical interaction is crucial, such as healthcare settings and public spaces. Track Topic" [ref=f67e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/touchless-technology
+                      - generic [ref=f67e705]:
+                        - generic [ref=f67e706]:
+                          - generic [ref=f67e708]: Touchless technology
+                          - generic [ref=f67e711]:
+                            - generic [ref=f67e712]:
+                              - generic [ref=f67e713]: "110"
+                              - generic [ref=f67e714]: Volume
+                            - generic [ref=f67e715]:
+                              - generic [ref=f67e716]: +223%
+                              - generic [ref=f67e717]: Growth
+                        - generic [ref=f67e721]:
+                          - generic [ref=f67e722]: Systems that allow users to interact without any physical input. Examples include using voice commands to navigate digital menus or employing sensors to detect gestures, providing enhanced convenience and hygiene by reducing physical contact. Touchless technology is particularly beneficial for environments where minimizing physical interaction is crucial, such as healthcare settings and public spaces.
+                          - generic [ref=f67e726]: Track Topic
+                  - link "Construction saas 140 Volume +4100% Growth Cloud-based software solutions tailored for the construction industry, providing tools for project management, document management, communication, budgeting, resource management, compliance, safety, analytics, and integration with other systems. These platforms enhance efficiency, reduce costs, and improve collaboration in construction projects by centralizing and streamlining various processes. Construction SaaS is primarily targeted at construction companies, project managers, and contractors seeking to optimize their operations and project outcomes. Track Topic" [ref=f67e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-saas
+                    - link "Construction saas 140 Volume +4100% Growth Cloud-based software solutions tailored for the construction industry, providing tools for project management, document management, communication, budgeting, resource management, compliance, safety, analytics, and integration with other systems. These platforms enhance efficiency, reduce costs, and improve collaboration in construction projects by centralizing and streamlining various processes. Construction SaaS is primarily targeted at construction companies, project managers, and contractors seeking to optimize their operations and project outcomes. Track Topic" [ref=f67e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-saas
+                      - generic [ref=f67e730]:
+                        - generic [ref=f67e731]:
+                          - generic [ref=f67e733]: Construction saas
+                          - generic [ref=f67e736]:
+                            - generic [ref=f67e737]:
+                              - generic [ref=f67e738]: "140"
+                              - generic [ref=f67e739]: Volume
+                            - generic [ref=f67e740]:
+                              - generic [ref=f67e741]: +4100%
+                              - generic [ref=f67e742]: Growth
+                        - generic [ref=f67e746]:
+                          - generic [ref=f67e747]: Cloud-based software solutions tailored for the construction industry, providing tools for project management, document management, communication, budgeting, resource management, compliance, safety, analytics, and integration with other systems. These platforms enhance efficiency, reduce costs, and improve collaboration in construction projects by centralizing and streamlining various processes. Construction SaaS is primarily targeted at construction companies, project managers, and contractors seeking to optimize their operations and project outcomes.
+                          - generic [ref=f67e751]: Track Topic
+                  - link "useful work 140 Volume +124% Growth Useful work refers to the portion of work or energy that is effectively used to achieve a desired outcome, excluding any losses due to inefficiencies such as heat loss or friction. It represents the useful output of a system, whether it be mechanical, electrical, chemical, or otherwise, and is a key concept in understanding the efficiency of energy conversion processes. This concept is particularly relevant to engineers, scientists, and professionals involved in energy management and system optimization. Track Topic" [ref=f67e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/useful-work
+                    - link "useful work 140 Volume +124% Growth Useful work refers to the portion of work or energy that is effectively used to achieve a desired outcome, excluding any losses due to inefficiencies such as heat loss or friction. It represents the useful output of a system, whether it be mechanical, electrical, chemical, or otherwise, and is a key concept in understanding the efficiency of energy conversion processes. This concept is particularly relevant to engineers, scientists, and professionals involved in energy management and system optimization. Track Topic" [ref=f67e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/useful-work
+                      - generic [ref=f67e755]:
+                        - generic [ref=f67e756]:
+                          - generic [ref=f67e758]: useful work
+                          - generic [ref=f67e761]:
+                            - generic [ref=f67e762]:
+                              - generic [ref=f67e763]: "140"
+                              - generic [ref=f67e764]: Volume
+                            - generic [ref=f67e765]:
+                              - generic [ref=f67e766]: +124%
+                              - generic [ref=f67e767]: Growth
+                        - generic [ref=f67e771]:
+                          - generic [ref=f67e772]: Useful work refers to the portion of work or energy that is effectively used to achieve a desired outcome, excluding any losses due to inefficiencies such as heat loss or friction. It represents the useful output of a system, whether it be mechanical, electrical, chemical, or otherwise, and is a key concept in understanding the efficiency of energy conversion processes. This concept is particularly relevant to engineers, scientists, and professionals involved in energy management and system optimization.
+                          - generic [ref=f67e776]: Track Topic
+                  - link "psif 150 Volume +107% Growth Medical device designed to re-stabilize the sacroiliac (SI) joint(s) and alleviate back pain. The PsiF – Posterior Sacroiliac Fusion System achieves this by providing structural support and promoting fusion of the SI joint, which can reduce pain and improve mobility. This device is primarily intended for patients suffering from chronic SI joint dysfunction or instability who have not responded to conservative treatments. Track Topic" [ref=f67e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/psif
+                    - link "psif 150 Volume +107% Growth Medical device designed to re-stabilize the sacroiliac (SI) joint(s) and alleviate back pain. The PsiF – Posterior Sacroiliac Fusion System achieves this by providing structural support and promoting fusion of the SI joint, which can reduce pain and improve mobility. This device is primarily intended for patients suffering from chronic SI joint dysfunction or instability who have not responded to conservative treatments. Track Topic" [ref=f67e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/psif
+                      - generic [ref=f67e780]:
+                        - generic [ref=f67e781]:
+                          - generic [ref=f67e783]: psif
+                          - generic [ref=f67e786]:
+                            - generic [ref=f67e787]:
+                              - generic [ref=f67e788]: "150"
+                              - generic [ref=f67e789]: Volume
+                            - generic [ref=f67e790]:
+                              - generic [ref=f67e791]: +107%
+                              - generic [ref=f67e792]: Growth
+                        - generic [ref=f67e796]:
+                          - generic [ref=f67e797]: Medical device designed to re-stabilize the sacroiliac (SI) joint(s) and alleviate back pain. The PsiF – Posterior Sacroiliac Fusion System achieves this by providing structural support and promoting fusion of the SI joint, which can reduce pain and improve mobility. This device is primarily intended for patients suffering from chronic SI joint dysfunction or instability who have not responded to conservative treatments.
+                          - generic [ref=f67e801]: Track Topic
+                  - link "Ai 3d tool 170 Volume +4300% Growth Generative AI technology is used by these tools to create 3D models from videos, images, or written descriptions, streamlining the 3D modeling and animation process. These tools differentiate themselves by significantly reducing the time and expertise required to produce high-quality 3D content, making them accessible to a broader audience. AI 3D tools are particularly beneficial for designers, animators, and developers looking to quickly generate 3D assets for various applications. Track Topic" [ref=f67e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-3d-tool
+                    - link "Ai 3d tool 170 Volume +4300% Growth Generative AI technology is used by these tools to create 3D models from videos, images, or written descriptions, streamlining the 3D modeling and animation process. These tools differentiate themselves by significantly reducing the time and expertise required to produce high-quality 3D content, making them accessible to a broader audience. AI 3D tools are particularly beneficial for designers, animators, and developers looking to quickly generate 3D assets for various applications. Track Topic" [ref=f67e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-3d-tool
+                      - generic [ref=f67e805]:
+                        - generic [ref=f67e806]:
+                          - generic [ref=f67e808]: Ai 3d tool
+                          - generic [ref=f67e811]:
+                            - generic [ref=f67e812]:
+                              - generic [ref=f67e813]: "170"
+                              - generic [ref=f67e814]: Volume
+                            - generic [ref=f67e815]:
+                              - generic [ref=f67e816]: +4300%
+                              - generic [ref=f67e817]: Growth
+                        - generic [ref=f67e821]:
+                          - generic [ref=f67e822]: Generative AI technology is used by these tools to create 3D models from videos, images, or written descriptions, streamlining the 3D modeling and animation process. These tools differentiate themselves by significantly reducing the time and expertise required to produce high-quality 3D content, making them accessible to a broader audience. AI 3D tools are particularly beneficial for designers, animators, and developers looking to quickly generate 3D assets for various applications.
+                          - generic [ref=f67e826]: Track Topic
+                  - link "Key fob upgrade 170 Volume +83% Growth A key fob upgrade involves replacing or enhancing a traditional car key with a modern, smart key fob. This upgrade provides benefits such as convenience, enhanced security, remote access, and additional features like trunk opening and climate control adjustments. It is particularly beneficial for car owners seeking to improve their driving experience with added functionality and personalization. Track Topic" [ref=f67e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/key-fob-upgrade
+                    - link "Key fob upgrade 170 Volume +83% Growth A key fob upgrade involves replacing or enhancing a traditional car key with a modern, smart key fob. This upgrade provides benefits such as convenience, enhanced security, remote access, and additional features like trunk opening and climate control adjustments. It is particularly beneficial for car owners seeking to improve their driving experience with added functionality and personalization. Track Topic" [ref=f67e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/key-fob-upgrade
+                      - generic [ref=f67e830]:
+                        - generic [ref=f67e831]:
+                          - generic [ref=f67e833]: Key fob upgrade
+                          - generic [ref=f67e836]:
+                            - generic [ref=f67e837]:
+                              - generic [ref=f67e838]: "170"
+                              - generic [ref=f67e839]: Volume
+                            - generic [ref=f67e840]:
+                              - generic [ref=f67e841]: +83%
+                              - generic [ref=f67e842]: Growth
+                        - generic [ref=f67e846]:
+                          - generic [ref=f67e847]: A key fob upgrade involves replacing or enhancing a traditional car key with a modern, smart key fob. This upgrade provides benefits such as convenience, enhanced security, remote access, and additional features like trunk opening and climate control adjustments. It is particularly beneficial for car owners seeking to improve their driving experience with added functionality and personalization.
+                          - generic [ref=f67e851]: Track Topic
+                  - link "Nettie Pickleball 170 Volume +2500% Growth A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment. Track Topic" [ref=f67e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nettie-pickleball
+                    - link "Nettie Pickleball 170 Volume +2500% Growth A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment. Track Topic" [ref=f67e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nettie-pickleball
+                      - generic [ref=f67e855]:
+                        - generic [ref=f67e856]:
+                          - generic [ref=f67e858]: Nettie Pickleball
+                          - generic [ref=f67e861]:
+                            - generic [ref=f67e862]:
+                              - generic [ref=f67e863]: "170"
+                              - generic [ref=f67e864]: Volume
+                            - generic [ref=f67e865]:
+                              - generic [ref=f67e866]: +2500%
+                              - generic [ref=f67e867]: Growth
+                        - generic [ref=f67e871]:
+                          - generic [ref=f67e872]: A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment.
+                          - generic [ref=f67e876]: Track Topic
+                  - link "Vr smell 170 Volume +4300% Growth Technology designed to add a sense of smell to virtual reality experiences, enhancing immersion and realism. It uses devices like olfactometers and electronic noses to sense, transmit, and release specific scents at precise moments during VR experiences. This technology primarily benefits users of VR content, such as gamers, movie watchers, and other digital media consumers, by providing a more immersive sensory experience. Track Topic" [ref=f67e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vr-smell
+                    - link "Vr smell 170 Volume +4300% Growth Technology designed to add a sense of smell to virtual reality experiences, enhancing immersion and realism. It uses devices like olfactometers and electronic noses to sense, transmit, and release specific scents at precise moments during VR experiences. This technology primarily benefits users of VR content, such as gamers, movie watchers, and other digital media consumers, by providing a more immersive sensory experience. Track Topic" [ref=f67e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vr-smell
+                      - generic [ref=f67e880]:
+                        - generic [ref=f67e881]:
+                          - generic [ref=f67e883]: Vr smell
+                          - generic [ref=f67e886]:
+                            - generic [ref=f67e887]:
+                              - generic [ref=f67e888]: "170"
+                              - generic [ref=f67e889]: Volume
+                            - generic [ref=f67e890]:
+                              - generic [ref=f67e891]: +4300%
+                              - generic [ref=f67e892]: Growth
+                        - generic [ref=f67e896]:
+                          - generic [ref=f67e897]: Technology designed to add a sense of smell to virtual reality experiences, enhancing immersion and realism. It uses devices like olfactometers and electronic noses to sense, transmit, and release specific scents at precise moments during VR experiences. This technology primarily benefits users of VR content, such as gamers, movie watchers, and other digital media consumers, by providing a more immersive sensory experience.
+                          - generic [ref=f67e901]: Track Topic
+                  - link "Design collaboration tool 210 Volume +5000% Growth Software designed to help creative teams work together in real time. These tools facilitate communication, problem-solving, and project task management by allowing team members to share files and collect feedback all in one place, eliminating the need for long email chains. Design collaboration tools are primarily targeted at creative professionals and teams seeking to streamline their workflow and enhance productivity. Track Topic" [ref=f67e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/design-collaboration-tool
+                    - link "Design collaboration tool 210 Volume +5000% Growth Software designed to help creative teams work together in real time. These tools facilitate communication, problem-solving, and project task management by allowing team members to share files and collect feedback all in one place, eliminating the need for long email chains. Design collaboration tools are primarily targeted at creative professionals and teams seeking to streamline their workflow and enhance productivity. Track Topic" [ref=f67e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/design-collaboration-tool
+                      - generic [ref=f67e905]:
+                        - generic [ref=f67e906]:
+                          - generic [ref=f67e908]: Design collaboration tool
+                          - generic [ref=f67e911]:
+                            - generic [ref=f67e912]:
+                              - generic [ref=f67e913]: "210"
+                              - generic [ref=f67e914]: Volume
+                            - generic [ref=f67e915]:
+                              - generic [ref=f67e916]: +5000%
+                              - generic [ref=f67e917]: Growth
+                        - generic [ref=f67e921]:
+                          - generic [ref=f67e922]: Software designed to help creative teams work together in real time. These tools facilitate communication, problem-solving, and project task management by allowing team members to share files and collect feedback all in one place, eliminating the need for long email chains. Design collaboration tools are primarily targeted at creative professionals and teams seeking to streamline their workflow and enhance productivity.
+                          - generic [ref=f67e926]: Track Topic
+                  - link "Enginstar 210 Volume +11% Growth Enginstar is a company whose products are sold mainly via Amazon, that specializes in producing portable power stations and related energy storage solutions. Their products offer high-capacity batteries, multiple output options, and portability, providing reliable power for various applications such as outdoor activities, emergency situations, and off-grid living. Enginstar's primary customers include outdoor enthusiasts, emergency preparedness advocates, and individuals needing portable power for remote work or travel. Track Topic" [ref=f67e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enginstar
+                    - link "Enginstar 210 Volume +11% Growth Enginstar is a company whose products are sold mainly via Amazon, that specializes in producing portable power stations and related energy storage solutions. Their products offer high-capacity batteries, multiple output options, and portability, providing reliable power for various applications such as outdoor activities, emergency situations, and off-grid living. Enginstar's primary customers include outdoor enthusiasts, emergency preparedness advocates, and individuals needing portable power for remote work or travel. Track Topic" [ref=f67e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enginstar
+                      - generic [ref=f67e930]:
+                        - generic [ref=f67e931]:
+                          - generic [ref=f67e933]: Enginstar
+                          - generic [ref=f67e936]:
+                            - generic [ref=f67e937]:
+                              - generic [ref=f67e938]: "210"
+                              - generic [ref=f67e939]: Volume
+                            - generic [ref=f67e940]:
+                              - generic [ref=f67e941]: +11%
+                              - generic [ref=f67e942]: Growth
+                        - generic [ref=f67e946]:
+                          - generic [ref=f67e947]: Enginstar is a company whose products are sold mainly via Amazon, that specializes in producing portable power stations and related energy storage solutions. Their products offer high-capacity batteries, multiple output options, and portability, providing reliable power for various applications such as outdoor activities, emergency situations, and off-grid living. Enginstar's primary customers include outdoor enthusiasts, emergency preparedness advocates, and individuals needing portable power for remote work or travel.
+                          - generic [ref=f67e951]: Track Topic
+                  - link "Passive hydroponics 210 Volume +1500% Growth Passive hydroponics is a method of growing plants without soil, where the plants are suspended in a nutrient solution that reaches the roots through gravity, flooding, or capillary action. This system does not require pumps to circulate the solution, making it simpler and more accessible compared to active hydroponic systems. Passive hydroponics is particularly beneficial for hobbyists and small-scale growers who seek a low-maintenance and cost-effective way to cultivate plants indoors or in limited spaces. Track Topic" [ref=f67e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/passive-hydroponics
+                    - link "Passive hydroponics 210 Volume +1500% Growth Passive hydroponics is a method of growing plants without soil, where the plants are suspended in a nutrient solution that reaches the roots through gravity, flooding, or capillary action. This system does not require pumps to circulate the solution, making it simpler and more accessible compared to active hydroponic systems. Passive hydroponics is particularly beneficial for hobbyists and small-scale growers who seek a low-maintenance and cost-effective way to cultivate plants indoors or in limited spaces. Track Topic" [ref=f67e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/passive-hydroponics
+                      - generic [ref=f67e955]:
+                        - generic [ref=f67e956]:
+                          - generic [ref=f67e958]: Passive hydroponics
+                          - generic [ref=f67e961]:
+                            - generic [ref=f67e962]:
+                              - generic [ref=f67e963]: "210"
+                              - generic [ref=f67e964]: Volume
+                            - generic [ref=f67e965]:
+                              - generic [ref=f67e966]: +1500%
+                              - generic [ref=f67e967]: Growth
+                        - generic [ref=f67e971]:
+                          - generic [ref=f67e972]: Passive hydroponics is a method of growing plants without soil, where the plants are suspended in a nutrient solution that reaches the roots through gravity, flooding, or capillary action. This system does not require pumps to circulate the solution, making it simpler and more accessible compared to active hydroponic systems. Passive hydroponics is particularly beneficial for hobbyists and small-scale growers who seek a low-maintenance and cost-effective way to cultivate plants indoors or in limited spaces.
+                          - generic [ref=f67e976]: Track Topic
+                  - link "Public bookcase 210 Volume +4000% Growth Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost. Track Topic" [ref=f67e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/public-bookcase
+                    - link "Public bookcase 210 Volume +4000% Growth Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost. Track Topic" [ref=f67e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/public-bookcase
+                      - generic [ref=f67e980]:
+                        - generic [ref=f67e981]:
+                          - generic [ref=f67e983]: Public bookcase
+                          - generic [ref=f67e986]:
+                            - generic [ref=f67e987]:
+                              - generic [ref=f67e988]: "210"
+                              - generic [ref=f67e989]: Volume
+                            - generic [ref=f67e990]:
+                              - generic [ref=f67e991]: +4000%
+                              - generic [ref=f67e992]: Growth
+                        - generic [ref=f67e996]:
+                          - generic [ref=f67e997]: Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost.
+                          - generic [ref=f67e1001]: Track Topic
+                - generic [ref=f67e1003]:
+                  - generic [ref=f67e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f67e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/industry-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f67e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/industry-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f67e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/industry-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f67e1008]
+              - contentinfo [ref=f67e1010]:
+                - paragraph [ref=f67e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f66e39]:
+          - list "유용한 링크" [ref=f66e41]:
+            - listitem [ref=f66e42]:
+              - link "쿠키 설정" [ref=f66e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f66e44]:
+              - link "법률 정보" [ref=f66e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f66e46]:
+              - link "문의하기" [ref=f66e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f66e48] [cursor=pointer]
+        - contentinfo [ref=f66e53]:
+          - generic [ref=f66e54]:
+            - generic [ref=f66e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f66e56]
+              - paragraph [ref=f66e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f66e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f66e59]:
+              - generic [ref=f66e60]:
+                - paragraph [ref=f66e61]: Semrush
+                - list [ref=f66e62]:
+                  - listitem [ref=f66e63]:
+                    - link "Semrush One" [ref=f66e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f66e65]:
+                    - link "기능" [ref=f66e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f66e67]:
+                    - link "가격" [ref=f66e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f66e69]:
+                    - link "Semrush 비교" [ref=f66e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f66e71]:
+                    - link "성공사례" [ref=f66e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f66e73]:
+                    - link "통계 자료 및 수치" [ref=f66e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f66e75]:
+                    - link "제휴 프로그램" [ref=f66e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f66e77]:
+                - paragraph [ref=f66e78]: 추가 도구
+                - list [ref=f66e79]:
+                  - listitem [ref=f66e80]:
+                    - link "엔터프라이즈 SEO" [ref=f66e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f66e82]:
+                    - link "엔터프라이즈 AIO" [ref=f66e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f66e84]:
+                    - link "엔터프라이즈 SI" [ref=f66e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f66e86]:
+                    - link "Insights24" [ref=f66e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f66e88]:
+                    - link "Mfour" [ref=f66e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f66e90]:
+                    - link "App Center" [ref=f66e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f66e92]:
+                    - link "상위 웹사이트" [ref=f66e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f66e94]:
+                    - link "무료 도구" [ref=f66e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f66e96]:
+                    - link "Sensor" [ref=f66e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f66e98]:
+                - paragraph [ref=f66e99]: 회사
+                - list [ref=f66e100]:
+                  - listitem [ref=f66e101]:
+                    - link "회사 정보" [ref=f66e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f66e103]:
+                    - link "뉴스" [ref=f66e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f66e105]:
+                    - link "지원 가능 직무" [ref=f66e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f66e107]:
+                    - link "파트너" [ref=f66e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f66e109]:
+                    - link "Semrush Select" [ref=f66e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f66e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f66e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f66e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f66e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f66e115]:
+                    - link "문의하기" [ref=f66e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f66e117]:
+                - generic [ref=f66e118]:
+                  - paragraph [ref=f66e119]: 지원
+                  - list [ref=f66e120]:
+                    - listitem [ref=f66e121]:
+                      - link "지식 베이스" [ref=f66e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f66e123]:
+                      - link "아카데미" [ref=f66e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f66e125]:
+                      - link "Semrush API" [ref=f66e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f66e127]:
+                  - paragraph [ref=f66e128]: 업계 뉴스
+                  - list [ref=f66e129]:
+                    - listitem [ref=f66e130]:
+                      - link "Semrush 블로그" [ref=f66e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f66e132]:
+                      - link "웨비나" [ref=f66e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f66e134]:
+                      - link "앰배서더 프로그램" [ref=f66e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f66e136]:
+              - list [ref=f66e137]:
+                - listitem [ref=f66e138]:
+                  - link "Semrush linkedin" [ref=f66e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f66e140]:
+                  - link "Semrush instagram" [ref=f66e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f66e142]:
+                  - link "Semrush tiktok" [ref=f66e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f66e144]:
+                  - link "Semrush youtube" [ref=f66e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f66e146]:
+                  - link "Semrush facebook" [ref=f66e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f66e148]:
+                  - link "Semrush twitter" [ref=f66e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f66e150]:
+                - link "Adobe" [ref=f66e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f66e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f66e154]:
+              - listitem [ref=f66e155]:
+                - link "개인정보처리방침" [ref=f66e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f66e157]:
+                - link "서비스 약관" [ref=f66e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f66e159]:
+                - link "쿠키 설정" [ref=f66e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f66e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f66e164]:
+    
+  - button "Open Intercom Messenger" [ref=f66e165] [cursor=pointer]:
+    - img [ref=f66e167]
+    - generic:
+      - img

@@ -1,0 +1,813 @@
+- generic [active] [ref=f58e1]:
+  - generic [ref=f58e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f58e4]
+    - generic [ref=f58e5]:
+      - main [ref=f58e6]:
+        - generic [ref=f58e8]:
+          - generic [ref=f58e10]:
+            - generic [ref=f58e11]:
+              - link "Go to Semrush home" [ref=f58e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f58e13]
+              - navigation [ref=f58e15]:
+                - link "My apps" [ref=f58e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f58e18]: My apps
+                - link "Store" [ref=f58e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f58e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f58e22]:
+              - link "Exploding Topics" [ref=f58e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f58e25]: Exploding Topics
+            - generic [ref=f58e26]:
+              - link "User manual" [ref=f58e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f58e28]:
+                  - img
+                  - generic [ref=f58e29]: User manual
+              - button "Send feedback" [ref=f58e30] [cursor=pointer]:
+                - generic [ref=f58e31]:
+                  - img
+                  - generic [ref=f58e32]: Send feedback
+              - button "Open the app settings menu" [ref=f58e33] [cursor=pointer]:
+                - img [ref=f58e35]
+          - iframe [ref=f58e38]:
+            - generic [ref=f59e81]:
+              - generic [ref=f59e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f59e83]:
+                  - link [ref=f59e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f59e85]
+                  - link "Dashboard" [ref=f59e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f59e105]
+                    - generic [ref=f59e109]: Dashboard
+                  - link "Trend Tracking" [ref=f59e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f59e112]
+                    - generic [ref=f59e120]: Trend Tracking
+                  - link "Trends Database" [ref=f59e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f59e123]
+                    - generic [ref=f59e128]: Trends Database
+                    - img [ref=f59e129]
+                  - link "TikTok Insights BETA" [ref=f59e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f59e133]
+                    - generic [ref=f59e137]: TikTok Insights
+                    - generic [ref=f59e138]: BETA
+                  - link "Trend Analysis" [ref=f59e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f59e141]
+                    - generic [ref=f59e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f59e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f59e148]
+                    - generic [ref=f59e151]: Trending Startups
+                  - link "Trending Products" [ref=f59e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f59e154]
+                    - generic [ref=f59e161]: Trending Products
+                  - link "Meta Trends" [ref=f59e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f59e164]
+                    - generic [ref=f59e168]: Meta Trends
+                  - link "Reports Library" [ref=f59e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f59e171]
+                    - generic [ref=f59e178]: Reports Library
+                  - link "API Access" [ref=f59e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f59e181]
+                    - generic [ref=f59e185]: API Access
+              - generic [ref=f59e186]:
+                - generic [ref=f59e187]:
+                  - link "Database" [ref=f59e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f59e189]: /
+                  - generic [ref=f59e190]: Retail
+                - generic [ref=f59e191]:
+                  - generic [ref=f59e192]: Retail Topics
+                  - button "Export Trend Data to CSV" [ref=f59e194] [cursor=pointer]:
+                    - img [ref=f59e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f59e199]:
+                  - generic [ref=f59e200]:
+                    - generic [ref=f59e201]: Sort By
+                    - generic [ref=f59e206] [cursor=pointer]:
+                      - generic [ref=f59e207]: Lowest Volume
+                      - img [ref=f59e208]
+                  - generic [ref=f59e210]:
+                    - generic [ref=f59e211]: Timeframe
+                    - generic [ref=f59e216] [cursor=pointer]:
+                      - generic [ref=f59e217]: 5 years
+                      - img [ref=f59e218]
+                  - generic [ref=f59e220]:
+                    - generic [ref=f59e221]: Growth
+                    - generic [ref=f59e226] [cursor=pointer]:
+                      - generic [ref=f59e227]: regular
+                      - img [ref=f59e228]
+                  - generic [ref=f59e230]:
+                    - generic [ref=f59e231]: Type
+                    - generic [ref=f59e236] [cursor=pointer]:
+                      - generic [ref=f59e237]: non-brands
+                      - img [ref=f59e238]
+                  - generic [ref=f59e240]:
+                    - generic [ref=f59e241]: Volatility
+                    - generic [ref=f59e246] [cursor=pointer]:
+                      - generic [ref=f59e247]: Volatile + Stable
+                      - img [ref=f59e248]
+                - generic [ref=f59e251]:
+                  - link "Corporate metaverse 10 Volume +3300% Growth The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences. Track Topic" [ref=f59e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/corporate-metaverse
+                    - link "Corporate metaverse 10 Volume +3300% Growth The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences. Track Topic" [ref=f59e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/corporate-metaverse
+                      - generic [ref=f59e255]:
+                        - generic [ref=f59e256]:
+                          - generic [ref=f59e258]: Corporate metaverse
+                          - generic [ref=f59e261]:
+                            - generic [ref=f59e262]:
+                              - generic [ref=f59e263]: "10"
+                              - generic [ref=f59e264]: Volume
+                            - generic [ref=f59e265]:
+                              - generic [ref=f59e266]: +3300%
+                              - generic [ref=f59e267]: Growth
+                        - generic [ref=f59e271]:
+                          - generic [ref=f59e272]: The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences.
+                          - generic [ref=f59e276]: Track Topic
+                  - link "Enterprise metaverse 20 Volume +112% Growth A digital and often immersive environment that replicates and connects various aspects of an organization to optimize experiences and operations. It enables business growth opportunities by providing immersive virtual spaces where businesses can promote their digital tools and services, including virtual meetings, training sessions, and product demonstrations. The Enterprise metaverse primarily benefits businesses looking to enhance their operational efficiency and customer engagement through advanced virtual interactions. Track Topic" [ref=f59e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-metaverse
+                    - link "Enterprise metaverse 20 Volume +112% Growth A digital and often immersive environment that replicates and connects various aspects of an organization to optimize experiences and operations. It enables business growth opportunities by providing immersive virtual spaces where businesses can promote their digital tools and services, including virtual meetings, training sessions, and product demonstrations. The Enterprise metaverse primarily benefits businesses looking to enhance their operational efficiency and customer engagement through advanced virtual interactions. Track Topic" [ref=f59e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-metaverse
+                      - generic [ref=f59e280]:
+                        - generic [ref=f59e281]:
+                          - generic [ref=f59e283]: Enterprise metaverse
+                          - generic [ref=f59e286]:
+                            - generic [ref=f59e287]:
+                              - generic [ref=f59e288]: "20"
+                              - generic [ref=f59e289]: Volume
+                            - generic [ref=f59e290]:
+                              - generic [ref=f59e291]: +112%
+                              - generic [ref=f59e292]: Growth
+                        - generic [ref=f59e296]:
+                          - generic [ref=f59e297]: A digital and often immersive environment that replicates and connects various aspects of an organization to optimize experiences and operations. It enables business growth opportunities by providing immersive virtual spaces where businesses can promote their digital tools and services, including virtual meetings, training sessions, and product demonstrations. The Enterprise metaverse primarily benefits businesses looking to enhance their operational efficiency and customer engagement through advanced virtual interactions.
+                          - generic [ref=f59e301]: Track Topic
+                  - link "Cashierless checkout 40 Volume +1400% Growth Cashierless checkout systems enable customers to shop without traditional checkout processes by using technologies like sensors and cameras to track items taken. These systems provide a seamless shopping experience by automatically charging the customer's account as they leave the store, eliminating the need for cashier interaction or item scanning. This technology primarily benefits tech-savvy consumers and retailers looking to enhance convenience and reduce labor costs. Track Topic" [ref=f59e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cashierless-checkout
+                    - link "Cashierless checkout 40 Volume +1400% Growth Cashierless checkout systems enable customers to shop without traditional checkout processes by using technologies like sensors and cameras to track items taken. These systems provide a seamless shopping experience by automatically charging the customer's account as they leave the store, eliminating the need for cashier interaction or item scanning. This technology primarily benefits tech-savvy consumers and retailers looking to enhance convenience and reduce labor costs. Track Topic" [ref=f59e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cashierless-checkout
+                      - generic [ref=f59e305]:
+                        - generic [ref=f59e306]:
+                          - generic [ref=f59e308]: Cashierless checkout
+                          - generic [ref=f59e311]:
+                            - generic [ref=f59e312]:
+                              - generic [ref=f59e313]: "40"
+                              - generic [ref=f59e314]: Volume
+                            - generic [ref=f59e315]:
+                              - generic [ref=f59e316]: +1400%
+                              - generic [ref=f59e317]: Growth
+                        - generic [ref=f59e321]:
+                          - generic [ref=f59e322]: Cashierless checkout systems enable customers to shop without traditional checkout processes by using technologies like sensors and cameras to track items taken. These systems provide a seamless shopping experience by automatically charging the customer's account as they leave the store, eliminating the need for cashier interaction or item scanning. This technology primarily benefits tech-savvy consumers and retailers looking to enhance convenience and reduce labor costs.
+                          - generic [ref=f59e326]: Track Topic
+                  - link "Earcuff 40 Volume +100% Growth A type of jewelry that wraps around the outer edge of the ear, creating the illusion of multiple piercings without the need for actual piercings. Earcuffs come in various designs, from minimalist and delicate to bold statement pieces, and are often used to complement hairstyles that show off the ears. They are popular among individuals looking to enhance their ear aesthetics without committing to permanent piercings. Track Topic" [ref=f59e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/earcuff
+                    - link "Earcuff 40 Volume +100% Growth A type of jewelry that wraps around the outer edge of the ear, creating the illusion of multiple piercings without the need for actual piercings. Earcuffs come in various designs, from minimalist and delicate to bold statement pieces, and are often used to complement hairstyles that show off the ears. They are popular among individuals looking to enhance their ear aesthetics without committing to permanent piercings. Track Topic" [ref=f59e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/earcuff
+                      - generic [ref=f59e330]:
+                        - generic [ref=f59e331]:
+                          - generic [ref=f59e333]: Earcuff
+                          - generic [ref=f59e336]:
+                            - generic [ref=f59e337]:
+                              - generic [ref=f59e338]: "40"
+                              - generic [ref=f59e339]: Volume
+                            - generic [ref=f59e340]:
+                              - generic [ref=f59e341]: +100%
+                              - generic [ref=f59e342]: Growth
+                        - generic [ref=f59e346]:
+                          - generic [ref=f59e347]: A type of jewelry that wraps around the outer edge of the ear, creating the illusion of multiple piercings without the need for actual piercings. Earcuffs come in various designs, from minimalist and delicate to bold statement pieces, and are often used to complement hairstyles that show off the ears. They are popular among individuals looking to enhance their ear aesthetics without committing to permanent piercings.
+                          - generic [ref=f59e351]: Track Topic
+                  - link "Esg fashion 40 Volume +1167% Growth ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains. Track Topic" [ref=f59e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/esg-fashion
+                    - link "Esg fashion 40 Volume +1167% Growth ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains. Track Topic" [ref=f59e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/esg-fashion
+                      - generic [ref=f59e355]:
+                        - generic [ref=f59e356]:
+                          - generic [ref=f59e358]: Esg fashion
+                          - generic [ref=f59e361]:
+                            - generic [ref=f59e362]:
+                              - generic [ref=f59e363]: "40"
+                              - generic [ref=f59e364]: Volume
+                            - generic [ref=f59e365]:
+                              - generic [ref=f59e366]: +1167%
+                              - generic [ref=f59e367]: Growth
+                        - generic [ref=f59e371]:
+                          - generic [ref=f59e372]: ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains.
+                          - generic [ref=f59e376]: Track Topic
+                  - link "Faded discoloration serum 40 Volume +233% Growth A skincare product formulated to address dark spots and uneven skin tone using key ingredients like melatonin, niacinamide, and kojic acid. This serum aims to reduce hyperpigmentation and improve skin clarity, with users generally observing results within three weeks to a month. It is primarily targeted at individuals seeking to diminish dark spots and achieve a more even complexion. Track Topic" [ref=f59e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/faded-discoloration-serum
+                    - link "Faded discoloration serum 40 Volume +233% Growth A skincare product formulated to address dark spots and uneven skin tone using key ingredients like melatonin, niacinamide, and kojic acid. This serum aims to reduce hyperpigmentation and improve skin clarity, with users generally observing results within three weeks to a month. It is primarily targeted at individuals seeking to diminish dark spots and achieve a more even complexion. Track Topic" [ref=f59e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/faded-discoloration-serum
+                      - generic [ref=f59e380]:
+                        - generic [ref=f59e381]:
+                          - generic [ref=f59e383]: Faded discoloration serum
+                          - generic [ref=f59e386]:
+                            - generic [ref=f59e387]:
+                              - generic [ref=f59e388]: "40"
+                              - generic [ref=f59e389]: Volume
+                            - generic [ref=f59e390]:
+                              - generic [ref=f59e391]: +233%
+                              - generic [ref=f59e392]: Growth
+                        - generic [ref=f59e396]:
+                          - generic [ref=f59e397]: A skincare product formulated to address dark spots and uneven skin tone using key ingredients like melatonin, niacinamide, and kojic acid. This serum aims to reduce hyperpigmentation and improve skin clarity, with users generally observing results within three weeks to a month. It is primarily targeted at individuals seeking to diminish dark spots and achieve a more even complexion.
+                          - generic [ref=f59e401]: Track Topic
+                  - link "Alltime 50 Volume +35% Growth Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions. Track Topic" [ref=f59e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/alltime
+                    - link "Alltime 50 Volume +35% Growth Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions. Track Topic" [ref=f59e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/alltime
+                      - generic [ref=f59e405]:
+                        - generic [ref=f59e406]:
+                          - generic [ref=f59e408]: Alltime
+                          - generic [ref=f59e411]:
+                            - generic [ref=f59e412]:
+                              - generic [ref=f59e413]: "50"
+                              - generic [ref=f59e414]: Volume
+                            - generic [ref=f59e415]:
+                              - generic [ref=f59e416]: +35%
+                              - generic [ref=f59e417]: Growth
+                        - generic [ref=f59e421]:
+                          - generic [ref=f59e422]: Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions.
+                          - generic [ref=f59e426]: Track Topic
+                  - link "scoutly 50 Volume +112% Growth Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling. Track Topic" [ref=f59e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scoutly
+                    - link "scoutly 50 Volume +112% Growth Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling. Track Topic" [ref=f59e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scoutly
+                      - generic [ref=f59e430]:
+                        - generic [ref=f59e431]:
+                          - generic [ref=f59e433]: scoutly
+                          - generic [ref=f59e436]:
+                            - generic [ref=f59e437]:
+                              - generic [ref=f59e438]: "50"
+                              - generic [ref=f59e439]: Volume
+                            - generic [ref=f59e440]:
+                              - generic [ref=f59e441]: +112%
+                              - generic [ref=f59e442]: Growth
+                        - generic [ref=f59e446]:
+                          - generic [ref=f59e447]: Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling.
+                          - generic [ref=f59e451]: Track Topic
+                  - link "Boat rental marketplace 90 Volume +336% Growth A service that allows customers to rent boats from private owners for leisure or recreational purposes. This marketplace provides a platform for boat owners to list their vessels and for renters to find and book boats, often offering a more flexible and personalized experience compared to traditional boat rental companies. The target demographic includes individuals and groups seeking recreational boating experiences, such as tourists, families, and water sports enthusiasts. Track Topic" [ref=f59e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boat-rental-marketplace
+                    - link "Boat rental marketplace 90 Volume +336% Growth A service that allows customers to rent boats from private owners for leisure or recreational purposes. This marketplace provides a platform for boat owners to list their vessels and for renters to find and book boats, often offering a more flexible and personalized experience compared to traditional boat rental companies. The target demographic includes individuals and groups seeking recreational boating experiences, such as tourists, families, and water sports enthusiasts. Track Topic" [ref=f59e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boat-rental-marketplace
+                      - generic [ref=f59e455]:
+                        - generic [ref=f59e456]:
+                          - generic [ref=f59e458]: Boat rental marketplace
+                          - generic [ref=f59e461]:
+                            - generic [ref=f59e462]:
+                              - generic [ref=f59e463]: "90"
+                              - generic [ref=f59e464]: Volume
+                            - generic [ref=f59e465]:
+                              - generic [ref=f59e466]: +336%
+                              - generic [ref=f59e467]: Growth
+                        - generic [ref=f59e471]:
+                          - generic [ref=f59e472]: A service that allows customers to rent boats from private owners for leisure or recreational purposes. This marketplace provides a platform for boat owners to list their vessels and for renters to find and book boats, often offering a more flexible and personalized experience compared to traditional boat rental companies. The target demographic includes individuals and groups seeking recreational boating experiences, such as tourists, families, and water sports enthusiasts.
+                          - generic [ref=f59e476]: Track Topic
+                  - link "Martech saas 90 Volume +3400% Growth Cloud-based tools and platforms designed to assist companies in their marketing efforts. These solutions help businesses manage and optimize their marketing strategies, campaigns, and customer interactions through functionalities like CRM, email marketing, social media management, CMS, analytics, and automation tools. Martech SaaS is primarily targeted at marketing professionals and businesses seeking to enhance marketing efficiency, improve customer engagement, and drive better business outcomes. Track Topic" [ref=f59e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/martech-saas
+                    - link "Martech saas 90 Volume +3400% Growth Cloud-based tools and platforms designed to assist companies in their marketing efforts. These solutions help businesses manage and optimize their marketing strategies, campaigns, and customer interactions through functionalities like CRM, email marketing, social media management, CMS, analytics, and automation tools. Martech SaaS is primarily targeted at marketing professionals and businesses seeking to enhance marketing efficiency, improve customer engagement, and drive better business outcomes. Track Topic" [ref=f59e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/martech-saas
+                      - generic [ref=f59e480]:
+                        - generic [ref=f59e481]:
+                          - generic [ref=f59e483]: Martech saas
+                          - generic [ref=f59e486]:
+                            - generic [ref=f59e487]:
+                              - generic [ref=f59e488]: "90"
+                              - generic [ref=f59e489]: Volume
+                            - generic [ref=f59e490]:
+                              - generic [ref=f59e491]: +3400%
+                              - generic [ref=f59e492]: Growth
+                        - generic [ref=f59e496]:
+                          - generic [ref=f59e497]: Cloud-based tools and platforms designed to assist companies in their marketing efforts. These solutions help businesses manage and optimize their marketing strategies, campaigns, and customer interactions through functionalities like CRM, email marketing, social media management, CMS, analytics, and automation tools. Martech SaaS is primarily targeted at marketing professionals and businesses seeking to enhance marketing efficiency, improve customer engagement, and drive better business outcomes.
+                          - generic [ref=f59e501]: Track Topic
+                  - link "Touchless technology 110 Volume +223% Growth Systems that allow users to interact without any physical input. Examples include using voice commands to navigate digital menus or employing sensors to detect gestures, providing enhanced convenience and hygiene by reducing physical contact. Touchless technology is particularly beneficial for environments where minimizing physical interaction is crucial, such as healthcare settings and public spaces. Track Topic" [ref=f59e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/touchless-technology
+                    - link "Touchless technology 110 Volume +223% Growth Systems that allow users to interact without any physical input. Examples include using voice commands to navigate digital menus or employing sensors to detect gestures, providing enhanced convenience and hygiene by reducing physical contact. Touchless technology is particularly beneficial for environments where minimizing physical interaction is crucial, such as healthcare settings and public spaces. Track Topic" [ref=f59e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/touchless-technology
+                      - generic [ref=f59e505]:
+                        - generic [ref=f59e506]:
+                          - generic [ref=f59e508]: Touchless technology
+                          - generic [ref=f59e511]:
+                            - generic [ref=f59e512]:
+                              - generic [ref=f59e513]: "110"
+                              - generic [ref=f59e514]: Volume
+                            - generic [ref=f59e515]:
+                              - generic [ref=f59e516]: +223%
+                              - generic [ref=f59e517]: Growth
+                        - generic [ref=f59e521]:
+                          - generic [ref=f59e522]: Systems that allow users to interact without any physical input. Examples include using voice commands to navigate digital menus or employing sensors to detect gestures, providing enhanced convenience and hygiene by reducing physical contact. Touchless technology is particularly beneficial for environments where minimizing physical interaction is crucial, such as healthcare settings and public spaces.
+                          - generic [ref=f59e526]: Track Topic
+                  - link "Mini inkless printer 170 Volume +2000% Growth Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners. Track Topic" [ref=f59e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mini-inkless-printer
+                    - link "Mini inkless printer 170 Volume +2000% Growth Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners. Track Topic" [ref=f59e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mini-inkless-printer
+                      - generic [ref=f59e530]:
+                        - generic [ref=f59e531]:
+                          - generic [ref=f59e533]: Mini inkless printer
+                          - generic [ref=f59e536]:
+                            - generic [ref=f59e537]:
+                              - generic [ref=f59e538]: "170"
+                              - generic [ref=f59e539]: Volume
+                            - generic [ref=f59e540]:
+                              - generic [ref=f59e541]: +2000%
+                              - generic [ref=f59e542]: Growth
+                        - generic [ref=f59e546]:
+                          - generic [ref=f59e547]: Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners.
+                          - generic [ref=f59e551]: Track Topic
+                  - link "Nettie Pickleball 170 Volume +2500% Growth A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment. Track Topic" [ref=f59e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nettie-pickleball
+                    - link "Nettie Pickleball 170 Volume +2500% Growth A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment. Track Topic" [ref=f59e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nettie-pickleball
+                      - generic [ref=f59e555]:
+                        - generic [ref=f59e556]:
+                          - generic [ref=f59e558]: Nettie Pickleball
+                          - generic [ref=f59e561]:
+                            - generic [ref=f59e562]:
+                              - generic [ref=f59e563]: "170"
+                              - generic [ref=f59e564]: Volume
+                            - generic [ref=f59e565]:
+                              - generic [ref=f59e566]: +2500%
+                              - generic [ref=f59e567]: Growth
+                        - generic [ref=f59e571]:
+                          - generic [ref=f59e572]: A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment.
+                          - generic [ref=f59e576]: Track Topic
+                  - link "UBeauty 170 Volume +106% Growth Skincare brand offering products designed to improve skin texture, clarity, and hydration. UBeauty differentiates itself with formulations like the Resurfacing Compound and SUPER Hydrator, which aim to provide visible results through advanced skincare technology. The brand primarily targets individuals seeking high-performance skincare solutions available through their official website and other retailers like Dermstore. Track Topic" [ref=f59e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ubeauty
+                    - link "UBeauty 170 Volume +106% Growth Skincare brand offering products designed to improve skin texture, clarity, and hydration. UBeauty differentiates itself with formulations like the Resurfacing Compound and SUPER Hydrator, which aim to provide visible results through advanced skincare technology. The brand primarily targets individuals seeking high-performance skincare solutions available through their official website and other retailers like Dermstore. Track Topic" [ref=f59e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ubeauty
+                      - generic [ref=f59e580]:
+                        - generic [ref=f59e581]:
+                          - generic [ref=f59e583]: UBeauty
+                          - generic [ref=f59e586]:
+                            - generic [ref=f59e587]:
+                              - generic [ref=f59e588]: "170"
+                              - generic [ref=f59e589]: Volume
+                            - generic [ref=f59e590]:
+                              - generic [ref=f59e591]: +106%
+                              - generic [ref=f59e592]: Growth
+                        - generic [ref=f59e596]:
+                          - generic [ref=f59e597]: Skincare brand offering products designed to improve skin texture, clarity, and hydration. UBeauty differentiates itself with formulations like the Resurfacing Compound and SUPER Hydrator, which aim to provide visible results through advanced skincare technology. The brand primarily targets individuals seeking high-performance skincare solutions available through their official website and other retailers like Dermstore.
+                          - generic [ref=f59e601]: Track Topic
+                  - link "Lychee liquor 180 Volume +42% Growth A sweet distilled spirit flavored with lychee fruits, known for its distinctive tropical taste. Lychee liqueur is commonly used in cocktails, desserts, and various culinary applications, offering a unique and exotic flavor profile that sets it apart from other fruit liqueurs. This liqueur primarily appeals to mixologists, bartenders, and culinary enthusiasts looking to add a tropical twist to their creations. Track Topic" [ref=f59e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lychee-liquor
+                    - link "Lychee liquor 180 Volume +42% Growth A sweet distilled spirit flavored with lychee fruits, known for its distinctive tropical taste. Lychee liqueur is commonly used in cocktails, desserts, and various culinary applications, offering a unique and exotic flavor profile that sets it apart from other fruit liqueurs. This liqueur primarily appeals to mixologists, bartenders, and culinary enthusiasts looking to add a tropical twist to their creations. Track Topic" [ref=f59e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lychee-liquor
+                      - generic [ref=f59e605]:
+                        - generic [ref=f59e606]:
+                          - generic [ref=f59e608]: Lychee liquor
+                          - generic [ref=f59e611]:
+                            - generic [ref=f59e612]:
+                              - generic [ref=f59e613]: "180"
+                              - generic [ref=f59e614]: Volume
+                            - generic [ref=f59e615]:
+                              - generic [ref=f59e616]: +42%
+                              - generic [ref=f59e617]: Growth
+                        - generic [ref=f59e621]:
+                          - generic [ref=f59e622]: A sweet distilled spirit flavored with lychee fruits, known for its distinctive tropical taste. Lychee liqueur is commonly used in cocktails, desserts, and various culinary applications, offering a unique and exotic flavor profile that sets it apart from other fruit liqueurs. This liqueur primarily appeals to mixologists, bartenders, and culinary enthusiasts looking to add a tropical twist to their creations.
+                          - generic [ref=f59e626]: Track Topic
+                  - link "Can colander 210 Volume +243% Growth A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes. Track Topic" [ref=f59e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/can-colander
+                    - link "Can colander 210 Volume +243% Growth A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes. Track Topic" [ref=f59e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/can-colander
+                      - generic [ref=f59e630]:
+                        - generic [ref=f59e631]:
+                          - generic [ref=f59e633]: Can colander
+                          - generic [ref=f59e636]:
+                            - generic [ref=f59e637]:
+                              - generic [ref=f59e638]: "210"
+                              - generic [ref=f59e639]: Volume
+                            - generic [ref=f59e640]:
+                              - generic [ref=f59e641]: +243%
+                              - generic [ref=f59e642]: Growth
+                        - generic [ref=f59e646]:
+                          - generic [ref=f59e647]: A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes.
+                          - generic [ref=f59e651]: Track Topic
+                  - link "Enginstar 210 Volume +11% Growth Enginstar is a company whose products are sold mainly via Amazon, that specializes in producing portable power stations and related energy storage solutions. Their products offer high-capacity batteries, multiple output options, and portability, providing reliable power for various applications such as outdoor activities, emergency situations, and off-grid living. Enginstar's primary customers include outdoor enthusiasts, emergency preparedness advocates, and individuals needing portable power for remote work or travel. Track Topic" [ref=f59e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enginstar
+                    - link "Enginstar 210 Volume +11% Growth Enginstar is a company whose products are sold mainly via Amazon, that specializes in producing portable power stations and related energy storage solutions. Their products offer high-capacity batteries, multiple output options, and portability, providing reliable power for various applications such as outdoor activities, emergency situations, and off-grid living. Enginstar's primary customers include outdoor enthusiasts, emergency preparedness advocates, and individuals needing portable power for remote work or travel. Track Topic" [ref=f59e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enginstar
+                      - generic [ref=f59e655]:
+                        - generic [ref=f59e656]:
+                          - generic [ref=f59e658]: Enginstar
+                          - generic [ref=f59e661]:
+                            - generic [ref=f59e662]:
+                              - generic [ref=f59e663]: "210"
+                              - generic [ref=f59e664]: Volume
+                            - generic [ref=f59e665]:
+                              - generic [ref=f59e666]: +11%
+                              - generic [ref=f59e667]: Growth
+                        - generic [ref=f59e671]:
+                          - generic [ref=f59e672]: Enginstar is a company whose products are sold mainly via Amazon, that specializes in producing portable power stations and related energy storage solutions. Their products offer high-capacity batteries, multiple output options, and portability, providing reliable power for various applications such as outdoor activities, emergency situations, and off-grid living. Enginstar's primary customers include outdoor enthusiasts, emergency preparedness advocates, and individuals needing portable power for remote work or travel.
+                          - generic [ref=f59e676]: Track Topic
+                  - link "Folding power bank 210 Volume +2000% Growth A folding power bank is a portable charging device designed to be compact and easily transportable, often featuring foldable components such as built-in cables or stands. These power banks provide the convenience of on-the-go charging for various electronic devices, including smartphones, tablets, and other gadgets, and are available in different capacities to suit varying power needs. They are particularly useful for individuals who require a reliable and portable power source while traveling or during daily commutes. Track Topic" [ref=f59e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/folding-power-bank
+                    - link "Folding power bank 210 Volume +2000% Growth A folding power bank is a portable charging device designed to be compact and easily transportable, often featuring foldable components such as built-in cables or stands. These power banks provide the convenience of on-the-go charging for various electronic devices, including smartphones, tablets, and other gadgets, and are available in different capacities to suit varying power needs. They are particularly useful for individuals who require a reliable and portable power source while traveling or during daily commutes. Track Topic" [ref=f59e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/folding-power-bank
+                      - generic [ref=f59e680]:
+                        - generic [ref=f59e681]:
+                          - generic [ref=f59e683]: Folding power bank
+                          - generic [ref=f59e686]:
+                            - generic [ref=f59e687]:
+                              - generic [ref=f59e688]: "210"
+                              - generic [ref=f59e689]: Volume
+                            - generic [ref=f59e690]:
+                              - generic [ref=f59e691]: +2000%
+                              - generic [ref=f59e692]: Growth
+                        - generic [ref=f59e696]:
+                          - generic [ref=f59e697]: A folding power bank is a portable charging device designed to be compact and easily transportable, often featuring foldable components such as built-in cables or stands. These power banks provide the convenience of on-the-go charging for various electronic devices, including smartphones, tablets, and other gadgets, and are available in different capacities to suit varying power needs. They are particularly useful for individuals who require a reliable and portable power source while traveling or during daily commutes.
+                          - generic [ref=f59e701]: Track Topic
+                  - link "Public bookcase 210 Volume +4000% Growth Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost. Track Topic" [ref=f59e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/public-bookcase
+                    - link "Public bookcase 210 Volume +4000% Growth Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost. Track Topic" [ref=f59e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/public-bookcase
+                      - generic [ref=f59e705]:
+                        - generic [ref=f59e706]:
+                          - generic [ref=f59e708]: Public bookcase
+                          - generic [ref=f59e711]:
+                            - generic [ref=f59e712]:
+                              - generic [ref=f59e713]: "210"
+                              - generic [ref=f59e714]: Volume
+                            - generic [ref=f59e715]:
+                              - generic [ref=f59e716]: +4000%
+                              - generic [ref=f59e717]: Growth
+                        - generic [ref=f59e721]:
+                          - generic [ref=f59e722]: Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost.
+                          - generic [ref=f59e726]: Track Topic
+                  - link "Kdp low content books 260 Volume +450% Growth Books with minimal or no content on the interior pages, often designed to be filled in by the user. These books, such as journals, planners, notebooks, and coloring books, are typically published through Amazon's Kindle Direct Publishing (KDP) platform, offering a straightforward way for creators to produce and sell their work. KDP low content books are particularly popular among individuals looking for customizable and interactive book formats for personal use or gifting. Track Topic" [ref=f59e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kdp-low-content-books
+                    - link "Kdp low content books 260 Volume +450% Growth Books with minimal or no content on the interior pages, often designed to be filled in by the user. These books, such as journals, planners, notebooks, and coloring books, are typically published through Amazon's Kindle Direct Publishing (KDP) platform, offering a straightforward way for creators to produce and sell their work. KDP low content books are particularly popular among individuals looking for customizable and interactive book formats for personal use or gifting. Track Topic" [ref=f59e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kdp-low-content-books
+                      - generic [ref=f59e730]:
+                        - generic [ref=f59e731]:
+                          - generic [ref=f59e733]: Kdp low content books
+                          - generic [ref=f59e736]:
+                            - generic [ref=f59e737]:
+                              - generic [ref=f59e738]: "260"
+                              - generic [ref=f59e739]: Volume
+                            - generic [ref=f59e740]:
+                              - generic [ref=f59e741]: +450%
+                              - generic [ref=f59e742]: Growth
+                        - generic [ref=f59e746]:
+                          - generic [ref=f59e747]: Books with minimal or no content on the interior pages, often designed to be filled in by the user. These books, such as journals, planners, notebooks, and coloring books, are typically published through Amazon's Kindle Direct Publishing (KDP) platform, offering a straightforward way for creators to produce and sell their work. KDP low content books are particularly popular among individuals looking for customizable and interactive book formats for personal use or gifting.
+                          - generic [ref=f59e751]: Track Topic
+                  - link "B2B BNPL 320 Volume +3600% Growth Business-to-Business Buy Now, Pay Later (B2B BNPL) is a financial solution that allows businesses to purchase goods or services and defer payment to a later date. This model helps businesses manage cash flow by avoiding immediate financial strain and often involves larger transaction amounts, longer payment terms, and more complex agreements compared to consumer BNPL. Suppliers benefit from this model by closing sales more efficiently and maintaining predictable cash flow. Track Topic" [ref=f59e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/b2b-bnpl
+                    - link "B2B BNPL 320 Volume +3600% Growth Business-to-Business Buy Now, Pay Later (B2B BNPL) is a financial solution that allows businesses to purchase goods or services and defer payment to a later date. This model helps businesses manage cash flow by avoiding immediate financial strain and often involves larger transaction amounts, longer payment terms, and more complex agreements compared to consumer BNPL. Suppliers benefit from this model by closing sales more efficiently and maintaining predictable cash flow. Track Topic" [ref=f59e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/b2b-bnpl
+                      - generic [ref=f59e755]:
+                        - generic [ref=f59e756]:
+                          - generic [ref=f59e758]: B2B BNPL
+                          - generic [ref=f59e761]:
+                            - generic [ref=f59e762]:
+                              - generic [ref=f59e763]: "320"
+                              - generic [ref=f59e764]: Volume
+                            - generic [ref=f59e765]:
+                              - generic [ref=f59e766]: +3600%
+                              - generic [ref=f59e767]: Growth
+                        - generic [ref=f59e771]:
+                          - generic [ref=f59e772]: Business-to-Business Buy Now, Pay Later (B2B BNPL) is a financial solution that allows businesses to purchase goods or services and defer payment to a later date. This model helps businesses manage cash flow by avoiding immediate financial strain and often involves larger transaction amounts, longer payment terms, and more complex agreements compared to consumer BNPL. Suppliers benefit from this model by closing sales more efficiently and maintaining predictable cash flow.
+                          - generic [ref=f59e776]: Track Topic
+                  - link "Virtual styling 320 Volume +400% Growth Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores. Track Topic" [ref=f59e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/virtual-styling
+                    - link "Virtual styling 320 Volume +400% Growth Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores. Track Topic" [ref=f59e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/virtual-styling
+                      - generic [ref=f59e780]:
+                        - generic [ref=f59e781]:
+                          - generic [ref=f59e783]: Virtual styling
+                          - generic [ref=f59e786]:
+                            - generic [ref=f59e787]:
+                              - generic [ref=f59e788]: "320"
+                              - generic [ref=f59e789]: Volume
+                            - generic [ref=f59e790]:
+                              - generic [ref=f59e791]: +400%
+                              - generic [ref=f59e792]: Growth
+                        - generic [ref=f59e796]:
+                          - generic [ref=f59e797]: Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores.
+                          - generic [ref=f59e801]: Track Topic
+                  - link "Disruptive marketing 390 Volume +54% Growth Marketing strategy that aims to challenge and change the status quo in a market by introducing innovative products, services, or techniques. Disruptive marketing leverages new technologies, creative thinking, and unconventional methods to stand out from competitors and capture consumer interest. This approach is often used by startups and smaller companies to make a significant impact with limited resources, but it can also be employed by larger companies seeking to innovate and stay ahead of the competition. Track Topic" [ref=f59e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/disruptive-marketing
+                    - link "Disruptive marketing 390 Volume +54% Growth Marketing strategy that aims to challenge and change the status quo in a market by introducing innovative products, services, or techniques. Disruptive marketing leverages new technologies, creative thinking, and unconventional methods to stand out from competitors and capture consumer interest. This approach is often used by startups and smaller companies to make a significant impact with limited resources, but it can also be employed by larger companies seeking to innovate and stay ahead of the competition. Track Topic" [ref=f59e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/disruptive-marketing
+                      - generic [ref=f59e805]:
+                        - generic [ref=f59e806]:
+                          - generic [ref=f59e808]: Disruptive marketing
+                          - generic [ref=f59e811]:
+                            - generic [ref=f59e812]:
+                              - generic [ref=f59e813]: "390"
+                              - generic [ref=f59e814]: Volume
+                            - generic [ref=f59e815]:
+                              - generic [ref=f59e816]: +54%
+                              - generic [ref=f59e817]: Growth
+                        - generic [ref=f59e821]:
+                          - generic [ref=f59e822]: Marketing strategy that aims to challenge and change the status quo in a market by introducing innovative products, services, or techniques. Disruptive marketing leverages new technologies, creative thinking, and unconventional methods to stand out from competitors and capture consumer interest. This approach is often used by startups and smaller companies to make a significant impact with limited resources, but it can also be employed by larger companies seeking to innovate and stay ahead of the competition.
+                          - generic [ref=f59e826]: Track Topic
+                  - link "Plufl bed 390 Volume +600% Growth A human-sized dog bed designed to provide comfort and relaxation for people. The Plufl bed offers a unique lounging experience with its soft, cushioned design and is available in various colors, setting it apart from traditional furniture. It is particularly appealing to individuals seeking a cozy and unconventional way to relax, often used by those who enjoy pet-like comfort and novelty in their living spaces. Track Topic" [ref=f59e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plufl-bed
+                    - link "Plufl bed 390 Volume +600% Growth A human-sized dog bed designed to provide comfort and relaxation for people. The Plufl bed offers a unique lounging experience with its soft, cushioned design and is available in various colors, setting it apart from traditional furniture. It is particularly appealing to individuals seeking a cozy and unconventional way to relax, often used by those who enjoy pet-like comfort and novelty in their living spaces. Track Topic" [ref=f59e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plufl-bed
+                      - generic [ref=f59e830]:
+                        - generic [ref=f59e831]:
+                          - generic [ref=f59e833]: Plufl bed
+                          - generic [ref=f59e836]:
+                            - generic [ref=f59e837]:
+                              - generic [ref=f59e838]: "390"
+                              - generic [ref=f59e839]: Volume
+                            - generic [ref=f59e840]:
+                              - generic [ref=f59e841]: +600%
+                              - generic [ref=f59e842]: Growth
+                        - generic [ref=f59e846]:
+                          - generic [ref=f59e847]: A human-sized dog bed designed to provide comfort and relaxation for people. The Plufl bed offers a unique lounging experience with its soft, cushioned design and is available in various colors, setting it apart from traditional furniture. It is particularly appealing to individuals seeking a cozy and unconventional way to relax, often used by those who enjoy pet-like comfort and novelty in their living spaces.
+                          - generic [ref=f59e851]: Track Topic
+                  - link "Dog calm bed 480 Volume +350% Growth Dog calm beds are designed to provide comfort and reduce anxiety in dogs by creating a secure and cozy environment. These beds often feature soft, plush materials and shapes that promote a sense of security, helping to soothe and relax anxious pets. They are particularly beneficial for dogs that experience stress or anxiety, offering a comforting space for rest and relaxation. Track Topic" [ref=f59e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dog-calm-bed
+                    - link "Dog calm bed 480 Volume +350% Growth Dog calm beds are designed to provide comfort and reduce anxiety in dogs by creating a secure and cozy environment. These beds often feature soft, plush materials and shapes that promote a sense of security, helping to soothe and relax anxious pets. They are particularly beneficial for dogs that experience stress or anxiety, offering a comforting space for rest and relaxation. Track Topic" [ref=f59e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dog-calm-bed
+                      - generic [ref=f59e855]:
+                        - generic [ref=f59e856]:
+                          - generic [ref=f59e858]: Dog calm bed
+                          - generic [ref=f59e861]:
+                            - generic [ref=f59e862]:
+                              - generic [ref=f59e863]: "480"
+                              - generic [ref=f59e864]: Volume
+                            - generic [ref=f59e865]:
+                              - generic [ref=f59e866]: +350%
+                              - generic [ref=f59e867]: Growth
+                        - generic [ref=f59e871]:
+                          - generic [ref=f59e872]: Dog calm beds are designed to provide comfort and reduce anxiety in dogs by creating a secure and cozy environment. These beds often feature soft, plush materials and shapes that promote a sense of security, helping to soothe and relax anxious pets. They are particularly beneficial for dogs that experience stress or anxiety, offering a comforting space for rest and relaxation.
+                          - generic [ref=f59e876]: Track Topic
+                  - link "Forefoot Pads 480 Volume +144% Growth Foot care products designed to reduce pressure on the ball of the foot by providing support to the metatarsal bones. These pads help distribute pressure more evenly across the foot, thereby alleviating discomfort and pain in the balls of the feet, making them beneficial for individuals experiencing metatarsalgia or similar conditions. Forefoot pads are particularly useful for people who spend long hours on their feet, wear high heels, or suffer from foot pain due to various activities. Track Topic" [ref=f59e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/forefoot-pads
+                    - link "Forefoot Pads 480 Volume +144% Growth Foot care products designed to reduce pressure on the ball of the foot by providing support to the metatarsal bones. These pads help distribute pressure more evenly across the foot, thereby alleviating discomfort and pain in the balls of the feet, making them beneficial for individuals experiencing metatarsalgia or similar conditions. Forefoot pads are particularly useful for people who spend long hours on their feet, wear high heels, or suffer from foot pain due to various activities. Track Topic" [ref=f59e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/forefoot-pads
+                      - generic [ref=f59e880]:
+                        - generic [ref=f59e881]:
+                          - generic [ref=f59e883]: Forefoot Pads
+                          - generic [ref=f59e886]:
+                            - generic [ref=f59e887]:
+                              - generic [ref=f59e888]: "480"
+                              - generic [ref=f59e889]: Volume
+                            - generic [ref=f59e890]:
+                              - generic [ref=f59e891]: +144%
+                              - generic [ref=f59e892]: Growth
+                        - generic [ref=f59e896]:
+                          - generic [ref=f59e897]: Foot care products designed to reduce pressure on the ball of the foot by providing support to the metatarsal bones. These pads help distribute pressure more evenly across the foot, thereby alleviating discomfort and pain in the balls of the feet, making them beneficial for individuals experiencing metatarsalgia or similar conditions. Forefoot pads are particularly useful for people who spend long hours on their feet, wear high heels, or suffer from foot pain due to various activities.
+                          - generic [ref=f59e901]: Track Topic
+                  - link "Lucky Clover Necklace 480 Volume +2100% Growth A popular jewelry item often marketed as a lucky charm, available in various designs and materials. These necklaces typically feature a four-leaf clover motif, which is traditionally associated with good luck, and are made from materials such as white gold, 18K gold plated stainless steel, and gold. The target demographic includes individuals seeking stylish accessories with a symbolic meaning of good fortune. Track Topic" [ref=f59e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lucky-clover-necklace
+                    - link "Lucky Clover Necklace 480 Volume +2100% Growth A popular jewelry item often marketed as a lucky charm, available in various designs and materials. These necklaces typically feature a four-leaf clover motif, which is traditionally associated with good luck, and are made from materials such as white gold, 18K gold plated stainless steel, and gold. The target demographic includes individuals seeking stylish accessories with a symbolic meaning of good fortune. Track Topic" [ref=f59e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lucky-clover-necklace
+                      - generic [ref=f59e905]:
+                        - generic [ref=f59e906]:
+                          - generic [ref=f59e908]: Lucky Clover Necklace
+                          - generic [ref=f59e911]:
+                            - generic [ref=f59e912]:
+                              - generic [ref=f59e913]: "480"
+                              - generic [ref=f59e914]: Volume
+                            - generic [ref=f59e915]:
+                              - generic [ref=f59e916]: +2100%
+                              - generic [ref=f59e917]: Growth
+                        - generic [ref=f59e921]:
+                          - generic [ref=f59e922]: A popular jewelry item often marketed as a lucky charm, available in various designs and materials. These necklaces typically feature a four-leaf clover motif, which is traditionally associated with good luck, and are made from materials such as white gold, 18K gold plated stainless steel, and gold. The target demographic includes individuals seeking stylish accessories with a symbolic meaning of good fortune.
+                          - generic [ref=f59e926]: Track Topic
+                  - link "Marketing as a service 480 Volume +88% Growth Business model where marketing services are provided on a subscription basis, allowing companies to outsource their marketing needs to specialized agencies or service providers. This model includes strategy development, content creation, digital marketing, analytics and reporting, and consulting and support, offering a comprehensive solution for businesses looking to enhance their marketing efforts without maintaining an in-house team. It is particularly beneficial for small to medium-sized businesses that may not have the resources to maintain an in-house marketing team. Track Topic" [ref=f59e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/marketing-as-a-service
+                    - link "Marketing as a service 480 Volume +88% Growth Business model where marketing services are provided on a subscription basis, allowing companies to outsource their marketing needs to specialized agencies or service providers. This model includes strategy development, content creation, digital marketing, analytics and reporting, and consulting and support, offering a comprehensive solution for businesses looking to enhance their marketing efforts without maintaining an in-house team. It is particularly beneficial for small to medium-sized businesses that may not have the resources to maintain an in-house marketing team. Track Topic" [ref=f59e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/marketing-as-a-service
+                      - generic [ref=f59e930]:
+                        - generic [ref=f59e931]:
+                          - generic [ref=f59e933]: Marketing as a service
+                          - generic [ref=f59e936]:
+                            - generic [ref=f59e937]:
+                              - generic [ref=f59e938]: "480"
+                              - generic [ref=f59e939]: Volume
+                            - generic [ref=f59e940]:
+                              - generic [ref=f59e941]: +88%
+                              - generic [ref=f59e942]: Growth
+                        - generic [ref=f59e946]:
+                          - generic [ref=f59e947]: Business model where marketing services are provided on a subscription basis, allowing companies to outsource their marketing needs to specialized agencies or service providers. This model includes strategy development, content creation, digital marketing, analytics and reporting, and consulting and support, offering a comprehensive solution for businesses looking to enhance their marketing efforts without maintaining an in-house team. It is particularly beneficial for small to medium-sized businesses that may not have the resources to maintain an in-house marketing team.
+                          - generic [ref=f59e951]: Track Topic
+                  - link "Revenue enablement 480 Volume +2100% Growth Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth. Track Topic" [ref=f59e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/revenue-enablement
+                    - link "Revenue enablement 480 Volume +2100% Growth Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth. Track Topic" [ref=f59e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/revenue-enablement
+                      - generic [ref=f59e955]:
+                        - generic [ref=f59e956]:
+                          - generic [ref=f59e958]: Revenue enablement
+                          - generic [ref=f59e961]:
+                            - generic [ref=f59e962]:
+                              - generic [ref=f59e963]: "480"
+                              - generic [ref=f59e964]: Volume
+                            - generic [ref=f59e965]:
+                              - generic [ref=f59e966]: +2100%
+                              - generic [ref=f59e967]: Growth
+                        - generic [ref=f59e971]:
+                          - generic [ref=f59e972]: Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth.
+                          - generic [ref=f59e976]: Track Topic
+                  - link "Infinity couple Bracelet 590 Volume +2100% Growth A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other. Track Topic" [ref=f59e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/infinity-couple-bracelet
+                    - link "Infinity couple Bracelet 590 Volume +2100% Growth A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other. Track Topic" [ref=f59e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/infinity-couple-bracelet
+                      - generic [ref=f59e980]:
+                        - generic [ref=f59e981]:
+                          - generic [ref=f59e983]: Infinity couple Bracelet
+                          - generic [ref=f59e986]:
+                            - generic [ref=f59e987]:
+                              - generic [ref=f59e988]: "590"
+                              - generic [ref=f59e989]: Volume
+                            - generic [ref=f59e990]:
+                              - generic [ref=f59e991]: +2100%
+                              - generic [ref=f59e992]: Growth
+                        - generic [ref=f59e996]:
+                          - generic [ref=f59e997]: A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other.
+                          - generic [ref=f59e1001]: Track Topic
+                - generic [ref=f59e1003]:
+                  - generic [ref=f59e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f59e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f59e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f59e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f59e1008]
+              - contentinfo [ref=f59e1010]:
+                - paragraph [ref=f59e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f58e39]:
+          - list "유용한 링크" [ref=f58e41]:
+            - listitem [ref=f58e42]:
+              - link "쿠키 설정" [ref=f58e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f58e44]:
+              - link "법률 정보" [ref=f58e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f58e46]:
+              - link "문의하기" [ref=f58e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f58e48] [cursor=pointer]
+        - contentinfo [ref=f58e53]:
+          - generic [ref=f58e54]:
+            - generic [ref=f58e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f58e56]
+              - paragraph [ref=f58e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f58e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f58e59]:
+              - generic [ref=f58e60]:
+                - paragraph [ref=f58e61]: Semrush
+                - list [ref=f58e62]:
+                  - listitem [ref=f58e63]:
+                    - link "Semrush One" [ref=f58e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f58e65]:
+                    - link "기능" [ref=f58e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f58e67]:
+                    - link "가격" [ref=f58e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f58e69]:
+                    - link "Semrush 비교" [ref=f58e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f58e71]:
+                    - link "성공사례" [ref=f58e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f58e73]:
+                    - link "통계 자료 및 수치" [ref=f58e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f58e75]:
+                    - link "제휴 프로그램" [ref=f58e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f58e77]:
+                - paragraph [ref=f58e78]: 추가 도구
+                - list [ref=f58e79]:
+                  - listitem [ref=f58e80]:
+                    - link "엔터프라이즈 SEO" [ref=f58e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f58e82]:
+                    - link "엔터프라이즈 AIO" [ref=f58e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f58e84]:
+                    - link "엔터프라이즈 SI" [ref=f58e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f58e86]:
+                    - link "Insights24" [ref=f58e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f58e88]:
+                    - link "Mfour" [ref=f58e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f58e90]:
+                    - link "App Center" [ref=f58e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f58e92]:
+                    - link "상위 웹사이트" [ref=f58e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f58e94]:
+                    - link "무료 도구" [ref=f58e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f58e96]:
+                    - link "Sensor" [ref=f58e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f58e98]:
+                - paragraph [ref=f58e99]: 회사
+                - list [ref=f58e100]:
+                  - listitem [ref=f58e101]:
+                    - link "회사 정보" [ref=f58e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f58e103]:
+                    - link "뉴스" [ref=f58e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f58e105]:
+                    - link "지원 가능 직무" [ref=f58e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f58e107]:
+                    - link "파트너" [ref=f58e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f58e109]:
+                    - link "Semrush Select" [ref=f58e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f58e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f58e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f58e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f58e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f58e115]:
+                    - link "문의하기" [ref=f58e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f58e117]:
+                - generic [ref=f58e118]:
+                  - paragraph [ref=f58e119]: 지원
+                  - list [ref=f58e120]:
+                    - listitem [ref=f58e121]:
+                      - link "지식 베이스" [ref=f58e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f58e123]:
+                      - link "아카데미" [ref=f58e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f58e125]:
+                      - link "Semrush API" [ref=f58e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f58e127]:
+                  - paragraph [ref=f58e128]: 업계 뉴스
+                  - list [ref=f58e129]:
+                    - listitem [ref=f58e130]:
+                      - link "Semrush 블로그" [ref=f58e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f58e132]:
+                      - link "웨비나" [ref=f58e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f58e134]:
+                      - link "앰배서더 프로그램" [ref=f58e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f58e136]:
+              - list [ref=f58e137]:
+                - listitem [ref=f58e138]:
+                  - link "Semrush linkedin" [ref=f58e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f58e140]:
+                  - link "Semrush instagram" [ref=f58e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f58e142]:
+                  - link "Semrush tiktok" [ref=f58e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f58e144]:
+                  - link "Semrush youtube" [ref=f58e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f58e146]:
+                  - link "Semrush facebook" [ref=f58e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f58e148]:
+                  - link "Semrush twitter" [ref=f58e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f58e150]:
+                - link "Adobe" [ref=f58e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f58e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f58e154]:
+              - listitem [ref=f58e155]:
+                - link "개인정보처리방침" [ref=f58e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f58e157]:
+                - link "서비스 약관" [ref=f58e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f58e159]:
+                - link "쿠키 설정" [ref=f58e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f58e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f58e164]:
+    
+  - button "Open Intercom Messenger" [ref=f58e165] [cursor=pointer]:
+    - img [ref=f58e167]
+    - generic:
+      - img

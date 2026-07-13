@@ -1,0 +1,813 @@
+- generic [active] [ref=f374e1]:
+  - generic [ref=f374e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f374e4]
+    - generic [ref=f374e5]:
+      - main [ref=f374e6]:
+        - generic [ref=f374e8]:
+          - generic [ref=f374e10]:
+            - generic [ref=f374e11]:
+              - link "Go to Semrush home" [ref=f374e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f374e13]
+              - navigation [ref=f374e15]:
+                - link "My apps" [ref=f374e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f374e18]: My apps
+                - link "Store" [ref=f374e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f374e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f374e22]:
+              - link "Exploding Topics" [ref=f374e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f374e25]: Exploding Topics
+            - generic [ref=f374e26]:
+              - link "User manual" [ref=f374e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f374e28]:
+                  - img
+                  - generic [ref=f374e29]: User manual
+              - button "Send feedback" [ref=f374e30] [cursor=pointer]:
+                - generic [ref=f374e31]:
+                  - img
+                  - generic [ref=f374e32]: Send feedback
+              - button "Open the app settings menu" [ref=f374e33] [cursor=pointer]:
+                - img [ref=f374e35]
+          - iframe [ref=f374e38]:
+            - generic [ref=f375e81]:
+              - generic [ref=f375e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f375e83]:
+                  - link [ref=f375e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f375e85]
+                  - link "Dashboard" [ref=f375e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f375e105]
+                    - generic [ref=f375e109]: Dashboard
+                  - link "Trend Tracking" [ref=f375e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f375e112]
+                    - generic [ref=f375e120]: Trend Tracking
+                  - link "Trends Database" [ref=f375e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f375e123]
+                    - generic [ref=f375e128]: Trends Database
+                    - img [ref=f375e129]
+                  - link "TikTok Insights BETA" [ref=f375e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f375e133]
+                    - generic [ref=f375e137]: TikTok Insights
+                    - generic [ref=f375e138]: BETA
+                  - link "Trend Analysis" [ref=f375e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f375e141]
+                    - generic [ref=f375e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f375e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f375e148]
+                    - generic [ref=f375e151]: Trending Startups
+                  - link "Trending Products" [ref=f375e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f375e154]
+                    - generic [ref=f375e161]: Trending Products
+                  - link "Meta Trends" [ref=f375e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f375e164]
+                    - generic [ref=f375e168]: Meta Trends
+                  - link "Reports Library" [ref=f375e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f375e171]
+                    - generic [ref=f375e178]: Reports Library
+                  - link "API Access" [ref=f375e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f375e181]
+                    - generic [ref=f375e185]: API Access
+              - generic [ref=f375e186]:
+                - generic [ref=f375e187]:
+                  - link "Database" [ref=f375e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f375e189]: /
+                  - generic [ref=f375e190]: Productivity
+                - generic [ref=f375e191]:
+                  - generic [ref=f375e192]: Productivity Topics
+                  - button "Export Trend Data to CSV" [ref=f375e194] [cursor=pointer]:
+                    - img [ref=f375e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f375e199]:
+                  - generic [ref=f375e200]:
+                    - generic [ref=f375e201]: Sort By
+                    - generic [ref=f375e206] [cursor=pointer]:
+                      - generic [ref=f375e207]: Lowest Volume
+                      - img [ref=f375e208]
+                  - generic [ref=f375e210]:
+                    - generic [ref=f375e211]: Timeframe
+                    - generic [ref=f375e216] [cursor=pointer]:
+                      - generic [ref=f375e217]: 5 years
+                      - img [ref=f375e218]
+                  - generic [ref=f375e220]:
+                    - generic [ref=f375e221]: Growth
+                    - generic [ref=f375e226] [cursor=pointer]:
+                      - generic [ref=f375e227]: regular
+                      - img [ref=f375e228]
+                  - generic [ref=f375e230]:
+                    - generic [ref=f375e231]: Type
+                    - generic [ref=f375e236] [cursor=pointer]:
+                      - generic [ref=f375e237]: non-brands
+                      - img [ref=f375e238]
+                  - generic [ref=f375e240]:
+                    - generic [ref=f375e241]: Volatility
+                    - generic [ref=f375e246] [cursor=pointer]:
+                      - generic [ref=f375e247]: Volatile + Stable
+                      - img [ref=f375e248]
+                - generic [ref=f375e251]:
+                  - link "All in one task management 0-100 Volume +140% Growth Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency. Track Topic" [ref=f375e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/all-in-one-task-management
+                    - link "All in one task management 0-100 Volume +140% Growth Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency. Track Topic" [ref=f375e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/all-in-one-task-management
+                      - generic [ref=f375e255]:
+                        - generic [ref=f375e256]:
+                          - generic [ref=f375e258]: All in one task management
+                          - generic [ref=f375e261]:
+                            - generic [ref=f375e262]:
+                              - generic [ref=f375e263]: 0-100
+                              - generic [ref=f375e264]: Volume
+                            - generic [ref=f375e265]:
+                              - generic [ref=f375e266]: +140%
+                              - generic [ref=f375e267]: Growth
+                        - generic [ref=f375e271]:
+                          - generic [ref=f375e272]: Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency.
+                          - generic [ref=f375e276]: Track Topic
+                  - link "Cloud visualization software 0-100 Volume +2700% Growth Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments. Track Topic" [ref=f375e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloud-visualization-software
+                    - link "Cloud visualization software 0-100 Volume +2700% Growth Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments. Track Topic" [ref=f375e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloud-visualization-software
+                      - generic [ref=f375e280]:
+                        - generic [ref=f375e281]:
+                          - generic [ref=f375e283]: Cloud visualization software
+                          - generic [ref=f375e286]:
+                            - generic [ref=f375e287]:
+                              - generic [ref=f375e288]: 0-100
+                              - generic [ref=f375e289]: Volume
+                            - generic [ref=f375e290]:
+                              - generic [ref=f375e291]: +2700%
+                              - generic [ref=f375e292]: Growth
+                        - generic [ref=f375e296]:
+                          - generic [ref=f375e297]: Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments.
+                          - generic [ref=f375e301]: Track Topic
+                  - link "Commodity data software 0-100 Volume +1300% Growth Specialized software designed to manage, analyze, and visualize data related to commodities such as oil, gas, metals, and agricultural products. It helps users quickly see trends, visualize future supply and demand, and integrate data with other systems, supporting complex strategies like arbitrage, derivative pricing, and swaps. This software is primarily used by traders, analysts, and companies involved in the commodities market to transform raw market data into actionable market intelligence for better decision-making and strategic planning. Track Topic" [ref=f375e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/commodity-data-software
+                    - link "Commodity data software 0-100 Volume +1300% Growth Specialized software designed to manage, analyze, and visualize data related to commodities such as oil, gas, metals, and agricultural products. It helps users quickly see trends, visualize future supply and demand, and integrate data with other systems, supporting complex strategies like arbitrage, derivative pricing, and swaps. This software is primarily used by traders, analysts, and companies involved in the commodities market to transform raw market data into actionable market intelligence for better decision-making and strategic planning. Track Topic" [ref=f375e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/commodity-data-software
+                      - generic [ref=f375e305]:
+                        - generic [ref=f375e306]:
+                          - generic [ref=f375e308]: Commodity data software
+                          - generic [ref=f375e311]:
+                            - generic [ref=f375e312]:
+                              - generic [ref=f375e313]: 0-100
+                              - generic [ref=f375e314]: Volume
+                            - generic [ref=f375e315]:
+                              - generic [ref=f375e316]: +1300%
+                              - generic [ref=f375e317]: Growth
+                        - generic [ref=f375e321]:
+                          - generic [ref=f375e322]: Specialized software designed to manage, analyze, and visualize data related to commodities such as oil, gas, metals, and agricultural products. It helps users quickly see trends, visualize future supply and demand, and integrate data with other systems, supporting complex strategies like arbitrage, derivative pricing, and swaps. This software is primarily used by traders, analysts, and companies involved in the commodities market to transform raw market data into actionable market intelligence for better decision-making and strategic planning.
+                          - generic [ref=f375e326]: Track Topic
+                  - link "Personal health platform 0-100 Volume +1700% Growth A digital tool that allows individuals to manage and access their health information using computers or smartphones. These platforms typically include features such as personal health records (PHRs), patient portals, and other functionalities that enable users to store, track, and share their medical information, providing value through improved communication with healthcare providers and better management of chronic conditions. Personal health platforms are particularly beneficial for individuals seeking easy access to their medical records and those aiming to make informed health decisions. Track Topic" [ref=f375e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/personal-health-platform
+                    - link "Personal health platform 0-100 Volume +1700% Growth A digital tool that allows individuals to manage and access their health information using computers or smartphones. These platforms typically include features such as personal health records (PHRs), patient portals, and other functionalities that enable users to store, track, and share their medical information, providing value through improved communication with healthcare providers and better management of chronic conditions. Personal health platforms are particularly beneficial for individuals seeking easy access to their medical records and those aiming to make informed health decisions. Track Topic" [ref=f375e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/personal-health-platform
+                      - generic [ref=f375e330]:
+                        - generic [ref=f375e331]:
+                          - generic [ref=f375e333]: Personal health platform
+                          - generic [ref=f375e336]:
+                            - generic [ref=f375e337]:
+                              - generic [ref=f375e338]: 0-100
+                              - generic [ref=f375e339]: Volume
+                            - generic [ref=f375e340]:
+                              - generic [ref=f375e341]: +1700%
+                              - generic [ref=f375e342]: Growth
+                        - generic [ref=f375e346]:
+                          - generic [ref=f375e347]: A digital tool that allows individuals to manage and access their health information using computers or smartphones. These platforms typically include features such as personal health records (PHRs), patient portals, and other functionalities that enable users to store, track, and share their medical information, providing value through improved communication with healthcare providers and better management of chronic conditions. Personal health platforms are particularly beneficial for individuals seeking easy access to their medical records and those aiming to make informed health decisions.
+                          - generic [ref=f375e351]: Track Topic
+                  - link "The Content Champion 0-100 Volume +5200% Growth A term used in Active Agile Leadership to describe a \"sensei\" in a particular field. A content champion is someone who distills and shares essential practices for mastering a specific area. Track Topic" [ref=f375e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-content-champion
+                    - link "The Content Champion 0-100 Volume +5200% Growth A term used in Active Agile Leadership to describe a \"sensei\" in a particular field. A content champion is someone who distills and shares essential practices for mastering a specific area. Track Topic" [ref=f375e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-content-champion
+                      - generic [ref=f375e355]:
+                        - generic [ref=f375e356]:
+                          - generic [ref=f375e358]: The Content Champion
+                          - generic [ref=f375e361]:
+                            - generic [ref=f375e362]:
+                              - generic [ref=f375e363]: 0-100
+                              - generic [ref=f375e364]: Volume
+                            - generic [ref=f375e365]:
+                              - generic [ref=f375e366]: +5200%
+                              - generic [ref=f375e367]: Growth
+                        - generic [ref=f375e371]:
+                          - generic [ref=f375e372]: A term used in Active Agile Leadership to describe a "sensei" in a particular field. A content champion is someone who distills and shares essential practices for mastering a specific area.
+                          - generic [ref=f375e376]: Track Topic
+                  - link "Serverless cloud technology 10 Volume +1400% Growth Serverless computing is a cloud-computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. This model allows applications to run in stateless compute containers that are event-triggered and fully managed by the cloud provider, offering benefits such as automatic scaling and a pay-as-you-go pricing model. Serverless technology is particularly beneficial for developers and businesses looking to reduce infrastructure management overhead and optimize costs based on actual usage. Track Topic" [ref=f375e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/serverless-cloud-technology
+                    - link "Serverless cloud technology 10 Volume +1400% Growth Serverless computing is a cloud-computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. This model allows applications to run in stateless compute containers that are event-triggered and fully managed by the cloud provider, offering benefits such as automatic scaling and a pay-as-you-go pricing model. Serverless technology is particularly beneficial for developers and businesses looking to reduce infrastructure management overhead and optimize costs based on actual usage. Track Topic" [ref=f375e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/serverless-cloud-technology
+                      - generic [ref=f375e380]:
+                        - generic [ref=f375e381]:
+                          - generic [ref=f375e383]: Serverless cloud technology
+                          - generic [ref=f375e386]:
+                            - generic [ref=f375e387]:
+                              - generic [ref=f375e388]: "10"
+                              - generic [ref=f375e389]: Volume
+                            - generic [ref=f375e390]:
+                              - generic [ref=f375e391]: +1400%
+                              - generic [ref=f375e392]: Growth
+                        - generic [ref=f375e396]:
+                          - generic [ref=f375e397]: Serverless computing is a cloud-computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. This model allows applications to run in stateless compute containers that are event-triggered and fully managed by the cloud provider, offering benefits such as automatic scaling and a pay-as-you-go pricing model. Serverless technology is particularly beneficial for developers and businesses looking to reduce infrastructure management overhead and optimize costs based on actual usage.
+                          - generic [ref=f375e401]: Track Topic
+                  - link "Web syndication 10 Volume +183% Growth Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually. Track Topic" [ref=f375e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/web-syndication
+                    - link "Web syndication 10 Volume +183% Growth Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually. Track Topic" [ref=f375e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/web-syndication
+                      - generic [ref=f375e405]:
+                        - generic [ref=f375e406]:
+                          - generic [ref=f375e408]: Web syndication
+                          - generic [ref=f375e411]:
+                            - generic [ref=f375e412]:
+                              - generic [ref=f375e413]: "10"
+                              - generic [ref=f375e414]: Volume
+                            - generic [ref=f375e415]:
+                              - generic [ref=f375e416]: +183%
+                              - generic [ref=f375e417]: Growth
+                        - generic [ref=f375e421]:
+                          - generic [ref=f375e422]: Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually.
+                          - generic [ref=f375e426]: Track Topic
+                  - link "Engage your team 20 Volume +213% Growth Tools or platforms aimed at enhancing employee engagement within organizations. These solutions often include features such as performance reviews, feedback systems, goal setting, and employee recognition to foster a more motivated and productive workforce. They are primarily targeted at HR professionals and managers seeking to improve team morale and overall organizational performance. Track Topic" [ref=f375e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/engage-your-team
+                    - link "Engage your team 20 Volume +213% Growth Tools or platforms aimed at enhancing employee engagement within organizations. These solutions often include features such as performance reviews, feedback systems, goal setting, and employee recognition to foster a more motivated and productive workforce. They are primarily targeted at HR professionals and managers seeking to improve team morale and overall organizational performance. Track Topic" [ref=f375e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/engage-your-team
+                      - generic [ref=f375e430]:
+                        - generic [ref=f375e431]:
+                          - generic [ref=f375e433]: Engage your team
+                          - generic [ref=f375e436]:
+                            - generic [ref=f375e437]:
+                              - generic [ref=f375e438]: "20"
+                              - generic [ref=f375e439]: Volume
+                            - generic [ref=f375e440]:
+                              - generic [ref=f375e441]: +213%
+                              - generic [ref=f375e442]: Growth
+                        - generic [ref=f375e446]:
+                          - generic [ref=f375e447]: Tools or platforms aimed at enhancing employee engagement within organizations. These solutions often include features such as performance reviews, feedback systems, goal setting, and employee recognition to foster a more motivated and productive workforce. They are primarily targeted at HR professionals and managers seeking to improve team morale and overall organizational performance.
+                          - generic [ref=f375e451]: Track Topic
+                  - link "Ai website analytics 30 Volume +4200% Growth AI website analytics involves the use of artificial intelligence to automate the collection and analysis of user actions on a website. These tools provide businesses with valuable insights into visitor demographics, interests, and behavior patterns, facilitating more informed decision-making and optimization of the user experience. AI website analytics is particularly beneficial for digital marketers, web developers, and business owners looking to enhance their online presence and improve user engagement. Track Topic" [ref=f375e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-website-analytics
+                    - link "Ai website analytics 30 Volume +4200% Growth AI website analytics involves the use of artificial intelligence to automate the collection and analysis of user actions on a website. These tools provide businesses with valuable insights into visitor demographics, interests, and behavior patterns, facilitating more informed decision-making and optimization of the user experience. AI website analytics is particularly beneficial for digital marketers, web developers, and business owners looking to enhance their online presence and improve user engagement. Track Topic" [ref=f375e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-website-analytics
+                      - generic [ref=f375e455]:
+                        - generic [ref=f375e456]:
+                          - generic [ref=f375e458]: Ai website analytics
+                          - generic [ref=f375e461]:
+                            - generic [ref=f375e462]:
+                              - generic [ref=f375e463]: "30"
+                              - generic [ref=f375e464]: Volume
+                            - generic [ref=f375e465]:
+                              - generic [ref=f375e466]: +4200%
+                              - generic [ref=f375e467]: Growth
+                        - generic [ref=f375e471]:
+                          - generic [ref=f375e472]: AI website analytics involves the use of artificial intelligence to automate the collection and analysis of user actions on a website. These tools provide businesses with valuable insights into visitor demographics, interests, and behavior patterns, facilitating more informed decision-making and optimization of the user experience. AI website analytics is particularly beneficial for digital marketers, web developers, and business owners looking to enhance their online presence and improve user engagement.
+                          - generic [ref=f375e476]: Track Topic
+                  - link "Composable data 30 Volume +4200% Growth Framework that allows users to create their own analytics experiences by leveraging existing assets. Utilizing a microservices-based architecture, it is built from individual components, providing flexibility and modularity for customized data and analytics solutions. This approach is particularly beneficial for organizations seeking tailored analytics capabilities to meet specific business needs. Track Topic" [ref=f375e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/composable-data
+                    - link "Composable data 30 Volume +4200% Growth Framework that allows users to create their own analytics experiences by leveraging existing assets. Utilizing a microservices-based architecture, it is built from individual components, providing flexibility and modularity for customized data and analytics solutions. This approach is particularly beneficial for organizations seeking tailored analytics capabilities to meet specific business needs. Track Topic" [ref=f375e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/composable-data
+                      - generic [ref=f375e480]:
+                        - generic [ref=f375e481]:
+                          - generic [ref=f375e483]: Composable data
+                          - generic [ref=f375e486]:
+                            - generic [ref=f375e487]:
+                              - generic [ref=f375e488]: "30"
+                              - generic [ref=f375e489]: Volume
+                            - generic [ref=f375e490]:
+                              - generic [ref=f375e491]: +4200%
+                              - generic [ref=f375e492]: Growth
+                        - generic [ref=f375e496]:
+                          - generic [ref=f375e497]: Framework that allows users to create their own analytics experiences by leveraging existing assets. Utilizing a microservices-based architecture, it is built from individual components, providing flexibility and modularity for customized data and analytics solutions. This approach is particularly beneficial for organizations seeking tailored analytics capabilities to meet specific business needs.
+                          - generic [ref=f375e501]: Track Topic
+                  - link "Me from Allocate 40 Volume +152% Growth Mobile application designed to provide users with visibility into their work schedules and manage personal data efficiently. It offers features such as real-time schedule updates, shift management, and access to work-related information, differentiating itself with user-friendly interfaces and integration with existing workforce management systems. The app is primarily targeted at employees in various industries who need to keep track of their work schedules and manage their work-life balance effectively. Track Topic" [ref=f375e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/me-from-allocate
+                    - link "Me from Allocate 40 Volume +152% Growth Mobile application designed to provide users with visibility into their work schedules and manage personal data efficiently. It offers features such as real-time schedule updates, shift management, and access to work-related information, differentiating itself with user-friendly interfaces and integration with existing workforce management systems. The app is primarily targeted at employees in various industries who need to keep track of their work schedules and manage their work-life balance effectively. Track Topic" [ref=f375e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/me-from-allocate
+                      - generic [ref=f375e505]:
+                        - generic [ref=f375e506]:
+                          - generic [ref=f375e508]: Me from Allocate
+                          - generic [ref=f375e511]:
+                            - generic [ref=f375e512]:
+                              - generic [ref=f375e513]: "40"
+                              - generic [ref=f375e514]: Volume
+                            - generic [ref=f375e515]:
+                              - generic [ref=f375e516]: +152%
+                              - generic [ref=f375e517]: Growth
+                        - generic [ref=f375e521]:
+                          - generic [ref=f375e522]: Mobile application designed to provide users with visibility into their work schedules and manage personal data efficiently. It offers features such as real-time schedule updates, shift management, and access to work-related information, differentiating itself with user-friendly interfaces and integration with existing workforce management systems. The app is primarily targeted at employees in various industries who need to keep track of their work schedules and manage their work-life balance effectively.
+                          - generic [ref=f375e526]: Track Topic
+                  - link "Construction job costing software 50 Volume +4800% Growth Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency. Track Topic" [ref=f375e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-job-costing-software
+                    - link "Construction job costing software 50 Volume +4800% Growth Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency. Track Topic" [ref=f375e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-job-costing-software
+                      - generic [ref=f375e530]:
+                        - generic [ref=f375e531]:
+                          - generic [ref=f375e533]: Construction job costing software
+                          - generic [ref=f375e536]:
+                            - generic [ref=f375e537]:
+                              - generic [ref=f375e538]: "50"
+                              - generic [ref=f375e539]: Volume
+                            - generic [ref=f375e540]:
+                              - generic [ref=f375e541]: +4800%
+                              - generic [ref=f375e542]: Growth
+                        - generic [ref=f375e546]:
+                          - generic [ref=f375e547]: Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency.
+                          - generic [ref=f375e551]: Track Topic
+                  - link "Issuer processing 50 Volume +1050% Growth Issuer processing involves the services and operations that support the issuance and management of payment cards by financial institutions. This includes activities such as card issuance, transaction authorization, fraud detection, customer service, and regulatory compliance, ensuring secure and efficient card transactions. The primary beneficiaries of issuer processing are banks and financial institutions, as well as their cardholding customers. Track Topic" [ref=f375e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/issuer-processing
+                    - link "Issuer processing 50 Volume +1050% Growth Issuer processing involves the services and operations that support the issuance and management of payment cards by financial institutions. This includes activities such as card issuance, transaction authorization, fraud detection, customer service, and regulatory compliance, ensuring secure and efficient card transactions. The primary beneficiaries of issuer processing are banks and financial institutions, as well as their cardholding customers. Track Topic" [ref=f375e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/issuer-processing
+                      - generic [ref=f375e555]:
+                        - generic [ref=f375e556]:
+                          - generic [ref=f375e558]: Issuer processing
+                          - generic [ref=f375e561]:
+                            - generic [ref=f375e562]:
+                              - generic [ref=f375e563]: "50"
+                              - generic [ref=f375e564]: Volume
+                            - generic [ref=f375e565]:
+                              - generic [ref=f375e566]: +1050%
+                              - generic [ref=f375e567]: Growth
+                        - generic [ref=f375e571]:
+                          - generic [ref=f375e572]: Issuer processing involves the services and operations that support the issuance and management of payment cards by financial institutions. This includes activities such as card issuance, transaction authorization, fraud detection, customer service, and regulatory compliance, ensuring secure and efficient card transactions. The primary beneficiaries of issuer processing are banks and financial institutions, as well as their cardholding customers.
+                          - generic [ref=f375e576]: Track Topic
+                  - link "Proptech saas 50 Volume +1500% Growth Software solutions specifically designed for the real estate industry, integrating various business processes into a single system. These platforms often include features such as customer relationship management (CRM), property management, and transaction management, which help improve team collaboration, streamline operations, and aggregate data for better decision-making. Proptech SaaS solutions are particularly valuable for real estate professionals seeking scalable and tailored tools to meet the evolving needs of the industry. Track Topic" [ref=f375e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/proptech-saas
+                    - link "Proptech saas 50 Volume +1500% Growth Software solutions specifically designed for the real estate industry, integrating various business processes into a single system. These platforms often include features such as customer relationship management (CRM), property management, and transaction management, which help improve team collaboration, streamline operations, and aggregate data for better decision-making. Proptech SaaS solutions are particularly valuable for real estate professionals seeking scalable and tailored tools to meet the evolving needs of the industry. Track Topic" [ref=f375e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/proptech-saas
+                      - generic [ref=f375e580]:
+                        - generic [ref=f375e581]:
+                          - generic [ref=f375e583]: Proptech saas
+                          - generic [ref=f375e586]:
+                            - generic [ref=f375e587]:
+                              - generic [ref=f375e588]: "50"
+                              - generic [ref=f375e589]: Volume
+                            - generic [ref=f375e590]:
+                              - generic [ref=f375e591]: +1500%
+                              - generic [ref=f375e592]: Growth
+                        - generic [ref=f375e596]:
+                          - generic [ref=f375e597]: Software solutions specifically designed for the real estate industry, integrating various business processes into a single system. These platforms often include features such as customer relationship management (CRM), property management, and transaction management, which help improve team collaboration, streamline operations, and aggregate data for better decision-making. Proptech SaaS solutions are particularly valuable for real estate professionals seeking scalable and tailored tools to meet the evolving needs of the industry.
+                          - generic [ref=f375e601]: Track Topic
+                  - link "scoutly 50 Volume +112% Growth Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling. Track Topic" [ref=f375e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scoutly
+                    - link "scoutly 50 Volume +112% Growth Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling. Track Topic" [ref=f375e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scoutly
+                      - generic [ref=f375e605]:
+                        - generic [ref=f375e606]:
+                          - generic [ref=f375e608]: scoutly
+                          - generic [ref=f375e611]:
+                            - generic [ref=f375e612]:
+                              - generic [ref=f375e613]: "50"
+                              - generic [ref=f375e614]: Volume
+                            - generic [ref=f375e615]:
+                              - generic [ref=f375e616]: +112%
+                              - generic [ref=f375e617]: Growth
+                        - generic [ref=f375e621]:
+                          - generic [ref=f375e622]: Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling.
+                          - generic [ref=f375e626]: Track Topic
+                  - link "Hybrid event technology 70 Volume +233% Growth This technology integrates live in-person events with virtual online components, allowing for synchronized content and engagement features. It ensures that both in-person and online attendees can have a similar and cohesive experience by leveraging various platforms and tools to facilitate interactions, presentations, and networking opportunities across both physical and digital spaces. Hybrid event technology is particularly beneficial for event organizers and businesses looking to expand their reach and provide flexible attendance options. Track Topic" [ref=f375e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hybrid-event-technology
+                    - link "Hybrid event technology 70 Volume +233% Growth This technology integrates live in-person events with virtual online components, allowing for synchronized content and engagement features. It ensures that both in-person and online attendees can have a similar and cohesive experience by leveraging various platforms and tools to facilitate interactions, presentations, and networking opportunities across both physical and digital spaces. Hybrid event technology is particularly beneficial for event organizers and businesses looking to expand their reach and provide flexible attendance options. Track Topic" [ref=f375e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hybrid-event-technology
+                      - generic [ref=f375e630]:
+                        - generic [ref=f375e631]:
+                          - generic [ref=f375e633]: Hybrid event technology
+                          - generic [ref=f375e636]:
+                            - generic [ref=f375e637]:
+                              - generic [ref=f375e638]: "70"
+                              - generic [ref=f375e639]: Volume
+                            - generic [ref=f375e640]:
+                              - generic [ref=f375e641]: +233%
+                              - generic [ref=f375e642]: Growth
+                        - generic [ref=f375e646]:
+                          - generic [ref=f375e647]: This technology integrates live in-person events with virtual online components, allowing for synchronized content and engagement features. It ensures that both in-person and online attendees can have a similar and cohesive experience by leveraging various platforms and tools to facilitate interactions, presentations, and networking opportunities across both physical and digital spaces. Hybrid event technology is particularly beneficial for event organizers and businesses looking to expand their reach and provide flexible attendance options.
+                          - generic [ref=f375e651]: Track Topic
+                  - link "Influencer search engine 70 Volume +3100% Growth A tool designed to help brands identify and connect with social media influencers across various platforms such as YouTube, Instagram, and TikTok. It provides valuable insights and data to facilitate collaborations for marketing campaigns, differentiating itself by offering advanced search filters and analytics to find the most suitable influencers. This tool is primarily targeted at e-commerce and direct-to-consumer brands looking to enhance their marketing strategies through influencer partnerships. Track Topic" [ref=f375e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/influencer-search-engine
+                    - link "Influencer search engine 70 Volume +3100% Growth A tool designed to help brands identify and connect with social media influencers across various platforms such as YouTube, Instagram, and TikTok. It provides valuable insights and data to facilitate collaborations for marketing campaigns, differentiating itself by offering advanced search filters and analytics to find the most suitable influencers. This tool is primarily targeted at e-commerce and direct-to-consumer brands looking to enhance their marketing strategies through influencer partnerships. Track Topic" [ref=f375e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/influencer-search-engine
+                      - generic [ref=f375e655]:
+                        - generic [ref=f375e656]:
+                          - generic [ref=f375e658]: Influencer search engine
+                          - generic [ref=f375e661]:
+                            - generic [ref=f375e662]:
+                              - generic [ref=f375e663]: "70"
+                              - generic [ref=f375e664]: Volume
+                            - generic [ref=f375e665]:
+                              - generic [ref=f375e666]: +3100%
+                              - generic [ref=f375e667]: Growth
+                        - generic [ref=f375e671]:
+                          - generic [ref=f375e672]: A tool designed to help brands identify and connect with social media influencers across various platforms such as YouTube, Instagram, and TikTok. It provides valuable insights and data to facilitate collaborations for marketing campaigns, differentiating itself by offering advanced search filters and analytics to find the most suitable influencers. This tool is primarily targeted at e-commerce and direct-to-consumer brands looking to enhance their marketing strategies through influencer partnerships.
+                          - generic [ref=f375e676]: Track Topic
+                  - link "Acrylic magnetic calendar 90 Volume +800% Growth Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders. Track Topic" [ref=f375e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/acrylic-magnetic-calendar
+                    - link "Acrylic magnetic calendar 90 Volume +800% Growth Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders. Track Topic" [ref=f375e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/acrylic-magnetic-calendar
+                      - generic [ref=f375e680]:
+                        - generic [ref=f375e681]:
+                          - generic [ref=f375e683]: Acrylic magnetic calendar
+                          - generic [ref=f375e686]:
+                            - generic [ref=f375e687]:
+                              - generic [ref=f375e688]: "90"
+                              - generic [ref=f375e689]: Volume
+                            - generic [ref=f375e690]:
+                              - generic [ref=f375e691]: +800%
+                              - generic [ref=f375e692]: Growth
+                        - generic [ref=f375e696]:
+                          - generic [ref=f375e697]: Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders.
+                          - generic [ref=f375e701]: Track Topic
+                  - link "Cloud-based monitoring 90 Volume +3900% Growth Cloud-based monitoring involves overseeing, managing, and ensuring the performance, availability, and security of applications, services, and infrastructure hosted in the cloud. It utilizes cloud-based tools and services to collect, analyze, and visualize data from various cloud resources, providing insights into performance, availability, security, and cost management. This type of monitoring is essential for businesses and organizations that rely on cloud infrastructure to ensure optimal operation and resource utilization. Track Topic" [ref=f375e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloud-based-monitoring
+                    - link "Cloud-based monitoring 90 Volume +3900% Growth Cloud-based monitoring involves overseeing, managing, and ensuring the performance, availability, and security of applications, services, and infrastructure hosted in the cloud. It utilizes cloud-based tools and services to collect, analyze, and visualize data from various cloud resources, providing insights into performance, availability, security, and cost management. This type of monitoring is essential for businesses and organizations that rely on cloud infrastructure to ensure optimal operation and resource utilization. Track Topic" [ref=f375e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloud-based-monitoring
+                      - generic [ref=f375e705]:
+                        - generic [ref=f375e706]:
+                          - generic [ref=f375e708]: Cloud-based monitoring
+                          - generic [ref=f375e711]:
+                            - generic [ref=f375e712]:
+                              - generic [ref=f375e713]: "90"
+                              - generic [ref=f375e714]: Volume
+                            - generic [ref=f375e715]:
+                              - generic [ref=f375e716]: +3900%
+                              - generic [ref=f375e717]: Growth
+                        - generic [ref=f375e721]:
+                          - generic [ref=f375e722]: Cloud-based monitoring involves overseeing, managing, and ensuring the performance, availability, and security of applications, services, and infrastructure hosted in the cloud. It utilizes cloud-based tools and services to collect, analyze, and visualize data from various cloud resources, providing insights into performance, availability, security, and cost management. This type of monitoring is essential for businesses and organizations that rely on cloud infrastructure to ensure optimal operation and resource utilization.
+                          - generic [ref=f375e726]: Track Topic
+                  - link "Configure, price and quote 90 Volume +88% Growth Software tool used by companies to assist sales teams in configuring products or services, setting pricing based on various factors, and generating quotes for customers. CPQ software streamlines the sales process by automating the configuration, pricing, and quoting tasks, reducing errors and improving efficiency, particularly for complex products with many customizable options. This tool is primarily targeted at sales teams in industries with intricate product offerings, such as manufacturing, technology, and telecommunications, aiming to enhance accuracy and speed in the sales cycle. Track Topic" [ref=f375e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/configure-price-and-quote
+                    - link "Configure, price and quote 90 Volume +88% Growth Software tool used by companies to assist sales teams in configuring products or services, setting pricing based on various factors, and generating quotes for customers. CPQ software streamlines the sales process by automating the configuration, pricing, and quoting tasks, reducing errors and improving efficiency, particularly for complex products with many customizable options. This tool is primarily targeted at sales teams in industries with intricate product offerings, such as manufacturing, technology, and telecommunications, aiming to enhance accuracy and speed in the sales cycle. Track Topic" [ref=f375e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/configure-price-and-quote
+                      - generic [ref=f375e730]:
+                        - generic [ref=f375e731]:
+                          - generic [ref=f375e733]: Configure, price and quote
+                          - generic [ref=f375e736]:
+                            - generic [ref=f375e737]:
+                              - generic [ref=f375e738]: "90"
+                              - generic [ref=f375e739]: Volume
+                            - generic [ref=f375e740]:
+                              - generic [ref=f375e741]: +88%
+                              - generic [ref=f375e742]: Growth
+                        - generic [ref=f375e746]:
+                          - generic [ref=f375e747]: Software tool used by companies to assist sales teams in configuring products or services, setting pricing based on various factors, and generating quotes for customers. CPQ software streamlines the sales process by automating the configuration, pricing, and quoting tasks, reducing errors and improving efficiency, particularly for complex products with many customizable options. This tool is primarily targeted at sales teams in industries with intricate product offerings, such as manufacturing, technology, and telecommunications, aiming to enhance accuracy and speed in the sales cycle.
+                          - generic [ref=f375e751]: Track Topic
+                  - link "Five-step model 90 Volume +4600% Growth Framework used in accounting for revenue recognition, involving a systematic approach to ensure accurate financial reporting. The model includes identifying the contract with a customer, identifying the performance obligations, determining the transaction price, allocating the transaction price to the performance obligations, and recognizing revenue when the performance obligation is satisfied. This model is particularly beneficial for accountants and financial professionals who need to ensure compliance with revenue recognition standards. Track Topic" [ref=f375e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/five-step-model
+                    - link "Five-step model 90 Volume +4600% Growth Framework used in accounting for revenue recognition, involving a systematic approach to ensure accurate financial reporting. The model includes identifying the contract with a customer, identifying the performance obligations, determining the transaction price, allocating the transaction price to the performance obligations, and recognizing revenue when the performance obligation is satisfied. This model is particularly beneficial for accountants and financial professionals who need to ensure compliance with revenue recognition standards. Track Topic" [ref=f375e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/five-step-model
+                      - generic [ref=f375e755]:
+                        - generic [ref=f375e756]:
+                          - generic [ref=f375e758]: Five-step model
+                          - generic [ref=f375e761]:
+                            - generic [ref=f375e762]:
+                              - generic [ref=f375e763]: "90"
+                              - generic [ref=f375e764]: Volume
+                            - generic [ref=f375e765]:
+                              - generic [ref=f375e766]: +4600%
+                              - generic [ref=f375e767]: Growth
+                        - generic [ref=f375e771]:
+                          - generic [ref=f375e772]: Framework used in accounting for revenue recognition, involving a systematic approach to ensure accurate financial reporting. The model includes identifying the contract with a customer, identifying the performance obligations, determining the transaction price, allocating the transaction price to the performance obligations, and recognizing revenue when the performance obligation is satisfied. This model is particularly beneficial for accountants and financial professionals who need to ensure compliance with revenue recognition standards.
+                          - generic [ref=f375e776]: Track Topic
+                  - link "Martech saas 90 Volume +3400% Growth Cloud-based tools and platforms designed to assist companies in their marketing efforts. These solutions help businesses manage and optimize their marketing strategies, campaigns, and customer interactions through functionalities like CRM, email marketing, social media management, CMS, analytics, and automation tools. Martech SaaS is primarily targeted at marketing professionals and businesses seeking to enhance marketing efficiency, improve customer engagement, and drive better business outcomes. Track Topic" [ref=f375e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/martech-saas
+                    - link "Martech saas 90 Volume +3400% Growth Cloud-based tools and platforms designed to assist companies in their marketing efforts. These solutions help businesses manage and optimize their marketing strategies, campaigns, and customer interactions through functionalities like CRM, email marketing, social media management, CMS, analytics, and automation tools. Martech SaaS is primarily targeted at marketing professionals and businesses seeking to enhance marketing efficiency, improve customer engagement, and drive better business outcomes. Track Topic" [ref=f375e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/martech-saas
+                      - generic [ref=f375e780]:
+                        - generic [ref=f375e781]:
+                          - generic [ref=f375e783]: Martech saas
+                          - generic [ref=f375e786]:
+                            - generic [ref=f375e787]:
+                              - generic [ref=f375e788]: "90"
+                              - generic [ref=f375e789]: Volume
+                            - generic [ref=f375e790]:
+                              - generic [ref=f375e791]: +3400%
+                              - generic [ref=f375e792]: Growth
+                        - generic [ref=f375e796]:
+                          - generic [ref=f375e797]: Cloud-based tools and platforms designed to assist companies in their marketing efforts. These solutions help businesses manage and optimize their marketing strategies, campaigns, and customer interactions through functionalities like CRM, email marketing, social media management, CMS, analytics, and automation tools. Martech SaaS is primarily targeted at marketing professionals and businesses seeking to enhance marketing efficiency, improve customer engagement, and drive better business outcomes.
+                          - generic [ref=f375e801]: Track Topic
+                  - link "No code backend 110 Volume +767% Growth No code backend platforms enable users to create and manage backend services without the need for coding. These platforms provide features such as database management, user authentication, API creation, and serverless functions through intuitive visual interfaces, making backend development accessible to non-developers. They are particularly beneficial for entrepreneurs, small businesses, and developers looking to quickly prototype and deploy applications without extensive coding knowledge. Track Topic" [ref=f375e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/no-code-backend
+                    - link "No code backend 110 Volume +767% Growth No code backend platforms enable users to create and manage backend services without the need for coding. These platforms provide features such as database management, user authentication, API creation, and serverless functions through intuitive visual interfaces, making backend development accessible to non-developers. They are particularly beneficial for entrepreneurs, small businesses, and developers looking to quickly prototype and deploy applications without extensive coding knowledge. Track Topic" [ref=f375e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/no-code-backend
+                      - generic [ref=f375e805]:
+                        - generic [ref=f375e806]:
+                          - generic [ref=f375e808]: No code backend
+                          - generic [ref=f375e811]:
+                            - generic [ref=f375e812]:
+                              - generic [ref=f375e813]: "110"
+                              - generic [ref=f375e814]: Volume
+                            - generic [ref=f375e815]:
+                              - generic [ref=f375e816]: +767%
+                              - generic [ref=f375e817]: Growth
+                        - generic [ref=f375e821]:
+                          - generic [ref=f375e822]: No code backend platforms enable users to create and manage backend services without the need for coding. These platforms provide features such as database management, user authentication, API creation, and serverless functions through intuitive visual interfaces, making backend development accessible to non-developers. They are particularly beneficial for entrepreneurs, small businesses, and developers looking to quickly prototype and deploy applications without extensive coding knowledge.
+                          - generic [ref=f375e826]: Track Topic
+                  - link "Construction saas 140 Volume +4100% Growth Cloud-based software solutions tailored for the construction industry, providing tools for project management, document management, communication, budgeting, resource management, compliance, safety, analytics, and integration with other systems. These platforms enhance efficiency, reduce costs, and improve collaboration in construction projects by centralizing and streamlining various processes. Construction SaaS is primarily targeted at construction companies, project managers, and contractors seeking to optimize their operations and project outcomes. Track Topic" [ref=f375e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-saas
+                    - link "Construction saas 140 Volume +4100% Growth Cloud-based software solutions tailored for the construction industry, providing tools for project management, document management, communication, budgeting, resource management, compliance, safety, analytics, and integration with other systems. These platforms enhance efficiency, reduce costs, and improve collaboration in construction projects by centralizing and streamlining various processes. Construction SaaS is primarily targeted at construction companies, project managers, and contractors seeking to optimize their operations and project outcomes. Track Topic" [ref=f375e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-saas
+                      - generic [ref=f375e830]:
+                        - generic [ref=f375e831]:
+                          - generic [ref=f375e833]: Construction saas
+                          - generic [ref=f375e836]:
+                            - generic [ref=f375e837]:
+                              - generic [ref=f375e838]: "140"
+                              - generic [ref=f375e839]: Volume
+                            - generic [ref=f375e840]:
+                              - generic [ref=f375e841]: +4100%
+                              - generic [ref=f375e842]: Growth
+                        - generic [ref=f375e846]:
+                          - generic [ref=f375e847]: Cloud-based software solutions tailored for the construction industry, providing tools for project management, document management, communication, budgeting, resource management, compliance, safety, analytics, and integration with other systems. These platforms enhance efficiency, reduce costs, and improve collaboration in construction projects by centralizing and streamlining various processes. Construction SaaS is primarily targeted at construction companies, project managers, and contractors seeking to optimize their operations and project outcomes.
+                          - generic [ref=f375e851]: Track Topic
+                  - link "Data visualization solution 140 Volume +4100% Growth Tools designed to create visual representations of data to communicate information clearly and efficiently. These solutions offer unique features and capabilities, such as interactive dashboards, real-time data updates, and advanced analytics, catering to different user needs and preferences. Data visualization solutions are primarily targeted at data analysts, business intelligence professionals, and organizations seeking to enhance their data-driven decision-making processes. Track Topic" [ref=f375e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/data-visualization-solution
+                    - link "Data visualization solution 140 Volume +4100% Growth Tools designed to create visual representations of data to communicate information clearly and efficiently. These solutions offer unique features and capabilities, such as interactive dashboards, real-time data updates, and advanced analytics, catering to different user needs and preferences. Data visualization solutions are primarily targeted at data analysts, business intelligence professionals, and organizations seeking to enhance their data-driven decision-making processes. Track Topic" [ref=f375e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/data-visualization-solution
+                      - generic [ref=f375e855]:
+                        - generic [ref=f375e856]:
+                          - generic [ref=f375e858]: Data visualization solution
+                          - generic [ref=f375e861]:
+                            - generic [ref=f375e862]:
+                              - generic [ref=f375e863]: "140"
+                              - generic [ref=f375e864]: Volume
+                            - generic [ref=f375e865]:
+                              - generic [ref=f375e866]: +4100%
+                              - generic [ref=f375e867]: Growth
+                        - generic [ref=f375e871]:
+                          - generic [ref=f375e872]: Tools designed to create visual representations of data to communicate information clearly and efficiently. These solutions offer unique features and capabilities, such as interactive dashboards, real-time data updates, and advanced analytics, catering to different user needs and preferences. Data visualization solutions are primarily targeted at data analysts, business intelligence professionals, and organizations seeking to enhance their data-driven decision-making processes.
+                          - generic [ref=f375e876]: Track Topic
+                  - link "Cohort based courses 170 Volume +4700% Growth Collaborative learning approach where a group of students or individuals progress together through a course, program, or project. These courses are typically led by instructors or mentors who guide the group to complete specific milestones, emphasizing community, peer support, and collective progress. Cohort-based courses are beneficial for learners seeking a structured, interactive, and supportive educational environment. Track Topic" [ref=f375e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cohort-based-courses
+                    - link "Cohort based courses 170 Volume +4700% Growth Collaborative learning approach where a group of students or individuals progress together through a course, program, or project. These courses are typically led by instructors or mentors who guide the group to complete specific milestones, emphasizing community, peer support, and collective progress. Cohort-based courses are beneficial for learners seeking a structured, interactive, and supportive educational environment. Track Topic" [ref=f375e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cohort-based-courses
+                      - generic [ref=f375e880]:
+                        - generic [ref=f375e881]:
+                          - generic [ref=f375e883]: Cohort based courses
+                          - generic [ref=f375e886]:
+                            - generic [ref=f375e887]:
+                              - generic [ref=f375e888]: "170"
+                              - generic [ref=f375e889]: Volume
+                            - generic [ref=f375e890]:
+                              - generic [ref=f375e891]: +4700%
+                              - generic [ref=f375e892]: Growth
+                        - generic [ref=f375e896]:
+                          - generic [ref=f375e897]: Collaborative learning approach where a group of students or individuals progress together through a course, program, or project. These courses are typically led by instructors or mentors who guide the group to complete specific milestones, emphasizing community, peer support, and collective progress. Cohort-based courses are beneficial for learners seeking a structured, interactive, and supportive educational environment.
+                          - generic [ref=f375e901]: Track Topic
+                  - link "Cybersecurity mesh 170 Volume +4500% Growth Modern security approach that involves designing and implementing an IT security infrastructure without focusing on a single, large perimeter around all devices or nodes of an IT network. Instead, it establishes smaller, individual perimeters around each access point, allowing for more flexible, scalable, and reliable security measures, especially in environments with distributed and cloud-based resources. This approach is particularly beneficial for organizations with dynamic and complex IT infrastructures, aiming to enhance security through decentralized and identity-centric controls. Track Topic" [ref=f375e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cybersecurity-mesh
+                    - link "Cybersecurity mesh 170 Volume +4500% Growth Modern security approach that involves designing and implementing an IT security infrastructure without focusing on a single, large perimeter around all devices or nodes of an IT network. Instead, it establishes smaller, individual perimeters around each access point, allowing for more flexible, scalable, and reliable security measures, especially in environments with distributed and cloud-based resources. This approach is particularly beneficial for organizations with dynamic and complex IT infrastructures, aiming to enhance security through decentralized and identity-centric controls. Track Topic" [ref=f375e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cybersecurity-mesh
+                      - generic [ref=f375e905]:
+                        - generic [ref=f375e906]:
+                          - generic [ref=f375e908]: Cybersecurity mesh
+                          - generic [ref=f375e911]:
+                            - generic [ref=f375e912]:
+                              - generic [ref=f375e913]: "170"
+                              - generic [ref=f375e914]: Volume
+                            - generic [ref=f375e915]:
+                              - generic [ref=f375e916]: +4500%
+                              - generic [ref=f375e917]: Growth
+                        - generic [ref=f375e921]:
+                          - generic [ref=f375e922]: Modern security approach that involves designing and implementing an IT security infrastructure without focusing on a single, large perimeter around all devices or nodes of an IT network. Instead, it establishes smaller, individual perimeters around each access point, allowing for more flexible, scalable, and reliable security measures, especially in environments with distributed and cloud-based resources. This approach is particularly beneficial for organizations with dynamic and complex IT infrastructures, aiming to enhance security through decentralized and identity-centric controls.
+                          - generic [ref=f375e926]: Track Topic
+                  - link "Mini inkless printer 170 Volume +2000% Growth Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners. Track Topic" [ref=f375e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mini-inkless-printer
+                    - link "Mini inkless printer 170 Volume +2000% Growth Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners. Track Topic" [ref=f375e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mini-inkless-printer
+                      - generic [ref=f375e930]:
+                        - generic [ref=f375e931]:
+                          - generic [ref=f375e933]: Mini inkless printer
+                          - generic [ref=f375e936]:
+                            - generic [ref=f375e937]:
+                              - generic [ref=f375e938]: "170"
+                              - generic [ref=f375e939]: Volume
+                            - generic [ref=f375e940]:
+                              - generic [ref=f375e941]: +2000%
+                              - generic [ref=f375e942]: Growth
+                        - generic [ref=f375e946]:
+                          - generic [ref=f375e947]: Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners.
+                          - generic [ref=f375e951]: Track Topic
+                  - link "Design collaboration tool 210 Volume +5000% Growth Software designed to help creative teams work together in real time. These tools facilitate communication, problem-solving, and project task management by allowing team members to share files and collect feedback all in one place, eliminating the need for long email chains. Design collaboration tools are primarily targeted at creative professionals and teams seeking to streamline their workflow and enhance productivity. Track Topic" [ref=f375e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/design-collaboration-tool
+                    - link "Design collaboration tool 210 Volume +5000% Growth Software designed to help creative teams work together in real time. These tools facilitate communication, problem-solving, and project task management by allowing team members to share files and collect feedback all in one place, eliminating the need for long email chains. Design collaboration tools are primarily targeted at creative professionals and teams seeking to streamline their workflow and enhance productivity. Track Topic" [ref=f375e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/design-collaboration-tool
+                      - generic [ref=f375e955]:
+                        - generic [ref=f375e956]:
+                          - generic [ref=f375e958]: Design collaboration tool
+                          - generic [ref=f375e961]:
+                            - generic [ref=f375e962]:
+                              - generic [ref=f375e963]: "210"
+                              - generic [ref=f375e964]: Volume
+                            - generic [ref=f375e965]:
+                              - generic [ref=f375e966]: +5000%
+                              - generic [ref=f375e967]: Growth
+                        - generic [ref=f375e971]:
+                          - generic [ref=f375e972]: Software designed to help creative teams work together in real time. These tools facilitate communication, problem-solving, and project task management by allowing team members to share files and collect feedback all in one place, eliminating the need for long email chains. Design collaboration tools are primarily targeted at creative professionals and teams seeking to streamline their workflow and enhance productivity.
+                          - generic [ref=f375e976]: Track Topic
+                  - link "Enginstar 210 Volume +11% Growth Enginstar is a company whose products are sold mainly via Amazon, that specializes in producing portable power stations and related energy storage solutions. Their products offer high-capacity batteries, multiple output options, and portability, providing reliable power for various applications such as outdoor activities, emergency situations, and off-grid living. Enginstar's primary customers include outdoor enthusiasts, emergency preparedness advocates, and individuals needing portable power for remote work or travel. Track Topic" [ref=f375e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enginstar
+                    - link "Enginstar 210 Volume +11% Growth Enginstar is a company whose products are sold mainly via Amazon, that specializes in producing portable power stations and related energy storage solutions. Their products offer high-capacity batteries, multiple output options, and portability, providing reliable power for various applications such as outdoor activities, emergency situations, and off-grid living. Enginstar's primary customers include outdoor enthusiasts, emergency preparedness advocates, and individuals needing portable power for remote work or travel. Track Topic" [ref=f375e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enginstar
+                      - generic [ref=f375e980]:
+                        - generic [ref=f375e981]:
+                          - generic [ref=f375e983]: Enginstar
+                          - generic [ref=f375e986]:
+                            - generic [ref=f375e987]:
+                              - generic [ref=f375e988]: "210"
+                              - generic [ref=f375e989]: Volume
+                            - generic [ref=f375e990]:
+                              - generic [ref=f375e991]: +11%
+                              - generic [ref=f375e992]: Growth
+                        - generic [ref=f375e996]:
+                          - generic [ref=f375e997]: Enginstar is a company whose products are sold mainly via Amazon, that specializes in producing portable power stations and related energy storage solutions. Their products offer high-capacity batteries, multiple output options, and portability, providing reliable power for various applications such as outdoor activities, emergency situations, and off-grid living. Enginstar's primary customers include outdoor enthusiasts, emergency preparedness advocates, and individuals needing portable power for remote work or travel.
+                          - generic [ref=f375e1001]: Track Topic
+                - generic [ref=f375e1003]:
+                  - generic [ref=f375e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f375e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f375e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f375e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f375e1008]
+              - contentinfo [ref=f375e1010]:
+                - paragraph [ref=f375e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f374e39]:
+          - list "유용한 링크" [ref=f374e41]:
+            - listitem [ref=f374e42]:
+              - link "쿠키 설정" [ref=f374e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f374e44]:
+              - link "법률 정보" [ref=f374e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f374e46]:
+              - link "문의하기" [ref=f374e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f374e48] [cursor=pointer]
+        - contentinfo [ref=f374e53]:
+          - generic [ref=f374e54]:
+            - generic [ref=f374e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f374e56]
+              - paragraph [ref=f374e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f374e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f374e59]:
+              - generic [ref=f374e60]:
+                - paragraph [ref=f374e61]: Semrush
+                - list [ref=f374e62]:
+                  - listitem [ref=f374e63]:
+                    - link "Semrush One" [ref=f374e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f374e65]:
+                    - link "기능" [ref=f374e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f374e67]:
+                    - link "가격" [ref=f374e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f374e69]:
+                    - link "Semrush 비교" [ref=f374e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f374e71]:
+                    - link "성공사례" [ref=f374e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f374e73]:
+                    - link "통계 자료 및 수치" [ref=f374e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f374e75]:
+                    - link "제휴 프로그램" [ref=f374e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f374e77]:
+                - paragraph [ref=f374e78]: 추가 도구
+                - list [ref=f374e79]:
+                  - listitem [ref=f374e80]:
+                    - link "엔터프라이즈 SEO" [ref=f374e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f374e82]:
+                    - link "엔터프라이즈 AIO" [ref=f374e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f374e84]:
+                    - link "엔터프라이즈 SI" [ref=f374e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f374e86]:
+                    - link "Insights24" [ref=f374e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f374e88]:
+                    - link "Mfour" [ref=f374e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f374e90]:
+                    - link "App Center" [ref=f374e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f374e92]:
+                    - link "상위 웹사이트" [ref=f374e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f374e94]:
+                    - link "무료 도구" [ref=f374e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f374e96]:
+                    - link "Sensor" [ref=f374e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f374e98]:
+                - paragraph [ref=f374e99]: 회사
+                - list [ref=f374e100]:
+                  - listitem [ref=f374e101]:
+                    - link "회사 정보" [ref=f374e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f374e103]:
+                    - link "뉴스" [ref=f374e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f374e105]:
+                    - link "지원 가능 직무" [ref=f374e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f374e107]:
+                    - link "파트너" [ref=f374e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f374e109]:
+                    - link "Semrush Select" [ref=f374e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f374e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f374e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f374e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f374e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f374e115]:
+                    - link "문의하기" [ref=f374e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f374e117]:
+                - generic [ref=f374e118]:
+                  - paragraph [ref=f374e119]: 지원
+                  - list [ref=f374e120]:
+                    - listitem [ref=f374e121]:
+                      - link "지식 베이스" [ref=f374e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f374e123]:
+                      - link "아카데미" [ref=f374e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f374e125]:
+                      - link "Semrush API" [ref=f374e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f374e127]:
+                  - paragraph [ref=f374e128]: 업계 뉴스
+                  - list [ref=f374e129]:
+                    - listitem [ref=f374e130]:
+                      - link "Semrush 블로그" [ref=f374e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f374e132]:
+                      - link "웨비나" [ref=f374e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f374e134]:
+                      - link "앰배서더 프로그램" [ref=f374e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f374e136]:
+              - list [ref=f374e137]:
+                - listitem [ref=f374e138]:
+                  - link "Semrush linkedin" [ref=f374e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f374e140]:
+                  - link "Semrush instagram" [ref=f374e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f374e142]:
+                  - link "Semrush tiktok" [ref=f374e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f374e144]:
+                  - link "Semrush youtube" [ref=f374e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f374e146]:
+                  - link "Semrush facebook" [ref=f374e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f374e148]:
+                  - link "Semrush twitter" [ref=f374e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f374e150]:
+                - link "Adobe" [ref=f374e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f374e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f374e154]:
+              - listitem [ref=f374e155]:
+                - link "개인정보처리방침" [ref=f374e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f374e157]:
+                - link "서비스 약관" [ref=f374e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f374e159]:
+                - link "쿠키 설정" [ref=f374e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f374e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f374e164]:
+    
+  - button "Open Intercom Messenger" [ref=f374e165] [cursor=pointer]:
+    - img [ref=f374e167]
+    - generic:
+      - img

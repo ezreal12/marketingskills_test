@@ -1,0 +1,811 @@
+- generic [active] [ref=f234e1]:
+  - generic [ref=f234e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f234e4]
+    - generic [ref=f234e5]:
+      - main [ref=f234e6]:
+        - generic [ref=f234e8]:
+          - generic [ref=f234e10]:
+            - generic [ref=f234e11]:
+              - link "Go to Semrush home" [ref=f234e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f234e13]
+              - navigation [ref=f234e15]:
+                - link "My apps" [ref=f234e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f234e18]: My apps
+                - link "Store" [ref=f234e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f234e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f234e22]:
+              - link "Exploding Topics" [ref=f234e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f234e25]: Exploding Topics
+            - generic [ref=f234e26]:
+              - link "User manual" [ref=f234e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f234e28]:
+                  - img
+                  - generic [ref=f234e29]: User manual
+              - button "Send feedback" [ref=f234e30] [cursor=pointer]:
+                - generic [ref=f234e31]:
+                  - img
+                  - generic [ref=f234e32]: Send feedback
+              - button "Open the app settings menu" [ref=f234e33] [cursor=pointer]:
+                - img [ref=f234e35]
+          - iframe [ref=f234e38]:
+            - generic [ref=f235e81]:
+              - generic [ref=f235e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f235e83]:
+                  - link [ref=f235e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f235e85]
+                  - link "Dashboard" [ref=f235e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f235e105]
+                    - generic [ref=f235e109]: Dashboard
+                  - link "Trend Tracking" [ref=f235e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f235e112]
+                    - generic [ref=f235e120]: Trend Tracking
+                  - link "Trends Database" [ref=f235e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f235e123]
+                    - generic [ref=f235e128]: Trends Database
+                    - img [ref=f235e129]
+                  - link "TikTok Insights BETA" [ref=f235e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f235e133]
+                    - generic [ref=f235e137]: TikTok Insights
+                    - generic [ref=f235e138]: BETA
+                  - link "Trend Analysis" [ref=f235e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f235e141]
+                    - generic [ref=f235e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f235e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f235e148]
+                    - generic [ref=f235e151]: Trending Startups
+                  - link "Trending Products" [ref=f235e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f235e154]
+                    - generic [ref=f235e161]: Trending Products
+                  - link "Meta Trends" [ref=f235e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f235e164]
+                    - generic [ref=f235e168]: Meta Trends
+                  - link "Reports Library" [ref=f235e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f235e171]
+                    - generic [ref=f235e178]: Reports Library
+                  - link "API Access" [ref=f235e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f235e181]
+                    - generic [ref=f235e185]: API Access
+              - generic [ref=f235e186]:
+                - generic [ref=f235e187]:
+                  - link "Database" [ref=f235e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f235e189]: /
+                  - generic [ref=f235e190]: Workplace
+                - generic [ref=f235e191]:
+                  - generic [ref=f235e192]: Workplace Topics
+                  - button "Export Trend Data to CSV" [ref=f235e194] [cursor=pointer]:
+                    - img [ref=f235e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f235e199]:
+                  - generic [ref=f235e200]:
+                    - generic [ref=f235e201]: Sort By
+                    - generic [ref=f235e206] [cursor=pointer]:
+                      - generic [ref=f235e207]: Lowest Volume
+                      - img [ref=f235e208]
+                  - generic [ref=f235e210]:
+                    - generic [ref=f235e211]: Timeframe
+                    - generic [ref=f235e216] [cursor=pointer]:
+                      - generic [ref=f235e217]: 5 years
+                      - img [ref=f235e218]
+                  - generic [ref=f235e220]:
+                    - generic [ref=f235e221]: Growth
+                    - generic [ref=f235e226] [cursor=pointer]:
+                      - generic [ref=f235e227]: regular
+                      - img [ref=f235e228]
+                  - generic [ref=f235e230]:
+                    - generic [ref=f235e231]: Type
+                    - generic [ref=f235e236] [cursor=pointer]:
+                      - generic [ref=f235e237]: non-brands
+                      - img [ref=f235e238]
+                  - generic [ref=f235e240]:
+                    - generic [ref=f235e241]: Volatility
+                    - generic [ref=f235e246] [cursor=pointer]:
+                      - generic [ref=f235e247]: Volatile + Stable
+                      - img [ref=f235e248]
+                - generic [ref=f235e251]:
+                  - link "All in one task management 0-100 Volume +140% Growth Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency. Track Topic" [ref=f235e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/all-in-one-task-management
+                    - link "All in one task management 0-100 Volume +140% Growth Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency. Track Topic" [ref=f235e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/all-in-one-task-management
+                      - generic [ref=f235e255]:
+                        - generic [ref=f235e256]:
+                          - generic [ref=f235e258]: All in one task management
+                          - generic [ref=f235e261]:
+                            - generic [ref=f235e262]:
+                              - generic [ref=f235e263]: 0-100
+                              - generic [ref=f235e264]: Volume
+                            - generic [ref=f235e265]:
+                              - generic [ref=f235e266]: +140%
+                              - generic [ref=f235e267]: Growth
+                        - generic [ref=f235e271]:
+                          - generic [ref=f235e272]: Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency.
+                          - generic [ref=f235e276]: Track Topic
+                  - link "Engage your team 20 Volume +213% Growth Tools or platforms aimed at enhancing employee engagement within organizations. These solutions often include features such as performance reviews, feedback systems, goal setting, and employee recognition to foster a more motivated and productive workforce. They are primarily targeted at HR professionals and managers seeking to improve team morale and overall organizational performance. Track Topic" [ref=f235e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/engage-your-team
+                    - link "Engage your team 20 Volume +213% Growth Tools or platforms aimed at enhancing employee engagement within organizations. These solutions often include features such as performance reviews, feedback systems, goal setting, and employee recognition to foster a more motivated and productive workforce. They are primarily targeted at HR professionals and managers seeking to improve team morale and overall organizational performance. Track Topic" [ref=f235e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/engage-your-team
+                      - generic [ref=f235e280]:
+                        - generic [ref=f235e281]:
+                          - generic [ref=f235e283]: Engage your team
+                          - generic [ref=f235e286]:
+                            - generic [ref=f235e287]:
+                              - generic [ref=f235e288]: "20"
+                              - generic [ref=f235e289]: Volume
+                            - generic [ref=f235e290]:
+                              - generic [ref=f235e291]: +213%
+                              - generic [ref=f235e292]: Growth
+                        - generic [ref=f235e296]:
+                          - generic [ref=f235e297]: Tools or platforms aimed at enhancing employee engagement within organizations. These solutions often include features such as performance reviews, feedback systems, goal setting, and employee recognition to foster a more motivated and productive workforce. They are primarily targeted at HR professionals and managers seeking to improve team morale and overall organizational performance.
+                          - generic [ref=f235e301]: Track Topic
+                  - link "Acrylic magnetic calendar 90 Volume +800% Growth Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders. Track Topic" [ref=f235e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/acrylic-magnetic-calendar
+                    - link "Acrylic magnetic calendar 90 Volume +800% Growth Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders. Track Topic" [ref=f235e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/acrylic-magnetic-calendar
+                      - generic [ref=f235e305]:
+                        - generic [ref=f235e306]:
+                          - generic [ref=f235e308]: Acrylic magnetic calendar
+                          - generic [ref=f235e311]:
+                            - generic [ref=f235e312]:
+                              - generic [ref=f235e313]: "90"
+                              - generic [ref=f235e314]: Volume
+                            - generic [ref=f235e315]:
+                              - generic [ref=f235e316]: +800%
+                              - generic [ref=f235e317]: Growth
+                        - generic [ref=f235e321]:
+                          - generic [ref=f235e322]: Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders.
+                          - generic [ref=f235e326]: Track Topic
+                  - link "Income inequity 110 Volume +1200% Growth Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development. Track Topic" [ref=f235e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/income-inequity
+                    - link "Income inequity 110 Volume +1200% Growth Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development. Track Topic" [ref=f235e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/income-inequity
+                      - generic [ref=f235e330]:
+                        - generic [ref=f235e331]:
+                          - generic [ref=f235e333]: Income inequity
+                          - generic [ref=f235e336]:
+                            - generic [ref=f235e337]:
+                              - generic [ref=f235e338]: "110"
+                              - generic [ref=f235e339]: Volume
+                            - generic [ref=f235e340]:
+                              - generic [ref=f235e341]: +1200%
+                              - generic [ref=f235e342]: Growth
+                        - generic [ref=f235e346]:
+                          - generic [ref=f235e347]: Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development.
+                          - generic [ref=f235e351]: Track Topic
+                  - link "Smart Standing Desk 260 Volume +1900% Growth A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture. Track Topic" [ref=f235e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smart-standing-desk
+                    - link "Smart Standing Desk 260 Volume +1900% Growth A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture. Track Topic" [ref=f235e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-standing-desk
+                      - generic [ref=f235e355]:
+                        - generic [ref=f235e356]:
+                          - generic [ref=f235e358]: Smart Standing Desk
+                          - generic [ref=f235e361]:
+                            - generic [ref=f235e362]:
+                              - generic [ref=f235e363]: "260"
+                              - generic [ref=f235e364]: Volume
+                            - generic [ref=f235e365]:
+                              - generic [ref=f235e366]: +1900%
+                              - generic [ref=f235e367]: Growth
+                        - generic [ref=f235e371]:
+                          - generic [ref=f235e372]: A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture.
+                          - generic [ref=f235e376]: Track Topic
+                  - link "Hybrid event platform 390 Volume +586% Growth A tool designed to facilitate events that combine both in-person and virtual components. These platforms enable organizers to create engaging and inclusive experiences for attendees, regardless of their physical location, by offering features such as live streaming, virtual networking, interactive sessions, and analytics to measure engagement. Hybrid event platforms are particularly beneficial for event organizers looking to expand their reach and provide flexible participation options for a diverse audience. Track Topic" [ref=f235e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hybrid-event-platform
+                    - link "Hybrid event platform 390 Volume +586% Growth A tool designed to facilitate events that combine both in-person and virtual components. These platforms enable organizers to create engaging and inclusive experiences for attendees, regardless of their physical location, by offering features such as live streaming, virtual networking, interactive sessions, and analytics to measure engagement. Hybrid event platforms are particularly beneficial for event organizers looking to expand their reach and provide flexible participation options for a diverse audience. Track Topic" [ref=f235e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hybrid-event-platform
+                      - generic [ref=f235e380]:
+                        - generic [ref=f235e381]:
+                          - generic [ref=f235e383]: Hybrid event platform
+                          - generic [ref=f235e386]:
+                            - generic [ref=f235e387]:
+                              - generic [ref=f235e388]: "390"
+                              - generic [ref=f235e389]: Volume
+                            - generic [ref=f235e390]:
+                              - generic [ref=f235e391]: +586%
+                              - generic [ref=f235e392]: Growth
+                        - generic [ref=f235e396]:
+                          - generic [ref=f235e397]: A tool designed to facilitate events that combine both in-person and virtual components. These platforms enable organizers to create engaging and inclusive experiences for attendees, regardless of their physical location, by offering features such as live streaming, virtual networking, interactive sessions, and analytics to measure engagement. Hybrid event platforms are particularly beneficial for event organizers looking to expand their reach and provide flexible participation options for a diverse audience.
+                          - generic [ref=f235e401]: Track Topic
+                  - link "Ergonomic mug 480 Volume +2800% Growth A drinking vessel designed to fit the natural curve of the hand, providing enhanced comfort and grip. This design reduces strain on the hand and minimizes the risk of slips and accidental spills, making it easier and more comfortable to hold. Ergonomic mugs are particularly beneficial for individuals who experience hand fatigue or have conditions such as arthritis, as well as anyone seeking a more comfortable drinking experience. Track Topic" [ref=f235e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ergonomic-mug
+                    - link "Ergonomic mug 480 Volume +2800% Growth A drinking vessel designed to fit the natural curve of the hand, providing enhanced comfort and grip. This design reduces strain on the hand and minimizes the risk of slips and accidental spills, making it easier and more comfortable to hold. Ergonomic mugs are particularly beneficial for individuals who experience hand fatigue or have conditions such as arthritis, as well as anyone seeking a more comfortable drinking experience. Track Topic" [ref=f235e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ergonomic-mug
+                      - generic [ref=f235e405]:
+                        - generic [ref=f235e406]:
+                          - generic [ref=f235e408]: Ergonomic mug
+                          - generic [ref=f235e411]:
+                            - generic [ref=f235e412]:
+                              - generic [ref=f235e413]: "480"
+                              - generic [ref=f235e414]: Volume
+                            - generic [ref=f235e415]:
+                              - generic [ref=f235e416]: +2800%
+                              - generic [ref=f235e417]: Growth
+                        - generic [ref=f235e421]:
+                          - generic [ref=f235e422]: A drinking vessel designed to fit the natural curve of the hand, providing enhanced comfort and grip. This design reduces strain on the hand and minimizes the risk of slips and accidental spills, making it easier and more comfortable to hold. Ergonomic mugs are particularly beneficial for individuals who experience hand fatigue or have conditions such as arthritis, as well as anyone seeking a more comfortable drinking experience.
+                          - generic [ref=f235e426]: Track Topic
+                  - link "Digital nomad insurance 590 Volume +5000% Growth Travel medical insurance tailored for individuals who frequently travel and work remotely from various global locations. This insurance offers coverage for medical expenses, emergencies, and other travel-related incidents while the insured is outside their home country, providing peace of mind and financial protection. Digital nomad insurance is particularly beneficial for remote workers, freelancers, and entrepreneurs who lead a location-independent lifestyle. Track Topic" [ref=f235e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/digital-nomad-insurance
+                    - link "Digital nomad insurance 590 Volume +5000% Growth Travel medical insurance tailored for individuals who frequently travel and work remotely from various global locations. This insurance offers coverage for medical expenses, emergencies, and other travel-related incidents while the insured is outside their home country, providing peace of mind and financial protection. Digital nomad insurance is particularly beneficial for remote workers, freelancers, and entrepreneurs who lead a location-independent lifestyle. Track Topic" [ref=f235e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/digital-nomad-insurance
+                      - generic [ref=f235e430]:
+                        - generic [ref=f235e431]:
+                          - generic [ref=f235e433]: Digital nomad insurance
+                          - generic [ref=f235e436]:
+                            - generic [ref=f235e437]:
+                              - generic [ref=f235e438]: "590"
+                              - generic [ref=f235e439]: Volume
+                            - generic [ref=f235e440]:
+                              - generic [ref=f235e441]: +5000%
+                              - generic [ref=f235e442]: Growth
+                        - generic [ref=f235e446]:
+                          - generic [ref=f235e447]: Travel medical insurance tailored for individuals who frequently travel and work remotely from various global locations. This insurance offers coverage for medical expenses, emergencies, and other travel-related incidents while the insured is outside their home country, providing peace of mind and financial protection. Digital nomad insurance is particularly beneficial for remote workers, freelancers, and entrepreneurs who lead a location-independent lifestyle.
+                          - generic [ref=f235e451]: Track Topic
+                  - link "Dual laptop screen extender 720 Volume +4100% Growth A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management. Track Topic" [ref=f235e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dual-laptop-screen-extender-y7vW3kKX
+                    - link "Dual laptop screen extender 720 Volume +4100% Growth A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management. Track Topic" [ref=f235e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dual-laptop-screen-extender-y7vW3kKX
+                      - generic [ref=f235e455]:
+                        - generic [ref=f235e456]:
+                          - generic [ref=f235e458]: Dual laptop screen extender
+                          - generic [ref=f235e461]:
+                            - generic [ref=f235e462]:
+                              - generic [ref=f235e463]: "720"
+                              - generic [ref=f235e464]: Volume
+                            - generic [ref=f235e465]:
+                              - generic [ref=f235e466]: +4100%
+                              - generic [ref=f235e467]: Growth
+                        - generic [ref=f235e471]:
+                          - generic [ref=f235e472]: A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management.
+                          - generic [ref=f235e476]: Track Topic
+                  - link "Early wage access 720 Volume +300% Growth Financial service that allows employees to access a portion of their earned wages before their regular payday. It helps employees manage cash flow and avoid high-interest debt options, typically without charging interest but may include a small transaction fee. EWA services are often integrated with payroll systems and may include additional financial wellness tools, primarily benefiting employees who need immediate access to their earnings for financial stability. Track Topic" [ref=f235e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/early-wage-access-1
+                    - link "Early wage access 720 Volume +300% Growth Financial service that allows employees to access a portion of their earned wages before their regular payday. It helps employees manage cash flow and avoid high-interest debt options, typically without charging interest but may include a small transaction fee. EWA services are often integrated with payroll systems and may include additional financial wellness tools, primarily benefiting employees who need immediate access to their earnings for financial stability. Track Topic" [ref=f235e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/early-wage-access-1
+                      - generic [ref=f235e480]:
+                        - generic [ref=f235e481]:
+                          - generic [ref=f235e483]: Early wage access
+                          - generic [ref=f235e486]:
+                            - generic [ref=f235e487]:
+                              - generic [ref=f235e488]: "720"
+                              - generic [ref=f235e489]: Volume
+                            - generic [ref=f235e490]:
+                              - generic [ref=f235e491]: +300%
+                              - generic [ref=f235e492]: Growth
+                        - generic [ref=f235e496]:
+                          - generic [ref=f235e497]: Financial service that allows employees to access a portion of their earned wages before their regular payday. It helps employees manage cash flow and avoid high-interest debt options, typically without charging interest but may include a small transaction fee. EWA services are often integrated with payroll systems and may include additional financial wellness tools, primarily benefiting employees who need immediate access to their earnings for financial stability.
+                          - generic [ref=f235e501]: Track Topic
+                  - link "Keyboard cleaning gel 720 Volume +525% Growth Sticky, malleable substance used to clean keyboards and other electronic devices. It works by pressing the gel against the keyboard surface and then pulling it up slowly, which allows it to pick up dust, debris, and other particles from the surface and crevices. This product is particularly useful for individuals who want to maintain the cleanliness and functionality of their electronic devices without using liquid cleaners. Track Topic" [ref=f235e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/keyboard-cleaning-gel
+                    - link "Keyboard cleaning gel 720 Volume +525% Growth Sticky, malleable substance used to clean keyboards and other electronic devices. It works by pressing the gel against the keyboard surface and then pulling it up slowly, which allows it to pick up dust, debris, and other particles from the surface and crevices. This product is particularly useful for individuals who want to maintain the cleanliness and functionality of their electronic devices without using liquid cleaners. Track Topic" [ref=f235e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/keyboard-cleaning-gel
+                      - generic [ref=f235e505]:
+                        - generic [ref=f235e506]:
+                          - generic [ref=f235e508]: Keyboard cleaning gel
+                          - generic [ref=f235e511]:
+                            - generic [ref=f235e512]:
+                              - generic [ref=f235e513]: "720"
+                              - generic [ref=f235e514]: Volume
+                            - generic [ref=f235e515]:
+                              - generic [ref=f235e516]: +525%
+                              - generic [ref=f235e517]: Growth
+                        - generic [ref=f235e521]:
+                          - generic [ref=f235e522]: Sticky, malleable substance used to clean keyboards and other electronic devices. It works by pressing the gel against the keyboard surface and then pulling it up slowly, which allows it to pick up dust, debris, and other particles from the surface and crevices. This product is particularly useful for individuals who want to maintain the cleanliness and functionality of their electronic devices without using liquid cleaners.
+                          - generic [ref=f235e526]: Track Topic
+                  - link "Monitor memo board 1K Volume +1500% Growth An innovative tool designed to help keep your workspace organized and clutter-free by attaching to your computer monitor. It provides a convenient space for quick note-taking and often includes features like a built-in phone stand and a dry-erase marker, making it easy to jot down and erase notes as needed. This tool is ideal for individuals who want to maintain a tidy desk while ensuring that important reminders and ideas are always within view. Track Topic" [ref=f235e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/monitor-memo-board
+                    - link "Monitor memo board 1K Volume +1500% Growth An innovative tool designed to help keep your workspace organized and clutter-free by attaching to your computer monitor. It provides a convenient space for quick note-taking and often includes features like a built-in phone stand and a dry-erase marker, making it easy to jot down and erase notes as needed. This tool is ideal for individuals who want to maintain a tidy desk while ensuring that important reminders and ideas are always within view. Track Topic" [ref=f235e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/monitor-memo-board
+                      - generic [ref=f235e530]:
+                        - generic [ref=f235e531]:
+                          - generic [ref=f235e533]: Monitor memo board
+                          - generic [ref=f235e536]:
+                            - generic [ref=f235e537]:
+                              - generic [ref=f235e538]: 1K
+                              - generic [ref=f235e539]: Volume
+                            - generic [ref=f235e540]:
+                              - generic [ref=f235e541]: +1500%
+                              - generic [ref=f235e542]: Growth
+                        - generic [ref=f235e546]:
+                          - generic [ref=f235e547]: An innovative tool designed to help keep your workspace organized and clutter-free by attaching to your computer monitor. It provides a convenient space for quick note-taking and often includes features like a built-in phone stand and a dry-erase marker, making it easy to jot down and erase notes as needed. This tool is ideal for individuals who want to maintain a tidy desk while ensuring that important reminders and ideas are always within view.
+                          - generic [ref=f235e551]: Track Topic
+                  - link "Social wellness club 1K Volume +7000% Growth A wellness-focused workspace and social club located in Austin, Texas, designed for individuals seeking to enhance their well-being while working and socializing. It offers a range of amenities such as a functional gym, yoga and fitness classes, saunas, cold plunges, red light therapy, a coworking space, and an in-house cafe, all aimed at promoting health as a foundation for daily life. The club primarily caters to health-conscious individuals who value a balanced lifestyle and seek a community-oriented environment for work and recovery. Track Topic" [ref=f235e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/social-wellness-club-AC99rpZn
+                    - link "Social wellness club 1K Volume +7000% Growth A wellness-focused workspace and social club located in Austin, Texas, designed for individuals seeking to enhance their well-being while working and socializing. It offers a range of amenities such as a functional gym, yoga and fitness classes, saunas, cold plunges, red light therapy, a coworking space, and an in-house cafe, all aimed at promoting health as a foundation for daily life. The club primarily caters to health-conscious individuals who value a balanced lifestyle and seek a community-oriented environment for work and recovery. Track Topic" [ref=f235e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/social-wellness-club-AC99rpZn
+                      - generic [ref=f235e555]:
+                        - generic [ref=f235e556]:
+                          - generic [ref=f235e558]: Social wellness club
+                          - generic [ref=f235e561]:
+                            - generic [ref=f235e562]:
+                              - generic [ref=f235e563]: 1K
+                              - generic [ref=f235e564]: Volume
+                            - generic [ref=f235e565]:
+                              - generic [ref=f235e566]: +7000%
+                              - generic [ref=f235e567]: Growth
+                        - generic [ref=f235e571]:
+                          - generic [ref=f235e572]: A wellness-focused workspace and social club located in Austin, Texas, designed for individuals seeking to enhance their well-being while working and socializing. It offers a range of amenities such as a functional gym, yoga and fitness classes, saunas, cold plunges, red light therapy, a coworking space, and an in-house cafe, all aimed at promoting health as a foundation for daily life. The club primarily caters to health-conscious individuals who value a balanced lifestyle and seek a community-oriented environment for work and recovery.
+                          - generic [ref=f235e576]: Track Topic
+                  - link "Bossware 1.3K Volume +4200% Growth Software installed by employers on employees' devices to track productivity and monitor performance. It differentiates itself by providing detailed insights into employees' activities, often including keystroke logging, screen capturing, and application usage tracking, aiming to ensure efficient work practices. Bossware is primarily targeted at employers and managers seeking to enhance oversight and productivity within their teams. Track Topic" [ref=f235e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bossware
+                    - link "Bossware 1.3K Volume +4200% Growth Software installed by employers on employees' devices to track productivity and monitor performance. It differentiates itself by providing detailed insights into employees' activities, often including keystroke logging, screen capturing, and application usage tracking, aiming to ensure efficient work practices. Bossware is primarily targeted at employers and managers seeking to enhance oversight and productivity within their teams. Track Topic" [ref=f235e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bossware
+                      - generic [ref=f235e580]:
+                        - generic [ref=f235e581]:
+                          - generic [ref=f235e583]: Bossware
+                          - generic [ref=f235e586]:
+                            - generic [ref=f235e587]:
+                              - generic [ref=f235e588]: 1.3K
+                              - generic [ref=f235e589]: Volume
+                            - generic [ref=f235e590]:
+                              - generic [ref=f235e591]: +4200%
+                              - generic [ref=f235e592]: Growth
+                        - generic [ref=f235e596]:
+                          - generic [ref=f235e597]: Software installed by employers on employees' devices to track productivity and monitor performance. It differentiates itself by providing detailed insights into employees' activities, often including keystroke logging, screen capturing, and application usage tracking, aiming to ensure efficient work practices. Bossware is primarily targeted at employers and managers seeking to enhance oversight and productivity within their teams.
+                          - generic [ref=f235e601]: Track Topic
+                  - link "Knowledge culture 1.9K Volume +292% Growth Knowledge culture encompasses the various methods by which individuals acquire, store, and utilize knowledge, including through experience, thinking, and reading. It emphasizes the importance of knowledge sharing and management within organizations and societies to foster innovation and informed decision-making. This concept is particularly relevant to educators, researchers, and professionals in knowledge-intensive industries who seek to optimize the use and dissemination of information. Track Topic" [ref=f235e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/knowledge-culture
+                    - link "Knowledge culture 1.9K Volume +292% Growth Knowledge culture encompasses the various methods by which individuals acquire, store, and utilize knowledge, including through experience, thinking, and reading. It emphasizes the importance of knowledge sharing and management within organizations and societies to foster innovation and informed decision-making. This concept is particularly relevant to educators, researchers, and professionals in knowledge-intensive industries who seek to optimize the use and dissemination of information. Track Topic" [ref=f235e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/knowledge-culture
+                      - generic [ref=f235e605]:
+                        - generic [ref=f235e606]:
+                          - generic [ref=f235e608]: Knowledge culture
+                          - generic [ref=f235e611]:
+                            - generic [ref=f235e612]:
+                              - generic [ref=f235e613]: 1.9K
+                              - generic [ref=f235e614]: Volume
+                            - generic [ref=f235e615]:
+                              - generic [ref=f235e616]: +292%
+                              - generic [ref=f235e617]: Growth
+                        - generic [ref=f235e621]:
+                          - generic [ref=f235e622]: Knowledge culture encompasses the various methods by which individuals acquire, store, and utilize knowledge, including through experience, thinking, and reading. It emphasizes the importance of knowledge sharing and management within organizations and societies to foster innovation and informed decision-making. This concept is particularly relevant to educators, researchers, and professionals in knowledge-intensive industries who seek to optimize the use and dissemination of information.
+                          - generic [ref=f235e626]: Track Topic
+                  - link "Unlimited vacation 1.9K Volume +18% Growth A policy where employees do not have a fixed number of paid days off per year, allowing them to request time off as needed. This approach offers unstructured freedom and flexibility, enabling employees to take time off based on their personal needs and work commitments, subject to managerial approval. Unlimited vacation policies are particularly appealing to employees seeking a better work-life balance and companies aiming to attract top talent by offering more flexible benefits. Track Topic" [ref=f235e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/unlimited-vacation
+                    - link "Unlimited vacation 1.9K Volume +18% Growth A policy where employees do not have a fixed number of paid days off per year, allowing them to request time off as needed. This approach offers unstructured freedom and flexibility, enabling employees to take time off based on their personal needs and work commitments, subject to managerial approval. Unlimited vacation policies are particularly appealing to employees seeking a better work-life balance and companies aiming to attract top talent by offering more flexible benefits. Track Topic" [ref=f235e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/unlimited-vacation
+                      - generic [ref=f235e630]:
+                        - generic [ref=f235e631]:
+                          - generic [ref=f235e633]: Unlimited vacation
+                          - generic [ref=f235e636]:
+                            - generic [ref=f235e637]:
+                              - generic [ref=f235e638]: 1.9K
+                              - generic [ref=f235e639]: Volume
+                            - generic [ref=f235e640]:
+                              - generic [ref=f235e641]: +18%
+                              - generic [ref=f235e642]: Growth
+                        - generic [ref=f235e646]:
+                          - generic [ref=f235e647]: A policy where employees do not have a fixed number of paid days off per year, allowing them to request time off as needed. This approach offers unstructured freedom and flexibility, enabling employees to take time off based on their personal needs and work commitments, subject to managerial approval. Unlimited vacation policies are particularly appealing to employees seeking a better work-life balance and companies aiming to attract top talent by offering more flexible benefits.
+                          - generic [ref=f235e651]: Track Topic
+                  - link "AI Recruitment Tools 2.4K Volume +5800% Growth AI recruitment tools are software applications that leverage artificial intelligence to streamline and optimize the hiring process. These tools offer features such as automated resume screening, candidate matching, and predictive analytics, helping recruiters identify the best-fit candidates efficiently. AI recruitment tools are primarily targeted at HR professionals and companies looking to enhance their recruitment strategies through technology-driven solutions. Track Topic" [ref=f235e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-recruitment-tools
+                    - link "AI Recruitment Tools 2.4K Volume +5800% Growth AI recruitment tools are software applications that leverage artificial intelligence to streamline and optimize the hiring process. These tools offer features such as automated resume screening, candidate matching, and predictive analytics, helping recruiters identify the best-fit candidates efficiently. AI recruitment tools are primarily targeted at HR professionals and companies looking to enhance their recruitment strategies through technology-driven solutions. Track Topic" [ref=f235e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-recruitment-tools
+                      - generic [ref=f235e655]:
+                        - generic [ref=f235e656]:
+                          - generic [ref=f235e658]: AI Recruitment Tools
+                          - generic [ref=f235e661]:
+                            - generic [ref=f235e662]:
+                              - generic [ref=f235e663]: 2.4K
+                              - generic [ref=f235e664]: Volume
+                            - generic [ref=f235e665]:
+                              - generic [ref=f235e666]: +5800%
+                              - generic [ref=f235e667]: Growth
+                        - generic [ref=f235e671]:
+                          - generic [ref=f235e672]: AI recruitment tools are software applications that leverage artificial intelligence to streamline and optimize the hiring process. These tools offer features such as automated resume screening, candidate matching, and predictive analytics, helping recruiters identify the best-fit candidates efficiently. AI recruitment tools are primarily targeted at HR professionals and companies looking to enhance their recruitment strategies through technology-driven solutions.
+                          - generic [ref=f235e676]: Track Topic
+                  - link "Overemployed 3.6K Volume +5000% Growth The term refers to individuals who hold multiple jobs simultaneously, often leveraging remote work opportunities to maximize their income. This trend has gained attention, especially with the rise of remote work, allowing people to manage more than one job without the need to be physically present in multiple locations. The overemployed trend primarily benefits individuals seeking to increase their income and diversify their professional experience. Track Topic" [ref=f235e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/overemployed
+                    - link "Overemployed 3.6K Volume +5000% Growth The term refers to individuals who hold multiple jobs simultaneously, often leveraging remote work opportunities to maximize their income. This trend has gained attention, especially with the rise of remote work, allowing people to manage more than one job without the need to be physically present in multiple locations. The overemployed trend primarily benefits individuals seeking to increase their income and diversify their professional experience. Track Topic" [ref=f235e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/overemployed
+                      - generic [ref=f235e680]:
+                        - generic [ref=f235e681]:
+                          - generic [ref=f235e683]: Overemployed
+                          - generic [ref=f235e686]:
+                            - generic [ref=f235e687]:
+                              - generic [ref=f235e688]: 3.6K
+                              - generic [ref=f235e689]: Volume
+                            - generic [ref=f235e690]:
+                              - generic [ref=f235e691]: +5000%
+                              - generic [ref=f235e692]: Growth
+                        - generic [ref=f235e696]:
+                          - generic [ref=f235e697]: The term refers to individuals who hold multiple jobs simultaneously, often leveraging remote work opportunities to maximize their income. This trend has gained attention, especially with the rise of remote work, allowing people to manage more than one job without the need to be physically present in multiple locations. The overemployed trend primarily benefits individuals seeking to increase their income and diversify their professional experience.
+                          - generic [ref=f235e701]: Track Topic
+                  - link "Ai meeting assistant 4.4K Volume +4100% Growth Tools designed to enhance productivity and collaboration in meetings by automating various tasks. They offer features such as automated planning and scheduling, recording and transcription, note-taking, real-time insights, and storage and retrieval of meeting data, which streamline the meeting process. AI meeting assistants are particularly beneficial for professionals and teams looking to improve the efficiency and effectiveness of their meetings. Track Topic" [ref=f235e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-meeting-assistant
+                    - link "Ai meeting assistant 4.4K Volume +4100% Growth Tools designed to enhance productivity and collaboration in meetings by automating various tasks. They offer features such as automated planning and scheduling, recording and transcription, note-taking, real-time insights, and storage and retrieval of meeting data, which streamline the meeting process. AI meeting assistants are particularly beneficial for professionals and teams looking to improve the efficiency and effectiveness of their meetings. Track Topic" [ref=f235e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-meeting-assistant
+                      - generic [ref=f235e705]:
+                        - generic [ref=f235e706]:
+                          - generic [ref=f235e708]: Ai meeting assistant
+                          - generic [ref=f235e711]:
+                            - generic [ref=f235e712]:
+                              - generic [ref=f235e713]: 4.4K
+                              - generic [ref=f235e714]: Volume
+                            - generic [ref=f235e715]:
+                              - generic [ref=f235e716]: +4100%
+                              - generic [ref=f235e717]: Growth
+                        - generic [ref=f235e721]:
+                          - generic [ref=f235e722]: Tools designed to enhance productivity and collaboration in meetings by automating various tasks. They offer features such as automated planning and scheduling, recording and transcription, note-taking, real-time insights, and storage and retrieval of meeting data, which streamline the meeting process. AI meeting assistants are particularly beneficial for professionals and teams looking to improve the efficiency and effectiveness of their meetings.
+                          - generic [ref=f235e726]: Track Topic
+                  - link "Team Bonding 6.6K Volume +167% Growth Activities and events designed to help employees get to know each other better, interact more, and build trust. These activities aim to enhance social relations, define roles within teams, and often involve collaborative tasks, thereby improving overall team performance and cohesion. Team bonding is particularly beneficial for organizations looking to foster a positive work environment and improve employee morale and productivity. Track Topic" [ref=f235e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/team-bonding
+                    - link "Team Bonding 6.6K Volume +167% Growth Activities and events designed to help employees get to know each other better, interact more, and build trust. These activities aim to enhance social relations, define roles within teams, and often involve collaborative tasks, thereby improving overall team performance and cohesion. Team bonding is particularly beneficial for organizations looking to foster a positive work environment and improve employee morale and productivity. Track Topic" [ref=f235e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/team-bonding
+                      - generic [ref=f235e730]:
+                        - generic [ref=f235e731]:
+                          - generic [ref=f235e733]: Team Bonding
+                          - generic [ref=f235e736]:
+                            - generic [ref=f235e737]:
+                              - generic [ref=f235e738]: 6.6K
+                              - generic [ref=f235e739]: Volume
+                            - generic [ref=f235e740]:
+                              - generic [ref=f235e741]: +167%
+                              - generic [ref=f235e742]: Growth
+                        - generic [ref=f235e746]:
+                          - generic [ref=f235e747]: Activities and events designed to help employees get to know each other better, interact more, and build trust. These activities aim to enhance social relations, define roles within teams, and often involve collaborative tasks, thereby improving overall team performance and cohesion. Team bonding is particularly beneficial for organizations looking to foster a positive work environment and improve employee morale and productivity.
+                          - generic [ref=f235e751]: Track Topic
+                  - link "Nurse burn out 8.1K Volume +184% Growth Nurse burnout is a state of intense mental, emotional, and physical exhaustion resulting from continuous work-related stressors. It is often caused by long shifts, the pressure to make quick decisions, and caring for patients with poor outcomes, leading to decreased job performance and increased absenteeism. This condition primarily affects nurses and healthcare professionals, potentially leading to a higher likelihood of leaving the profession. Track Topic" [ref=f235e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nurse-burn-out
+                    - link "Nurse burn out 8.1K Volume +184% Growth Nurse burnout is a state of intense mental, emotional, and physical exhaustion resulting from continuous work-related stressors. It is often caused by long shifts, the pressure to make quick decisions, and caring for patients with poor outcomes, leading to decreased job performance and increased absenteeism. This condition primarily affects nurses and healthcare professionals, potentially leading to a higher likelihood of leaving the profession. Track Topic" [ref=f235e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nurse-burn-out
+                      - generic [ref=f235e755]:
+                        - generic [ref=f235e756]:
+                          - generic [ref=f235e758]: Nurse burn out
+                          - generic [ref=f235e761]:
+                            - generic [ref=f235e762]:
+                              - generic [ref=f235e763]: 8.1K
+                              - generic [ref=f235e764]: Volume
+                            - generic [ref=f235e765]:
+                              - generic [ref=f235e766]: +184%
+                              - generic [ref=f235e767]: Growth
+                        - generic [ref=f235e771]:
+                          - generic [ref=f235e772]: Nurse burnout is a state of intense mental, emotional, and physical exhaustion resulting from continuous work-related stressors. It is often caused by long shifts, the pressure to make quick decisions, and caring for patients with poor outcomes, leading to decreased job performance and increased absenteeism. This condition primarily affects nurses and healthcare professionals, potentially leading to a higher likelihood of leaving the profession.
+                          - generic [ref=f235e776]: Track Topic
+                  - link "Stand-up meeting 8.1K Volume +93% Growth A stand-up meeting is a brief, daily gathering where team members share quick status updates. It aims to keep everyone aligned by discussing what was accomplished the previous day, plans for the current day, and any obstacles faced. This meeting format is particularly beneficial for agile teams and project managers seeking to enhance collaboration and transparency. Track Topic" [ref=f235e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stand-up-meeting
+                    - link "Stand-up meeting 8.1K Volume +93% Growth A stand-up meeting is a brief, daily gathering where team members share quick status updates. It aims to keep everyone aligned by discussing what was accomplished the previous day, plans for the current day, and any obstacles faced. This meeting format is particularly beneficial for agile teams and project managers seeking to enhance collaboration and transparency. Track Topic" [ref=f235e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stand-up-meeting
+                      - generic [ref=f235e780]:
+                        - generic [ref=f235e781]:
+                          - generic [ref=f235e783]: Stand-up meeting
+                          - generic [ref=f235e786]:
+                            - generic [ref=f235e787]:
+                              - generic [ref=f235e788]: 8.1K
+                              - generic [ref=f235e789]: Volume
+                            - generic [ref=f235e790]:
+                              - generic [ref=f235e791]: +93%
+                              - generic [ref=f235e792]: Growth
+                        - generic [ref=f235e796]:
+                          - generic [ref=f235e797]: A stand-up meeting is a brief, daily gathering where team members share quick status updates. It aims to keep everyone aligned by discussing what was accomplished the previous day, plans for the current day, and any obstacles faced. This meeting format is particularly beneficial for agile teams and project managers seeking to enhance collaboration and transparency.
+                          - generic [ref=f235e801]: Track Topic
+                  - link "remote-first 9.9K Volume +4600% Growth A work culture or organizational strategy where remote work is the primary mode of operation. In this model, the default assumption is that employees will work remotely, and the company's policies, tools, and communication methods are designed to support this mode of work, emphasizing flexibility, inclusivity, and performance measurement based on output. This approach primarily benefits employees seeking better work-life balance and companies looking to access a broader talent pool and achieve cost savings. Track Topic" [ref=f235e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/remote-first
+                    - link "remote-first 9.9K Volume +4600% Growth A work culture or organizational strategy where remote work is the primary mode of operation. In this model, the default assumption is that employees will work remotely, and the company's policies, tools, and communication methods are designed to support this mode of work, emphasizing flexibility, inclusivity, and performance measurement based on output. This approach primarily benefits employees seeking better work-life balance and companies looking to access a broader talent pool and achieve cost savings. Track Topic" [ref=f235e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/remote-first
+                      - generic [ref=f235e805]:
+                        - generic [ref=f235e806]:
+                          - generic [ref=f235e808]: remote-first
+                          - generic [ref=f235e811]:
+                            - generic [ref=f235e812]:
+                              - generic [ref=f235e813]: 9.9K
+                              - generic [ref=f235e814]: Volume
+                            - generic [ref=f235e815]:
+                              - generic [ref=f235e816]: +4600%
+                              - generic [ref=f235e817]: Growth
+                        - generic [ref=f235e821]:
+                          - generic [ref=f235e822]: A work culture or organizational strategy where remote work is the primary mode of operation. In this model, the default assumption is that employees will work remotely, and the company's policies, tools, and communication methods are designed to support this mode of work, emphasizing flexibility, inclusivity, and performance measurement based on output. This approach primarily benefits employees seeking better work-life balance and companies looking to access a broader talent pool and achieve cost savings.
+                          - generic [ref=f235e826]: Track Topic
+                  - link "overworking 14.8K Volume +27% Growth Overworking refers to the act of working excessively and beyond one's capacity, often leading to negative physical and mental health outcomes. It can result in burnout, stress, fatigue, and a decrease in overall productivity, driven by high job demands, lack of work-life balance, and sometimes by personal or organizational expectations. Overworking primarily affects employees in high-pressure jobs, individuals with multiple responsibilities, and those in environments with demanding workloads. Track Topic" [ref=f235e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/overworking
+                    - link "overworking 14.8K Volume +27% Growth Overworking refers to the act of working excessively and beyond one's capacity, often leading to negative physical and mental health outcomes. It can result in burnout, stress, fatigue, and a decrease in overall productivity, driven by high job demands, lack of work-life balance, and sometimes by personal or organizational expectations. Overworking primarily affects employees in high-pressure jobs, individuals with multiple responsibilities, and those in environments with demanding workloads. Track Topic" [ref=f235e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/overworking
+                      - generic [ref=f235e830]:
+                        - generic [ref=f235e831]:
+                          - generic [ref=f235e833]: overworking
+                          - generic [ref=f235e836]:
+                            - generic [ref=f235e837]:
+                              - generic [ref=f235e838]: 14.8K
+                              - generic [ref=f235e839]: Volume
+                            - generic [ref=f235e840]:
+                              - generic [ref=f235e841]: +27%
+                              - generic [ref=f235e842]: Growth
+                        - generic [ref=f235e846]:
+                          - generic [ref=f235e847]: Overworking refers to the act of working excessively and beyond one's capacity, often leading to negative physical and mental health outcomes. It can result in burnout, stress, fatigue, and a decrease in overall productivity, driven by high job demands, lack of work-life balance, and sometimes by personal or organizational expectations. Overworking primarily affects employees in high-pressure jobs, individuals with multiple responsibilities, and those in environments with demanding workloads.
+                          - generic [ref=f235e851]: Track Topic
+                  - link "Pace Scheduler 18.1K Volume +54% Growth An affordable, enterprise-level scheduling generator service designed for law enforcement, police, fire, EMS, and other similar services. It offers a simple and reliable solution for creating and managing complex schedules, ensuring that shifts are efficiently allocated and resources are optimally utilized. Pace Scheduler is particularly beneficial for public safety organizations that require robust and dependable scheduling tools to maintain operational effectiveness. Track Topic" [ref=f235e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pace-scheduler
+                    - link "Pace Scheduler 18.1K Volume +54% Growth An affordable, enterprise-level scheduling generator service designed for law enforcement, police, fire, EMS, and other similar services. It offers a simple and reliable solution for creating and managing complex schedules, ensuring that shifts are efficiently allocated and resources are optimally utilized. Pace Scheduler is particularly beneficial for public safety organizations that require robust and dependable scheduling tools to maintain operational effectiveness. Track Topic" [ref=f235e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pace-scheduler
+                      - generic [ref=f235e855]:
+                        - generic [ref=f235e856]:
+                          - generic [ref=f235e858]: Pace Scheduler
+                          - generic [ref=f235e861]:
+                            - generic [ref=f235e862]:
+                              - generic [ref=f235e863]: 18.1K
+                              - generic [ref=f235e864]: Volume
+                            - generic [ref=f235e865]:
+                              - generic [ref=f235e866]: +54%
+                              - generic [ref=f235e867]: Growth
+                        - generic [ref=f235e871]:
+                          - generic [ref=f235e872]: An affordable, enterprise-level scheduling generator service designed for law enforcement, police, fire, EMS, and other similar services. It offers a simple and reliable solution for creating and managing complex schedules, ensuring that shifts are efficiently allocated and resources are optimally utilized. Pace Scheduler is particularly beneficial for public safety organizations that require robust and dependable scheduling tools to maintain operational effectiveness.
+                          - generic [ref=f235e876]: Track Topic
+                  - link "Contingent worker 22.2K Volume +51% Growth Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences. Track Topic" [ref=f235e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/contingent-worker
+                    - link "Contingent worker 22.2K Volume +51% Growth Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences. Track Topic" [ref=f235e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/contingent-worker
+                      - generic [ref=f235e880]:
+                        - generic [ref=f235e881]:
+                          - generic [ref=f235e883]: Contingent worker
+                          - generic [ref=f235e886]:
+                            - generic [ref=f235e887]:
+                              - generic [ref=f235e888]: 22.2K
+                              - generic [ref=f235e889]: Volume
+                            - generic [ref=f235e890]:
+                              - generic [ref=f235e891]: +51%
+                              - generic [ref=f235e892]: Growth
+                        - generic [ref=f235e896]:
+                          - generic [ref=f235e897]: Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences.
+                          - generic [ref=f235e901]: Track Topic
+                  - link "Victim mentality 22.2K Volume +36% Growth Psychological state where an individual consistently perceives themselves as a victim of the negative actions of others, even when evidence to the contrary exists. This mindset can lead to feelings of powerlessness, helplessness, and a tendency to blame external factors for one's problems rather than taking personal responsibility. It primarily affects individuals who struggle with self-esteem and personal accountability, often resulting in a cycle of negativity and dependency. Track Topic" [ref=f235e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/victim-mentality
+                    - link "Victim mentality 22.2K Volume +36% Growth Psychological state where an individual consistently perceives themselves as a victim of the negative actions of others, even when evidence to the contrary exists. This mindset can lead to feelings of powerlessness, helplessness, and a tendency to blame external factors for one's problems rather than taking personal responsibility. It primarily affects individuals who struggle with self-esteem and personal accountability, often resulting in a cycle of negativity and dependency. Track Topic" [ref=f235e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/victim-mentality
+                      - generic [ref=f235e905]:
+                        - generic [ref=f235e906]:
+                          - generic [ref=f235e908]: Victim mentality
+                          - generic [ref=f235e911]:
+                            - generic [ref=f235e912]:
+                              - generic [ref=f235e913]: 22.2K
+                              - generic [ref=f235e914]: Volume
+                            - generic [ref=f235e915]:
+                              - generic [ref=f235e916]: +36%
+                              - generic [ref=f235e917]: Growth
+                        - generic [ref=f235e921]:
+                          - generic [ref=f235e922]: Psychological state where an individual consistently perceives themselves as a victim of the negative actions of others, even when evidence to the contrary exists. This mindset can lead to feelings of powerlessness, helplessness, and a tendency to blame external factors for one's problems rather than taking personal responsibility. It primarily affects individuals who struggle with self-esteem and personal accountability, often resulting in a cycle of negativity and dependency.
+                          - generic [ref=f235e926]: Track Topic
+                  - link "Business ethics 27.1K Volume +153% Growth Principles and standards that guide behavior in the business world. Business ethics involves applying ethical values to business behavior, covering issues such as corporate governance, corporate social responsibility, fair trade practices, employee rights, and environmental sustainability. It is essential for building trust with stakeholders and ensuring long-term success and sustainability for businesses. Track Topic" [ref=f235e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/business-ethics
+                    - link "Business ethics 27.1K Volume +153% Growth Principles and standards that guide behavior in the business world. Business ethics involves applying ethical values to business behavior, covering issues such as corporate governance, corporate social responsibility, fair trade practices, employee rights, and environmental sustainability. It is essential for building trust with stakeholders and ensuring long-term success and sustainability for businesses. Track Topic" [ref=f235e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/business-ethics
+                      - generic [ref=f235e930]:
+                        - generic [ref=f235e931]:
+                          - generic [ref=f235e933]: Business ethics
+                          - generic [ref=f235e936]:
+                            - generic [ref=f235e937]:
+                              - generic [ref=f235e938]: 27.1K
+                              - generic [ref=f235e939]: Volume
+                            - generic [ref=f235e940]:
+                              - generic [ref=f235e941]: +153%
+                              - generic [ref=f235e942]: Growth
+                        - generic [ref=f235e946]:
+                          - generic [ref=f235e947]: Principles and standards that guide behavior in the business world. Business ethics involves applying ethical values to business behavior, covering issues such as corporate governance, corporate social responsibility, fair trade practices, employee rights, and environmental sustainability. It is essential for building trust with stakeholders and ensuring long-term success and sustainability for businesses.
+                          - generic [ref=f235e951]: Track Topic
+                  - link "Microdose mushroom 27.1K Volume +32% Growth Microdosing mushrooms involves consuming very small amounts of psychedelic substances, typically psilocybin, to achieve subtle mental and emotional benefits without experiencing a full psychedelic trip. This practice is believed to enhance creativity, focus, and emotional well-being, although it remains scientifically unproven and unregulated. The target demographic includes individuals seeking alternative mental health treatments and cognitive enhancements, but caution is advised due to potential health risks and legal issues. Track Topic" [ref=f235e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/microdose-mushroom
+                    - link "Microdose mushroom 27.1K Volume +32% Growth Microdosing mushrooms involves consuming very small amounts of psychedelic substances, typically psilocybin, to achieve subtle mental and emotional benefits without experiencing a full psychedelic trip. This practice is believed to enhance creativity, focus, and emotional well-being, although it remains scientifically unproven and unregulated. The target demographic includes individuals seeking alternative mental health treatments and cognitive enhancements, but caution is advised due to potential health risks and legal issues. Track Topic" [ref=f235e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/microdose-mushroom
+                      - generic [ref=f235e955]:
+                        - generic [ref=f235e956]:
+                          - generic [ref=f235e958]: Microdose mushroom
+                          - generic [ref=f235e961]:
+                            - generic [ref=f235e962]:
+                              - generic [ref=f235e963]: 27.1K
+                              - generic [ref=f235e964]: Volume
+                            - generic [ref=f235e965]:
+                              - generic [ref=f235e966]: +32%
+                              - generic [ref=f235e967]: Growth
+                        - generic [ref=f235e971]:
+                          - generic [ref=f235e972]: Microdosing mushrooms involves consuming very small amounts of psychedelic substances, typically psilocybin, to achieve subtle mental and emotional benefits without experiencing a full psychedelic trip. This practice is believed to enhance creativity, focus, and emotional well-being, although it remains scientifically unproven and unregulated. The target demographic includes individuals seeking alternative mental health treatments and cognitive enhancements, but caution is advised due to potential health risks and legal issues.
+                          - generic [ref=f235e976]: Track Topic
+                  - link "Narcissistic abuse 27.1K Volume +6% Growth Narcissistic abuse refers to the emotional, psychological, and sometimes physical abuse inflicted by someone with narcissistic traits or Narcissistic Personality Disorder (NPD). This type of abuse often involves manipulation, gaslighting, lack of empathy, and control tactics, leading to significant psychological harm to the victim. It primarily affects individuals in close relationships with the abuser, such as romantic partners, family members, or colleagues. Track Topic" [ref=f235e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/narcissistic-abuse
+                    - link "Narcissistic abuse 27.1K Volume +6% Growth Narcissistic abuse refers to the emotional, psychological, and sometimes physical abuse inflicted by someone with narcissistic traits or Narcissistic Personality Disorder (NPD). This type of abuse often involves manipulation, gaslighting, lack of empathy, and control tactics, leading to significant psychological harm to the victim. It primarily affects individuals in close relationships with the abuser, such as romantic partners, family members, or colleagues. Track Topic" [ref=f235e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/narcissistic-abuse
+                      - generic [ref=f235e980]:
+                        - generic [ref=f235e981]:
+                          - generic [ref=f235e983]: Narcissistic abuse
+                          - generic [ref=f235e986]:
+                            - generic [ref=f235e987]:
+                              - generic [ref=f235e988]: 27.1K
+                              - generic [ref=f235e989]: Volume
+                            - generic [ref=f235e990]:
+                              - generic [ref=f235e991]: +6%
+                              - generic [ref=f235e992]: Growth
+                        - generic [ref=f235e996]:
+                          - generic [ref=f235e997]: Narcissistic abuse refers to the emotional, psychological, and sometimes physical abuse inflicted by someone with narcissistic traits or Narcissistic Personality Disorder (NPD). This type of abuse often involves manipulation, gaslighting, lack of empathy, and control tactics, leading to significant psychological harm to the victim. It primarily affects individuals in close relationships with the abuser, such as romantic partners, family members, or colleagues.
+                          - generic [ref=f235e1001]: Track Topic
+                - generic [ref=f235e1003]:
+                  - generic [ref=f235e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f235e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link [ref=f235e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f235e1007]
+              - contentinfo [ref=f235e1009]:
+                - paragraph [ref=f235e1010]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f234e39]:
+          - list "유용한 링크" [ref=f234e41]:
+            - listitem [ref=f234e42]:
+              - link "쿠키 설정" [ref=f234e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f234e44]:
+              - link "법률 정보" [ref=f234e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f234e46]:
+              - link "문의하기" [ref=f234e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f234e48] [cursor=pointer]
+        - contentinfo [ref=f234e53]:
+          - generic [ref=f234e54]:
+            - generic [ref=f234e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f234e56]
+              - paragraph [ref=f234e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f234e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f234e59]:
+              - generic [ref=f234e60]:
+                - paragraph [ref=f234e61]: Semrush
+                - list [ref=f234e62]:
+                  - listitem [ref=f234e63]:
+                    - link "Semrush One" [ref=f234e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f234e65]:
+                    - link "기능" [ref=f234e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f234e67]:
+                    - link "가격" [ref=f234e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f234e69]:
+                    - link "Semrush 비교" [ref=f234e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f234e71]:
+                    - link "성공사례" [ref=f234e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f234e73]:
+                    - link "통계 자료 및 수치" [ref=f234e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f234e75]:
+                    - link "제휴 프로그램" [ref=f234e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f234e77]:
+                - paragraph [ref=f234e78]: 추가 도구
+                - list [ref=f234e79]:
+                  - listitem [ref=f234e80]:
+                    - link "엔터프라이즈 SEO" [ref=f234e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f234e82]:
+                    - link "엔터프라이즈 AIO" [ref=f234e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f234e84]:
+                    - link "엔터프라이즈 SI" [ref=f234e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f234e86]:
+                    - link "Insights24" [ref=f234e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f234e88]:
+                    - link "Mfour" [ref=f234e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f234e90]:
+                    - link "App Center" [ref=f234e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f234e92]:
+                    - link "상위 웹사이트" [ref=f234e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f234e94]:
+                    - link "무료 도구" [ref=f234e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f234e96]:
+                    - link "Sensor" [ref=f234e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f234e98]:
+                - paragraph [ref=f234e99]: 회사
+                - list [ref=f234e100]:
+                  - listitem [ref=f234e101]:
+                    - link "회사 정보" [ref=f234e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f234e103]:
+                    - link "뉴스" [ref=f234e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f234e105]:
+                    - link "지원 가능 직무" [ref=f234e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f234e107]:
+                    - link "파트너" [ref=f234e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f234e109]:
+                    - link "Semrush Select" [ref=f234e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f234e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f234e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f234e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f234e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f234e115]:
+                    - link "문의하기" [ref=f234e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f234e117]:
+                - generic [ref=f234e118]:
+                  - paragraph [ref=f234e119]: 지원
+                  - list [ref=f234e120]:
+                    - listitem [ref=f234e121]:
+                      - link "지식 베이스" [ref=f234e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f234e123]:
+                      - link "아카데미" [ref=f234e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f234e125]:
+                      - link "Semrush API" [ref=f234e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f234e127]:
+                  - paragraph [ref=f234e128]: 업계 뉴스
+                  - list [ref=f234e129]:
+                    - listitem [ref=f234e130]:
+                      - link "Semrush 블로그" [ref=f234e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f234e132]:
+                      - link "웨비나" [ref=f234e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f234e134]:
+                      - link "앰배서더 프로그램" [ref=f234e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f234e136]:
+              - list [ref=f234e137]:
+                - listitem [ref=f234e138]:
+                  - link "Semrush linkedin" [ref=f234e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f234e140]:
+                  - link "Semrush instagram" [ref=f234e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f234e142]:
+                  - link "Semrush tiktok" [ref=f234e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f234e144]:
+                  - link "Semrush youtube" [ref=f234e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f234e146]:
+                  - link "Semrush facebook" [ref=f234e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f234e148]:
+                  - link "Semrush twitter" [ref=f234e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f234e150]:
+                - link "Adobe" [ref=f234e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f234e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f234e154]:
+              - listitem [ref=f234e155]:
+                - link "개인정보처리방침" [ref=f234e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f234e157]:
+                - link "서비스 약관" [ref=f234e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f234e159]:
+                - link "쿠키 설정" [ref=f234e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f234e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f234e164]:
+    
+  - button "Open Intercom Messenger" [ref=f234e165] [cursor=pointer]:
+    - img [ref=f234e167]
+    - generic:
+      - img

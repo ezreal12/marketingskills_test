@@ -1,0 +1,813 @@
+- generic [active] [ref=f18e1]:
+  - generic [ref=f18e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f18e4]
+    - generic [ref=f18e5]:
+      - main [ref=f18e6]:
+        - generic [ref=f18e8]:
+          - generic [ref=f18e10]:
+            - generic [ref=f18e11]:
+              - link "Go to Semrush home" [ref=f18e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f18e13]
+              - navigation [ref=f18e15]:
+                - link "My apps" [ref=f18e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f18e18]: My apps
+                - link "Store" [ref=f18e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f18e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f18e22]:
+              - link "Exploding Topics" [ref=f18e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f18e25]: Exploding Topics
+            - generic [ref=f18e26]:
+              - link "User manual" [ref=f18e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f18e28]:
+                  - img
+                  - generic [ref=f18e29]: User manual
+              - button "Send feedback" [ref=f18e30] [cursor=pointer]:
+                - generic [ref=f18e31]:
+                  - img
+                  - generic [ref=f18e32]: Send feedback
+              - button "Open the app settings menu" [ref=f18e33] [cursor=pointer]:
+                - img [ref=f18e35]
+          - iframe [ref=f18e38]:
+            - generic [ref=f19e81]:
+              - generic [ref=f19e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f19e83]:
+                  - link [ref=f19e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f19e85]
+                  - link "Dashboard" [ref=f19e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f19e105]
+                    - generic [ref=f19e109]: Dashboard
+                  - link "Trend Tracking" [ref=f19e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f19e112]
+                    - generic [ref=f19e120]: Trend Tracking
+                  - link "Trends Database" [ref=f19e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f19e123]
+                    - generic [ref=f19e128]: Trends Database
+                    - img [ref=f19e129]
+                  - link "TikTok Insights BETA" [ref=f19e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f19e133]
+                    - generic [ref=f19e137]: TikTok Insights
+                    - generic [ref=f19e138]: BETA
+                  - link "Trend Analysis" [ref=f19e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f19e141]
+                    - generic [ref=f19e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f19e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f19e148]
+                    - generic [ref=f19e151]: Trending Startups
+                  - link "Trending Products" [ref=f19e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f19e154]
+                    - generic [ref=f19e161]: Trending Products
+                  - link "Meta Trends" [ref=f19e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f19e164]
+                    - generic [ref=f19e168]: Meta Trends
+                  - link "Reports Library" [ref=f19e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f19e171]
+                    - generic [ref=f19e178]: Reports Library
+                  - link "API Access" [ref=f19e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f19e181]
+                    - generic [ref=f19e185]: API Access
+              - generic [ref=f19e186]:
+                - generic [ref=f19e187]:
+                  - link "Database" [ref=f19e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f19e189]: /
+                  - generic [ref=f19e190]: Beauty
+                - generic [ref=f19e191]:
+                  - generic [ref=f19e192]: Beauty Topics
+                  - button "Export Trend Data to CSV" [ref=f19e194] [cursor=pointer]:
+                    - img [ref=f19e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f19e199]:
+                  - generic [ref=f19e200]:
+                    - generic [ref=f19e201]: Sort By
+                    - generic [ref=f19e206] [cursor=pointer]:
+                      - generic [ref=f19e207]: Lowest Volume
+                      - img [ref=f19e208]
+                  - generic [ref=f19e210]:
+                    - generic [ref=f19e211]: Timeframe
+                    - generic [ref=f19e216] [cursor=pointer]:
+                      - generic [ref=f19e217]: 5 years
+                      - img [ref=f19e218]
+                  - generic [ref=f19e220]:
+                    - generic [ref=f19e221]: Growth
+                    - generic [ref=f19e226] [cursor=pointer]:
+                      - generic [ref=f19e227]: regular
+                      - img [ref=f19e228]
+                  - generic [ref=f19e230]:
+                    - generic [ref=f19e231]: Type
+                    - generic [ref=f19e236] [cursor=pointer]:
+                      - generic [ref=f19e237]: non-brands
+                      - img [ref=f19e238]
+                  - generic [ref=f19e240]:
+                    - generic [ref=f19e241]: Volatility
+                    - generic [ref=f19e246] [cursor=pointer]:
+                      - generic [ref=f19e247]: Volatile + Stable
+                      - img [ref=f19e248]
+                - generic [ref=f19e251]:
+                  - link "Ashwagandha mask 0-100 Volume +1475% Growth Ashwagandha face mask is a skincare treatment that utilizes the adaptogenic and antioxidant properties of ashwagandha to reduce stress-related skin concerns. It helps calm inflammation, improve texture, and restore skin balance, particularly beneficial for stressed or sensitive skin types. This mask is targeted at individuals seeking relaxation-focused skincare with holistic, botanical ingredients. Track Topic" [ref=f19e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ashwagandha-mask
+                    - link "Ashwagandha mask 0-100 Volume +1475% Growth Ashwagandha face mask is a skincare treatment that utilizes the adaptogenic and antioxidant properties of ashwagandha to reduce stress-related skin concerns. It helps calm inflammation, improve texture, and restore skin balance, particularly beneficial for stressed or sensitive skin types. This mask is targeted at individuals seeking relaxation-focused skincare with holistic, botanical ingredients. Track Topic" [ref=f19e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ashwagandha-mask
+                      - generic [ref=f19e255]:
+                        - generic [ref=f19e256]:
+                          - generic [ref=f19e258]: Ashwagandha mask
+                          - generic [ref=f19e261]:
+                            - generic [ref=f19e262]:
+                              - generic [ref=f19e263]: 0-100
+                              - generic [ref=f19e264]: Volume
+                            - generic [ref=f19e265]:
+                              - generic [ref=f19e266]: +1475%
+                              - generic [ref=f19e267]: Growth
+                        - generic [ref=f19e271]:
+                          - generic [ref=f19e272]: Ashwagandha face mask is a skincare treatment that utilizes the adaptogenic and antioxidant properties of ashwagandha to reduce stress-related skin concerns. It helps calm inflammation, improve texture, and restore skin balance, particularly beneficial for stressed or sensitive skin types. This mask is targeted at individuals seeking relaxation-focused skincare with holistic, botanical ingredients.
+                          - generic [ref=f19e276]: Track Topic
+                  - link "Barley gel 10 Volume +3200% Growth UV curable nail gel that has been added to the Bio Sculpture range of curable nail gels. It offers a durable and long-lasting finish, differentiating itself with its unique formulation that ensures a strong bond and high gloss. This product is targeted at professional nail technicians and individuals seeking high-quality, long-lasting nail enhancements. Track Topic" [ref=f19e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/barley-gel
+                    - link "Barley gel 10 Volume +3200% Growth UV curable nail gel that has been added to the Bio Sculpture range of curable nail gels. It offers a durable and long-lasting finish, differentiating itself with its unique formulation that ensures a strong bond and high gloss. This product is targeted at professional nail technicians and individuals seeking high-quality, long-lasting nail enhancements. Track Topic" [ref=f19e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/barley-gel
+                      - generic [ref=f19e280]:
+                        - generic [ref=f19e281]:
+                          - generic [ref=f19e283]: Barley gel
+                          - generic [ref=f19e286]:
+                            - generic [ref=f19e287]:
+                              - generic [ref=f19e288]: "10"
+                              - generic [ref=f19e289]: Volume
+                            - generic [ref=f19e290]:
+                              - generic [ref=f19e291]: +3200%
+                              - generic [ref=f19e292]: Growth
+                        - generic [ref=f19e296]:
+                          - generic [ref=f19e297]: UV curable nail gel that has been added to the Bio Sculpture range of curable nail gels. It offers a durable and long-lasting finish, differentiating itself with its unique formulation that ensures a strong bond and high gloss. This product is targeted at professional nail technicians and individuals seeking high-quality, long-lasting nail enhancements.
+                          - generic [ref=f19e301]: Track Topic
+                  - link "Rye serum 30 Volume +2900% Growth Skincare product designed for eyebrow care, combining the benefits of a growth-supporting serum and a grooming gel. Rye serum aims to enhance eyebrow growth while also providing a grooming effect, making it a dual-purpose product for eyebrow maintenance. It is primarily targeted at individuals looking to improve the fullness and appearance of their eyebrows. Track Topic" [ref=f19e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rye-serum
+                    - link "Rye serum 30 Volume +2900% Growth Skincare product designed for eyebrow care, combining the benefits of a growth-supporting serum and a grooming gel. Rye serum aims to enhance eyebrow growth while also providing a grooming effect, making it a dual-purpose product for eyebrow maintenance. It is primarily targeted at individuals looking to improve the fullness and appearance of their eyebrows. Track Topic" [ref=f19e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rye-serum
+                      - generic [ref=f19e305]:
+                        - generic [ref=f19e306]:
+                          - generic [ref=f19e308]: Rye serum
+                          - generic [ref=f19e311]:
+                            - generic [ref=f19e312]:
+                              - generic [ref=f19e313]: "30"
+                              - generic [ref=f19e314]: Volume
+                            - generic [ref=f19e315]:
+                              - generic [ref=f19e316]: +2900%
+                              - generic [ref=f19e317]: Growth
+                        - generic [ref=f19e321]:
+                          - generic [ref=f19e322]: Skincare product designed for eyebrow care, combining the benefits of a growth-supporting serum and a grooming gel. Rye serum aims to enhance eyebrow growth while also providing a grooming effect, making it a dual-purpose product for eyebrow maintenance. It is primarily targeted at individuals looking to improve the fullness and appearance of their eyebrows.
+                          - generic [ref=f19e326]: Track Topic
+                  - link "Faded discoloration serum 40 Volume +233% Growth A skincare product formulated to address dark spots and uneven skin tone using key ingredients like melatonin, niacinamide, and kojic acid. This serum aims to reduce hyperpigmentation and improve skin clarity, with users generally observing results within three weeks to a month. It is primarily targeted at individuals seeking to diminish dark spots and achieve a more even complexion. Track Topic" [ref=f19e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/faded-discoloration-serum
+                    - link "Faded discoloration serum 40 Volume +233% Growth A skincare product formulated to address dark spots and uneven skin tone using key ingredients like melatonin, niacinamide, and kojic acid. This serum aims to reduce hyperpigmentation and improve skin clarity, with users generally observing results within three weeks to a month. It is primarily targeted at individuals seeking to diminish dark spots and achieve a more even complexion. Track Topic" [ref=f19e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/faded-discoloration-serum
+                      - generic [ref=f19e330]:
+                        - generic [ref=f19e331]:
+                          - generic [ref=f19e333]: Faded discoloration serum
+                          - generic [ref=f19e336]:
+                            - generic [ref=f19e337]:
+                              - generic [ref=f19e338]: "40"
+                              - generic [ref=f19e339]: Volume
+                            - generic [ref=f19e340]:
+                              - generic [ref=f19e341]: +233%
+                              - generic [ref=f19e342]: Growth
+                        - generic [ref=f19e346]:
+                          - generic [ref=f19e347]: A skincare product formulated to address dark spots and uneven skin tone using key ingredients like melatonin, niacinamide, and kojic acid. This serum aims to reduce hyperpigmentation and improve skin clarity, with users generally observing results within three weeks to a month. It is primarily targeted at individuals seeking to diminish dark spots and achieve a more even complexion.
+                          - generic [ref=f19e351]: Track Topic
+                  - link "Sea moss serum 40 Volume +2400% Growth Skincare product derived from sea moss, a type of red algae, known for its rich nutrient profile. Sea moss serum hydrates the skin, improves elasticity, reduces fine lines and wrinkles, and has anti-inflammatory and antioxidant properties that protect the skin from damage and soothe irritation. It is particularly beneficial for individuals seeking to enhance their skin health and address issues like dryness, aging, and inflammation. Track Topic" [ref=f19e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sea-moss-serum
+                    - link "Sea moss serum 40 Volume +2400% Growth Skincare product derived from sea moss, a type of red algae, known for its rich nutrient profile. Sea moss serum hydrates the skin, improves elasticity, reduces fine lines and wrinkles, and has anti-inflammatory and antioxidant properties that protect the skin from damage and soothe irritation. It is particularly beneficial for individuals seeking to enhance their skin health and address issues like dryness, aging, and inflammation. Track Topic" [ref=f19e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sea-moss-serum
+                      - generic [ref=f19e355]:
+                        - generic [ref=f19e356]:
+                          - generic [ref=f19e358]: Sea moss serum
+                          - generic [ref=f19e361]:
+                            - generic [ref=f19e362]:
+                              - generic [ref=f19e363]: "40"
+                              - generic [ref=f19e364]: Volume
+                            - generic [ref=f19e365]:
+                              - generic [ref=f19e366]: +2400%
+                              - generic [ref=f19e367]: Growth
+                        - generic [ref=f19e371]:
+                          - generic [ref=f19e372]: Skincare product derived from sea moss, a type of red algae, known for its rich nutrient profile. Sea moss serum hydrates the skin, improves elasticity, reduces fine lines and wrinkles, and has anti-inflammatory and antioxidant properties that protect the skin from damage and soothe irritation. It is particularly beneficial for individuals seeking to enhance their skin health and address issues like dryness, aging, and inflammation.
+                          - generic [ref=f19e376]: Track Topic
+                  - link "Glycolipid cream 50 Volume +3600% Growth A skincare product designed to cleanse the skin while maintaining the integrity of the skin barrier. Glycolipid cream is known for its gentle formulation, which helps to soften and smooth the skin without causing irritation. This product is particularly beneficial for individuals with sensitive skin or those looking for a mild yet effective cleansing solution. Track Topic" [ref=f19e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/glycolipid-cream
+                    - link "Glycolipid cream 50 Volume +3600% Growth A skincare product designed to cleanse the skin while maintaining the integrity of the skin barrier. Glycolipid cream is known for its gentle formulation, which helps to soften and smooth the skin without causing irritation. This product is particularly beneficial for individuals with sensitive skin or those looking for a mild yet effective cleansing solution. Track Topic" [ref=f19e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/glycolipid-cream
+                      - generic [ref=f19e380]:
+                        - generic [ref=f19e381]:
+                          - generic [ref=f19e383]: Glycolipid cream
+                          - generic [ref=f19e386]:
+                            - generic [ref=f19e387]:
+                              - generic [ref=f19e388]: "50"
+                              - generic [ref=f19e389]: Volume
+                            - generic [ref=f19e390]:
+                              - generic [ref=f19e391]: +3600%
+                              - generic [ref=f19e392]: Growth
+                        - generic [ref=f19e396]:
+                          - generic [ref=f19e397]: A skincare product designed to cleanse the skin while maintaining the integrity of the skin barrier. Glycolipid cream is known for its gentle formulation, which helps to soften and smooth the skin without causing irritation. This product is particularly beneficial for individuals with sensitive skin or those looking for a mild yet effective cleansing solution.
+                          - generic [ref=f19e401]: Track Topic
+                  - link "Snail mucin spray 50 Volume +2300% Growth A skincare product that utilizes snail secretion filtrate to provide hydration and repair to the skin. Snail mucin spray is known for its ability to address dull skin, fine lines, and improve overall skin texture and tone, making it a popular choice for those seeking effective skincare solutions. This product is particularly beneficial for individuals with dry or aging skin looking for intensive hydration and rejuvenation. Track Topic" [ref=f19e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/snail-mucin-spray
+                    - link "Snail mucin spray 50 Volume +2300% Growth A skincare product that utilizes snail secretion filtrate to provide hydration and repair to the skin. Snail mucin spray is known for its ability to address dull skin, fine lines, and improve overall skin texture and tone, making it a popular choice for those seeking effective skincare solutions. This product is particularly beneficial for individuals with dry or aging skin looking for intensive hydration and rejuvenation. Track Topic" [ref=f19e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/snail-mucin-spray
+                      - generic [ref=f19e405]:
+                        - generic [ref=f19e406]:
+                          - generic [ref=f19e408]: Snail mucin spray
+                          - generic [ref=f19e411]:
+                            - generic [ref=f19e412]:
+                              - generic [ref=f19e413]: "50"
+                              - generic [ref=f19e414]: Volume
+                            - generic [ref=f19e415]:
+                              - generic [ref=f19e416]: +2300%
+                              - generic [ref=f19e417]: Growth
+                        - generic [ref=f19e421]:
+                          - generic [ref=f19e422]: A skincare product that utilizes snail secretion filtrate to provide hydration and repair to the skin. Snail mucin spray is known for its ability to address dull skin, fine lines, and improve overall skin texture and tone, making it a popular choice for those seeking effective skincare solutions. This product is particularly beneficial for individuals with dry or aging skin looking for intensive hydration and rejuvenation.
+                          - generic [ref=f19e426]: Track Topic
+                  - link "Caffeine toner 70 Volume +800% Growth Skincare product formulated with caffeine as a primary ingredient to reduce inflammation, redness, and puffiness. By constricting blood vessels, it helps alleviate inflammation and diminish the appearance of puffy eyes and dark circles, making the skin look more refreshed. This product is particularly beneficial for individuals seeking to improve the appearance of tired or inflamed skin, especially around the eye area. Track Topic" [ref=f19e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/caffeine-toner
+                    - link "Caffeine toner 70 Volume +800% Growth Skincare product formulated with caffeine as a primary ingredient to reduce inflammation, redness, and puffiness. By constricting blood vessels, it helps alleviate inflammation and diminish the appearance of puffy eyes and dark circles, making the skin look more refreshed. This product is particularly beneficial for individuals seeking to improve the appearance of tired or inflamed skin, especially around the eye area. Track Topic" [ref=f19e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/caffeine-toner
+                      - generic [ref=f19e430]:
+                        - generic [ref=f19e431]:
+                          - generic [ref=f19e433]: Caffeine toner
+                          - generic [ref=f19e436]:
+                            - generic [ref=f19e437]:
+                              - generic [ref=f19e438]: "70"
+                              - generic [ref=f19e439]: Volume
+                            - generic [ref=f19e440]:
+                              - generic [ref=f19e441]: +800%
+                              - generic [ref=f19e442]: Growth
+                        - generic [ref=f19e446]:
+                          - generic [ref=f19e447]: Skincare product formulated with caffeine as a primary ingredient to reduce inflammation, redness, and puffiness. By constricting blood vessels, it helps alleviate inflammation and diminish the appearance of puffy eyes and dark circles, making the skin look more refreshed. This product is particularly beneficial for individuals seeking to improve the appearance of tired or inflamed skin, especially around the eye area.
+                          - generic [ref=f19e451]: Track Topic
+                  - link "Bakuchiol powder 110 Volume +167% Growth A vegan skincare ingredient derived from the leaves and seeds of the Psoralea corylifolia plant. Known for being a potent antioxidant, it helps to visibly reduce skin discolorations caused by environmental exposure and has a pronounced soothing effect on the skin. Bakuchiol powder is particularly beneficial for individuals seeking natural alternatives to retinol for anti-aging and skin-soothing benefits. Track Topic" [ref=f19e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bakuchiol-powder
+                    - link "Bakuchiol powder 110 Volume +167% Growth A vegan skincare ingredient derived from the leaves and seeds of the Psoralea corylifolia plant. Known for being a potent antioxidant, it helps to visibly reduce skin discolorations caused by environmental exposure and has a pronounced soothing effect on the skin. Bakuchiol powder is particularly beneficial for individuals seeking natural alternatives to retinol for anti-aging and skin-soothing benefits. Track Topic" [ref=f19e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bakuchiol-powder
+                      - generic [ref=f19e455]:
+                        - generic [ref=f19e456]:
+                          - generic [ref=f19e458]: Bakuchiol powder
+                          - generic [ref=f19e461]:
+                            - generic [ref=f19e462]:
+                              - generic [ref=f19e463]: "110"
+                              - generic [ref=f19e464]: Volume
+                            - generic [ref=f19e465]:
+                              - generic [ref=f19e466]: +167%
+                              - generic [ref=f19e467]: Growth
+                        - generic [ref=f19e471]:
+                          - generic [ref=f19e472]: A vegan skincare ingredient derived from the leaves and seeds of the Psoralea corylifolia plant. Known for being a potent antioxidant, it helps to visibly reduce skin discolorations caused by environmental exposure and has a pronounced soothing effect on the skin. Bakuchiol powder is particularly beneficial for individuals seeking natural alternatives to retinol for anti-aging and skin-soothing benefits.
+                          - generic [ref=f19e476]: Track Topic
+                  - link "Birch toner 110 Volume +4300% Growth Skincare product designed to hydrate and protect the skin, presented in an ampoule-like form. It is infused with Birch Extract to form a moisture barrier and contains Vitamin Hyaluronic Acid for deep hydration, enhancing skin's moisture retention and overall health. Birch toner is particularly beneficial for individuals with dry or dehydrated skin seeking intensive hydration and a fortified skin barrier. Track Topic" [ref=f19e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/birch-toner
+                    - link "Birch toner 110 Volume +4300% Growth Skincare product designed to hydrate and protect the skin, presented in an ampoule-like form. It is infused with Birch Extract to form a moisture barrier and contains Vitamin Hyaluronic Acid for deep hydration, enhancing skin's moisture retention and overall health. Birch toner is particularly beneficial for individuals with dry or dehydrated skin seeking intensive hydration and a fortified skin barrier. Track Topic" [ref=f19e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/birch-toner
+                      - generic [ref=f19e480]:
+                        - generic [ref=f19e481]:
+                          - generic [ref=f19e483]: Birch toner
+                          - generic [ref=f19e486]:
+                            - generic [ref=f19e487]:
+                              - generic [ref=f19e488]: "110"
+                              - generic [ref=f19e489]: Volume
+                            - generic [ref=f19e490]:
+                              - generic [ref=f19e491]: +4300%
+                              - generic [ref=f19e492]: Growth
+                        - generic [ref=f19e496]:
+                          - generic [ref=f19e497]: Skincare product designed to hydrate and protect the skin, presented in an ampoule-like form. It is infused with Birch Extract to form a moisture barrier and contains Vitamin Hyaluronic Acid for deep hydration, enhancing skin's moisture retention and overall health. Birch toner is particularly beneficial for individuals with dry or dehydrated skin seeking intensive hydration and a fortified skin barrier.
+                          - generic [ref=f19e501]: Track Topic
+                  - link "Heatless curler 110 Volume +414% Growth Tools designed to curl hair without using heat, typically used overnight to achieve curls by morning. They help prevent hair damage and often come with accessories like hair clips, offering a safer alternative to traditional heated curling tools. Heatless curlers are popular among individuals looking to maintain hair health while achieving styled curls. Track Topic" [ref=f19e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/heatless-curler
+                    - link "Heatless curler 110 Volume +414% Growth Tools designed to curl hair without using heat, typically used overnight to achieve curls by morning. They help prevent hair damage and often come with accessories like hair clips, offering a safer alternative to traditional heated curling tools. Heatless curlers are popular among individuals looking to maintain hair health while achieving styled curls. Track Topic" [ref=f19e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/heatless-curler
+                      - generic [ref=f19e505]:
+                        - generic [ref=f19e506]:
+                          - generic [ref=f19e508]: Heatless curler
+                          - generic [ref=f19e511]:
+                            - generic [ref=f19e512]:
+                              - generic [ref=f19e513]: "110"
+                              - generic [ref=f19e514]: Volume
+                            - generic [ref=f19e515]:
+                              - generic [ref=f19e516]: +414%
+                              - generic [ref=f19e517]: Growth
+                        - generic [ref=f19e521]:
+                          - generic [ref=f19e522]: Tools designed to curl hair without using heat, typically used overnight to achieve curls by morning. They help prevent hair damage and often come with accessories like hair clips, offering a safer alternative to traditional heated curling tools. Heatless curlers are popular among individuals looking to maintain hair health while achieving styled curls.
+                          - generic [ref=f19e526]: Track Topic
+                  - link "Negative ion brush 110 Volume +5500% Growth A negative ion brush is a hair care tool designed to reduce frizz and enhance shine by emitting negatively charged ions that neutralize the positively charged ions often found in dry, damaged hair. This brush works by sealing the hair cuticle, which helps to retain moisture, reduce static, and promote a smoother appearance. It is primarily targeted at individuals with frizzy, dry, or static-prone hair seeking to improve hair texture and manageability. Track Topic" [ref=f19e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/negative-ion-brush
+                    - link "Negative ion brush 110 Volume +5500% Growth A negative ion brush is a hair care tool designed to reduce frizz and enhance shine by emitting negatively charged ions that neutralize the positively charged ions often found in dry, damaged hair. This brush works by sealing the hair cuticle, which helps to retain moisture, reduce static, and promote a smoother appearance. It is primarily targeted at individuals with frizzy, dry, or static-prone hair seeking to improve hair texture and manageability. Track Topic" [ref=f19e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/negative-ion-brush
+                      - generic [ref=f19e530]:
+                        - generic [ref=f19e531]:
+                          - generic [ref=f19e533]: Negative ion brush
+                          - generic [ref=f19e536]:
+                            - generic [ref=f19e537]:
+                              - generic [ref=f19e538]: "110"
+                              - generic [ref=f19e539]: Volume
+                            - generic [ref=f19e540]:
+                              - generic [ref=f19e541]: +5500%
+                              - generic [ref=f19e542]: Growth
+                        - generic [ref=f19e546]:
+                          - generic [ref=f19e547]: A negative ion brush is a hair care tool designed to reduce frizz and enhance shine by emitting negatively charged ions that neutralize the positively charged ions often found in dry, damaged hair. This brush works by sealing the hair cuticle, which helps to retain moisture, reduce static, and promote a smoother appearance. It is primarily targeted at individuals with frizzy, dry, or static-prone hair seeking to improve hair texture and manageability.
+                          - generic [ref=f19e551]: Track Topic
+                  - link "Polyglutamic serum 110 Volume +260% Growth Skincare product formulated with polyglutamic acid, known for its exceptional hydrating properties. It creates a flexible, smooth, moisture-binding film on the skin's surface, aiding in moisture retention even in low humidity conditions, thus acting as an effective humectant. Polyglutamic serum is particularly beneficial for individuals seeking to maintain optimal skin hydration and improve overall skin texture. Track Topic" [ref=f19e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/polyglutamic-serum
+                    - link "Polyglutamic serum 110 Volume +260% Growth Skincare product formulated with polyglutamic acid, known for its exceptional hydrating properties. It creates a flexible, smooth, moisture-binding film on the skin's surface, aiding in moisture retention even in low humidity conditions, thus acting as an effective humectant. Polyglutamic serum is particularly beneficial for individuals seeking to maintain optimal skin hydration and improve overall skin texture. Track Topic" [ref=f19e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/polyglutamic-serum
+                      - generic [ref=f19e555]:
+                        - generic [ref=f19e556]:
+                          - generic [ref=f19e558]: Polyglutamic serum
+                          - generic [ref=f19e561]:
+                            - generic [ref=f19e562]:
+                              - generic [ref=f19e563]: "110"
+                              - generic [ref=f19e564]: Volume
+                            - generic [ref=f19e565]:
+                              - generic [ref=f19e566]: +260%
+                              - generic [ref=f19e567]: Growth
+                        - generic [ref=f19e571]:
+                          - generic [ref=f19e572]: Skincare product formulated with polyglutamic acid, known for its exceptional hydrating properties. It creates a flexible, smooth, moisture-binding film on the skin's surface, aiding in moisture retention even in low humidity conditions, thus acting as an effective humectant. Polyglutamic serum is particularly beneficial for individuals seeking to maintain optimal skin hydration and improve overall skin texture.
+                          - generic [ref=f19e576]: Track Topic
+                  - link "Customizable led mask 140 Volume +700% Growth Customizable LED masks are wearable devices equipped with LED lights that can display various patterns and animations. These masks allow users to personalize the displayed designs through a mobile app, often including features like gesture sensing for pattern changes. They are popular for costume parties, cosplay, and entertainment events, appealing to individuals looking to add a unique and interactive element to their attire. Track Topic" [ref=f19e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/customizable-led-mask
+                    - link "Customizable led mask 140 Volume +700% Growth Customizable LED masks are wearable devices equipped with LED lights that can display various patterns and animations. These masks allow users to personalize the displayed designs through a mobile app, often including features like gesture sensing for pattern changes. They are popular for costume parties, cosplay, and entertainment events, appealing to individuals looking to add a unique and interactive element to their attire. Track Topic" [ref=f19e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/customizable-led-mask
+                      - generic [ref=f19e580]:
+                        - generic [ref=f19e581]:
+                          - generic [ref=f19e583]: Customizable led mask
+                          - generic [ref=f19e586]:
+                            - generic [ref=f19e587]:
+                              - generic [ref=f19e588]: "140"
+                              - generic [ref=f19e589]: Volume
+                            - generic [ref=f19e590]:
+                              - generic [ref=f19e591]: +700%
+                              - generic [ref=f19e592]: Growth
+                        - generic [ref=f19e596]:
+                          - generic [ref=f19e597]: Customizable LED masks are wearable devices equipped with LED lights that can display various patterns and animations. These masks allow users to personalize the displayed designs through a mobile app, often including features like gesture sensing for pattern changes. They are popular for costume parties, cosplay, and entertainment events, appealing to individuals looking to add a unique and interactive element to their attire.
+                          - generic [ref=f19e601]: Track Topic
+                  - link "UBeauty 170 Volume +106% Growth Skincare brand offering products designed to improve skin texture, clarity, and hydration. UBeauty differentiates itself with formulations like the Resurfacing Compound and SUPER Hydrator, which aim to provide visible results through advanced skincare technology. The brand primarily targets individuals seeking high-performance skincare solutions available through their official website and other retailers like Dermstore. Track Topic" [ref=f19e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ubeauty
+                    - link "UBeauty 170 Volume +106% Growth Skincare brand offering products designed to improve skin texture, clarity, and hydration. UBeauty differentiates itself with formulations like the Resurfacing Compound and SUPER Hydrator, which aim to provide visible results through advanced skincare technology. The brand primarily targets individuals seeking high-performance skincare solutions available through their official website and other retailers like Dermstore. Track Topic" [ref=f19e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ubeauty
+                      - generic [ref=f19e605]:
+                        - generic [ref=f19e606]:
+                          - generic [ref=f19e608]: UBeauty
+                          - generic [ref=f19e611]:
+                            - generic [ref=f19e612]:
+                              - generic [ref=f19e613]: "170"
+                              - generic [ref=f19e614]: Volume
+                            - generic [ref=f19e615]:
+                              - generic [ref=f19e616]: +106%
+                              - generic [ref=f19e617]: Growth
+                        - generic [ref=f19e621]:
+                          - generic [ref=f19e622]: Skincare brand offering products designed to improve skin texture, clarity, and hydration. UBeauty differentiates itself with formulations like the Resurfacing Compound and SUPER Hydrator, which aim to provide visible results through advanced skincare technology. The brand primarily targets individuals seeking high-performance skincare solutions available through their official website and other retailers like Dermstore.
+                          - generic [ref=f19e626]: Track Topic
+                  - link "Ginseng sunscreen 260 Volume +3200% Growth Sunscreen product that incorporates ginseng extract to provide both sun protection and skin nourishment. Ginseng sunscreen from brands like Beauty of Joseon is known for its moisturizing properties and often includes additional ingredients such as rice and probiotics to enhance skin health. This product is particularly beneficial for individuals seeking a combination of sun protection and skincare benefits, appealing to those with dry or sensitive skin. Track Topic" [ref=f19e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ginseng-sunscreen
+                    - link "Ginseng sunscreen 260 Volume +3200% Growth Sunscreen product that incorporates ginseng extract to provide both sun protection and skin nourishment. Ginseng sunscreen from brands like Beauty of Joseon is known for its moisturizing properties and often includes additional ingredients such as rice and probiotics to enhance skin health. This product is particularly beneficial for individuals seeking a combination of sun protection and skincare benefits, appealing to those with dry or sensitive skin. Track Topic" [ref=f19e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ginseng-sunscreen
+                      - generic [ref=f19e630]:
+                        - generic [ref=f19e631]:
+                          - generic [ref=f19e633]: Ginseng sunscreen
+                          - generic [ref=f19e636]:
+                            - generic [ref=f19e637]:
+                              - generic [ref=f19e638]: "260"
+                              - generic [ref=f19e639]: Volume
+                            - generic [ref=f19e640]:
+                              - generic [ref=f19e641]: +3200%
+                              - generic [ref=f19e642]: Growth
+                        - generic [ref=f19e646]:
+                          - generic [ref=f19e647]: Sunscreen product that incorporates ginseng extract to provide both sun protection and skin nourishment. Ginseng sunscreen from brands like Beauty of Joseon is known for its moisturizing properties and often includes additional ingredients such as rice and probiotics to enhance skin health. This product is particularly beneficial for individuals seeking a combination of sun protection and skincare benefits, appealing to those with dry or sensitive skin.
+                          - generic [ref=f19e651]: Track Topic
+                  - link "Pheromone soap 320 Volume +3700% Growth A type of soap infused with pheromones, which are chemical messengers that can stimulate arousal and desire when detected by smell. These soaps are often marketed with the claim that they can enhance attractiveness and social interactions by leveraging the effects of pheromones. Pheromone soap is primarily targeted at individuals looking to boost their social appeal and romantic interactions. Track Topic" [ref=f19e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pheromone-soap
+                    - link "Pheromone soap 320 Volume +3700% Growth A type of soap infused with pheromones, which are chemical messengers that can stimulate arousal and desire when detected by smell. These soaps are often marketed with the claim that they can enhance attractiveness and social interactions by leveraging the effects of pheromones. Pheromone soap is primarily targeted at individuals looking to boost their social appeal and romantic interactions. Track Topic" [ref=f19e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pheromone-soap
+                      - generic [ref=f19e655]:
+                        - generic [ref=f19e656]:
+                          - generic [ref=f19e658]: Pheromone soap
+                          - generic [ref=f19e661]:
+                            - generic [ref=f19e662]:
+                              - generic [ref=f19e663]: "320"
+                              - generic [ref=f19e664]: Volume
+                            - generic [ref=f19e665]:
+                              - generic [ref=f19e666]: +3700%
+                              - generic [ref=f19e667]: Growth
+                        - generic [ref=f19e671]:
+                          - generic [ref=f19e672]: A type of soap infused with pheromones, which are chemical messengers that can stimulate arousal and desire when detected by smell. These soaps are often marketed with the claim that they can enhance attractiveness and social interactions by leveraging the effects of pheromones. Pheromone soap is primarily targeted at individuals looking to boost their social appeal and romantic interactions.
+                          - generic [ref=f19e676]: Track Topic
+                  - link "Plump primer 320 Volume +1067% Growth Makeup product designed to prime the skin while providing a plumping effect. Plump primers hydrate and smooth the skin, creating an ideal base for makeup application and enhancing the skin's appearance by making it look more youthful and radiant. These products are particularly beneficial for individuals seeking to improve skin texture and hydration before applying makeup. Track Topic" [ref=f19e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plump-primer
+                    - link "Plump primer 320 Volume +1067% Growth Makeup product designed to prime the skin while providing a plumping effect. Plump primers hydrate and smooth the skin, creating an ideal base for makeup application and enhancing the skin's appearance by making it look more youthful and radiant. These products are particularly beneficial for individuals seeking to improve skin texture and hydration before applying makeup. Track Topic" [ref=f19e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plump-primer
+                      - generic [ref=f19e680]:
+                        - generic [ref=f19e681]:
+                          - generic [ref=f19e683]: Plump primer
+                          - generic [ref=f19e686]:
+                            - generic [ref=f19e687]:
+                              - generic [ref=f19e688]: "320"
+                              - generic [ref=f19e689]: Volume
+                            - generic [ref=f19e690]:
+                              - generic [ref=f19e691]: +1067%
+                              - generic [ref=f19e692]: Growth
+                        - generic [ref=f19e696]:
+                          - generic [ref=f19e697]: Makeup product designed to prime the skin while providing a plumping effect. Plump primers hydrate and smooth the skin, creating an ideal base for makeup application and enhancing the skin's appearance by making it look more youthful and radiant. These products are particularly beneficial for individuals seeking to improve skin texture and hydration before applying makeup.
+                          - generic [ref=f19e701]: Track Topic
+                  - link "cavitation peeling 320 Volume +1000% Growth Modern skincare treatment that uses ultrasound waves for painless and deep cleansing of the skin. The process involves exfoliating dead skin cells, removing excess sebum, bacteria, and toxic substances, resulting in effective cleansing and rejuvenation. Cavitation peeling is particularly beneficial for individuals seeking a non-invasive method to improve skin texture and clarity. Track Topic" [ref=f19e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cavitation-peeling
+                    - link "cavitation peeling 320 Volume +1000% Growth Modern skincare treatment that uses ultrasound waves for painless and deep cleansing of the skin. The process involves exfoliating dead skin cells, removing excess sebum, bacteria, and toxic substances, resulting in effective cleansing and rejuvenation. Cavitation peeling is particularly beneficial for individuals seeking a non-invasive method to improve skin texture and clarity. Track Topic" [ref=f19e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cavitation-peeling
+                      - generic [ref=f19e705]:
+                        - generic [ref=f19e706]:
+                          - generic [ref=f19e708]: cavitation peeling
+                          - generic [ref=f19e711]:
+                            - generic [ref=f19e712]:
+                              - generic [ref=f19e713]: "320"
+                              - generic [ref=f19e714]: Volume
+                            - generic [ref=f19e715]:
+                              - generic [ref=f19e716]: +1000%
+                              - generic [ref=f19e717]: Growth
+                        - generic [ref=f19e721]:
+                          - generic [ref=f19e722]: Modern skincare treatment that uses ultrasound waves for painless and deep cleansing of the skin. The process involves exfoliating dead skin cells, removing excess sebum, bacteria, and toxic substances, resulting in effective cleansing and rejuvenation. Cavitation peeling is particularly beneficial for individuals seeking a non-invasive method to improve skin texture and clarity.
+                          - generic [ref=f19e726]: Track Topic
+                  - link "Black nail theory 390 Volume +1200% Growth The theory suggests that painting nails in deep dark colors, like black, can enhance the wearer's confidence, elegance, and boldness. It contrasts with the red nail theory, which focuses on attraction, by emphasizing personal empowerment and a sophisticated appearance. This concept primarily appeals to individuals seeking to express a strong, confident identity through their personal style choices. Track Topic" [ref=f19e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/black-nail-theory-Sap5eacH
+                    - link "Black nail theory 390 Volume +1200% Growth The theory suggests that painting nails in deep dark colors, like black, can enhance the wearer's confidence, elegance, and boldness. It contrasts with the red nail theory, which focuses on attraction, by emphasizing personal empowerment and a sophisticated appearance. This concept primarily appeals to individuals seeking to express a strong, confident identity through their personal style choices. Track Topic" [ref=f19e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/black-nail-theory-Sap5eacH
+                      - generic [ref=f19e730]:
+                        - generic [ref=f19e731]:
+                          - generic [ref=f19e733]: Black nail theory
+                          - generic [ref=f19e736]:
+                            - generic [ref=f19e737]:
+                              - generic [ref=f19e738]: "390"
+                              - generic [ref=f19e739]: Volume
+                            - generic [ref=f19e740]:
+                              - generic [ref=f19e741]: +1200%
+                              - generic [ref=f19e742]: Growth
+                        - generic [ref=f19e746]:
+                          - generic [ref=f19e747]: The theory suggests that painting nails in deep dark colors, like black, can enhance the wearer's confidence, elegance, and boldness. It contrasts with the red nail theory, which focuses on attraction, by emphasizing personal empowerment and a sophisticated appearance. This concept primarily appeals to individuals seeking to express a strong, confident identity through their personal style choices.
+                          - generic [ref=f19e751]: Track Topic
+                  - link "Pistachio body butter 390 Volume +6100% Growth Skincare product designed to moisturize and nourish the skin, often incorporating pistachio oil or extract known for its hydrating properties and rich nutrient content. This body butter is distinguished by its creamy texture and nutty, sweet scent, providing a luxurious feel while softening and smoothing dry or rough skin areas. It is particularly favored by individuals seeking intensive hydration and a pleasant aromatic experience for their skincare routine. Track Topic" [ref=f19e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pistachio-body-butter-yBzYbnvS
+                    - link "Pistachio body butter 390 Volume +6100% Growth Skincare product designed to moisturize and nourish the skin, often incorporating pistachio oil or extract known for its hydrating properties and rich nutrient content. This body butter is distinguished by its creamy texture and nutty, sweet scent, providing a luxurious feel while softening and smoothing dry or rough skin areas. It is particularly favored by individuals seeking intensive hydration and a pleasant aromatic experience for their skincare routine. Track Topic" [ref=f19e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pistachio-body-butter-yBzYbnvS
+                      - generic [ref=f19e755]:
+                        - generic [ref=f19e756]:
+                          - generic [ref=f19e758]: Pistachio body butter
+                          - generic [ref=f19e761]:
+                            - generic [ref=f19e762]:
+                              - generic [ref=f19e763]: "390"
+                              - generic [ref=f19e764]: Volume
+                            - generic [ref=f19e765]:
+                              - generic [ref=f19e766]: +6100%
+                              - generic [ref=f19e767]: Growth
+                        - generic [ref=f19e771]:
+                          - generic [ref=f19e772]: Skincare product designed to moisturize and nourish the skin, often incorporating pistachio oil or extract known for its hydrating properties and rich nutrient content. This body butter is distinguished by its creamy texture and nutty, sweet scent, providing a luxurious feel while softening and smoothing dry or rough skin areas. It is particularly favored by individuals seeking intensive hydration and a pleasant aromatic experience for their skincare routine.
+                          - generic [ref=f19e776]: Track Topic
+                  - link "Azelaic acid powder 480 Volume +1750% Growth A versatile skincare ingredient known for its antibacterial, anti-inflammatory, and exfoliating properties. It is commonly used to treat acne, rosacea, and hyperpigmentation, and it helps in improving overall skin texture and tone. Azelaic acid powder is particularly beneficial for individuals with sensitive or acne-prone skin seeking to enhance their complexion and address specific skin concerns. Track Topic" [ref=f19e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/azelaic-acid-powder
+                    - link "Azelaic acid powder 480 Volume +1750% Growth A versatile skincare ingredient known for its antibacterial, anti-inflammatory, and exfoliating properties. It is commonly used to treat acne, rosacea, and hyperpigmentation, and it helps in improving overall skin texture and tone. Azelaic acid powder is particularly beneficial for individuals with sensitive or acne-prone skin seeking to enhance their complexion and address specific skin concerns. Track Topic" [ref=f19e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/azelaic-acid-powder
+                      - generic [ref=f19e780]:
+                        - generic [ref=f19e781]:
+                          - generic [ref=f19e783]: Azelaic acid powder
+                          - generic [ref=f19e786]:
+                            - generic [ref=f19e787]:
+                              - generic [ref=f19e788]: "480"
+                              - generic [ref=f19e789]: Volume
+                            - generic [ref=f19e790]:
+                              - generic [ref=f19e791]: +1750%
+                              - generic [ref=f19e792]: Growth
+                        - generic [ref=f19e796]:
+                          - generic [ref=f19e797]: A versatile skincare ingredient known for its antibacterial, anti-inflammatory, and exfoliating properties. It is commonly used to treat acne, rosacea, and hyperpigmentation, and it helps in improving overall skin texture and tone. Azelaic acid powder is particularly beneficial for individuals with sensitive or acne-prone skin seeking to enhance their complexion and address specific skin concerns.
+                          - generic [ref=f19e801]: Track Topic
+                  - link "Hyaluronic acid scalp serum 480 Volume +2700% Growth A hair care product formulated to hydrate the scalp and hair, utilizing hyaluronic acid to seal the cuticle and lock in moisture. This serum helps reduce frizz and promotes overall hair health by addressing scalp dryness, distinguishing itself by its ability to enhance moisture retention. It is particularly beneficial for individuals experiencing dry scalp or frizzy hair, seeking to improve hair texture and health. Track Topic" [ref=f19e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hyaluronic-acid-scalp-serum-6qYyDWmx
+                    - link "Hyaluronic acid scalp serum 480 Volume +2700% Growth A hair care product formulated to hydrate the scalp and hair, utilizing hyaluronic acid to seal the cuticle and lock in moisture. This serum helps reduce frizz and promotes overall hair health by addressing scalp dryness, distinguishing itself by its ability to enhance moisture retention. It is particularly beneficial for individuals experiencing dry scalp or frizzy hair, seeking to improve hair texture and health. Track Topic" [ref=f19e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hyaluronic-acid-scalp-serum-6qYyDWmx
+                      - generic [ref=f19e805]:
+                        - generic [ref=f19e806]:
+                          - generic [ref=f19e808]: Hyaluronic acid scalp serum
+                          - generic [ref=f19e811]:
+                            - generic [ref=f19e812]:
+                              - generic [ref=f19e813]: "480"
+                              - generic [ref=f19e814]: Volume
+                            - generic [ref=f19e815]:
+                              - generic [ref=f19e816]: +2700%
+                              - generic [ref=f19e817]: Growth
+                        - generic [ref=f19e821]:
+                          - generic [ref=f19e822]: A hair care product formulated to hydrate the scalp and hair, utilizing hyaluronic acid to seal the cuticle and lock in moisture. This serum helps reduce frizz and promotes overall hair health by addressing scalp dryness, distinguishing itself by its ability to enhance moisture retention. It is particularly beneficial for individuals experiencing dry scalp or frizzy hair, seeking to improve hair texture and health.
+                          - generic [ref=f19e826]: Track Topic
+                  - link "Luxury bath oil 480 Volume +625% Growth High-end personal care product designed to enhance the bathing experience by moisturizing and rejuvenating the skin. Luxury bath oils typically contain a blend of essential oils, vitamins, and other nourishing ingredients, offering benefits such as improved skin suppleness, health, and glow. This product is primarily targeted at individuals seeking a premium, spa-like experience at home, often appealing to those who value high-quality, natural ingredients and potent fragrances. Track Topic" [ref=f19e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/luxury-bath-oil
+                    - link "Luxury bath oil 480 Volume +625% Growth High-end personal care product designed to enhance the bathing experience by moisturizing and rejuvenating the skin. Luxury bath oils typically contain a blend of essential oils, vitamins, and other nourishing ingredients, offering benefits such as improved skin suppleness, health, and glow. This product is primarily targeted at individuals seeking a premium, spa-like experience at home, often appealing to those who value high-quality, natural ingredients and potent fragrances. Track Topic" [ref=f19e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/luxury-bath-oil
+                      - generic [ref=f19e830]:
+                        - generic [ref=f19e831]:
+                          - generic [ref=f19e833]: Luxury bath oil
+                          - generic [ref=f19e836]:
+                            - generic [ref=f19e837]:
+                              - generic [ref=f19e838]: "480"
+                              - generic [ref=f19e839]: Volume
+                            - generic [ref=f19e840]:
+                              - generic [ref=f19e841]: +625%
+                              - generic [ref=f19e842]: Growth
+                        - generic [ref=f19e846]:
+                          - generic [ref=f19e847]: High-end personal care product designed to enhance the bathing experience by moisturizing and rejuvenating the skin. Luxury bath oils typically contain a blend of essential oils, vitamins, and other nourishing ingredients, offering benefits such as improved skin suppleness, health, and glow. This product is primarily targeted at individuals seeking a premium, spa-like experience at home, often appealing to those who value high-quality, natural ingredients and potent fragrances.
+                          - generic [ref=f19e851]: Track Topic
+                  - link "Mimosu 480 Volume +100% Growth Beauty product that offers a DIY kit for making fermented rice water, commonly used in hair and skin care routines. The kit provides all necessary ingredients and instructions, allowing users to create a natural, nutrient-rich solution that can enhance hair strength and skin hydration. Mimosu is targeted at individuals interested in natural beauty treatments and DIY skincare solutions. Track Topic" [ref=f19e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mimosu
+                    - link "Mimosu 480 Volume +100% Growth Beauty product that offers a DIY kit for making fermented rice water, commonly used in hair and skin care routines. The kit provides all necessary ingredients and instructions, allowing users to create a natural, nutrient-rich solution that can enhance hair strength and skin hydration. Mimosu is targeted at individuals interested in natural beauty treatments and DIY skincare solutions. Track Topic" [ref=f19e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mimosu
+                      - generic [ref=f19e855]:
+                        - generic [ref=f19e856]:
+                          - generic [ref=f19e858]: Mimosu
+                          - generic [ref=f19e861]:
+                            - generic [ref=f19e862]:
+                              - generic [ref=f19e863]: "480"
+                              - generic [ref=f19e864]: Volume
+                            - generic [ref=f19e865]:
+                              - generic [ref=f19e866]: +100%
+                              - generic [ref=f19e867]: Growth
+                        - generic [ref=f19e871]:
+                          - generic [ref=f19e872]: Beauty product that offers a DIY kit for making fermented rice water, commonly used in hair and skin care routines. The kit provides all necessary ingredients and instructions, allowing users to create a natural, nutrient-rich solution that can enhance hair strength and skin hydration. Mimosu is targeted at individuals interested in natural beauty treatments and DIY skincare solutions.
+                          - generic [ref=f19e876]: Track Topic
+                  - link "Mugwort serum 480 Volume +100% Growth Skincare product enriched with Mugwort, a herb known for its soothing and healing properties. It is rich in antioxidants, which help promote skin healing and hydration, and typically has a slightly oily and watery texture, making it suitable for various skin types. Mugwort serum is often used to calm irritated skin, reduce redness, and provide overall nourishment and hydration to the skin. Track Topic" [ref=f19e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mugwort-serum
+                    - link "Mugwort serum 480 Volume +100% Growth Skincare product enriched with Mugwort, a herb known for its soothing and healing properties. It is rich in antioxidants, which help promote skin healing and hydration, and typically has a slightly oily and watery texture, making it suitable for various skin types. Mugwort serum is often used to calm irritated skin, reduce redness, and provide overall nourishment and hydration to the skin. Track Topic" [ref=f19e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mugwort-serum
+                      - generic [ref=f19e880]:
+                        - generic [ref=f19e881]:
+                          - generic [ref=f19e883]: Mugwort serum
+                          - generic [ref=f19e886]:
+                            - generic [ref=f19e887]:
+                              - generic [ref=f19e888]: "480"
+                              - generic [ref=f19e889]: Volume
+                            - generic [ref=f19e890]:
+                              - generic [ref=f19e891]: +100%
+                              - generic [ref=f19e892]: Growth
+                        - generic [ref=f19e896]:
+                          - generic [ref=f19e897]: Skincare product enriched with Mugwort, a herb known for its soothing and healing properties. It is rich in antioxidants, which help promote skin healing and hydration, and typically has a slightly oily and watery texture, making it suitable for various skin types. Mugwort serum is often used to calm irritated skin, reduce redness, and provide overall nourishment and hydration to the skin.
+                          - generic [ref=f19e901]: Track Topic
+                  - link "Scalp microbiome 480 Volume +2500% Growth The community of microorganisms residing on the scalp plays a crucial role in maintaining scalp health and influencing conditions such as dandruff and hair loss. An imbalance in this microbiome can lead to various scalp issues, highlighting its importance in the development of targeted treatments. This topic is particularly relevant to dermatologists, trichologists, and individuals experiencing scalp-related problems who are seeking effective solutions. Track Topic" [ref=f19e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalp-microbiome-u6RyPE5Z
+                    - link "Scalp microbiome 480 Volume +2500% Growth The community of microorganisms residing on the scalp plays a crucial role in maintaining scalp health and influencing conditions such as dandruff and hair loss. An imbalance in this microbiome can lead to various scalp issues, highlighting its importance in the development of targeted treatments. This topic is particularly relevant to dermatologists, trichologists, and individuals experiencing scalp-related problems who are seeking effective solutions. Track Topic" [ref=f19e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalp-microbiome-u6RyPE5Z
+                      - generic [ref=f19e905]:
+                        - generic [ref=f19e906]:
+                          - generic [ref=f19e908]: Scalp microbiome
+                          - generic [ref=f19e911]:
+                            - generic [ref=f19e912]:
+                              - generic [ref=f19e913]: "480"
+                              - generic [ref=f19e914]: Volume
+                            - generic [ref=f19e915]:
+                              - generic [ref=f19e916]: +2500%
+                              - generic [ref=f19e917]: Growth
+                        - generic [ref=f19e921]:
+                          - generic [ref=f19e922]: The community of microorganisms residing on the scalp plays a crucial role in maintaining scalp health and influencing conditions such as dandruff and hair loss. An imbalance in this microbiome can lead to various scalp issues, highlighting its importance in the development of targeted treatments. This topic is particularly relevant to dermatologists, trichologists, and individuals experiencing scalp-related problems who are seeking effective solutions.
+                          - generic [ref=f19e926]: Track Topic
+                  - link "Snail mucin face cream 480 Volume +625% Growth A skincare product that utilizes snail mucin, a secretion from snails, known for its hydrating and healing properties. This face cream is valued for its ability to improve skin texture, reduce fine lines, and promote healing, making it particularly beneficial for individuals with acne scarring or dry skin. The primary target demographic includes people seeking intensive hydration and skin rejuvenation solutions. Track Topic" [ref=f19e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/snail-mucin-face-cream
+                    - link "Snail mucin face cream 480 Volume +625% Growth A skincare product that utilizes snail mucin, a secretion from snails, known for its hydrating and healing properties. This face cream is valued for its ability to improve skin texture, reduce fine lines, and promote healing, making it particularly beneficial for individuals with acne scarring or dry skin. The primary target demographic includes people seeking intensive hydration and skin rejuvenation solutions. Track Topic" [ref=f19e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/snail-mucin-face-cream
+                      - generic [ref=f19e930]:
+                        - generic [ref=f19e931]:
+                          - generic [ref=f19e933]: Snail mucin face cream
+                          - generic [ref=f19e936]:
+                            - generic [ref=f19e937]:
+                              - generic [ref=f19e938]: "480"
+                              - generic [ref=f19e939]: Volume
+                            - generic [ref=f19e940]:
+                              - generic [ref=f19e941]: +625%
+                              - generic [ref=f19e942]: Growth
+                        - generic [ref=f19e946]:
+                          - generic [ref=f19e947]: A skincare product that utilizes snail mucin, a secretion from snails, known for its hydrating and healing properties. This face cream is valued for its ability to improve skin texture, reduce fine lines, and promote healing, making it particularly beneficial for individuals with acne scarring or dry skin. The primary target demographic includes people seeking intensive hydration and skin rejuvenation solutions.
+                          - generic [ref=f19e951]: Track Topic
+                  - link "Shower Steamer 530 Volume +111% Growth A shower steamer is a product designed to enhance the shower experience by releasing essential oils into the steam. When placed in the shower, it fizzes and disperses these oils, creating an aromatherapy effect that can promote relaxation and well-being. Shower steamers are particularly beneficial for individuals seeking a spa-like experience at home or those looking to incorporate aromatherapy into their daily routine. Track Topic" [ref=f19e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shower-steamer
+                    - link "Shower Steamer 530 Volume +111% Growth A shower steamer is a product designed to enhance the shower experience by releasing essential oils into the steam. When placed in the shower, it fizzes and disperses these oils, creating an aromatherapy effect that can promote relaxation and well-being. Shower steamers are particularly beneficial for individuals seeking a spa-like experience at home or those looking to incorporate aromatherapy into their daily routine. Track Topic" [ref=f19e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shower-steamer
+                      - generic [ref=f19e955]:
+                        - generic [ref=f19e956]:
+                          - generic [ref=f19e958]: Shower Steamer
+                          - generic [ref=f19e961]:
+                            - generic [ref=f19e962]:
+                              - generic [ref=f19e963]: "530"
+                              - generic [ref=f19e964]: Volume
+                            - generic [ref=f19e965]:
+                              - generic [ref=f19e966]: +111%
+                              - generic [ref=f19e967]: Growth
+                        - generic [ref=f19e971]:
+                          - generic [ref=f19e972]: A shower steamer is a product designed to enhance the shower experience by releasing essential oils into the steam. When placed in the shower, it fizzes and disperses these oils, creating an aromatherapy effect that can promote relaxation and well-being. Shower steamers are particularly beneficial for individuals seeking a spa-like experience at home or those looking to incorporate aromatherapy into their daily routine.
+                          - generic [ref=f19e976]: Track Topic
+                  - link "Boho tribal braids 590 Volume +5600% Growth Boho tribal braids are a hairstyle that combines elements of bohemian and tribal aesthetics, featuring a mix of different braid styles and often incorporating accessories like beads and shells. This hairstyle is known for its free-spirited and natural appearance, offering a versatile and unique look that can be styled in various ways. Boho tribal braids primarily appeal to individuals seeking a distinctive and culturally inspired hairstyle that emphasizes creativity and individuality. Track Topic" [ref=f19e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boho-tribal-braids
+                    - link "Boho tribal braids 590 Volume +5600% Growth Boho tribal braids are a hairstyle that combines elements of bohemian and tribal aesthetics, featuring a mix of different braid styles and often incorporating accessories like beads and shells. This hairstyle is known for its free-spirited and natural appearance, offering a versatile and unique look that can be styled in various ways. Boho tribal braids primarily appeal to individuals seeking a distinctive and culturally inspired hairstyle that emphasizes creativity and individuality. Track Topic" [ref=f19e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boho-tribal-braids
+                      - generic [ref=f19e980]:
+                        - generic [ref=f19e981]:
+                          - generic [ref=f19e983]: Boho tribal braids
+                          - generic [ref=f19e986]:
+                            - generic [ref=f19e987]:
+                              - generic [ref=f19e988]: "590"
+                              - generic [ref=f19e989]: Volume
+                            - generic [ref=f19e990]:
+                              - generic [ref=f19e991]: +5600%
+                              - generic [ref=f19e992]: Growth
+                        - generic [ref=f19e996]:
+                          - generic [ref=f19e997]: Boho tribal braids are a hairstyle that combines elements of bohemian and tribal aesthetics, featuring a mix of different braid styles and often incorporating accessories like beads and shells. This hairstyle is known for its free-spirited and natural appearance, offering a versatile and unique look that can be styled in various ways. Boho tribal braids primarily appeal to individuals seeking a distinctive and culturally inspired hairstyle that emphasizes creativity and individuality.
+                          - generic [ref=f19e1001]: Track Topic
+                - generic [ref=f19e1003]:
+                  - generic [ref=f19e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f19e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/beauty-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f19e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/beauty-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f19e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/beauty-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f19e1008]
+              - contentinfo [ref=f19e1010]:
+                - paragraph [ref=f19e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f18e39]:
+          - list "유용한 링크" [ref=f18e41]:
+            - listitem [ref=f18e42]:
+              - link "쿠키 설정" [ref=f18e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f18e44]:
+              - link "법률 정보" [ref=f18e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f18e46]:
+              - link "문의하기" [ref=f18e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f18e48] [cursor=pointer]
+        - contentinfo [ref=f18e53]:
+          - generic [ref=f18e54]:
+            - generic [ref=f18e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f18e56]
+              - paragraph [ref=f18e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f18e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f18e59]:
+              - generic [ref=f18e60]:
+                - paragraph [ref=f18e61]: Semrush
+                - list [ref=f18e62]:
+                  - listitem [ref=f18e63]:
+                    - link "Semrush One" [ref=f18e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f18e65]:
+                    - link "기능" [ref=f18e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f18e67]:
+                    - link "가격" [ref=f18e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f18e69]:
+                    - link "Semrush 비교" [ref=f18e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f18e71]:
+                    - link "성공사례" [ref=f18e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f18e73]:
+                    - link "통계 자료 및 수치" [ref=f18e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f18e75]:
+                    - link "제휴 프로그램" [ref=f18e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f18e77]:
+                - paragraph [ref=f18e78]: 추가 도구
+                - list [ref=f18e79]:
+                  - listitem [ref=f18e80]:
+                    - link "엔터프라이즈 SEO" [ref=f18e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f18e82]:
+                    - link "엔터프라이즈 AIO" [ref=f18e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f18e84]:
+                    - link "엔터프라이즈 SI" [ref=f18e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f18e86]:
+                    - link "Insights24" [ref=f18e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f18e88]:
+                    - link "Mfour" [ref=f18e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f18e90]:
+                    - link "App Center" [ref=f18e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f18e92]:
+                    - link "상위 웹사이트" [ref=f18e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f18e94]:
+                    - link "무료 도구" [ref=f18e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f18e96]:
+                    - link "Sensor" [ref=f18e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f18e98]:
+                - paragraph [ref=f18e99]: 회사
+                - list [ref=f18e100]:
+                  - listitem [ref=f18e101]:
+                    - link "회사 정보" [ref=f18e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f18e103]:
+                    - link "뉴스" [ref=f18e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f18e105]:
+                    - link "지원 가능 직무" [ref=f18e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f18e107]:
+                    - link "파트너" [ref=f18e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f18e109]:
+                    - link "Semrush Select" [ref=f18e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f18e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f18e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f18e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f18e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f18e115]:
+                    - link "문의하기" [ref=f18e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f18e117]:
+                - generic [ref=f18e118]:
+                  - paragraph [ref=f18e119]: 지원
+                  - list [ref=f18e120]:
+                    - listitem [ref=f18e121]:
+                      - link "지식 베이스" [ref=f18e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f18e123]:
+                      - link "아카데미" [ref=f18e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f18e125]:
+                      - link "Semrush API" [ref=f18e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f18e127]:
+                  - paragraph [ref=f18e128]: 업계 뉴스
+                  - list [ref=f18e129]:
+                    - listitem [ref=f18e130]:
+                      - link "Semrush 블로그" [ref=f18e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f18e132]:
+                      - link "웨비나" [ref=f18e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f18e134]:
+                      - link "앰배서더 프로그램" [ref=f18e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f18e136]:
+              - list [ref=f18e137]:
+                - listitem [ref=f18e138]:
+                  - link "Semrush linkedin" [ref=f18e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f18e140]:
+                  - link "Semrush instagram" [ref=f18e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f18e142]:
+                  - link "Semrush tiktok" [ref=f18e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f18e144]:
+                  - link "Semrush youtube" [ref=f18e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f18e146]:
+                  - link "Semrush facebook" [ref=f18e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f18e148]:
+                  - link "Semrush twitter" [ref=f18e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f18e150]:
+                - link "Adobe" [ref=f18e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f18e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f18e154]:
+              - listitem [ref=f18e155]:
+                - link "개인정보처리방침" [ref=f18e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f18e157]:
+                - link "서비스 약관" [ref=f18e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f18e159]:
+                - link "쿠키 설정" [ref=f18e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f18e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f18e164]:
+    
+  - button "Open Intercom Messenger" [ref=f18e165] [cursor=pointer]:
+    - img [ref=f18e167]
+    - generic:
+      - img

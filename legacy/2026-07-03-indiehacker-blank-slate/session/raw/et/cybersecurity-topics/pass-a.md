@@ -1,0 +1,813 @@
+- generic [active] [ref=f429e1]:
+  - generic [ref=f429e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f429e4]
+    - generic [ref=f429e5]:
+      - main [ref=f429e6]:
+        - generic [ref=f429e8]:
+          - generic [ref=f429e10]:
+            - generic [ref=f429e11]:
+              - link "Go to Semrush home" [ref=f429e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f429e13]
+              - navigation [ref=f429e15]:
+                - link "My apps" [ref=f429e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f429e18]: My apps
+                - link "Store" [ref=f429e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f429e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f429e22]:
+              - link "Exploding Topics" [ref=f429e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f429e25]: Exploding Topics
+            - generic [ref=f429e26]:
+              - link "User manual" [ref=f429e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f429e28]:
+                  - img
+                  - generic [ref=f429e29]: User manual
+              - button "Send feedback" [ref=f429e30] [cursor=pointer]:
+                - generic [ref=f429e31]:
+                  - img
+                  - generic [ref=f429e32]: Send feedback
+              - button "Open the app settings menu" [ref=f429e33] [cursor=pointer]:
+                - img [ref=f429e35]
+          - iframe [ref=f429e38]:
+            - generic [ref=f430e81]:
+              - generic [ref=f430e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f430e83]:
+                  - link [ref=f430e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f430e85]
+                  - link "Dashboard" [ref=f430e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f430e105]
+                    - generic [ref=f430e109]: Dashboard
+                  - link "Trend Tracking" [ref=f430e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f430e112]
+                    - generic [ref=f430e120]: Trend Tracking
+                  - link "Trends Database" [ref=f430e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f430e123]
+                    - generic [ref=f430e128]: Trends Database
+                    - img [ref=f430e129]
+                  - link "TikTok Insights BETA" [ref=f430e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f430e133]
+                    - generic [ref=f430e137]: TikTok Insights
+                    - generic [ref=f430e138]: BETA
+                  - link "Trend Analysis" [ref=f430e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f430e141]
+                    - generic [ref=f430e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f430e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f430e148]
+                    - generic [ref=f430e151]: Trending Startups
+                  - link "Trending Products" [ref=f430e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f430e154]
+                    - generic [ref=f430e161]: Trending Products
+                  - link "Meta Trends" [ref=f430e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f430e164]
+                    - generic [ref=f430e168]: Meta Trends
+                  - link "Reports Library" [ref=f430e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f430e171]
+                    - generic [ref=f430e178]: Reports Library
+                  - link "API Access" [ref=f430e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f430e181]
+                    - generic [ref=f430e185]: API Access
+              - generic [ref=f430e186]:
+                - generic [ref=f430e187]:
+                  - link "Database" [ref=f430e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f430e189]: /
+                  - generic [ref=f430e190]: Cybersecurity
+                - generic [ref=f430e191]:
+                  - generic [ref=f430e192]: Cybersecurity Topics
+                  - button "Export Trend Data to CSV" [ref=f430e194] [cursor=pointer]:
+                    - img [ref=f430e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f430e199]:
+                  - generic [ref=f430e200]:
+                    - generic [ref=f430e201]: Sort By
+                    - generic [ref=f430e206] [cursor=pointer]:
+                      - generic [ref=f430e207]: Highest Volume
+                      - img [ref=f430e208]
+                  - generic [ref=f430e210]:
+                    - generic [ref=f430e211]: Timeframe
+                    - generic [ref=f430e216] [cursor=pointer]:
+                      - generic [ref=f430e217]: 5 years
+                      - img [ref=f430e218]
+                  - generic [ref=f430e220]:
+                    - generic [ref=f430e221]: Growth
+                    - generic [ref=f430e226] [cursor=pointer]:
+                      - generic [ref=f430e227]: exploding
+                      - img [ref=f430e228]
+                  - generic [ref=f430e230]:
+                    - generic [ref=f430e231]: Type
+                    - generic [ref=f430e236] [cursor=pointer]:
+                      - generic [ref=f430e237]: brands
+                      - img [ref=f430e238]
+                  - generic [ref=f430e240]:
+                    - generic [ref=f430e241]: Volatility
+                    - generic [ref=f430e246] [cursor=pointer]:
+                      - generic [ref=f430e247]: Volatile + Stable
+                      - img [ref=f430e248]
+                - generic [ref=f430e251]:
+                  - link "Protonmail 4.09M Volume +22% Growth Email service that provides end-to-end encryption to ensure the privacy and security of user communications. ProtonMail differentiates itself with its zero access architecture, meaning even the service itself cannot read user emails, and it operates under Swiss privacy laws, which offer strong data protection. The service is ideal for individuals and organizations seeking a secure and private email solution, including those concerned with data privacy and security. Track Topic" [ref=f430e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/protonmail-1
+                    - link "Protonmail 4.09M Volume +22% Growth Email service that provides end-to-end encryption to ensure the privacy and security of user communications. ProtonMail differentiates itself with its zero access architecture, meaning even the service itself cannot read user emails, and it operates under Swiss privacy laws, which offer strong data protection. The service is ideal for individuals and organizations seeking a secure and private email solution, including those concerned with data privacy and security. Track Topic" [ref=f430e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/protonmail-1
+                      - generic [ref=f430e255]:
+                        - generic [ref=f430e256]:
+                          - generic [ref=f430e258]: Protonmail
+                          - generic [ref=f430e261]:
+                            - generic [ref=f430e262]:
+                              - generic [ref=f430e263]: 4.09M
+                              - generic [ref=f430e264]: Volume
+                            - generic [ref=f430e265]:
+                              - generic [ref=f430e266]: +22%
+                              - generic [ref=f430e267]: Growth
+                        - generic [ref=f430e271]:
+                          - generic [ref=f430e272]: Email service that provides end-to-end encryption to ensure the privacy and security of user communications. ProtonMail differentiates itself with its zero access architecture, meaning even the service itself cannot read user emails, and it operates under Swiss privacy laws, which offer strong data protection. The service is ideal for individuals and organizations seeking a secure and private email solution, including those concerned with data privacy and security.
+                          - generic [ref=f430e276]: Track Topic
+                  - link "Cloudflare 3.35M Volume +900% Growth Technology company that provides a suite of services aimed at enhancing the security, performance, and reliability of internet properties. Cloudflare differentiates itself through its comprehensive offerings, including content delivery network (CDN) services, DDoS mitigation, internet security, and distributed domain name server (DNS) services, which collectively improve internet performance and security. The company's services are primarily targeted at businesses and organizations seeking robust internet infrastructure solutions to protect and optimize their online presence. Track Topic" [ref=f430e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloudflare-1
+                    - link "Cloudflare 3.35M Volume +900% Growth Technology company that provides a suite of services aimed at enhancing the security, performance, and reliability of internet properties. Cloudflare differentiates itself through its comprehensive offerings, including content delivery network (CDN) services, DDoS mitigation, internet security, and distributed domain name server (DNS) services, which collectively improve internet performance and security. The company's services are primarily targeted at businesses and organizations seeking robust internet infrastructure solutions to protect and optimize their online presence. Track Topic" [ref=f430e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloudflare-1
+                      - generic [ref=f430e280]:
+                        - generic [ref=f430e281]:
+                          - generic [ref=f430e283]: Cloudflare
+                          - generic [ref=f430e286]:
+                            - generic [ref=f430e287]:
+                              - generic [ref=f430e288]: 3.35M
+                              - generic [ref=f430e289]: Volume
+                            - generic [ref=f430e290]:
+                              - generic [ref=f430e291]: +900%
+                              - generic [ref=f430e292]: Growth
+                        - generic [ref=f430e296]:
+                          - generic [ref=f430e297]: Technology company that provides a suite of services aimed at enhancing the security, performance, and reliability of internet properties. Cloudflare differentiates itself through its comprehensive offerings, including content delivery network (CDN) services, DDoS mitigation, internet security, and distributed domain name server (DNS) services, which collectively improve internet performance and security. The company's services are primarily targeted at businesses and organizations seeking robust internet infrastructure solutions to protect and optimize their online presence.
+                          - generic [ref=f430e301]: Track Topic
+                  - link "Proton VPN 1.5M Volume +1243% Growth A Switzerland-based VPN service known for its strong privacy features, including a no-logs policy that ensures internet activity is not recorded. It is notable for its open-source applications and use of secure VPN protocols, providing a high level of security and transparency. Proton VPN is particularly beneficial for privacy-conscious users and those seeking secure internet browsing. Track Topic" [ref=f430e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/proton-vpn
+                    - link "Proton VPN 1.5M Volume +1243% Growth A Switzerland-based VPN service known for its strong privacy features, including a no-logs policy that ensures internet activity is not recorded. It is notable for its open-source applications and use of secure VPN protocols, providing a high level of security and transparency. Proton VPN is particularly beneficial for privacy-conscious users and those seeking secure internet browsing. Track Topic" [ref=f430e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/proton-vpn
+                      - generic [ref=f430e305]:
+                        - generic [ref=f430e306]:
+                          - generic [ref=f430e308]: Proton VPN
+                          - generic [ref=f430e311]:
+                            - generic [ref=f430e312]:
+                              - generic [ref=f430e313]: 1.5M
+                              - generic [ref=f430e314]: Volume
+                            - generic [ref=f430e315]:
+                              - generic [ref=f430e316]: +1243%
+                              - generic [ref=f430e317]: Growth
+                        - generic [ref=f430e321]:
+                          - generic [ref=f430e322]: A Switzerland-based VPN service known for its strong privacy features, including a no-logs policy that ensures internet activity is not recorded. It is notable for its open-source applications and use of secure VPN protocols, providing a high level of security and transparency. Proton VPN is particularly beneficial for privacy-conscious users and those seeking secure internet browsing.
+                          - generic [ref=f430e326]: Track Topic
+                  - link "tailscale 1M Volume +7200% Growth Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups. Track Topic" [ref=f430e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tailscale
+                    - link "tailscale 1M Volume +7200% Growth Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups. Track Topic" [ref=f430e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tailscale
+                      - generic [ref=f430e330]:
+                        - generic [ref=f430e331]:
+                          - generic [ref=f430e333]: tailscale
+                          - generic [ref=f430e336]:
+                            - generic [ref=f430e337]:
+                              - generic [ref=f430e338]: 1M
+                              - generic [ref=f430e339]: Volume
+                            - generic [ref=f430e340]:
+                              - generic [ref=f430e341]: +7200%
+                              - generic [ref=f430e342]: Growth
+                        - generic [ref=f430e346]:
+                          - generic [ref=f430e347]: Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups.
+                          - generic [ref=f430e351]: Track Topic
+                  - link "Terabox 823K Volume +1140% Growth Free cloud storage service that offers 1 TB (1024 GB) of secure cloud storage. It allows users to back up documents, share files, and store videos, providing a convenient way to transfer files across all devices and share them with family and friends. This service is particularly beneficial for individuals and small businesses needing substantial storage space without incurring costs. Track Topic" [ref=f430e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/terabox
+                    - link "Terabox 823K Volume +1140% Growth Free cloud storage service that offers 1 TB (1024 GB) of secure cloud storage. It allows users to back up documents, share files, and store videos, providing a convenient way to transfer files across all devices and share them with family and friends. This service is particularly beneficial for individuals and small businesses needing substantial storage space without incurring costs. Track Topic" [ref=f430e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/terabox
+                      - generic [ref=f430e355]:
+                        - generic [ref=f430e356]:
+                          - generic [ref=f430e358]: Terabox
+                          - generic [ref=f430e361]:
+                            - generic [ref=f430e362]:
+                              - generic [ref=f430e363]: 823K
+                              - generic [ref=f430e364]: Volume
+                            - generic [ref=f430e365]:
+                              - generic [ref=f430e366]: +1140%
+                              - generic [ref=f430e367]: Growth
+                        - generic [ref=f430e371]:
+                          - generic [ref=f430e372]: Free cloud storage service that offers 1 TB (1024 GB) of secure cloud storage. It allows users to back up documents, share files, and store videos, providing a convenient way to transfer files across all devices and share them with family and friends. This service is particularly beneficial for individuals and small businesses needing substantial storage space without incurring costs.
+                          - generic [ref=f430e376]: Track Topic
+                  - link "Tryhackme 550K Volume +355% Growth Online platform offering cybersecurity training through hands-on exercises and labs. It helps users learn and practice various aspects of cybersecurity, including penetration testing, network security, and ethical hacking, with a range of learning paths and challenges for different skill levels. The platform is beneficial for individuals from beginners to advanced users seeking to enhance their cybersecurity skills. Track Topic" [ref=f430e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tryhackme
+                    - link "Tryhackme 550K Volume +355% Growth Online platform offering cybersecurity training through hands-on exercises and labs. It helps users learn and practice various aspects of cybersecurity, including penetration testing, network security, and ethical hacking, with a range of learning paths and challenges for different skill levels. The platform is beneficial for individuals from beginners to advanced users seeking to enhance their cybersecurity skills. Track Topic" [ref=f430e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tryhackme
+                      - generic [ref=f430e380]:
+                        - generic [ref=f430e381]:
+                          - generic [ref=f430e383]: Tryhackme
+                          - generic [ref=f430e386]:
+                            - generic [ref=f430e387]:
+                              - generic [ref=f430e388]: 550K
+                              - generic [ref=f430e389]: Volume
+                            - generic [ref=f430e390]:
+                              - generic [ref=f430e391]: +355%
+                              - generic [ref=f430e392]: Growth
+                        - generic [ref=f430e396]:
+                          - generic [ref=f430e397]: Online platform offering cybersecurity training through hands-on exercises and labs. It helps users learn and practice various aspects of cybersecurity, including penetration testing, network security, and ethical hacking, with a range of learning paths and challenges for different skill levels. The platform is beneficial for individuals from beginners to advanced users seeking to enhance their cybersecurity skills.
+                          - generic [ref=f430e401]: Track Topic
+                  - link "adguard 550K Volume +242% Growth Software suite designed to block ads and enhance online privacy. It offers various products, including versions for Windows, Mac, Android, and iOS, as well as browser extensions and DNS services, providing features like ad blocking, page loading speed improvement, and protection from phishing and malware. AdGuard is targeted at users seeking to improve their online experience by reducing intrusive ads and enhancing security. Track Topic" [ref=f430e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/adguard
+                    - link "adguard 550K Volume +242% Growth Software suite designed to block ads and enhance online privacy. It offers various products, including versions for Windows, Mac, Android, and iOS, as well as browser extensions and DNS services, providing features like ad blocking, page loading speed improvement, and protection from phishing and malware. AdGuard is targeted at users seeking to improve their online experience by reducing intrusive ads and enhancing security. Track Topic" [ref=f430e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/adguard
+                      - generic [ref=f430e405]:
+                        - generic [ref=f430e406]:
+                          - generic [ref=f430e408]: adguard
+                          - generic [ref=f430e411]:
+                            - generic [ref=f430e412]:
+                              - generic [ref=f430e413]: 550K
+                              - generic [ref=f430e414]: Volume
+                            - generic [ref=f430e415]:
+                              - generic [ref=f430e416]: +242%
+                              - generic [ref=f430e417]: Growth
+                        - generic [ref=f430e421]:
+                          - generic [ref=f430e422]: Software suite designed to block ads and enhance online privacy. It offers various products, including versions for Windows, Mac, Android, and iOS, as well as browser extensions and DNS services, providing features like ad blocking, page loading speed improvement, and protection from phishing and malware. AdGuard is targeted at users seeking to improve their online experience by reducing intrusive ads and enhancing security.
+                          - generic [ref=f430e426]: Track Topic
+                  - link "Copyleaks 368K Volume +2500% Growth Plagiarism detection software and platform that integrates directly into the Canvas SpeedGrader. Copyleaks identifies instances of copied or plagiarized content to ensure the originality of students' work, providing detailed reports and insights to educators. It is primarily used by educational institutions and instructors to maintain academic integrity and uphold high standards of student work. Track Topic" [ref=f430e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/copyleaks
+                    - link "Copyleaks 368K Volume +2500% Growth Plagiarism detection software and platform that integrates directly into the Canvas SpeedGrader. Copyleaks identifies instances of copied or plagiarized content to ensure the originality of students' work, providing detailed reports and insights to educators. It is primarily used by educational institutions and instructors to maintain academic integrity and uphold high standards of student work. Track Topic" [ref=f430e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/copyleaks
+                      - generic [ref=f430e430]:
+                        - generic [ref=f430e431]:
+                          - generic [ref=f430e433]: Copyleaks
+                          - generic [ref=f430e436]:
+                            - generic [ref=f430e437]:
+                              - generic [ref=f430e438]: 368K
+                              - generic [ref=f430e439]: Volume
+                            - generic [ref=f430e440]:
+                              - generic [ref=f430e441]: +2500%
+                              - generic [ref=f430e442]: Growth
+                        - generic [ref=f430e446]:
+                          - generic [ref=f430e447]: Plagiarism detection software and platform that integrates directly into the Canvas SpeedGrader. Copyleaks identifies instances of copied or plagiarized content to ensure the originality of students' work, providing detailed reports and insights to educators. It is primarily used by educational institutions and instructors to maintain academic integrity and uphold high standards of student work.
+                          - generic [ref=f430e451]: Track Topic
+                  - link "Mongodb Atlas 368K Volume +238% Growth Cloud-based database service designed to simplify the deployment, operation, and scaling of MongoDB databases. It offers features such as automated backups, monitoring, and multi-cloud support, distinguishing itself with robust security measures and performance optimization tools. MongoDB Atlas is targeted at developers and businesses seeking a fully-managed, scalable database solution for their applications. Track Topic" [ref=f430e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mongodb-atlas
+                    - link "Mongodb Atlas 368K Volume +238% Growth Cloud-based database service designed to simplify the deployment, operation, and scaling of MongoDB databases. It offers features such as automated backups, monitoring, and multi-cloud support, distinguishing itself with robust security measures and performance optimization tools. MongoDB Atlas is targeted at developers and businesses seeking a fully-managed, scalable database solution for their applications. Track Topic" [ref=f430e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mongodb-atlas
+                      - generic [ref=f430e455]:
+                        - generic [ref=f430e456]:
+                          - generic [ref=f430e458]: Mongodb Atlas
+                          - generic [ref=f430e461]:
+                            - generic [ref=f430e462]:
+                              - generic [ref=f430e463]: 368K
+                              - generic [ref=f430e464]: Volume
+                            - generic [ref=f430e465]:
+                              - generic [ref=f430e466]: +238%
+                              - generic [ref=f430e467]: Growth
+                        - generic [ref=f430e471]:
+                          - generic [ref=f430e472]: Cloud-based database service designed to simplify the deployment, operation, and scaling of MongoDB databases. It offers features such as automated backups, monitoring, and multi-cloud support, distinguishing itself with robust security measures and performance optimization tools. MongoDB Atlas is targeted at developers and businesses seeking a fully-managed, scalable database solution for their applications.
+                          - generic [ref=f430e476]: Track Topic
+                  - link "Reolink 368K Volume +315% Growth A company that specializes in security camera systems and related products. They offer a range of products including indoor and outdoor cameras, battery-powered cameras, and smart home security solutions, known for high-quality video surveillance equipment with features like night vision, motion detection, and remote access via mobile apps. Reolink primarily targets homeowners and small businesses seeking reliable and user-friendly security solutions. Track Topic" [ref=f430e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reolink
+                    - link "Reolink 368K Volume +315% Growth A company that specializes in security camera systems and related products. They offer a range of products including indoor and outdoor cameras, battery-powered cameras, and smart home security solutions, known for high-quality video surveillance equipment with features like night vision, motion detection, and remote access via mobile apps. Reolink primarily targets homeowners and small businesses seeking reliable and user-friendly security solutions. Track Topic" [ref=f430e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reolink
+                      - generic [ref=f430e480]:
+                        - generic [ref=f430e481]:
+                          - generic [ref=f430e483]: Reolink
+                          - generic [ref=f430e486]:
+                            - generic [ref=f430e487]:
+                              - generic [ref=f430e488]: 368K
+                              - generic [ref=f430e489]: Volume
+                            - generic [ref=f430e490]:
+                              - generic [ref=f430e491]: +315%
+                              - generic [ref=f430e492]: Growth
+                        - generic [ref=f430e496]:
+                          - generic [ref=f430e497]: A company that specializes in security camera systems and related products. They offer a range of products including indoor and outdoor cameras, battery-powered cameras, and smart home security solutions, known for high-quality video surveillance equipment with features like night vision, motion detection, and remote access via mobile apps. Reolink primarily targets homeowners and small businesses seeking reliable and user-friendly security solutions.
+                          - generic [ref=f430e501]: Track Topic
+                  - link "Datadog 246K Volume +360% Growth Monitoring and analytics platform designed for developers, IT operations teams, and business users in cloud environments. It offers real-time visibility into infrastructure performance, application performance monitoring, log management, cloud monitoring, and security monitoring, distinguishing itself with extensive integrations with services like AWS, Azure, Google Cloud, and Kubernetes. Datadog primarily benefits organizations seeking comprehensive monitoring and analytics solutions to optimize their cloud-based operations. Track Topic" [ref=f430e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/datadog
+                    - link "Datadog 246K Volume +360% Growth Monitoring and analytics platform designed for developers, IT operations teams, and business users in cloud environments. It offers real-time visibility into infrastructure performance, application performance monitoring, log management, cloud monitoring, and security monitoring, distinguishing itself with extensive integrations with services like AWS, Azure, Google Cloud, and Kubernetes. Datadog primarily benefits organizations seeking comprehensive monitoring and analytics solutions to optimize their cloud-based operations. Track Topic" [ref=f430e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/datadog
+                      - generic [ref=f430e505]:
+                        - generic [ref=f430e506]:
+                          - generic [ref=f430e508]: Datadog
+                          - generic [ref=f430e511]:
+                            - generic [ref=f430e512]:
+                              - generic [ref=f430e513]: 246K
+                              - generic [ref=f430e514]: Volume
+                            - generic [ref=f430e515]:
+                              - generic [ref=f430e516]: +360%
+                              - generic [ref=f430e517]: Growth
+                        - generic [ref=f430e521]:
+                          - generic [ref=f430e522]: Monitoring and analytics platform designed for developers, IT operations teams, and business users in cloud environments. It offers real-time visibility into infrastructure performance, application performance monitoring, log management, cloud monitoring, and security monitoring, distinguishing itself with extensive integrations with services like AWS, Azure, Google Cloud, and Kubernetes. Datadog primarily benefits organizations seeking comprehensive monitoring and analytics solutions to optimize their cloud-based operations.
+                          - generic [ref=f430e526]: Track Topic
+                  - link "GrapheneOS 246K Volume +1550% Growth Privacy and security-focused mobile operating system based on the Android Open Source Project (AOSP). It incorporates various security enhancements and privacy features, such as a hardened memory allocator, enhanced sandboxing, and more restrictive app permissions, to provide a secure and private mobile experience. GrapheneOS is primarily targeted at users who prioritize security and privacy in their mobile devices, particularly those using Google Pixel phones. Track Topic" [ref=f430e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grapheneos
+                    - link "GrapheneOS 246K Volume +1550% Growth Privacy and security-focused mobile operating system based on the Android Open Source Project (AOSP). It incorporates various security enhancements and privacy features, such as a hardened memory allocator, enhanced sandboxing, and more restrictive app permissions, to provide a secure and private mobile experience. GrapheneOS is primarily targeted at users who prioritize security and privacy in their mobile devices, particularly those using Google Pixel phones. Track Topic" [ref=f430e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grapheneos
+                      - generic [ref=f430e530]:
+                        - generic [ref=f430e531]:
+                          - generic [ref=f430e533]: GrapheneOS
+                          - generic [ref=f430e536]:
+                            - generic [ref=f430e537]:
+                              - generic [ref=f430e538]: 246K
+                              - generic [ref=f430e539]: Volume
+                            - generic [ref=f430e540]:
+                              - generic [ref=f430e541]: +1550%
+                              - generic [ref=f430e542]: Growth
+                        - generic [ref=f430e546]:
+                          - generic [ref=f430e547]: Privacy and security-focused mobile operating system based on the Android Open Source Project (AOSP). It incorporates various security enhancements and privacy features, such as a hardened memory allocator, enhanced sandboxing, and more restrictive app permissions, to provide a secure and private mobile experience. GrapheneOS is primarily targeted at users who prioritize security and privacy in their mobile devices, particularly those using Google Pixel phones.
+                          - generic [ref=f430e551]: Track Topic
+                  - link "nextdns 246K Volume +627% Growth Service that protects users from various security threats, blocks ads and trackers on websites and in apps, and provides a safe and supervised internet experience for kids. NextDNS differentiates itself by working on all devices and networks without requiring signup, offering comprehensive protection and privacy features. The service is beneficial for individuals and families seeking enhanced online security and privacy across multiple devices. Track Topic" [ref=f430e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nextdns
+                    - link "nextdns 246K Volume +627% Growth Service that protects users from various security threats, blocks ads and trackers on websites and in apps, and provides a safe and supervised internet experience for kids. NextDNS differentiates itself by working on all devices and networks without requiring signup, offering comprehensive protection and privacy features. The service is beneficial for individuals and families seeking enhanced online security and privacy across multiple devices. Track Topic" [ref=f430e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nextdns
+                      - generic [ref=f430e555]:
+                        - generic [ref=f430e556]:
+                          - generic [ref=f430e558]: nextdns
+                          - generic [ref=f430e561]:
+                            - generic [ref=f430e562]:
+                              - generic [ref=f430e563]: 246K
+                              - generic [ref=f430e564]: Volume
+                            - generic [ref=f430e565]:
+                              - generic [ref=f430e566]: +627%
+                              - generic [ref=f430e567]: Growth
+                        - generic [ref=f430e571]:
+                          - generic [ref=f430e572]: Service that protects users from various security threats, blocks ads and trackers on websites and in apps, and provides a safe and supervised internet experience for kids. NextDNS differentiates itself by working on all devices and networks without requiring signup, offering comprehensive protection and privacy features. The service is beneficial for individuals and families seeking enhanced online security and privacy across multiple devices.
+                          - generic [ref=f430e576]: Track Topic
+                  - link "Zerotier 201K Volume +335% Growth ZeroTier is a smart programmable Ethernet switch that enables all networked devices, virtual machines (VMs), containers, and applications to communicate as if they are all located in the same physical data center or cloud region. It creates a virtual network that spans across different physical locations, simplifying the management and security of network communications. ZeroTier is particularly beneficial for IT professionals and organizations looking to streamline their network infrastructure and enhance connectivity across distributed environments. Track Topic" [ref=f430e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zerotier
+                    - link "Zerotier 201K Volume +335% Growth ZeroTier is a smart programmable Ethernet switch that enables all networked devices, virtual machines (VMs), containers, and applications to communicate as if they are all located in the same physical data center or cloud region. It creates a virtual network that spans across different physical locations, simplifying the management and security of network communications. ZeroTier is particularly beneficial for IT professionals and organizations looking to streamline their network infrastructure and enhance connectivity across distributed environments. Track Topic" [ref=f430e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zerotier
+                      - generic [ref=f430e580]:
+                        - generic [ref=f430e581]:
+                          - generic [ref=f430e583]: Zerotier
+                          - generic [ref=f430e586]:
+                            - generic [ref=f430e587]:
+                              - generic [ref=f430e588]: 201K
+                              - generic [ref=f430e589]: Volume
+                            - generic [ref=f430e590]:
+                              - generic [ref=f430e591]: +335%
+                              - generic [ref=f430e592]: Growth
+                        - generic [ref=f430e596]:
+                          - generic [ref=f430e597]: ZeroTier is a smart programmable Ethernet switch that enables all networked devices, virtual machines (VMs), containers, and applications to communicate as if they are all located in the same physical data center or cloud region. It creates a virtual network that spans across different physical locations, simplifying the management and security of network communications. ZeroTier is particularly beneficial for IT professionals and organizations looking to streamline their network infrastructure and enhance connectivity across distributed environments.
+                          - generic [ref=f430e601]: Track Topic
+                  - link "Zscaler 201K Volume +208% Growth A cloud-based information security company that provides internet security, web security, next-generation firewalls, sandboxing, SSL inspection, antivirus, and vulnerability management. The company offers a platform that secures internet traffic and provides secure access to internal applications without the need for traditional VPNs, differentiating itself with its zero-trust architecture. Zscaler primarily targets enterprises and organizations seeking comprehensive and scalable cybersecurity solutions. Track Topic" [ref=f430e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zscaler
+                    - link "Zscaler 201K Volume +208% Growth A cloud-based information security company that provides internet security, web security, next-generation firewalls, sandboxing, SSL inspection, antivirus, and vulnerability management. The company offers a platform that secures internet traffic and provides secure access to internal applications without the need for traditional VPNs, differentiating itself with its zero-trust architecture. Zscaler primarily targets enterprises and organizations seeking comprehensive and scalable cybersecurity solutions. Track Topic" [ref=f430e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zscaler
+                      - generic [ref=f430e605]:
+                        - generic [ref=f430e606]:
+                          - generic [ref=f430e608]: Zscaler
+                          - generic [ref=f430e611]:
+                            - generic [ref=f430e612]:
+                              - generic [ref=f430e613]: 201K
+                              - generic [ref=f430e614]: Volume
+                            - generic [ref=f430e615]:
+                              - generic [ref=f430e616]: +208%
+                              - generic [ref=f430e617]: Growth
+                        - generic [ref=f430e621]:
+                          - generic [ref=f430e622]: A cloud-based information security company that provides internet security, web security, next-generation firewalls, sandboxing, SSL inspection, antivirus, and vulnerability management. The company offers a platform that secures internet traffic and provides secure access to internal applications without the need for traditional VPNs, differentiating itself with its zero-trust architecture. Zscaler primarily targets enterprises and organizations seeking comprehensive and scalable cybersecurity solutions.
+                          - generic [ref=f430e626]: Track Topic
+                  - link "porkbun 201K Volume +1150% Growth Domain name registrar accredited by ICANN and based in the Pacific Northwest. Known for its user-friendly interface, affordability, and unique branding, it offers a range of domain registration and management services. Porkbun primarily targets individuals and businesses looking for an easy and cost-effective way to manage their online presence. Track Topic" [ref=f430e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/porkbun
+                    - link "porkbun 201K Volume +1150% Growth Domain name registrar accredited by ICANN and based in the Pacific Northwest. Known for its user-friendly interface, affordability, and unique branding, it offers a range of domain registration and management services. Porkbun primarily targets individuals and businesses looking for an easy and cost-effective way to manage their online presence. Track Topic" [ref=f430e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/porkbun
+                      - generic [ref=f430e630]:
+                        - generic [ref=f430e631]:
+                          - generic [ref=f430e633]: porkbun
+                          - generic [ref=f430e636]:
+                            - generic [ref=f430e637]:
+                              - generic [ref=f430e638]: 201K
+                              - generic [ref=f430e639]: Volume
+                            - generic [ref=f430e640]:
+                              - generic [ref=f430e641]: +1150%
+                              - generic [ref=f430e642]: Growth
+                        - generic [ref=f430e646]:
+                          - generic [ref=f430e647]: Domain name registrar accredited by ICANN and based in the Pacific Northwest. Known for its user-friendly interface, affordability, and unique branding, it offers a range of domain registration and management services. Porkbun primarily targets individuals and businesses looking for an easy and cost-effective way to manage their online presence.
+                          - generic [ref=f430e651]: Track Topic
+                  - link "Hack the box 165K Volume +307% Growth Online platform designed for individuals to practice and enhance their cybersecurity skills through various challenges and virtual machines. It provides a range of scenarios that simulate real-world cybersecurity issues, allowing users to engage in penetration testing, ethical hacking, and other cybersecurity practices in a controlled environment. The platform is primarily targeted at cybersecurity enthusiasts, professionals, and students seeking to improve their practical knowledge and skills. Track Topic" [ref=f430e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hack-the-box
+                    - link "Hack the box 165K Volume +307% Growth Online platform designed for individuals to practice and enhance their cybersecurity skills through various challenges and virtual machines. It provides a range of scenarios that simulate real-world cybersecurity issues, allowing users to engage in penetration testing, ethical hacking, and other cybersecurity practices in a controlled environment. The platform is primarily targeted at cybersecurity enthusiasts, professionals, and students seeking to improve their practical knowledge and skills. Track Topic" [ref=f430e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hack-the-box
+                      - generic [ref=f430e655]:
+                        - generic [ref=f430e656]:
+                          - generic [ref=f430e658]: Hack the box
+                          - generic [ref=f430e661]:
+                            - generic [ref=f430e662]:
+                              - generic [ref=f430e663]: 165K
+                              - generic [ref=f430e664]: Volume
+                            - generic [ref=f430e665]:
+                              - generic [ref=f430e666]: +307%
+                              - generic [ref=f430e667]: Growth
+                        - generic [ref=f430e671]:
+                          - generic [ref=f430e672]: Online platform designed for individuals to practice and enhance their cybersecurity skills through various challenges and virtual machines. It provides a range of scenarios that simulate real-world cybersecurity issues, allowing users to engage in penetration testing, ethical hacking, and other cybersecurity practices in a controlled environment. The platform is primarily targeted at cybersecurity enthusiasts, professionals, and students seeking to improve their practical knowledge and skills.
+                          - generic [ref=f430e676]: Track Topic
+                  - link "Proton drive 165K Volume +3000% Growth Proton is a privacy-focused technology company offering secure online services including email, cloud storage, VPN, and calendar solutions. Its products are distinguished by end-to-end encryption, zero-access architecture, and open-source transparency, aimed at maximizing user privacy and data protection. Proton primarily targets individuals, professionals, and organizations concerned with digital security, privacy rights, and secure communication. Track Topic" [ref=f430e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/proton-drive-MgA6uCY7
+                    - link "Proton drive 165K Volume +3000% Growth Proton is a privacy-focused technology company offering secure online services including email, cloud storage, VPN, and calendar solutions. Its products are distinguished by end-to-end encryption, zero-access architecture, and open-source transparency, aimed at maximizing user privacy and data protection. Proton primarily targets individuals, professionals, and organizations concerned with digital security, privacy rights, and secure communication. Track Topic" [ref=f430e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/proton-drive-MgA6uCY7
+                      - generic [ref=f430e680]:
+                        - generic [ref=f430e681]:
+                          - generic [ref=f430e683]: Proton drive
+                          - generic [ref=f430e686]:
+                            - generic [ref=f430e687]:
+                              - generic [ref=f430e688]: 165K
+                              - generic [ref=f430e689]: Volume
+                            - generic [ref=f430e690]:
+                              - generic [ref=f430e691]: +3000%
+                              - generic [ref=f430e692]: Growth
+                        - generic [ref=f430e696]:
+                          - generic [ref=f430e697]: Proton is a privacy-focused technology company offering secure online services including email, cloud storage, VPN, and calendar solutions. Its products are distinguished by end-to-end encryption, zero-access architecture, and open-source transparency, aimed at maximizing user privacy and data protection. Proton primarily targets individuals, professionals, and organizations concerned with digital security, privacy rights, and secure communication.
+                          - generic [ref=f430e701]: Track Topic
+                  - link "AntiLand 135K Volume +133% Growth Anonymous chat room and dating roleplay platform where users can freely express themselves and connect with like-minded strangers. It features anonymous chat rooms, a dating roleplay aspect, a karma system for rewarding user engagement, and the ability to buy artifacts and receive gifts, differentiating it from other social platforms. AntiLand primarily targets individuals seeking anonymous social interactions and roleplay experiences. Track Topic" [ref=f430e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/antiland
+                    - link "AntiLand 135K Volume +133% Growth Anonymous chat room and dating roleplay platform where users can freely express themselves and connect with like-minded strangers. It features anonymous chat rooms, a dating roleplay aspect, a karma system for rewarding user engagement, and the ability to buy artifacts and receive gifts, differentiating it from other social platforms. AntiLand primarily targets individuals seeking anonymous social interactions and roleplay experiences. Track Topic" [ref=f430e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/antiland
+                      - generic [ref=f430e705]:
+                        - generic [ref=f430e706]:
+                          - generic [ref=f430e708]: AntiLand
+                          - generic [ref=f430e711]:
+                            - generic [ref=f430e712]:
+                              - generic [ref=f430e713]: 135K
+                              - generic [ref=f430e714]: Volume
+                            - generic [ref=f430e715]:
+                              - generic [ref=f430e716]: +133%
+                              - generic [ref=f430e717]: Growth
+                        - generic [ref=f430e721]:
+                          - generic [ref=f430e722]: Anonymous chat room and dating roleplay platform where users can freely express themselves and connect with like-minded strangers. It features anonymous chat rooms, a dating roleplay aspect, a karma system for rewarding user engagement, and the ability to buy artifacts and receive gifts, differentiating it from other social platforms. AntiLand primarily targets individuals seeking anonymous social interactions and roleplay experiences.
+                          - generic [ref=f430e726]: Track Topic
+                  - link "KnowBe4 135K Volume +178% Growth Software company specializing in security awareness training and simulated phishing platforms. It differentiates itself by being the world's first and largest provider in this niche, offering comprehensive tools to help organizations combat social engineering threats. The primary beneficiaries of KnowBe4's services are businesses and organizations seeking to enhance their cybersecurity posture through employee education and awareness. Track Topic" [ref=f430e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/knowbe4
+                    - link "KnowBe4 135K Volume +178% Growth Software company specializing in security awareness training and simulated phishing platforms. It differentiates itself by being the world's first and largest provider in this niche, offering comprehensive tools to help organizations combat social engineering threats. The primary beneficiaries of KnowBe4's services are businesses and organizations seeking to enhance their cybersecurity posture through employee education and awareness. Track Topic" [ref=f430e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/knowbe4
+                      - generic [ref=f430e730]:
+                        - generic [ref=f430e731]:
+                          - generic [ref=f430e733]: KnowBe4
+                          - generic [ref=f430e736]:
+                            - generic [ref=f430e737]:
+                              - generic [ref=f430e738]: 135K
+                              - generic [ref=f430e739]: Volume
+                            - generic [ref=f430e740]:
+                              - generic [ref=f430e741]: +178%
+                              - generic [ref=f430e742]: Growth
+                        - generic [ref=f430e746]:
+                          - generic [ref=f430e747]: Software company specializing in security awareness training and simulated phishing platforms. It differentiates itself by being the world's first and largest provider in this niche, offering comprehensive tools to help organizations combat social engineering threats. The primary beneficiaries of KnowBe4's services are businesses and organizations seeking to enhance their cybersecurity posture through employee education and awareness.
+                          - generic [ref=f430e751]: Track Topic
+                  - link "verkada 135K Volume +284% Growth Company based in San Mateo, California, specializing in cloud-based building security and operating systems. Founded in 2016, it integrates security equipment like video cameras, access control systems, and environmental sensors with cloud-based machine vision and artificial intelligence to enhance building safety and efficiency. The primary target demographic includes enterprises seeking advanced security solutions for safer and smarter building operations. Track Topic" [ref=f430e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/verkada
+                    - link "verkada 135K Volume +284% Growth Company based in San Mateo, California, specializing in cloud-based building security and operating systems. Founded in 2016, it integrates security equipment like video cameras, access control systems, and environmental sensors with cloud-based machine vision and artificial intelligence to enhance building safety and efficiency. The primary target demographic includes enterprises seeking advanced security solutions for safer and smarter building operations. Track Topic" [ref=f430e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/verkada
+                      - generic [ref=f430e755]:
+                        - generic [ref=f430e756]:
+                          - generic [ref=f430e758]: verkada
+                          - generic [ref=f430e761]:
+                            - generic [ref=f430e762]:
+                              - generic [ref=f430e763]: 135K
+                              - generic [ref=f430e764]: Volume
+                            - generic [ref=f430e765]:
+                              - generic [ref=f430e766]: +284%
+                              - generic [ref=f430e767]: Growth
+                        - generic [ref=f430e771]:
+                          - generic [ref=f430e772]: Company based in San Mateo, California, specializing in cloud-based building security and operating systems. Founded in 2016, it integrates security equipment like video cameras, access control systems, and environmental sensors with cloud-based machine vision and artificial intelligence to enhance building safety and efficiency. The primary target demographic includes enterprises seeking advanced security solutions for safer and smarter building operations.
+                          - generic [ref=f430e776]: Track Topic
+                  - link "HackerOne 110K Volume +224% Growth A vulnerability coordination and bug bounty platform that connects businesses with cybersecurity researchers to identify and resolve security vulnerabilities. It allows organizations to run bug bounty programs, where ethical hackers are rewarded for finding and reporting security flaws, thereby enhancing the security posture of the organizations. HackerOne is widely used by companies seeking to leverage the skills of a global community of security researchers to improve their cybersecurity defenses. Track Topic" [ref=f430e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hackerone
+                    - link "HackerOne 110K Volume +224% Growth A vulnerability coordination and bug bounty platform that connects businesses with cybersecurity researchers to identify and resolve security vulnerabilities. It allows organizations to run bug bounty programs, where ethical hackers are rewarded for finding and reporting security flaws, thereby enhancing the security posture of the organizations. HackerOne is widely used by companies seeking to leverage the skills of a global community of security researchers to improve their cybersecurity defenses. Track Topic" [ref=f430e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hackerone
+                      - generic [ref=f430e780]:
+                        - generic [ref=f430e781]:
+                          - generic [ref=f430e783]: HackerOne
+                          - generic [ref=f430e786]:
+                            - generic [ref=f430e787]:
+                              - generic [ref=f430e788]: 110K
+                              - generic [ref=f430e789]: Volume
+                            - generic [ref=f430e790]:
+                              - generic [ref=f430e791]: +224%
+                              - generic [ref=f430e792]: Growth
+                        - generic [ref=f430e796]:
+                          - generic [ref=f430e797]: A vulnerability coordination and bug bounty platform that connects businesses with cybersecurity researchers to identify and resolve security vulnerabilities. It allows organizations to run bug bounty programs, where ethical hackers are rewarded for finding and reporting security flaws, thereby enhancing the security posture of the organizations. HackerOne is widely used by companies seeking to leverage the skills of a global community of security researchers to improve their cybersecurity defenses.
+                          - generic [ref=f430e801]: Track Topic
+                  - link "Imanage 110K Volume +166% Growth Document and email management software designed to help organizations manage their information more efficiently. It offers features such as document and email management, secure collaboration, and information protection, differentiating itself with a secure platform for document sharing and over 20 years of industry experience. The software is primarily targeted at organizations seeking to streamline their information management processes and enhance collaboration both internally and externally. Track Topic" [ref=f430e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/imanage
+                    - link "Imanage 110K Volume +166% Growth Document and email management software designed to help organizations manage their information more efficiently. It offers features such as document and email management, secure collaboration, and information protection, differentiating itself with a secure platform for document sharing and over 20 years of industry experience. The software is primarily targeted at organizations seeking to streamline their information management processes and enhance collaboration both internally and externally. Track Topic" [ref=f430e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/imanage
+                      - generic [ref=f430e805]:
+                        - generic [ref=f430e806]:
+                          - generic [ref=f430e808]: Imanage
+                          - generic [ref=f430e811]:
+                            - generic [ref=f430e812]:
+                              - generic [ref=f430e813]: 110K
+                              - generic [ref=f430e814]: Volume
+                            - generic [ref=f430e815]:
+                              - generic [ref=f430e816]: +166%
+                              - generic [ref=f430e817]: Growth
+                        - generic [ref=f430e821]:
+                          - generic [ref=f430e822]: Document and email management software designed to help organizations manage their information more efficiently. It offers features such as document and email management, secure collaboration, and information protection, differentiating itself with a secure platform for document sharing and over 20 years of industry experience. The software is primarily targeted at organizations seeking to streamline their information management processes and enhance collaboration both internally and externally.
+                          - generic [ref=f430e826]: Track Topic
+                  - link "Adspower 90.5K Volume +1950% Growth Anti-association service provider that offers secure browser environments with VPN-level encryption. It allows users to manage multiple online and social media accounts by pre-programming them into the system, enabling access to each account with just one click, which differentiates it from other similar services. This service is particularly beneficial for digital marketers, social media managers, and businesses that require the management of multiple online identities securely and efficiently. Track Topic" [ref=f430e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/adspower
+                    - link "Adspower 90.5K Volume +1950% Growth Anti-association service provider that offers secure browser environments with VPN-level encryption. It allows users to manage multiple online and social media accounts by pre-programming them into the system, enabling access to each account with just one click, which differentiates it from other similar services. This service is particularly beneficial for digital marketers, social media managers, and businesses that require the management of multiple online identities securely and efficiently. Track Topic" [ref=f430e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/adspower
+                      - generic [ref=f430e830]:
+                        - generic [ref=f430e831]:
+                          - generic [ref=f430e833]: Adspower
+                          - generic [ref=f430e836]:
+                            - generic [ref=f430e837]:
+                              - generic [ref=f430e838]: 90.5K
+                              - generic [ref=f430e839]: Volume
+                            - generic [ref=f430e840]:
+                              - generic [ref=f430e841]: +1950%
+                              - generic [ref=f430e842]: Growth
+                        - generic [ref=f430e846]:
+                          - generic [ref=f430e847]: Anti-association service provider that offers secure browser environments with VPN-level encryption. It allows users to manage multiple online and social media accounts by pre-programming them into the system, enabling access to each account with just one click, which differentiates it from other similar services. This service is particularly beneficial for digital marketers, social media managers, and businesses that require the management of multiple online identities securely and efficiently.
+                          - generic [ref=f430e851]: Track Topic
+                  - link "Nordpass 90.5K Volume +625% Growth Password management tool designed to securely store and manage user credentials, secure notes, and payment information. It offers features such as autofill, password generation, and encrypted storage to enhance online security and convenience. Nordpass is targeted at individuals and businesses seeking to improve their digital security and streamline password management. Track Topic" [ref=f430e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nordpass
+                    - link "Nordpass 90.5K Volume +625% Growth Password management tool designed to securely store and manage user credentials, secure notes, and payment information. It offers features such as autofill, password generation, and encrypted storage to enhance online security and convenience. Nordpass is targeted at individuals and businesses seeking to improve their digital security and streamline password management. Track Topic" [ref=f430e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nordpass
+                      - generic [ref=f430e855]:
+                        - generic [ref=f430e856]:
+                          - generic [ref=f430e858]: Nordpass
+                          - generic [ref=f430e861]:
+                            - generic [ref=f430e862]:
+                              - generic [ref=f430e863]: 90.5K
+                              - generic [ref=f430e864]: Volume
+                            - generic [ref=f430e865]:
+                              - generic [ref=f430e866]: +625%
+                              - generic [ref=f430e867]: Growth
+                        - generic [ref=f430e871]:
+                          - generic [ref=f430e872]: Password management tool designed to securely store and manage user credentials, secure notes, and payment information. It offers features such as autofill, password generation, and encrypted storage to enhance online security and convenience. Nordpass is targeted at individuals and businesses seeking to improve their digital security and streamline password management.
+                          - generic [ref=f430e876]: Track Topic
+                  - link "SentinelOne 90.5K Volume +97% Growth Cybersecurity company providing a range of products and services designed to enhance and redefine cybersecurity measures. SentinelOne offers solutions such as the SentinelOne Endpoint Protection Platform, Singularity Cloud, and Singularity Mobile, which differentiate themselves through advanced AI-driven threat detection and response capabilities. The company's products are primarily targeted at enterprises and organizations seeking robust, automated cybersecurity solutions to protect against evolving threats. Track Topic" [ref=f430e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sentinelone
+                    - link "SentinelOne 90.5K Volume +97% Growth Cybersecurity company providing a range of products and services designed to enhance and redefine cybersecurity measures. SentinelOne offers solutions such as the SentinelOne Endpoint Protection Platform, Singularity Cloud, and Singularity Mobile, which differentiate themselves through advanced AI-driven threat detection and response capabilities. The company's products are primarily targeted at enterprises and organizations seeking robust, automated cybersecurity solutions to protect against evolving threats. Track Topic" [ref=f430e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sentinelone
+                      - generic [ref=f430e880]:
+                        - generic [ref=f430e881]:
+                          - generic [ref=f430e883]: SentinelOne
+                          - generic [ref=f430e886]:
+                            - generic [ref=f430e887]:
+                              - generic [ref=f430e888]: 90.5K
+                              - generic [ref=f430e889]: Volume
+                            - generic [ref=f430e890]:
+                              - generic [ref=f430e891]: +97%
+                              - generic [ref=f430e892]: Growth
+                        - generic [ref=f430e896]:
+                          - generic [ref=f430e897]: Cybersecurity company providing a range of products and services designed to enhance and redefine cybersecurity measures. SentinelOne offers solutions such as the SentinelOne Endpoint Protection Platform, Singularity Cloud, and Singularity Mobile, which differentiate themselves through advanced AI-driven threat detection and response capabilities. The company's products are primarily targeted at enterprises and organizations seeking robust, automated cybersecurity solutions to protect against evolving threats.
+                          - generic [ref=f430e901]: Track Topic
+                  - link "Wappalyzer 90.5K Volume +514% Growth Technology profiler and website analysis tool that provides insights into the technologies used on websites. It can detect content management systems (CMS), eCommerce platforms, web frameworks, server software, analytics tools, and more, distinguishing itself with a comprehensive detection capability. Wappalyzer is primarily used by web developers, digital marketers, and IT professionals seeking to understand the technological stack of websites. Track Topic" [ref=f430e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wappalyzer
+                    - link "Wappalyzer 90.5K Volume +514% Growth Technology profiler and website analysis tool that provides insights into the technologies used on websites. It can detect content management systems (CMS), eCommerce platforms, web frameworks, server software, analytics tools, and more, distinguishing itself with a comprehensive detection capability. Wappalyzer is primarily used by web developers, digital marketers, and IT professionals seeking to understand the technological stack of websites. Track Topic" [ref=f430e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wappalyzer
+                      - generic [ref=f430e905]:
+                        - generic [ref=f430e906]:
+                          - generic [ref=f430e908]: Wappalyzer
+                          - generic [ref=f430e911]:
+                            - generic [ref=f430e912]:
+                              - generic [ref=f430e913]: 90.5K
+                              - generic [ref=f430e914]: Volume
+                            - generic [ref=f430e915]:
+                              - generic [ref=f430e916]: +514%
+                              - generic [ref=f430e917]: Growth
+                        - generic [ref=f430e921]:
+                          - generic [ref=f430e922]: Technology profiler and website analysis tool that provides insights into the technologies used on websites. It can detect content management systems (CMS), eCommerce platforms, web frameworks, server software, analytics tools, and more, distinguishing itself with a comprehensive detection capability. Wappalyzer is primarily used by web developers, digital marketers, and IT professionals seeking to understand the technological stack of websites.
+                          - generic [ref=f430e926]: Track Topic
+                  - link "Wazuh 90.5K Volume +800% Growth Open-source security monitoring platform that provides a range of security features including intrusion detection, log data analysis, file integrity monitoring, vulnerability detection, configuration assessment, and incident response. It enhances security visibility and ensures compliance with security best practices, differentiating itself with comprehensive and integrated security monitoring capabilities. Wazuh is primarily targeted at IT security professionals and organizations seeking robust, scalable, and cost-effective security solutions. Track Topic" [ref=f430e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wazuh
+                    - link "Wazuh 90.5K Volume +800% Growth Open-source security monitoring platform that provides a range of security features including intrusion detection, log data analysis, file integrity monitoring, vulnerability detection, configuration assessment, and incident response. It enhances security visibility and ensures compliance with security best practices, differentiating itself with comprehensive and integrated security monitoring capabilities. Wazuh is primarily targeted at IT security professionals and organizations seeking robust, scalable, and cost-effective security solutions. Track Topic" [ref=f430e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wazuh
+                      - generic [ref=f430e930]:
+                        - generic [ref=f430e931]:
+                          - generic [ref=f430e933]: Wazuh
+                          - generic [ref=f430e936]:
+                            - generic [ref=f430e937]:
+                              - generic [ref=f430e938]: 90.5K
+                              - generic [ref=f430e939]: Volume
+                            - generic [ref=f430e940]:
+                              - generic [ref=f430e941]: +800%
+                              - generic [ref=f430e942]: Growth
+                        - generic [ref=f430e946]:
+                          - generic [ref=f430e947]: Open-source security monitoring platform that provides a range of security features including intrusion detection, log data analysis, file integrity monitoring, vulnerability detection, configuration assessment, and incident response. It enhances security visibility and ensures compliance with security best practices, differentiating itself with comprehensive and integrated security monitoring capabilities. Wazuh is primarily targeted at IT security professionals and organizations seeking robust, scalable, and cost-effective security solutions.
+                          - generic [ref=f430e951]: Track Topic
+                  - link "OPNsense 74K Volume +400% Growth Open-source firewall and routing software based on FreeBSD, developed by Deciso in the Netherlands. OPNsense offers features such as intrusion detection, application control, web filtering, and anti-virus, differentiating itself with a user-friendly interface and regular updates. It is primarily targeted at network administrators and IT professionals seeking a robust and flexible firewall solution for x86-64 platforms. Track Topic" [ref=f430e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/opnsense
+                    - link "OPNsense 74K Volume +400% Growth Open-source firewall and routing software based on FreeBSD, developed by Deciso in the Netherlands. OPNsense offers features such as intrusion detection, application control, web filtering, and anti-virus, differentiating itself with a user-friendly interface and regular updates. It is primarily targeted at network administrators and IT professionals seeking a robust and flexible firewall solution for x86-64 platforms. Track Topic" [ref=f430e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/opnsense
+                      - generic [ref=f430e955]:
+                        - generic [ref=f430e956]:
+                          - generic [ref=f430e958]: OPNsense
+                          - generic [ref=f430e961]:
+                            - generic [ref=f430e962]:
+                              - generic [ref=f430e963]: 74K
+                              - generic [ref=f430e964]: Volume
+                            - generic [ref=f430e965]:
+                              - generic [ref=f430e966]: +400%
+                              - generic [ref=f430e967]: Growth
+                        - generic [ref=f430e971]:
+                          - generic [ref=f430e972]: Open-source firewall and routing software based on FreeBSD, developed by Deciso in the Netherlands. OPNsense offers features such as intrusion detection, application control, web filtering, and anti-virus, differentiating itself with a user-friendly interface and regular updates. It is primarily targeted at network administrators and IT professionals seeking a robust and flexible firewall solution for x86-64 platforms.
+                          - generic [ref=f430e976]: Track Topic
+                  - link "OneRep 74K Volume +93% Growth Software company that focuses on online privacy, helping individuals maintain control over their personal information on the internet. OneRep differentiates itself by using automated privacy solutions, including AI-powered data removal from Google and over 190 other sites, to manage unwanted online presence and reclaim privacy rights. The services are primarily targeted at individuals concerned about their online privacy and looking to remove personal data from various websites. Track Topic" [ref=f430e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/onerep-1
+                    - link "OneRep 74K Volume +93% Growth Software company that focuses on online privacy, helping individuals maintain control over their personal information on the internet. OneRep differentiates itself by using automated privacy solutions, including AI-powered data removal from Google and over 190 other sites, to manage unwanted online presence and reclaim privacy rights. The services are primarily targeted at individuals concerned about their online privacy and looking to remove personal data from various websites. Track Topic" [ref=f430e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/onerep-1
+                      - generic [ref=f430e980]:
+                        - generic [ref=f430e981]:
+                          - generic [ref=f430e983]: OneRep
+                          - generic [ref=f430e986]:
+                            - generic [ref=f430e987]:
+                              - generic [ref=f430e988]: 74K
+                              - generic [ref=f430e989]: Volume
+                            - generic [ref=f430e990]:
+                              - generic [ref=f430e991]: +93%
+                              - generic [ref=f430e992]: Growth
+                        - generic [ref=f430e996]:
+                          - generic [ref=f430e997]: Software company that focuses on online privacy, helping individuals maintain control over their personal information on the internet. OneRep differentiates itself by using automated privacy solutions, including AI-powered data removal from Google and over 190 other sites, to manage unwanted online presence and reclaim privacy rights. The services are primarily targeted at individuals concerned about their online privacy and looking to remove personal data from various websites.
+                          - generic [ref=f430e1001]: Track Topic
+                - generic [ref=f430e1003]:
+                  - generic [ref=f430e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f430e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f430e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f430e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f430e1008]
+              - contentinfo [ref=f430e1010]:
+                - paragraph [ref=f430e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f429e39]:
+          - list "유용한 링크" [ref=f429e41]:
+            - listitem [ref=f429e42]:
+              - link "쿠키 설정" [ref=f429e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f429e44]:
+              - link "법률 정보" [ref=f429e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f429e46]:
+              - link "문의하기" [ref=f429e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f429e48] [cursor=pointer]
+        - contentinfo [ref=f429e53]:
+          - generic [ref=f429e54]:
+            - generic [ref=f429e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f429e56]
+              - paragraph [ref=f429e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f429e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f429e59]:
+              - generic [ref=f429e60]:
+                - paragraph [ref=f429e61]: Semrush
+                - list [ref=f429e62]:
+                  - listitem [ref=f429e63]:
+                    - link "Semrush One" [ref=f429e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f429e65]:
+                    - link "기능" [ref=f429e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f429e67]:
+                    - link "가격" [ref=f429e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f429e69]:
+                    - link "Semrush 비교" [ref=f429e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f429e71]:
+                    - link "성공사례" [ref=f429e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f429e73]:
+                    - link "통계 자료 및 수치" [ref=f429e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f429e75]:
+                    - link "제휴 프로그램" [ref=f429e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f429e77]:
+                - paragraph [ref=f429e78]: 추가 도구
+                - list [ref=f429e79]:
+                  - listitem [ref=f429e80]:
+                    - link "엔터프라이즈 SEO" [ref=f429e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f429e82]:
+                    - link "엔터프라이즈 AIO" [ref=f429e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f429e84]:
+                    - link "엔터프라이즈 SI" [ref=f429e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f429e86]:
+                    - link "Insights24" [ref=f429e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f429e88]:
+                    - link "Mfour" [ref=f429e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f429e90]:
+                    - link "App Center" [ref=f429e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f429e92]:
+                    - link "상위 웹사이트" [ref=f429e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f429e94]:
+                    - link "무료 도구" [ref=f429e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f429e96]:
+                    - link "Sensor" [ref=f429e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f429e98]:
+                - paragraph [ref=f429e99]: 회사
+                - list [ref=f429e100]:
+                  - listitem [ref=f429e101]:
+                    - link "회사 정보" [ref=f429e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f429e103]:
+                    - link "뉴스" [ref=f429e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f429e105]:
+                    - link "지원 가능 직무" [ref=f429e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f429e107]:
+                    - link "파트너" [ref=f429e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f429e109]:
+                    - link "Semrush Select" [ref=f429e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f429e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f429e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f429e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f429e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f429e115]:
+                    - link "문의하기" [ref=f429e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f429e117]:
+                - generic [ref=f429e118]:
+                  - paragraph [ref=f429e119]: 지원
+                  - list [ref=f429e120]:
+                    - listitem [ref=f429e121]:
+                      - link "지식 베이스" [ref=f429e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f429e123]:
+                      - link "아카데미" [ref=f429e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f429e125]:
+                      - link "Semrush API" [ref=f429e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f429e127]:
+                  - paragraph [ref=f429e128]: 업계 뉴스
+                  - list [ref=f429e129]:
+                    - listitem [ref=f429e130]:
+                      - link "Semrush 블로그" [ref=f429e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f429e132]:
+                      - link "웨비나" [ref=f429e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f429e134]:
+                      - link "앰배서더 프로그램" [ref=f429e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f429e136]:
+              - list [ref=f429e137]:
+                - listitem [ref=f429e138]:
+                  - link "Semrush linkedin" [ref=f429e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f429e140]:
+                  - link "Semrush instagram" [ref=f429e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f429e142]:
+                  - link "Semrush tiktok" [ref=f429e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f429e144]:
+                  - link "Semrush youtube" [ref=f429e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f429e146]:
+                  - link "Semrush facebook" [ref=f429e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f429e148]:
+                  - link "Semrush twitter" [ref=f429e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f429e150]:
+                - link "Adobe" [ref=f429e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f429e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f429e154]:
+              - listitem [ref=f429e155]:
+                - link "개인정보처리방침" [ref=f429e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f429e157]:
+                - link "서비스 약관" [ref=f429e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f429e159]:
+                - link "쿠키 설정" [ref=f429e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f429e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f429e164]:
+    
+  - button "Open Intercom Messenger" [ref=f429e165] [cursor=pointer]:
+    - img [ref=f429e167]
+    - generic:
+      - img

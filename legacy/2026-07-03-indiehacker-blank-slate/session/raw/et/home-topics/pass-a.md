@@ -1,0 +1,813 @@
+- generic [active] [ref=f187e1]:
+  - generic [ref=f187e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f187e4]
+    - generic [ref=f187e5]:
+      - main [ref=f187e6]:
+        - generic [ref=f187e8]:
+          - generic [ref=f187e10]:
+            - generic [ref=f187e11]:
+              - link "Go to Semrush home" [ref=f187e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f187e13]
+              - navigation [ref=f187e15]:
+                - link "My apps" [ref=f187e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f187e18]: My apps
+                - link "Store" [ref=f187e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f187e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f187e22]:
+              - link "Exploding Topics" [ref=f187e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f187e25]: Exploding Topics
+            - generic [ref=f187e26]:
+              - link "User manual" [ref=f187e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f187e28]:
+                  - img
+                  - generic [ref=f187e29]: User manual
+              - button "Send feedback" [ref=f187e30] [cursor=pointer]:
+                - generic [ref=f187e31]:
+                  - img
+                  - generic [ref=f187e32]: Send feedback
+              - button "Open the app settings menu" [ref=f187e33] [cursor=pointer]:
+                - img [ref=f187e35]
+          - iframe [ref=f187e38]:
+            - generic [ref=f188e81]:
+              - generic [ref=f188e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f188e83]:
+                  - link [ref=f188e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f188e85]
+                  - link "Dashboard" [ref=f188e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f188e105]
+                    - generic [ref=f188e109]: Dashboard
+                  - link "Trend Tracking" [ref=f188e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f188e112]
+                    - generic [ref=f188e120]: Trend Tracking
+                  - link "Trends Database" [ref=f188e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f188e123]
+                    - generic [ref=f188e128]: Trends Database
+                    - img [ref=f188e129]
+                  - link "TikTok Insights BETA" [ref=f188e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f188e133]
+                    - generic [ref=f188e137]: TikTok Insights
+                    - generic [ref=f188e138]: BETA
+                  - link "Trend Analysis" [ref=f188e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f188e141]
+                    - generic [ref=f188e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f188e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f188e148]
+                    - generic [ref=f188e151]: Trending Startups
+                  - link "Trending Products" [ref=f188e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f188e154]
+                    - generic [ref=f188e161]: Trending Products
+                  - link "Meta Trends" [ref=f188e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f188e164]
+                    - generic [ref=f188e168]: Meta Trends
+                  - link "Reports Library" [ref=f188e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f188e171]
+                    - generic [ref=f188e178]: Reports Library
+                  - link "API Access" [ref=f188e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f188e181]
+                    - generic [ref=f188e185]: API Access
+              - generic [ref=f188e186]:
+                - generic [ref=f188e187]:
+                  - link "Database" [ref=f188e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f188e189]: /
+                  - generic [ref=f188e190]: Home
+                - generic [ref=f188e191]:
+                  - generic [ref=f188e192]: Home Topics
+                  - button "Export Trend Data to CSV" [ref=f188e194] [cursor=pointer]:
+                    - img [ref=f188e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f188e199]:
+                  - generic [ref=f188e200]:
+                    - generic [ref=f188e201]: Sort By
+                    - generic [ref=f188e206] [cursor=pointer]:
+                      - generic [ref=f188e207]: Highest Volume
+                      - img [ref=f188e208]
+                  - generic [ref=f188e210]:
+                    - generic [ref=f188e211]: Timeframe
+                    - generic [ref=f188e216] [cursor=pointer]:
+                      - generic [ref=f188e217]: 5 years
+                      - img [ref=f188e218]
+                  - generic [ref=f188e220]:
+                    - generic [ref=f188e221]: Growth
+                    - generic [ref=f188e226] [cursor=pointer]:
+                      - generic [ref=f188e227]: exploding
+                      - img [ref=f188e228]
+                  - generic [ref=f188e230]:
+                    - generic [ref=f188e231]: Type
+                    - generic [ref=f188e236] [cursor=pointer]:
+                      - generic [ref=f188e237]: brands
+                      - img [ref=f188e238]
+                  - generic [ref=f188e240]:
+                    - generic [ref=f188e241]: Volatility
+                    - generic [ref=f188e246] [cursor=pointer]:
+                      - generic [ref=f188e247]: Volatile + Stable
+                      - img [ref=f188e248]
+                - generic [ref=f188e251]:
+                  - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f188e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stake
+                    - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f188e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stake
+                      - generic [ref=f188e255]:
+                        - generic [ref=f188e256]:
+                          - generic [ref=f188e258]: Stake
+                          - generic [ref=f188e261]:
+                            - generic [ref=f188e262]:
+                              - generic [ref=f188e263]: 7.48M
+                              - generic [ref=f188e264]: Volume
+                            - generic [ref=f188e265]:
+                              - generic [ref=f188e266]: +208%
+                              - generic [ref=f188e267]: Growth
+                        - generic [ref=f188e271]:
+                          - generic [ref=f188e272]: Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios.
+                          - generic [ref=f188e276]: Track Topic
+                  - link "govee 7.48M Volume +386% Growth Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions. Track Topic" [ref=f188e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/govee
+                    - link "govee 7.48M Volume +386% Growth Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions. Track Topic" [ref=f188e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/govee
+                      - generic [ref=f188e280]:
+                        - generic [ref=f188e281]:
+                          - generic [ref=f188e283]: govee
+                          - generic [ref=f188e286]:
+                            - generic [ref=f188e287]:
+                              - generic [ref=f188e288]: 7.48M
+                              - generic [ref=f188e289]: Volume
+                            - generic [ref=f188e290]:
+                              - generic [ref=f188e291]: +386%
+                              - generic [ref=f188e292]: Growth
+                        - generic [ref=f188e296]:
+                          - generic [ref=f188e297]: Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions.
+                          - generic [ref=f188e301]: Track Topic
+                  - link "Dreame 550K Volume +983% Growth Dreame Technology Co., Ltd. is a company specializing in the production of smart home cleaning appliances, such as vacuum cleaners. The company differentiates itself through its advanced technology and strong backing from investors like Xiaomi, Yunfeng Capital, and Shunwei Capital, which has enabled it to expand its market presence globally. Dreame's products are primarily targeted at consumers seeking innovative and efficient home cleaning solutions. Track Topic" [ref=f188e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dreame
+                    - link "Dreame 550K Volume +983% Growth Dreame Technology Co., Ltd. is a company specializing in the production of smart home cleaning appliances, such as vacuum cleaners. The company differentiates itself through its advanced technology and strong backing from investors like Xiaomi, Yunfeng Capital, and Shunwei Capital, which has enabled it to expand its market presence globally. Dreame's products are primarily targeted at consumers seeking innovative and efficient home cleaning solutions. Track Topic" [ref=f188e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dreame
+                      - generic [ref=f188e305]:
+                        - generic [ref=f188e306]:
+                          - generic [ref=f188e308]: Dreame
+                          - generic [ref=f188e311]:
+                            - generic [ref=f188e312]:
+                              - generic [ref=f188e313]: 550K
+                              - generic [ref=f188e314]: Volume
+                            - generic [ref=f188e315]:
+                              - generic [ref=f188e316]: +983%
+                              - generic [ref=f188e317]: Growth
+                        - generic [ref=f188e321]:
+                          - generic [ref=f188e322]: Dreame Technology Co., Ltd. is a company specializing in the production of smart home cleaning appliances, such as vacuum cleaners. The company differentiates itself through its advanced technology and strong backing from investors like Xiaomi, Yunfeng Capital, and Shunwei Capital, which has enabled it to expand its market presence globally. Dreame's products are primarily targeted at consumers seeking innovative and efficient home cleaning solutions.
+                          - generic [ref=f188e326]: Track Topic
+                  - link "Home Assistant 550K Volume +425% Growth Open-source home automation platform that focuses on privacy and local control. It allows users to control and automate various smart home devices and services from a single, unified interface, supporting a wide range of integrations and complex automation rules. Home Assistant is ideal for home automation enthusiasts who value privacy, customization, and local data control. Track Topic" [ref=f188e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/home-assistant
+                    - link "Home Assistant 550K Volume +425% Growth Open-source home automation platform that focuses on privacy and local control. It allows users to control and automate various smart home devices and services from a single, unified interface, supporting a wide range of integrations and complex automation rules. Home Assistant is ideal for home automation enthusiasts who value privacy, customization, and local data control. Track Topic" [ref=f188e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/home-assistant
+                      - generic [ref=f188e330]:
+                        - generic [ref=f188e331]:
+                          - generic [ref=f188e333]: Home Assistant
+                          - generic [ref=f188e336]:
+                            - generic [ref=f188e337]:
+                              - generic [ref=f188e338]: 550K
+                              - generic [ref=f188e339]: Volume
+                            - generic [ref=f188e340]:
+                              - generic [ref=f188e341]: +425%
+                              - generic [ref=f188e342]: Growth
+                        - generic [ref=f188e346]:
+                          - generic [ref=f188e347]: Open-source home automation platform that focuses on privacy and local control. It allows users to control and automate various smart home devices and services from a single, unified interface, supporting a wide range of integrations and complex automation rules. Home Assistant is ideal for home automation enthusiasts who value privacy, customization, and local data control.
+                          - generic [ref=f188e351]: Track Topic
+                  - link "Planner 5D 550K Volume +222% Growth Planner 5D is an online design tool that enables users to create and visualize interior and architectural designs in 2D and 3D formats. It offers a user-friendly interface with features like drag-and-drop editing, a vast catalog of furniture and decor, and the ability to render photorealistic images of designs, making it suitable for both professionals and non-designers. Planner 5D is aimed at homeowners, DIY enthusiasts, and design professionals seeking an accessible and customizable platform for planning and visualizing living spaces. Track Topic" [ref=f188e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/planner-5d
+                    - link "Planner 5D 550K Volume +222% Growth Planner 5D is an online design tool that enables users to create and visualize interior and architectural designs in 2D and 3D formats. It offers a user-friendly interface with features like drag-and-drop editing, a vast catalog of furniture and decor, and the ability to render photorealistic images of designs, making it suitable for both professionals and non-designers. Planner 5D is aimed at homeowners, DIY enthusiasts, and design professionals seeking an accessible and customizable platform for planning and visualizing living spaces. Track Topic" [ref=f188e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/planner-5d
+                      - generic [ref=f188e355]:
+                        - generic [ref=f188e356]:
+                          - generic [ref=f188e358]: Planner 5D
+                          - generic [ref=f188e361]:
+                            - generic [ref=f188e362]:
+                              - generic [ref=f188e363]: 550K
+                              - generic [ref=f188e364]: Volume
+                            - generic [ref=f188e365]:
+                              - generic [ref=f188e366]: +222%
+                              - generic [ref=f188e367]: Growth
+                        - generic [ref=f188e371]:
+                          - generic [ref=f188e372]: Planner 5D is an online design tool that enables users to create and visualize interior and architectural designs in 2D and 3D formats. It offers a user-friendly interface with features like drag-and-drop editing, a vast catalog of furniture and decor, and the ability to render photorealistic images of designs, making it suitable for both professionals and non-designers. Planner 5D is aimed at homeowners, DIY enthusiasts, and design professionals seeking an accessible and customizable platform for planning and visualizing living spaces.
+                          - generic [ref=f188e376]: Track Topic
+                  - link "midea 450K Volume +217% Growth Chinese multinational corporation specializing in the production of electrical appliances, including air conditioners, refrigerators, washing machines, and small kitchen appliances. Founded in 1968, it is one of the largest manufacturers of consumer appliances globally, with operations in over 200 countries and a strong focus on innovation and energy-efficient technologies. Midea Group primarily targets consumers seeking reliable and energy-efficient home appliances. Track Topic" [ref=f188e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/midea
+                    - link "midea 450K Volume +217% Growth Chinese multinational corporation specializing in the production of electrical appliances, including air conditioners, refrigerators, washing machines, and small kitchen appliances. Founded in 1968, it is one of the largest manufacturers of consumer appliances globally, with operations in over 200 countries and a strong focus on innovation and energy-efficient technologies. Midea Group primarily targets consumers seeking reliable and energy-efficient home appliances. Track Topic" [ref=f188e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/midea
+                      - generic [ref=f188e380]:
+                        - generic [ref=f188e381]:
+                          - generic [ref=f188e383]: midea
+                          - generic [ref=f188e386]:
+                            - generic [ref=f188e387]:
+                              - generic [ref=f188e388]: 450K
+                              - generic [ref=f188e389]: Volume
+                            - generic [ref=f188e390]:
+                              - generic [ref=f188e391]: +217%
+                              - generic [ref=f188e392]: Growth
+                        - generic [ref=f188e396]:
+                          - generic [ref=f188e397]: Chinese multinational corporation specializing in the production of electrical appliances, including air conditioners, refrigerators, washing machines, and small kitchen appliances. Founded in 1968, it is one of the largest manufacturers of consumer appliances globally, with operations in over 200 countries and a strong focus on innovation and energy-efficient technologies. Midea Group primarily targets consumers seeking reliable and energy-efficient home appliances.
+                          - generic [ref=f188e401]: Track Topic
+                  - link "eufy 368K Volume +350% Growth A company that offers a range of home devices and appliances, including robotic vacuum cleaners, cordless handsticks, side brush motors, battery cameras, video doorbells, baby monitors, alarm systems, and smart locks. Eufy differentiates itself by providing high-quality, user-friendly smart home products that integrate seamlessly into modern households, enhancing convenience and security. The target demographic for Eufy products includes tech-savvy homeowners and families looking to upgrade their home automation and security systems. Track Topic" [ref=f188e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/eufy
+                    - link "eufy 368K Volume +350% Growth A company that offers a range of home devices and appliances, including robotic vacuum cleaners, cordless handsticks, side brush motors, battery cameras, video doorbells, baby monitors, alarm systems, and smart locks. Eufy differentiates itself by providing high-quality, user-friendly smart home products that integrate seamlessly into modern households, enhancing convenience and security. The target demographic for Eufy products includes tech-savvy homeowners and families looking to upgrade their home automation and security systems. Track Topic" [ref=f188e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/eufy
+                      - generic [ref=f188e405]:
+                        - generic [ref=f188e406]:
+                          - generic [ref=f188e408]: eufy
+                          - generic [ref=f188e411]:
+                            - generic [ref=f188e412]:
+                              - generic [ref=f188e413]: 368K
+                              - generic [ref=f188e414]: Volume
+                            - generic [ref=f188e415]:
+                              - generic [ref=f188e416]: +350%
+                              - generic [ref=f188e417]: Growth
+                        - generic [ref=f188e421]:
+                          - generic [ref=f188e422]: A company that offers a range of home devices and appliances, including robotic vacuum cleaners, cordless handsticks, side brush motors, battery cameras, video doorbells, baby monitors, alarm systems, and smart locks. Eufy differentiates itself by providing high-quality, user-friendly smart home products that integrate seamlessly into modern households, enhancing convenience and security. The target demographic for Eufy products includes tech-savvy homeowners and families looking to upgrade their home automation and security systems.
+                          - generic [ref=f188e426]: Track Topic
+                  - link "Tineco 301K Volume +345% Growth A company specializing in smart home appliances, particularly vacuum cleaners and floor care products, known for their innovative designs and technology integration. Tineco differentiates itself by incorporating advanced features such as app connectivity and smart sensors into its products, enhancing user convenience and cleaning efficiency. The brand primarily targets tech-savvy homeowners seeking modern, efficient solutions for maintaining clean and healthy living environments. Track Topic" [ref=f188e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tineco-4iDXAZkr
+                    - link "Tineco 301K Volume +345% Growth A company specializing in smart home appliances, particularly vacuum cleaners and floor care products, known for their innovative designs and technology integration. Tineco differentiates itself by incorporating advanced features such as app connectivity and smart sensors into its products, enhancing user convenience and cleaning efficiency. The brand primarily targets tech-savvy homeowners seeking modern, efficient solutions for maintaining clean and healthy living environments. Track Topic" [ref=f188e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tineco-4iDXAZkr
+                      - generic [ref=f188e430]:
+                        - generic [ref=f188e431]:
+                          - generic [ref=f188e433]: Tineco
+                          - generic [ref=f188e436]:
+                            - generic [ref=f188e437]:
+                              - generic [ref=f188e438]: 301K
+                              - generic [ref=f188e439]: Volume
+                            - generic [ref=f188e440]:
+                              - generic [ref=f188e441]: +345%
+                              - generic [ref=f188e442]: Growth
+                        - generic [ref=f188e446]:
+                          - generic [ref=f188e447]: A company specializing in smart home appliances, particularly vacuum cleaners and floor care products, known for their innovative designs and technology integration. Tineco differentiates itself by incorporating advanced features such as app connectivity and smart sensors into its products, enhancing user convenience and cleaning efficiency. The brand primarily targets tech-savvy homeowners seeking modern, efficient solutions for maintaining clean and healthy living environments.
+                          - generic [ref=f188e451]: Track Topic
+                  - link "ecovacs 301K Volume +455% Growth Chinese technology company specializing in the development of in-home robotic appliances. Founded in 1998 by Qian Dongqi and headquartered in Suzhou, China, the company is known for its innovative robotic vacuum cleaners and other smart home devices that offer convenience and efficiency in household chores. Ecovacs Robotics primarily targets homeowners seeking advanced, automated solutions for maintaining cleanliness and enhancing their smart home ecosystems. Track Topic" [ref=f188e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ecovacs
+                    - link "ecovacs 301K Volume +455% Growth Chinese technology company specializing in the development of in-home robotic appliances. Founded in 1998 by Qian Dongqi and headquartered in Suzhou, China, the company is known for its innovative robotic vacuum cleaners and other smart home devices that offer convenience and efficiency in household chores. Ecovacs Robotics primarily targets homeowners seeking advanced, automated solutions for maintaining cleanliness and enhancing their smart home ecosystems. Track Topic" [ref=f188e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ecovacs
+                      - generic [ref=f188e455]:
+                        - generic [ref=f188e456]:
+                          - generic [ref=f188e458]: ecovacs
+                          - generic [ref=f188e461]:
+                            - generic [ref=f188e462]:
+                              - generic [ref=f188e463]: 301K
+                              - generic [ref=f188e464]: Volume
+                            - generic [ref=f188e465]:
+                              - generic [ref=f188e466]: +455%
+                              - generic [ref=f188e467]: Growth
+                        - generic [ref=f188e471]:
+                          - generic [ref=f188e472]: Chinese technology company specializing in the development of in-home robotic appliances. Founded in 1998 by Qian Dongqi and headquartered in Suzhou, China, the company is known for its innovative robotic vacuum cleaners and other smart home devices that offer convenience and efficiency in household chores. Ecovacs Robotics primarily targets homeowners seeking advanced, automated solutions for maintaining cleanliness and enhancing their smart home ecosystems.
+                          - generic [ref=f188e476]: Track Topic
+                  - link "Pura 246K Volume +88% Growth Company that offers smart fragrance diffusers designed for home and car use, providing customizable scent experiences. Pura's products, such as the Pura Smart Home Fragrance Air Diffuser and the Pura Car Diffuser, are Wi-Fi-enabled and can be controlled via a mobile app, allowing users to adjust fragrance settings remotely. These diffusers are targeted at individuals seeking a convenient and personalized way to enhance their living and driving environments with pleasant scents. Track Topic" [ref=f188e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pura-1
+                    - link "Pura 246K Volume +88% Growth Company that offers smart fragrance diffusers designed for home and car use, providing customizable scent experiences. Pura's products, such as the Pura Smart Home Fragrance Air Diffuser and the Pura Car Diffuser, are Wi-Fi-enabled and can be controlled via a mobile app, allowing users to adjust fragrance settings remotely. These diffusers are targeted at individuals seeking a convenient and personalized way to enhance their living and driving environments with pleasant scents. Track Topic" [ref=f188e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pura-1
+                      - generic [ref=f188e480]:
+                        - generic [ref=f188e481]:
+                          - generic [ref=f188e483]: Pura
+                          - generic [ref=f188e486]:
+                            - generic [ref=f188e487]:
+                              - generic [ref=f188e488]: 246K
+                              - generic [ref=f188e489]: Volume
+                            - generic [ref=f188e490]:
+                              - generic [ref=f188e491]: +88%
+                              - generic [ref=f188e492]: Growth
+                        - generic [ref=f188e496]:
+                          - generic [ref=f188e497]: Company that offers smart fragrance diffusers designed for home and car use, providing customizable scent experiences. Pura's products, such as the Pura Smart Home Fragrance Air Diffuser and the Pura Car Diffuser, are Wi-Fi-enabled and can be controlled via a mobile app, allowing users to adjust fragrance settings remotely. These diffusers are targeted at individuals seeking a convenient and personalized way to enhance their living and driving environments with pleasant scents.
+                          - generic [ref=f188e501]: Track Topic
+                  - link "Zwilling 246K Volume +38% Growth German knife-maker based in Solingen, Germany, known for producing high-quality kitchen knives and cookware. Founded in June 1731 by Peter Henckels, it is one of the oldest and largest manufacturers in its industry, distinguished by its craftsmanship and durability. The products are primarily targeted at both domestic users and professional chefs seeking reliable and long-lasting kitchen tools. Track Topic" [ref=f188e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zwilling
+                    - link "Zwilling 246K Volume +38% Growth German knife-maker based in Solingen, Germany, known for producing high-quality kitchen knives and cookware. Founded in June 1731 by Peter Henckels, it is one of the oldest and largest manufacturers in its industry, distinguished by its craftsmanship and durability. The products are primarily targeted at both domestic users and professional chefs seeking reliable and long-lasting kitchen tools. Track Topic" [ref=f188e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zwilling
+                      - generic [ref=f188e505]:
+                        - generic [ref=f188e506]:
+                          - generic [ref=f188e508]: Zwilling
+                          - generic [ref=f188e511]:
+                            - generic [ref=f188e512]:
+                              - generic [ref=f188e513]: 246K
+                              - generic [ref=f188e514]: Volume
+                            - generic [ref=f188e515]:
+                              - generic [ref=f188e516]: +38%
+                              - generic [ref=f188e517]: Growth
+                        - generic [ref=f188e521]:
+                          - generic [ref=f188e522]: German knife-maker based in Solingen, Germany, known for producing high-quality kitchen knives and cookware. Founded in June 1731 by Peter Henckels, it is one of the oldest and largest manufacturers in its industry, distinguished by its craftsmanship and durability. The products are primarily targeted at both domestic users and professional chefs seeking reliable and long-lasting kitchen tools.
+                          - generic [ref=f188e526]: Track Topic
+                  - link "FlexiSpot 201K Volume +675% Growth Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments. Track Topic" [ref=f188e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/flexispot
+                    - link "FlexiSpot 201K Volume +675% Growth Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments. Track Topic" [ref=f188e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/flexispot
+                      - generic [ref=f188e530]:
+                        - generic [ref=f188e531]:
+                          - generic [ref=f188e533]: FlexiSpot
+                          - generic [ref=f188e536]:
+                            - generic [ref=f188e537]:
+                              - generic [ref=f188e538]: 201K
+                              - generic [ref=f188e539]: Volume
+                            - generic [ref=f188e540]:
+                              - generic [ref=f188e541]: +675%
+                              - generic [ref=f188e542]: Growth
+                        - generic [ref=f188e546]:
+                          - generic [ref=f188e547]: Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments.
+                          - generic [ref=f188e551]: Track Topic
+                  - link "Home by me 201K Volume +656% Growth Online platform that enables users to design floor plans in 2D and furnish their homes in 3D with real brand-name furniture. It offers an intuitive interface and a wide range of customization options, making it easy for users to visualize and plan their interior spaces accurately. Home by me is ideal for homeowners, interior designers, and anyone looking to remodel or furnish their living spaces with realistic and detailed virtual representations. Track Topic" [ref=f188e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/home-by-me
+                    - link "Home by me 201K Volume +656% Growth Online platform that enables users to design floor plans in 2D and furnish their homes in 3D with real brand-name furniture. It offers an intuitive interface and a wide range of customization options, making it easy for users to visualize and plan their interior spaces accurately. Home by me is ideal for homeowners, interior designers, and anyone looking to remodel or furnish their living spaces with realistic and detailed virtual representations. Track Topic" [ref=f188e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/home-by-me
+                      - generic [ref=f188e555]:
+                        - generic [ref=f188e556]:
+                          - generic [ref=f188e558]: Home by me
+                          - generic [ref=f188e561]:
+                            - generic [ref=f188e562]:
+                              - generic [ref=f188e563]: 201K
+                              - generic [ref=f188e564]: Volume
+                            - generic [ref=f188e565]:
+                              - generic [ref=f188e566]: +656%
+                              - generic [ref=f188e567]: Growth
+                        - generic [ref=f188e571]:
+                          - generic [ref=f188e572]: Online platform that enables users to design floor plans in 2D and furnish their homes in 3D with real brand-name furniture. It offers an intuitive interface and a wide range of customization options, making it easy for users to visualize and plan their interior spaces accurately. Home by me is ideal for homeowners, interior designers, and anyone looking to remodel or furnish their living spaces with realistic and detailed virtual representations.
+                          - generic [ref=f188e576]: Track Topic
+                  - link "Assembly Label 165K Volume +431% Growth Australian brand offering a range of fashion and lifestyle products inspired by coastal landscapes. Assembly Label focuses on creating timeless and versatile designs for men, women, and children, and also offers homewares and lifestyle products, known for its minimalist aesthetic and commitment to quality and sustainability. The brand primarily appeals to individuals seeking high-quality, sustainable, and minimalist fashion and homeware options. Track Topic" [ref=f188e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/assembly-label
+                    - link "Assembly Label 165K Volume +431% Growth Australian brand offering a range of fashion and lifestyle products inspired by coastal landscapes. Assembly Label focuses on creating timeless and versatile designs for men, women, and children, and also offers homewares and lifestyle products, known for its minimalist aesthetic and commitment to quality and sustainability. The brand primarily appeals to individuals seeking high-quality, sustainable, and minimalist fashion and homeware options. Track Topic" [ref=f188e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/assembly-label
+                      - generic [ref=f188e580]:
+                        - generic [ref=f188e581]:
+                          - generic [ref=f188e583]: Assembly Label
+                          - generic [ref=f188e586]:
+                            - generic [ref=f188e587]:
+                              - generic [ref=f188e588]: 165K
+                              - generic [ref=f188e589]: Volume
+                            - generic [ref=f188e590]:
+                              - generic [ref=f188e591]: +431%
+                              - generic [ref=f188e592]: Growth
+                        - generic [ref=f188e596]:
+                          - generic [ref=f188e597]: Australian brand offering a range of fashion and lifestyle products inspired by coastal landscapes. Assembly Label focuses on creating timeless and versatile designs for men, women, and children, and also offers homewares and lifestyle products, known for its minimalist aesthetic and commitment to quality and sustainability. The brand primarily appeals to individuals seeking high-quality, sustainable, and minimalist fashion and homeware options.
+                          - generic [ref=f188e601]: Track Topic
+                  - link "LTK 165K Volume +756% Growth Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content. Track Topic" [ref=f188e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ltk
+                    - link "LTK 165K Volume +756% Growth Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content. Track Topic" [ref=f188e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ltk
+                      - generic [ref=f188e605]:
+                        - generic [ref=f188e606]:
+                          - generic [ref=f188e608]: LTK
+                          - generic [ref=f188e611]:
+                            - generic [ref=f188e612]:
+                              - generic [ref=f188e613]: 165K
+                              - generic [ref=f188e614]: Volume
+                            - generic [ref=f188e615]:
+                              - generic [ref=f188e616]: +756%
+                              - generic [ref=f188e617]: Growth
+                        - generic [ref=f188e621]:
+                          - generic [ref=f188e622]: Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content.
+                          - generic [ref=f188e626]: Track Topic
+                  - link "Litter-Robot 165K Volume +1125% Growth Self-cleaning, automated litter box designed for cats, incorporating smart technology and odor control features. It differentiates itself by offering convenience and hygiene benefits, particularly for multi-cat households, though it is relatively expensive. The Litter-Robot is ideal for cat owners seeking a low-maintenance, high-tech solution to managing cat waste. Track Topic" [ref=f188e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/litter-robot
+                    - link "Litter-Robot 165K Volume +1125% Growth Self-cleaning, automated litter box designed for cats, incorporating smart technology and odor control features. It differentiates itself by offering convenience and hygiene benefits, particularly for multi-cat households, though it is relatively expensive. The Litter-Robot is ideal for cat owners seeking a low-maintenance, high-tech solution to managing cat waste. Track Topic" [ref=f188e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/litter-robot
+                      - generic [ref=f188e630]:
+                        - generic [ref=f188e631]:
+                          - generic [ref=f188e633]: Litter-Robot
+                          - generic [ref=f188e636]:
+                            - generic [ref=f188e637]:
+                              - generic [ref=f188e638]: 165K
+                              - generic [ref=f188e639]: Volume
+                            - generic [ref=f188e640]:
+                              - generic [ref=f188e641]: +1125%
+                              - generic [ref=f188e642]: Growth
+                        - generic [ref=f188e646]:
+                          - generic [ref=f188e647]: Self-cleaning, automated litter box designed for cats, incorporating smart technology and odor control features. It differentiates itself by offering convenience and hygiene benefits, particularly for multi-cat households, though it is relatively expensive. The Litter-Robot is ideal for cat owners seeking a low-maintenance, high-tech solution to managing cat waste.
+                          - generic [ref=f188e651]: Track Topic
+                  - link "Castlery 135K Volume +219% Growth Furniture eCommerce company specializing in selling made-to-order, high-quality furniture through its online platform. Castlery differentiates itself by having an in-house design team and connecting customers directly to the makers, ensuring a streamlined process from design to delivery. The target demographic includes individuals and families looking for stylish, durable, and customizable furniture solutions for their homes. Track Topic" [ref=f188e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/castlery
+                    - link "Castlery 135K Volume +219% Growth Furniture eCommerce company specializing in selling made-to-order, high-quality furniture through its online platform. Castlery differentiates itself by having an in-house design team and connecting customers directly to the makers, ensuring a streamlined process from design to delivery. The target demographic includes individuals and families looking for stylish, durable, and customizable furniture solutions for their homes. Track Topic" [ref=f188e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/castlery
+                      - generic [ref=f188e655]:
+                        - generic [ref=f188e656]:
+                          - generic [ref=f188e658]: Castlery
+                          - generic [ref=f188e661]:
+                            - generic [ref=f188e662]:
+                              - generic [ref=f188e663]: 135K
+                              - generic [ref=f188e664]: Volume
+                            - generic [ref=f188e665]:
+                              - generic [ref=f188e666]: +219%
+                              - generic [ref=f188e667]: Growth
+                        - generic [ref=f188e671]:
+                          - generic [ref=f188e672]: Furniture eCommerce company specializing in selling made-to-order, high-quality furniture through its online platform. Castlery differentiates itself by having an in-house design team and connecting customers directly to the makers, ensuring a streamlined process from design to delivery. The target demographic includes individuals and families looking for stylish, durable, and customizable furniture solutions for their homes.
+                          - generic [ref=f188e676]: Track Topic
+                  - link "Cozy Earth 135K Volume +840% Growth Company based in Riverton, Utah, specializing in high-quality bedding and clothing items. Their products, including sheets, comforters, and various clothing items, are designed to offer exceptional softness and help regulate body temperature for enhanced comfort, using bamboo viscose known for its moisture-wicking properties. Cozy Earth primarily targets consumers seeking luxurious, comfortable, and eco-friendly bedding and clothing solutions. Track Topic" [ref=f188e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cozy-earth
+                    - link "Cozy Earth 135K Volume +840% Growth Company based in Riverton, Utah, specializing in high-quality bedding and clothing items. Their products, including sheets, comforters, and various clothing items, are designed to offer exceptional softness and help regulate body temperature for enhanced comfort, using bamboo viscose known for its moisture-wicking properties. Cozy Earth primarily targets consumers seeking luxurious, comfortable, and eco-friendly bedding and clothing solutions. Track Topic" [ref=f188e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cozy-earth
+                      - generic [ref=f188e680]:
+                        - generic [ref=f188e681]:
+                          - generic [ref=f188e683]: Cozy Earth
+                          - generic [ref=f188e686]:
+                            - generic [ref=f188e687]:
+                              - generic [ref=f188e688]: 135K
+                              - generic [ref=f188e689]: Volume
+                            - generic [ref=f188e690]:
+                              - generic [ref=f188e691]: +840%
+                              - generic [ref=f188e692]: Growth
+                        - generic [ref=f188e696]:
+                          - generic [ref=f188e697]: Company based in Riverton, Utah, specializing in high-quality bedding and clothing items. Their products, including sheets, comforters, and various clothing items, are designed to offer exceptional softness and help regulate body temperature for enhanced comfort, using bamboo viscose known for its moisture-wicking properties. Cozy Earth primarily targets consumers seeking luxurious, comfortable, and eco-friendly bedding and clothing solutions.
+                          - generic [ref=f188e701]: Track Topic
+                  - link "Saatva 135K Volume +262% Growth A well-known mattress brand that focuses on handcrafted, eco-friendly mattresses made to order in the USA. The company uses premium materials that meet high health and environmental safety standards and offers hand-delivery and in-home setup, differentiating it from competitors who typically compress mattresses for doorstep shipping. Saatva primarily targets consumers who value high-quality, environmentally friendly products and personalized delivery services. Track Topic" [ref=f188e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/saatva
+                    - link "Saatva 135K Volume +262% Growth A well-known mattress brand that focuses on handcrafted, eco-friendly mattresses made to order in the USA. The company uses premium materials that meet high health and environmental safety standards and offers hand-delivery and in-home setup, differentiating it from competitors who typically compress mattresses for doorstep shipping. Saatva primarily targets consumers who value high-quality, environmentally friendly products and personalized delivery services. Track Topic" [ref=f188e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/saatva
+                      - generic [ref=f188e705]:
+                        - generic [ref=f188e706]:
+                          - generic [ref=f188e708]: Saatva
+                          - generic [ref=f188e711]:
+                            - generic [ref=f188e712]:
+                              - generic [ref=f188e713]: 135K
+                              - generic [ref=f188e714]: Volume
+                            - generic [ref=f188e715]:
+                              - generic [ref=f188e716]: +262%
+                              - generic [ref=f188e717]: Growth
+                        - generic [ref=f188e721]:
+                          - generic [ref=f188e722]: A well-known mattress brand that focuses on handcrafted, eco-friendly mattresses made to order in the USA. The company uses premium materials that meet high health and environmental safety standards and offers hand-delivery and in-home setup, differentiating it from competitors who typically compress mattresses for doorstep shipping. Saatva primarily targets consumers who value high-quality, environmentally friendly products and personalized delivery services.
+                          - generic [ref=f188e726]: Track Topic
+                  - link "The Pink Stuff 135K Volume +37% Growth Versatile and effective cleaning product available in both paste and liquid spray forms. It is highly rated by users for its ability to tackle various household cleaning tasks, including removing tough stains and grime. The Pink Stuff is popular among homeowners and cleaning enthusiasts looking for a reliable and multi-purpose cleaning solution. Track Topic" [ref=f188e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-pink-stuff
+                    - link "The Pink Stuff 135K Volume +37% Growth Versatile and effective cleaning product available in both paste and liquid spray forms. It is highly rated by users for its ability to tackle various household cleaning tasks, including removing tough stains and grime. The Pink Stuff is popular among homeowners and cleaning enthusiasts looking for a reliable and multi-purpose cleaning solution. Track Topic" [ref=f188e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-pink-stuff
+                      - generic [ref=f188e730]:
+                        - generic [ref=f188e731]:
+                          - generic [ref=f188e733]: The Pink Stuff
+                          - generic [ref=f188e736]:
+                            - generic [ref=f188e737]:
+                              - generic [ref=f188e738]: 135K
+                              - generic [ref=f188e739]: Volume
+                            - generic [ref=f188e740]:
+                              - generic [ref=f188e741]: +37%
+                              - generic [ref=f188e742]: Growth
+                        - generic [ref=f188e746]:
+                          - generic [ref=f188e747]: Versatile and effective cleaning product available in both paste and liquid spray forms. It is highly rated by users for its ability to tackle various household cleaning tasks, including removing tough stains and grime. The Pink Stuff is popular among homeowners and cleaning enthusiasts looking for a reliable and multi-purpose cleaning solution.
+                          - generic [ref=f188e751]: Track Topic
+                  - link "SwitchBot 110K Volume +423% Growth Company specializing in smart home automation products designed to enhance convenience and efficiency in daily life. It offers devices like the Smart Switch Button Pusher, Lock Pro + Keypad Touch, and Curtain 3, which automate physical switches, locks, and curtains, and can be controlled via mobile apps and integrated with systems like Alexa. The products are primarily targeted at tech-savvy homeowners looking to modernize their living spaces with automated solutions. Track Topic" [ref=f188e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/switchbot
+                    - link "SwitchBot 110K Volume +423% Growth Company specializing in smart home automation products designed to enhance convenience and efficiency in daily life. It offers devices like the Smart Switch Button Pusher, Lock Pro + Keypad Touch, and Curtain 3, which automate physical switches, locks, and curtains, and can be controlled via mobile apps and integrated with systems like Alexa. The products are primarily targeted at tech-savvy homeowners looking to modernize their living spaces with automated solutions. Track Topic" [ref=f188e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/switchbot
+                      - generic [ref=f188e755]:
+                        - generic [ref=f188e756]:
+                          - generic [ref=f188e758]: SwitchBot
+                          - generic [ref=f188e761]:
+                            - generic [ref=f188e762]:
+                              - generic [ref=f188e763]: 110K
+                              - generic [ref=f188e764]: Volume
+                            - generic [ref=f188e765]:
+                              - generic [ref=f188e766]: +423%
+                              - generic [ref=f188e767]: Growth
+                        - generic [ref=f188e771]:
+                          - generic [ref=f188e772]: Company specializing in smart home automation products designed to enhance convenience and efficiency in daily life. It offers devices like the Smart Switch Button Pusher, Lock Pro + Keypad Touch, and Curtain 3, which automate physical switches, locks, and curtains, and can be controlled via mobile apps and integrated with systems like Alexa. The products are primarily targeted at tech-savvy homeowners looking to modernize their living spaces with automated solutions.
+                          - generic [ref=f188e776]: Track Topic
+                  - link "Tise 110K Volume +86% Growth Social, mobile marketplace for second-hand fashion and interiors, enabling users to buy and sell pre-owned items through its app. Tise differentiates itself by providing a user-friendly platform that promotes sustainable fashion and interior design, encouraging the reuse and recycling of items. The app primarily targets environmentally conscious consumers and individuals looking for affordable, unique fashion and home decor options. Track Topic" [ref=f188e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tise
+                    - link "Tise 110K Volume +86% Growth Social, mobile marketplace for second-hand fashion and interiors, enabling users to buy and sell pre-owned items through its app. Tise differentiates itself by providing a user-friendly platform that promotes sustainable fashion and interior design, encouraging the reuse and recycling of items. The app primarily targets environmentally conscious consumers and individuals looking for affordable, unique fashion and home decor options. Track Topic" [ref=f188e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tise
+                      - generic [ref=f188e780]:
+                        - generic [ref=f188e781]:
+                          - generic [ref=f188e783]: Tise
+                          - generic [ref=f188e786]:
+                            - generic [ref=f188e787]:
+                              - generic [ref=f188e788]: 110K
+                              - generic [ref=f188e789]: Volume
+                            - generic [ref=f188e790]:
+                              - generic [ref=f188e791]: +86%
+                              - generic [ref=f188e792]: Growth
+                        - generic [ref=f188e796]:
+                          - generic [ref=f188e797]: Social, mobile marketplace for second-hand fashion and interiors, enabling users to buy and sell pre-owned items through its app. Tise differentiates itself by providing a user-friendly platform that promotes sustainable fashion and interior design, encouraging the reuse and recycling of items. The app primarily targets environmentally conscious consumers and individuals looking for affordable, unique fashion and home decor options.
+                          - generic [ref=f188e801]: Track Topic
+                  - link "cosori 110K Volume +460% Growth Brand specializing in home cooking essentials such as air fryers, toaster ovens, food dehydrators, rice cookers, pressure cookers, and kettles. Known for their innovative and user-friendly kitchen appliances, Cosori aims to make cooking more efficient and enjoyable. The brand primarily targets home cooks and culinary enthusiasts looking for reliable and advanced kitchen tools. Track Topic" [ref=f188e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cosori
+                    - link "cosori 110K Volume +460% Growth Brand specializing in home cooking essentials such as air fryers, toaster ovens, food dehydrators, rice cookers, pressure cookers, and kettles. Known for their innovative and user-friendly kitchen appliances, Cosori aims to make cooking more efficient and enjoyable. The brand primarily targets home cooks and culinary enthusiasts looking for reliable and advanced kitchen tools. Track Topic" [ref=f188e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cosori
+                      - generic [ref=f188e805]:
+                        - generic [ref=f188e806]:
+                          - generic [ref=f188e808]: cosori
+                          - generic [ref=f188e811]:
+                            - generic [ref=f188e812]:
+                              - generic [ref=f188e813]: 110K
+                              - generic [ref=f188e814]: Volume
+                            - generic [ref=f188e815]:
+                              - generic [ref=f188e816]: +460%
+                              - generic [ref=f188e817]: Growth
+                        - generic [ref=f188e821]:
+                          - generic [ref=f188e822]: Brand specializing in home cooking essentials such as air fryers, toaster ovens, food dehydrators, rice cookers, pressure cookers, and kettles. Known for their innovative and user-friendly kitchen appliances, Cosori aims to make cooking more efficient and enjoyable. The brand primarily targets home cooks and culinary enthusiasts looking for reliable and advanced kitchen tools.
+                          - generic [ref=f188e826]: Track Topic
+                  - link "Cymbiotika 90.5K Volume +1160% Growth A company based in San Diego, California, specializing in vitamins and supplements. It offers products designed to improve energy levels, mental focus, physical stamina, and overall health, differentiating itself by providing cutting-edge, pure products. The target demographic includes individuals seeking to enhance their overall well-being and unlock their full potential. Track Topic" [ref=f188e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cymbiotika
+                    - link "Cymbiotika 90.5K Volume +1160% Growth A company based in San Diego, California, specializing in vitamins and supplements. It offers products designed to improve energy levels, mental focus, physical stamina, and overall health, differentiating itself by providing cutting-edge, pure products. The target demographic includes individuals seeking to enhance their overall well-being and unlock their full potential. Track Topic" [ref=f188e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cymbiotika
+                      - generic [ref=f188e830]:
+                        - generic [ref=f188e831]:
+                          - generic [ref=f188e833]: Cymbiotika
+                          - generic [ref=f188e836]:
+                            - generic [ref=f188e837]:
+                              - generic [ref=f188e838]: 90.5K
+                              - generic [ref=f188e839]: Volume
+                            - generic [ref=f188e840]:
+                              - generic [ref=f188e841]: +1160%
+                              - generic [ref=f188e842]: Growth
+                        - generic [ref=f188e846]:
+                          - generic [ref=f188e847]: A company based in San Diego, California, specializing in vitamins and supplements. It offers products designed to improve energy levels, mental focus, physical stamina, and overall health, differentiating itself by providing cutting-edge, pure products. The target demographic includes individuals seeking to enhance their overall well-being and unlock their full potential.
+                          - generic [ref=f188e851]: Track Topic
+                  - link "Rinse 90.5K Volume +117% Growth Rinse, Inc. is an American on-demand laundry and dry cleaning services company headquartered in San Francisco, California. The company differentiates itself by offering convenient clothing pickup and delivery services, operating in several major cities including Austin, Boston, Chicago, Dallas, Los Angeles, New Jersey, New York City, the San Francisco Bay Area, Seattle, and Washington D.C. Rinse primarily targets busy urban professionals and individuals seeking a hassle-free solution for their laundry and dry cleaning needs. Track Topic" [ref=f188e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rinse
+                    - link "Rinse 90.5K Volume +117% Growth Rinse, Inc. is an American on-demand laundry and dry cleaning services company headquartered in San Francisco, California. The company differentiates itself by offering convenient clothing pickup and delivery services, operating in several major cities including Austin, Boston, Chicago, Dallas, Los Angeles, New Jersey, New York City, the San Francisco Bay Area, Seattle, and Washington D.C. Rinse primarily targets busy urban professionals and individuals seeking a hassle-free solution for their laundry and dry cleaning needs. Track Topic" [ref=f188e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rinse
+                      - generic [ref=f188e855]:
+                        - generic [ref=f188e856]:
+                          - generic [ref=f188e858]: Rinse
+                          - generic [ref=f188e861]:
+                            - generic [ref=f188e862]:
+                              - generic [ref=f188e863]: 90.5K
+                              - generic [ref=f188e864]: Volume
+                            - generic [ref=f188e865]:
+                              - generic [ref=f188e866]: +117%
+                              - generic [ref=f188e867]: Growth
+                        - generic [ref=f188e871]:
+                          - generic [ref=f188e872]: Rinse, Inc. is an American on-demand laundry and dry cleaning services company headquartered in San Francisco, California. The company differentiates itself by offering convenient clothing pickup and delivery services, operating in several major cities including Austin, Boston, Chicago, Dallas, Los Angeles, New Jersey, New York City, the San Francisco Bay Area, Seattle, and Washington D.C. Rinse primarily targets busy urban professionals and individuals seeking a hassle-free solution for their laundry and dry cleaning needs.
+                          - generic [ref=f188e876]: Track Topic
+                  - link "costway 90.5K Volume +1050% Growth Costway is a prominent retailer that has been in operation for over ten years, offering a wide range of products across various categories. The company differentiates itself by focusing on managing customer expectations and providing a diverse selection of items, which has helped it grow to serve over 10 million customers per month in North America and Europe. Costway primarily targets consumers looking for affordable and diverse product options in home goods, electronics, and lifestyle categories. Track Topic" [ref=f188e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/costway
+                    - link "costway 90.5K Volume +1050% Growth Costway is a prominent retailer that has been in operation for over ten years, offering a wide range of products across various categories. The company differentiates itself by focusing on managing customer expectations and providing a diverse selection of items, which has helped it grow to serve over 10 million customers per month in North America and Europe. Costway primarily targets consumers looking for affordable and diverse product options in home goods, electronics, and lifestyle categories. Track Topic" [ref=f188e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/costway
+                      - generic [ref=f188e880]:
+                        - generic [ref=f188e881]:
+                          - generic [ref=f188e883]: costway
+                          - generic [ref=f188e886]:
+                            - generic [ref=f188e887]:
+                              - generic [ref=f188e888]: 90.5K
+                              - generic [ref=f188e889]: Volume
+                            - generic [ref=f188e890]:
+                              - generic [ref=f188e891]: +1050%
+                              - generic [ref=f188e892]: Growth
+                        - generic [ref=f188e896]:
+                          - generic [ref=f188e897]: Costway is a prominent retailer that has been in operation for over ten years, offering a wide range of products across various categories. The company differentiates itself by focusing on managing customer expectations and providing a diverse selection of items, which has helped it grow to serve over 10 million customers per month in North America and Europe. Costway primarily targets consumers looking for affordable and diverse product options in home goods, electronics, and lifestyle categories.
+                          - generic [ref=f188e901]: Track Topic
+                  - link "thuma 90.5K Volume +229% Growth Thuma is a company known for its minimalist and high-quality bedroom furniture. It differentiates itself by offering eco-friendly products with a focus on craftsmanship, easy assembly, and timeless design. Thuma primarily targets environmentally conscious consumers and those seeking durable and stylish bedroom furnishings. Track Topic" [ref=f188e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/thuma
+                    - link "thuma 90.5K Volume +229% Growth Thuma is a company known for its minimalist and high-quality bedroom furniture. It differentiates itself by offering eco-friendly products with a focus on craftsmanship, easy assembly, and timeless design. Thuma primarily targets environmentally conscious consumers and those seeking durable and stylish bedroom furnishings. Track Topic" [ref=f188e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/thuma
+                      - generic [ref=f188e905]:
+                        - generic [ref=f188e906]:
+                          - generic [ref=f188e908]: thuma
+                          - generic [ref=f188e911]:
+                            - generic [ref=f188e912]:
+                              - generic [ref=f188e913]: 90.5K
+                              - generic [ref=f188e914]: Volume
+                            - generic [ref=f188e915]:
+                              - generic [ref=f188e916]: +229%
+                              - generic [ref=f188e917]: Growth
+                        - generic [ref=f188e921]:
+                          - generic [ref=f188e922]: Thuma is a company known for its minimalist and high-quality bedroom furniture. It differentiates itself by offering eco-friendly products with a focus on craftsmanship, easy assembly, and timeless design. Thuma primarily targets environmentally conscious consumers and those seeking durable and stylish bedroom furnishings.
+                          - generic [ref=f188e926]: Track Topic
+                  - link "Blueground 74K Volume +200% Growth Global proptech company specializing in offering fully furnished and serviced apartments for medium to long-term stays. It differentiates itself by providing high-quality accommodations with flexible lease terms in multiple cities worldwide, catering to those who need a comfortable and convenient living space without the hassle of setting up a home from scratch. The primary target demographic includes business professionals, expatriates, and travelers seeking turnkey homes in sought-after neighborhoods. Track Topic" [ref=f188e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blueground
+                    - link "Blueground 74K Volume +200% Growth Global proptech company specializing in offering fully furnished and serviced apartments for medium to long-term stays. It differentiates itself by providing high-quality accommodations with flexible lease terms in multiple cities worldwide, catering to those who need a comfortable and convenient living space without the hassle of setting up a home from scratch. The primary target demographic includes business professionals, expatriates, and travelers seeking turnkey homes in sought-after neighborhoods. Track Topic" [ref=f188e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blueground
+                      - generic [ref=f188e930]:
+                        - generic [ref=f188e931]:
+                          - generic [ref=f188e933]: Blueground
+                          - generic [ref=f188e936]:
+                            - generic [ref=f188e937]:
+                              - generic [ref=f188e938]: 74K
+                              - generic [ref=f188e939]: Volume
+                            - generic [ref=f188e940]:
+                              - generic [ref=f188e941]: +200%
+                              - generic [ref=f188e942]: Growth
+                        - generic [ref=f188e946]:
+                          - generic [ref=f188e947]: Global proptech company specializing in offering fully furnished and serviced apartments for medium to long-term stays. It differentiates itself by providing high-quality accommodations with flexible lease terms in multiple cities worldwide, catering to those who need a comfortable and convenient living space without the hassle of setting up a home from scratch. The primary target demographic includes business professionals, expatriates, and travelers seeking turnkey homes in sought-after neighborhoods.
+                          - generic [ref=f188e951]: Track Topic
+                  - link "Cozey 74K Volume +1333% Growth An online furniture company specializing in customizable modular sofas, offering a wide selection of styles and fabrics. Cozey differentiates itself by emphasizing simplicity, convenience, and customization, along with a satisfaction guarantee to ensure customer assurance. The company primarily targets individuals seeking a seamless and enjoyable furniture shopping experience with a focus on personalization. Track Topic" [ref=f188e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cozey
+                    - link "Cozey 74K Volume +1333% Growth An online furniture company specializing in customizable modular sofas, offering a wide selection of styles and fabrics. Cozey differentiates itself by emphasizing simplicity, convenience, and customization, along with a satisfaction guarantee to ensure customer assurance. The company primarily targets individuals seeking a seamless and enjoyable furniture shopping experience with a focus on personalization. Track Topic" [ref=f188e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cozey
+                      - generic [ref=f188e955]:
+                        - generic [ref=f188e956]:
+                          - generic [ref=f188e958]: Cozey
+                          - generic [ref=f188e961]:
+                            - generic [ref=f188e962]:
+                              - generic [ref=f188e963]: 74K
+                              - generic [ref=f188e964]: Volume
+                            - generic [ref=f188e965]:
+                              - generic [ref=f188e966]: +1333%
+                              - generic [ref=f188e967]: Growth
+                        - generic [ref=f188e971]:
+                          - generic [ref=f188e972]: An online furniture company specializing in customizable modular sofas, offering a wide selection of styles and fabrics. Cozey differentiates itself by emphasizing simplicity, convenience, and customization, along with a satisfaction guarantee to ensure customer assurance. The company primarily targets individuals seeking a seamless and enjoyable furniture shopping experience with a focus on personalization.
+                          - generic [ref=f188e976]: Track Topic
+                  - link "Gozney 74K Volume +577% Growth A company that manufactures portable, built-in, and freestanding outdoor ovens. These ovens are designed for both home and restaurant use, enabling customers to create wood-fired pizzas and other dishes with ease. Gozney primarily targets culinary enthusiasts and professional chefs seeking high-quality, versatile outdoor cooking solutions. Track Topic" [ref=f188e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gozney
+                    - link "Gozney 74K Volume +577% Growth A company that manufactures portable, built-in, and freestanding outdoor ovens. These ovens are designed for both home and restaurant use, enabling customers to create wood-fired pizzas and other dishes with ease. Gozney primarily targets culinary enthusiasts and professional chefs seeking high-quality, versatile outdoor cooking solutions. Track Topic" [ref=f188e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gozney
+                      - generic [ref=f188e980]:
+                        - generic [ref=f188e981]:
+                          - generic [ref=f188e983]: Gozney
+                          - generic [ref=f188e986]:
+                            - generic [ref=f188e987]:
+                              - generic [ref=f188e988]: 74K
+                              - generic [ref=f188e989]: Volume
+                            - generic [ref=f188e990]:
+                              - generic [ref=f188e991]: +577%
+                              - generic [ref=f188e992]: Growth
+                        - generic [ref=f188e996]:
+                          - generic [ref=f188e997]: A company that manufactures portable, built-in, and freestanding outdoor ovens. These ovens are designed for both home and restaurant use, enabling customers to create wood-fired pizzas and other dishes with ease. Gozney primarily targets culinary enthusiasts and professional chefs seeking high-quality, versatile outdoor cooking solutions.
+                          - generic [ref=f188e1001]: Track Topic
+                - generic [ref=f188e1003]:
+                  - generic [ref=f188e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f188e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f188e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f188e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f188e1008]
+              - contentinfo [ref=f188e1010]:
+                - paragraph [ref=f188e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f187e39]:
+          - list "유용한 링크" [ref=f187e41]:
+            - listitem [ref=f187e42]:
+              - link "쿠키 설정" [ref=f187e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f187e44]:
+              - link "법률 정보" [ref=f187e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f187e46]:
+              - link "문의하기" [ref=f187e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f187e48] [cursor=pointer]
+        - contentinfo [ref=f187e53]:
+          - generic [ref=f187e54]:
+            - generic [ref=f187e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f187e56]
+              - paragraph [ref=f187e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f187e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f187e59]:
+              - generic [ref=f187e60]:
+                - paragraph [ref=f187e61]: Semrush
+                - list [ref=f187e62]:
+                  - listitem [ref=f187e63]:
+                    - link "Semrush One" [ref=f187e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f187e65]:
+                    - link "기능" [ref=f187e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f187e67]:
+                    - link "가격" [ref=f187e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f187e69]:
+                    - link "Semrush 비교" [ref=f187e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f187e71]:
+                    - link "성공사례" [ref=f187e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f187e73]:
+                    - link "통계 자료 및 수치" [ref=f187e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f187e75]:
+                    - link "제휴 프로그램" [ref=f187e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f187e77]:
+                - paragraph [ref=f187e78]: 추가 도구
+                - list [ref=f187e79]:
+                  - listitem [ref=f187e80]:
+                    - link "엔터프라이즈 SEO" [ref=f187e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e82]:
+                    - link "엔터프라이즈 AIO" [ref=f187e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f187e84]:
+                    - link "엔터프라이즈 SI" [ref=f187e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f187e86]:
+                    - link "Insights24" [ref=f187e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e88]:
+                    - link "Mfour" [ref=f187e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e90]:
+                    - link "App Center" [ref=f187e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e92]:
+                    - link "상위 웹사이트" [ref=f187e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e94]:
+                    - link "무료 도구" [ref=f187e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e96]:
+                    - link "Sensor" [ref=f187e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f187e98]:
+                - paragraph [ref=f187e99]: 회사
+                - list [ref=f187e100]:
+                  - listitem [ref=f187e101]:
+                    - link "회사 정보" [ref=f187e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f187e103]:
+                    - link "뉴스" [ref=f187e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f187e105]:
+                    - link "지원 가능 직무" [ref=f187e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f187e107]:
+                    - link "파트너" [ref=f187e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f187e109]:
+                    - link "Semrush Select" [ref=f187e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f187e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f187e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f187e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f187e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f187e115]:
+                    - link "문의하기" [ref=f187e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f187e117]:
+                - generic [ref=f187e118]:
+                  - paragraph [ref=f187e119]: 지원
+                  - list [ref=f187e120]:
+                    - listitem [ref=f187e121]:
+                      - link "지식 베이스" [ref=f187e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f187e123]:
+                      - link "아카데미" [ref=f187e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f187e125]:
+                      - link "Semrush API" [ref=f187e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f187e127]:
+                  - paragraph [ref=f187e128]: 업계 뉴스
+                  - list [ref=f187e129]:
+                    - listitem [ref=f187e130]:
+                      - link "Semrush 블로그" [ref=f187e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f187e132]:
+                      - link "웨비나" [ref=f187e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f187e134]:
+                      - link "앰배서더 프로그램" [ref=f187e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f187e136]:
+              - list [ref=f187e137]:
+                - listitem [ref=f187e138]:
+                  - link "Semrush linkedin" [ref=f187e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f187e140]:
+                  - link "Semrush instagram" [ref=f187e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f187e142]:
+                  - link "Semrush tiktok" [ref=f187e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f187e144]:
+                  - link "Semrush youtube" [ref=f187e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f187e146]:
+                  - link "Semrush facebook" [ref=f187e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f187e148]:
+                  - link "Semrush twitter" [ref=f187e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f187e150]:
+                - link "Adobe" [ref=f187e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f187e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f187e154]:
+              - listitem [ref=f187e155]:
+                - link "개인정보처리방침" [ref=f187e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f187e157]:
+                - link "서비스 약관" [ref=f187e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f187e159]:
+                - link "쿠키 설정" [ref=f187e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f187e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f187e164]:
+    
+  - button "Open Intercom Messenger" [ref=f187e165] [cursor=pointer]:
+    - img [ref=f187e167]
+    - generic:
+      - img

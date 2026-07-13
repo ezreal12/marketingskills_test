@@ -1,0 +1,753 @@
+- generic [active] [ref=f399e1]:
+  - link "메인 콘텐츠로 바로가기" [ref=f399e2] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=f399e4]: 메인 콘텐츠로 바로가기
+  - generic [ref=f399e6]:
+    - generic:
+      - generic [ref=f399e7]:
+        - generic: MagicQuant - Reddit 검색 결과!
+      - banner [ref=f399e10]:
+        - navigation [ref=f399e11]:
+          - link "홈" [ref=f399e15] [cursor=pointer]:
+            - /url: https://www.reddit.com/
+            - img [ref=f399e17]
+          - search [ref=f399e33]:
+            - generic [ref=f399e35]:
+              - img [ref=f399e38]
+              - generic [ref=f399e41]:
+                - 'button "현재 검색 범위: r/LocalLLaMA" [ref=f399e42] [cursor=pointer]':
+                  - generic [ref=f399e50]: r/LocalLLaMA
+                  - generic [ref=f399e51]:
+                    - generic: "현재 검색 범위: r/LocalLLaMA"
+                - button "r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다" [ref=f399e53] [cursor=pointer]:
+                  - img [ref=f399e56]
+                  - generic [ref=f399e58]:
+                    - generic: r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다
+              - 'textbox "현재 검색 범위: r/LocalLLaMA r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다 검색 초기화" [ref=f399e61]':
+                - /placeholder: "검색 범위: ⁨r/LocalLLaMA⁩"
+                - text: MagicQuant
+              - button "검색 초기화" [ref=f399e63] [cursor=pointer]:
+                - img [ref=f399e66]
+                - generic [ref=f399e69]:
+                  - generic: 검색 초기화
+          - generic [ref=f399e70]:
+            - generic [ref=f399e71]:
+              - link "Reddit에서 광고합니다" [ref=f399e77] [cursor=pointer]:
+                - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=nav_cta
+                - img [ref=f399e80]
+                - generic [ref=f399e82]:
+                  - generic: Reddit에서 광고합니다
+              - button "채팅 열기" [ref=f399e88] [cursor=pointer]:
+                - img [ref=f399e91]
+                - generic [ref=f399e93]:
+                  - generic: 채팅 열기
+              - link "게시물 만들기" [ref=f399e98] [cursor=pointer]:
+                - /url: /r/LocalLLaMA/submit/
+                - generic [ref=f399e99]:
+                  - img [ref=f399e101]
+                  - generic [ref=f399e103]: 만들기
+                - generic [ref=f399e104]:
+                  - generic: 게시물 만들기
+              - generic [ref=f399e106]:
+                - link "받은 편지함 열기" [ref=f399e109] [cursor=pointer]:
+                  - /url: /notifications
+                  - img [ref=f399e112]
+                  - generic [ref=f399e114]:
+                    - generic: 받은 편지함 열기
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: "1"
+            - button "사용자 아바타 사용자 메뉴 펼치기" [ref=f399e119] [cursor=pointer]:
+              - img "사용자 아바타" [ref=f399e127]
+              - generic [ref=f399e129]:
+                - generic: 사용자 메뉴 펼치기
+      - generic "MagicQuant - Reddit 검색 결과!"
+      - generic [ref=f399e133]:
+        - generic [ref=f399e134]:
+          - generic [ref=f399e136]:
+            - generic [ref=f399e139]:
+              - tablist [ref=f399e140]:
+                - tab "게시물" [selected] [ref=f399e141]:
+                  - button "게시물" [ref=f399e142] [cursor=pointer]:
+                    - generic [ref=f399e146]: 게시물
+                - tab "댓글" [ref=f399e147]:
+                  - link "댓글" [ref=f399e148] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/search/?q=MagicQuant&type=comments&iId=f41fa2bf-3d17-4cd0-b70b-0ae064a7a5b8
+                    - generic [ref=f399e153]: 댓글
+                - tab "미디어" [ref=f399e154]:
+                  - link "미디어" [ref=f399e155] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/search/?q=MagicQuant&type=media&iId=f41fa2bf-3d17-4cd0-b70b-0ae064a7a5b8
+                    - generic [ref=f399e160]: 미디어
+              - button "forward" [ref=f399e162] [cursor=pointer]:
+                - img [ref=f399e165]
+                - generic [ref=f399e167]:
+                  - generic: forward
+              - button "back" [ref=f399e169] [cursor=pointer]:
+                - img [ref=f399e172]
+                - generic [ref=f399e174]:
+                  - generic: back
+            - generic:
+              - generic:
+                - tabpanel
+            - generic [ref=f399e175]:
+              - button "관련성순" [ref=f399e179] [cursor=pointer]:
+                - generic [ref=f399e182]: 관련성순
+              - button "전체 기간" [ref=f399e188] [cursor=pointer]:
+                - generic [ref=f399e191]: 전체 기간
+              - button "안심 검색 꺼짐" [ref=f399e197] [cursor=pointer]:
+                - generic [ref=f399e200]: 안심 검색 꺼짐
+          - generic [ref=f399e204]:
+            - generic:
+              - generic:
+                - link "탐색 메뉴 바로가기" [ref=f399e205] [cursor=pointer]:
+                  - /url: "#left-sidebar-container"
+                - link "오른쪽 사이드바 바로가기" [ref=f399e206] [cursor=pointer]:
+                  - /url: "#right-sidebar-container"
+          - generic [ref=f399e207]:
+            - main [ref=f399e208]:
+              - generic [ref=f399e209]:
+                - paragraph [ref=f399e212]:
+                  - link "Reddit 전체" [ref=f399e214] [cursor=pointer]:
+                    - /url: /search/?q=MagicQuant
+                  - text: 의 결과 표시
+                  - img [ref=f399e216]
+                - generic [ref=f399e219]:
+                  - generic:
+                    - heading "Are these quants of QAT better than non-QAT? What do I use?" [level=2]:
+                      - link "Are these quants of QAT better than non-QAT? What do I use?" [ref=f399e220] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1u2c4yz/are_these_quants_of_qat_better_than_nonqat_what/
+                        - generic [ref=f399e221]:
+                          - generic: Are these quants of QAT better than non-QAT? What do I use?
+                  - generic [ref=f399e222]:
+                    - generic [ref=f399e225]:
+                      - link "r/LocalLLaMA" [ref=f399e228] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e232]: r/LocalLLaMA
+                      - generic [ref=f399e233]: ·
+                      - time [ref=f399e235]: 23일 전
+                    - link "Are these quants of QAT better than non-QAT? What do I use?" [ref=f399e236] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1u2c4yz/are_these_quants_of_qat_better_than_nonqat_what/
+                    - generic [ref=f399e237]:
+                      - generic [ref=f399e238]:
+                        - text: 투표
+                        - generic [ref=f399e239]: "16"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e240]:
+                        - text: 댓글
+                        - generic [ref=f399e241]: "25"
+                        - text: 개
+                - separator [ref=f399e242]
+                - generic [ref=f399e244]:
+                  - generic:
+                    - heading "MagicQuant - Hybrid Evolution GGUF (TPS boosts, precision gains, full transparency)" [level=2]:
+                      - link "MagicQuant - Hybrid Evolution GGUF (TPS boosts, precision gains, full transparency)" [ref=f399e245] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1piasv8/magicquant_hybrid_evolution_gguf_tps_boosts/
+                        - generic [ref=f399e246]:
+                          - generic: MagicQuant - Hybrid Evolution GGUF (TPS boosts, precision gains, full transparency)
+                  - generic [ref=f399e247]:
+                    - generic [ref=f399e250]:
+                      - link "r/LocalLLaMA" [ref=f399e253] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e257]: r/LocalLLaMA
+                      - generic [ref=f399e258]: ·
+                      - time [ref=f399e260]: 7개월 전
+                    - link "MagicQuant - Hybrid Evolution GGUF (TPS boosts, precision gains, full transparency)" [ref=f399e261] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1piasv8/magicquant_hybrid_evolution_gguf_tps_boosts/
+                    - generic [ref=f399e262]:
+                      - generic [ref=f399e263]:
+                        - text: 투표
+                        - generic [ref=f399e264]: "108"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e265]:
+                        - text: 댓글
+                        - generic [ref=f399e266]: "74"
+                        - text: 개
+                - separator [ref=f399e267]
+                - generic [ref=f399e269]:
+                  - generic:
+                    - heading "MagicQuant (v2.0) - Hybrid Mixed GGUF Models + Unsloth Dynamic Learned Quant Configurations + Benchmark table with collapsed winners and more" [level=2]:
+                      - link "MagicQuant (v2.0) - Hybrid Mixed GGUF Models + Unsloth Dynamic Learned Quant Configurations + Benchmark table with collapsed winners and more" [ref=f399e270] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1tb3sja/magicquant_v20_hybrid_mixed_gguf_models_unsloth/
+                        - generic [ref=f399e271]:
+                          - generic: MagicQuant (v2.0) - Hybrid Mixed GGUF Models + Unsloth Dynamic Learned Quant Configurations + Benchmark table with collapsed winners and more
+                  - generic [ref=f399e272]:
+                    - generic [ref=f399e275]:
+                      - link "r/LocalLLaMA" [ref=f399e278] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e282]: r/LocalLLaMA
+                      - generic [ref=f399e283]: ·
+                      - time [ref=f399e285]: 2개월 전
+                    - link "MagicQuant (v2.0) - Hybrid Mixed GGUF Models + Unsloth Dynamic Learned Quant Configurations + Benchmark table with collapsed winners and more" [ref=f399e286] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1tb3sja/magicquant_v20_hybrid_mixed_gguf_models_unsloth/
+                    - generic [ref=f399e287]:
+                      - generic [ref=f399e288]:
+                        - text: 투표
+                        - generic [ref=f399e289]: "90"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e290]:
+                        - text: 댓글
+                        - generic [ref=f399e291]: "32"
+                        - text: 개
+                - separator [ref=f399e292]
+                - generic [ref=f399e294]:
+                  - generic:
+                    - heading "I built a local GUI for the TradingAgents framework — works with Ollama" [level=2]:
+                      - link "I built a local GUI for the TradingAgents framework — works with Ollama" [ref=f399e295] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1tm2ct0/i_built_a_local_gui_for_the_tradingagents/
+                        - generic [ref=f399e296]:
+                          - generic: I built a local GUI for the TradingAgents framework — works with Ollama
+                  - generic [ref=f399e297]:
+                    - generic [ref=f399e300]:
+                      - link "r/LocalLLaMA" [ref=f399e303] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e307]: r/LocalLLaMA
+                      - generic [ref=f399e308]: ·
+                      - time [ref=f399e310]: 1개월 전
+                    - link "I built a local GUI for the TradingAgents framework — works with Ollama" [ref=f399e311] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1tm2ct0/i_built_a_local_gui_for_the_tradingagents/
+                    - generic [ref=f399e312]:
+                      - generic [ref=f399e313]:
+                        - text: 투표
+                        - generic [ref=f399e314]: "2"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e315]:
+                        - text: 댓글
+                        - generic [ref=f399e316]: "17"
+                        - text: 개
+                  - link "I built a local GUI for the TradingAgents framework — works with Ollama 썸네일 이미지" [ref=f399e318] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/comments/1tm2ct0/i_built_a_local_gui_for_the_tradingagents/
+                    - img "I built a local GUI for the TradingAgents framework — works with Ollama" [ref=f399e323]
+                - separator [ref=f399e324]
+                - generic [ref=f399e326]:
+                  - generic:
+                    - heading "Has there been any recent new development on which quant is considered optimal?" [level=2]:
+                      - link "Has there been any recent new development on which quant is considered optimal?" [ref=f399e327] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1tyfnqi/has_there_been_any_recent_new_development_on/
+                        - generic [ref=f399e328]:
+                          - generic: Has there been any recent new development on which quant is considered optimal?
+                  - generic [ref=f399e329]:
+                    - generic [ref=f399e332]:
+                      - link "r/LocalLLaMA" [ref=f399e335] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e339]: r/LocalLLaMA
+                      - generic [ref=f399e340]: ·
+                      - time [ref=f399e342]: 27일 전
+                    - link "Has there been any recent new development on which quant is considered optimal?" [ref=f399e343] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1tyfnqi/has_there_been_any_recent_new_development_on/
+                    - generic [ref=f399e344]:
+                      - generic [ref=f399e345]:
+                        - text: 투표
+                        - generic [ref=f399e346]: "21"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e347]:
+                        - text: 댓글
+                        - generic [ref=f399e348]: "30"
+                        - text: 개
+                - separator [ref=f399e349]
+                - generic [ref=f399e351]:
+                  - generic:
+                    - heading "out of these models with these quants, which is the best everyday assistant?" [level=2]:
+                      - link "out of these models with these quants, which is the best everyday assistant?" [ref=f399e352] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1u7sw4i/out_of_these_models_with_these_quants_which_is/
+                        - generic [ref=f399e353]:
+                          - generic: out of these models with these quants, which is the best everyday assistant?
+                  - generic [ref=f399e354]:
+                    - generic [ref=f399e357]:
+                      - link "r/LocalLLaMA" [ref=f399e360] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e364]: r/LocalLLaMA
+                      - generic [ref=f399e365]: ·
+                      - time [ref=f399e367]: 17일 전
+                    - link "out of these models with these quants, which is the best everyday assistant?" [ref=f399e368] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1u7sw4i/out_of_these_models_with_these_quants_which_is/
+                    - generic [ref=f399e369]:
+                      - generic [ref=f399e370]:
+                        - text: 투표
+                        - generic [ref=f399e371]: "3"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e372]:
+                        - text: 댓글
+                        - generic [ref=f399e373]: "29"
+                        - text: 개
+                - separator [ref=f399e374]
+                - generic [ref=f399e376]:
+                  - generic:
+                    - heading "Is mlx-optiq legit? Has anyone tested the new quants for Gemma4/qwen3.6 yet?" [level=2]:
+                      - link "Is mlx-optiq legit? Has anyone tested the new quants for Gemma4/qwen3.6 yet?" [ref=f399e377] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1sxcj77/is_mlxoptiq_legit_has_anyone_tested_the_new/
+                        - generic [ref=f399e378]:
+                          - generic: Is mlx-optiq legit? Has anyone tested the new quants for Gemma4/qwen3.6 yet?
+                  - generic [ref=f399e379]:
+                    - generic [ref=f399e382]:
+                      - link "r/LocalLLaMA" [ref=f399e385] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e389]: r/LocalLLaMA
+                      - generic [ref=f399e390]: ·
+                      - time [ref=f399e392]: 2개월 전
+                    - link "Is mlx-optiq legit? Has anyone tested the new quants for Gemma4/qwen3.6 yet?" [ref=f399e393] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1sxcj77/is_mlxoptiq_legit_has_anyone_tested_the_new/
+                    - generic [ref=f399e394]:
+                      - generic [ref=f399e395]:
+                        - text: 투표
+                        - generic [ref=f399e396]: "9"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e397]:
+                        - text: 댓글
+                        - generic [ref=f399e398]: "13"
+                        - text: 개
+                - separator [ref=f399e399]
+                - generic [ref=f399e498]:
+                  - generic:
+                    - heading "The Great Quant Wars of 2025" [level=2]:
+                      - link "The Great Quant Wars of 2025" [ref=f399e499] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1khwxal/the_great_quant_wars_of_2025/
+                        - generic [ref=f399e500]:
+                          - generic: The Great Quant Wars of 2025
+                  - generic [ref=f399e501]:
+                    - generic [ref=f399e504]:
+                      - link "r/LocalLLaMA" [ref=f399e507] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e511]: r/LocalLLaMA
+                      - generic [ref=f399e512]: ·
+                      - time [ref=f399e514]: 1년 전
+                    - link "The Great Quant Wars of 2025" [ref=f399e515] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1khwxal/the_great_quant_wars_of_2025/
+                    - generic [ref=f399e516]:
+                      - generic [ref=f399e517]:
+                        - text: 투표
+                        - generic [ref=f399e518]: "510"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e519]:
+                        - text: 댓글
+                        - generic [ref=f399e520]: "106"
+                        - text: 개
+                  - link "The Great Quant Wars of 2025 썸네일 이미지" [ref=f399e522] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/comments/1khwxal/the_great_quant_wars_of_2025/
+                    - img "The Great Quant Wars of 2025" [ref=f399e527]
+                - separator [ref=f399e528]
+                - generic [ref=f399e530]:
+                  - generic:
+                    - 'heading "Dumb Question: Is there any new magical way to offload GLM 5.2 partially to fast M.2 PCIE Gen 5 SSD and maybe get like 5 tk/s at 256k ctx?" [level=2]':
+                      - 'link "Dumb Question: Is there any new magical way to offload GLM 5.2 partially to fast M.2 PCIE Gen 5 SSD and maybe get like 5 tk/s at 256k ctx?" [ref=f399e531] [cursor=pointer]':
+                        - /url: /r/LocalLLaMA/comments/1ud3j43/dumb_question_is_there_any_new_magical_way_to/
+                        - generic [ref=f399e532]:
+                          - generic: "Dumb Question: Is there any new magical way to offload GLM 5.2 partially to fast M.2 PCIE Gen 5 SSD and maybe get like 5 tk/s at 256k ctx?"
+                  - generic [ref=f399e533]:
+                    - generic [ref=f399e536]:
+                      - link "r/LocalLLaMA" [ref=f399e539] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e543]: r/LocalLLaMA
+                      - generic [ref=f399e544]: ·
+                      - time [ref=f399e546]: 10일 전
+                    - 'link "Dumb Question: Is there any new magical way to offload GLM 5.2 partially to fast M.2 PCIE Gen 5 SSD and maybe get like 5 tk/s at 256k ctx?" [ref=f399e547] [cursor=pointer]':
+                      - /url: /r/LocalLLaMA/comments/1ud3j43/dumb_question_is_there_any_new_magical_way_to/
+                    - generic [ref=f399e548]:
+                      - generic [ref=f399e549]:
+                        - text: 투표
+                        - generic [ref=f399e550]: "0"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e551]:
+                        - text: 댓글
+                        - generic [ref=f399e552]: "37"
+                        - text: 개
+                - separator [ref=f399e553]
+                - generic [ref=f399e555]:
+                  - generic:
+                    - heading "What is the best agent code model for 12 GB of VRAM?" [level=2]:
+                      - link "What is the best agent code model for 12 GB of VRAM?" [ref=f399e556] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1sb1yi6/what_is_the_best_agent_code_model_for_12_gb_of/
+                        - generic [ref=f399e557]:
+                          - generic: What is the best agent code model for 12 GB of VRAM?
+                  - generic [ref=f399e558]:
+                    - generic [ref=f399e561]:
+                      - link "r/LocalLLaMA" [ref=f399e564] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e568]: r/LocalLLaMA
+                      - generic [ref=f399e569]: ·
+                      - time [ref=f399e571]: 3개월 전
+                    - link "What is the best agent code model for 12 GB of VRAM?" [ref=f399e572] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1sb1yi6/what_is_the_best_agent_code_model_for_12_gb_of/
+                    - generic [ref=f399e573]:
+                      - generic [ref=f399e574]:
+                        - text: 투표
+                        - generic [ref=f399e575]: "3"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e576]:
+                        - text: 댓글
+                        - generic [ref=f399e577]: "14"
+                        - text: 개
+                - separator [ref=f399e578]
+                - generic [ref=f399e580]:
+                  - generic:
+                    - heading "Who is your favourite quant publisher and why?" [level=2]:
+                      - link "Who is your favourite quant publisher and why?" [ref=f399e581] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1tc588v/who_is_your_favourite_quant_publisher_and_why/
+                        - generic [ref=f399e582]:
+                          - generic: Who is your favourite quant publisher and why?
+                  - generic [ref=f399e583]:
+                    - generic [ref=f399e586]:
+                      - link "r/LocalLLaMA" [ref=f399e589] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e593]: r/LocalLLaMA
+                      - generic [ref=f399e594]: ·
+                      - time [ref=f399e596]: 2개월 전
+                    - link "Who is your favourite quant publisher and why?" [ref=f399e597] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1tc588v/who_is_your_favourite_quant_publisher_and_why/
+                    - generic [ref=f399e598]:
+                      - generic [ref=f399e599]:
+                        - text: 투표
+                        - generic [ref=f399e600]: "41"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e601]:
+                        - text: 댓글
+                        - generic [ref=f399e602]: "65"
+                        - text: 개
+                - separator [ref=f399e603]
+                - generic [ref=f399e605]:
+                  - generic:
+                    - heading "Consider running a bigger quant if possible" [level=2]:
+                      - link "Consider running a bigger quant if possible" [ref=f399e606] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1ssgwcz/consider_running_a_bigger_quant_if_possible/
+                        - generic [ref=f399e607]:
+                          - generic: Consider running a bigger quant if possible
+                  - generic [ref=f399e608]:
+                    - generic [ref=f399e611]:
+                      - link "r/LocalLLaMA" [ref=f399e614] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e618]: r/LocalLLaMA
+                      - generic [ref=f399e619]: ·
+                      - time [ref=f399e621]: 2개월 전
+                    - link "Consider running a bigger quant if possible" [ref=f399e622] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1ssgwcz/consider_running_a_bigger_quant_if_possible/
+                    - generic [ref=f399e623]:
+                      - generic [ref=f399e624]:
+                        - text: 투표
+                        - generic [ref=f399e625]: "49"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e626]:
+                        - text: 댓글
+                        - generic [ref=f399e627]: "49"
+                        - text: 개
+                - separator [ref=f399e628]
+                - generic [ref=f399e630]:
+                  - generic:
+                    - heading "Qwen3.6-35B-A3B-APEX / 128K ctx on RTX 3060 12GB — 37 t/s gen with 72k ctx filled, PPL 3.25, offloading 17GB model" [level=2]:
+                      - link "Qwen3.6-35B-A3B-APEX / 128K ctx on RTX 3060 12GB — 37 t/s gen with 72k ctx filled, PPL 3.25, offloading 17GB model" [ref=f399e631] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1tq0h1p/qwen3635ba3bapex_128k_ctx_on_rtx_3060_12gb_37_ts/
+                        - generic [ref=f399e632]:
+                          - generic: Qwen3.6-35B-A3B-APEX / 128K ctx on RTX 3060 12GB — 37 t/s gen with 72k ctx filled, PPL 3.25, offloading 17GB model
+                  - generic [ref=f399e633]:
+                    - generic [ref=f399e636]:
+                      - link "r/LocalLLaMA" [ref=f399e639] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e643]: r/LocalLLaMA
+                      - generic [ref=f399e644]: ·
+                      - time [ref=f399e646]: 1개월 전
+                    - link "Qwen3.6-35B-A3B-APEX / 128K ctx on RTX 3060 12GB — 37 t/s gen with 72k ctx filled, PPL 3.25, offloading 17GB model" [ref=f399e647] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1tq0h1p/qwen3635ba3bapex_128k_ctx_on_rtx_3060_12gb_37_ts/
+                    - generic [ref=f399e648]:
+                      - generic [ref=f399e649]:
+                        - text: 투표
+                        - generic [ref=f399e650]: "14"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e651]:
+                        - text: 댓글
+                        - generic [ref=f399e652]: "43"
+                        - text: 개
+                - separator [ref=f399e653]
+                - generic [ref=f399e655]:
+                  - generic:
+                    - heading "Leaderboard for quantized models, similar to artificial analysis?" [level=2]:
+                      - link "Leaderboard for quantized models, similar to artificial analysis?" [ref=f399e656] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1uc9aw3/leaderboard_for_quantized_models_similar_to/
+                        - generic [ref=f399e657]:
+                          - generic: Leaderboard for quantized models, similar to artificial analysis?
+                  - generic [ref=f399e658]:
+                    - generic [ref=f399e661]:
+                      - link "r/LocalLLaMA" [ref=f399e664] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f399e668]: r/LocalLLaMA
+                      - generic [ref=f399e669]: ·
+                      - time [ref=f399e671]: 11일 전
+                    - link "Leaderboard for quantized models, similar to artificial analysis?" [ref=f399e672] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1uc9aw3/leaderboard_for_quantized_models_similar_to/
+                    - generic [ref=f399e673]:
+                      - generic [ref=f399e674]:
+                        - text: 투표
+                        - generic [ref=f399e675]: "19"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f399e676]:
+                        - text: 댓글
+                        - generic [ref=f399e677]: "10"
+                        - text: 개
+                - separator [ref=f399e678]
+            - generic [ref=f399e441]:
+              - generic [ref=f399e446]:
+                - heading "커뮤니티 정보 섹션" [level=1] [ref=f399e447]
+                - generic [ref=f399e448]:
+                  - generic [ref=f399e449]: LocalLlama
+                  - generic [ref=f399e450]: Subreddit to discuss locally hostable AI.
+                  - generic [ref=f399e451]:
+                    - generic [ref=f399e453]:
+                      - img [ref=f399e454]
+                      - text: "생성일: 2023년 3월 10일"
+                    - generic [ref=f399e457]:
+                      - img [ref=f399e458]
+                      - text: 공개
+                - generic [ref=f399e460]:
+                  - generic [ref=f399e461]:
+                    - strong [ref=f399e463]:
+                      - generic: 92만
+                    - generic [ref=f399e464]: 주간 방문자 수
+                  - generic [ref=f399e465]:
+                    - strong [ref=f399e467]:
+                      - generic: 1.9만
+                    - generic [ref=f399e468]: 주간 기여 수
+              - list [ref=f399e470]:
+                - listitem [ref=f399e471]:
+                  - link "Reddit 콘텐츠 규정" [ref=f399e473] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                - listitem [ref=f399e474]:
+                  - link "개인정보 처리방침" [ref=f399e476] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                - listitem [ref=f399e477]:
+                  - link "이용 약관" [ref=f399e479] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                - listitem [ref=f399e480]:
+                  - link "접근성" [ref=f399e482] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                - listitem [ref=f399e483]:
+                  - link "Reddit, Inc. © 2026. All rights reserved." [ref=f399e484] [cursor=pointer]:
+                    - /url: https://redditinc.com
+        - generic [ref=f399e486]:
+          - button "탐색 메뉴 접기" [ref=f399e489] [cursor=pointer]:
+            - img [ref=f399e492]
+            - generic [ref=f399e494]:
+              - generic: 탐색 메뉴 접기
+          - navigation "기본" [ref=f399e686]:
+            - generic [ref=f399e688]:
+              - link "홈" [ref=f399e690] [cursor=pointer]:
+                - /url: https://www.reddit.com/?feed=home
+                - generic [ref=f399e691]:
+                  - img [ref=f399e693]
+                  - generic [ref=f399e696]: 홈
+              - link "인기" [ref=f399e698] [cursor=pointer]:
+                - /url: https://www.reddit.com/r/popular/
+                - generic [ref=f399e699]:
+                  - img [ref=f399e701]
+                  - generic [ref=f399e704]: 인기
+              - link "뉴스" [ref=f399e705] [cursor=pointer]:
+                - /url: https://www.reddit.com/news/
+                - generic [ref=f399e706]:
+                  - img [ref=f399e708]
+                  - generic [ref=f399e712]: 뉴스
+              - link "둘러보기" [ref=f399e714] [cursor=pointer]:
+                - /url: https://www.reddit.com/explore/
+                - generic [ref=f399e715]:
+                  - img [ref=f399e717]
+                  - generic [ref=f399e720]: 둘러보기
+              - button "커뮤니티 만들기" [ref=f399e721] [cursor=pointer]:
+                - generic [ref=f399e722]:
+                  - img [ref=f399e724]
+                  - generic [ref=f399e727]: 커뮤니티 만들기
+            - separator [ref=f399e728]
+            - group [ref=f399e732]:
+              - generic "REDDIT 게임" [ref=f399e733] [cursor=pointer]:
+                - generic [ref=f399e734]:
+                  - generic [ref=f399e739]:
+                    - generic: REDDIT 게임
+                  - img [ref=f399e742]
+              - generic [ref=f399e745]:
+                - link "추천 게임" [ref=f399e749] [cursor=pointer]:
+                  - /url: https://www.reddit.com/r/ColorPuzzleGame/comments/1ulxfmr?entry_point=games_drawer_featured_game
+                  - generic [ref=f399e751]:
+                    - generic [ref=f399e755]:
+                      - heading "Color Puzzle" [level=3] [ref=f399e756]
+                      - paragraph [ref=f399e757]: Stack the colors to win!
+                      - paragraph [ref=f399e758]:
+                        - text: 월간 플레이어
+                        - generic [ref=f399e759]: 78만
+                        - text: 명
+                    - generic [ref=f399e761]:
+                      - generic: 신규
+                - generic [ref=f399e763]:
+                  - link "Kaboom" [ref=f399e765] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/kaboom_game/comments/1ry7zkq?entry_point=games_drawer_personalized_game
+                    - generic [ref=f399e766]:
+                      - img [ref=f399e771]
+                      - generic [ref=f399e775]: Kaboom
+                  - 'link "Path of Baa: Flocklands" [ref=f399e777] [cursor=pointer]':
+                    - /url: https://www.reddit.com/r/PathOfBaa/comments/1um4kia?entry_point=games_drawer_personalized_game
+                    - generic [ref=f399e778]:
+                      - img [ref=f399e783]
+                      - generic [ref=f399e787]: "Path of Baa: Flocklands"
+                  - link "Spell Royale" [ref=f399e789] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/SpellRoyale/comments/1tcwbwa?entry_point=games_drawer_personalized_game
+                    - generic [ref=f399e790]:
+                      - img [ref=f399e795]
+                      - generic [ref=f399e799]: Spell Royale
+                - link "더 둘러보기" [ref=f399e801] [cursor=pointer]:
+                  - /url: /r/GamesOnReddit
+                  - generic [ref=f399e802]:
+                    - img [ref=f399e804]
+                    - generic [ref=f399e808]: 더 둘러보기
+            - separator [ref=f399e809]
+            - group [ref=f399e811]:
+              - generic "REDDIT PRO" [ref=f399e812] [cursor=pointer]:
+                - generic [ref=f399e813]:
+                  - generic [ref=f399e816]: REDDIT PRO
+                  - img [ref=f399e819]
+              - generic [ref=f399e822]:
+                - link "대시보드" [ref=f399e824] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/dashboard/
+                  - generic [ref=f399e825]:
+                    - img [ref=f399e827]
+                    - generic [ref=f399e831]: 대시보드
+                - link "성과" [ref=f399e833] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/performance/
+                  - generic [ref=f399e834]:
+                    - img [ref=f399e836]
+                    - generic [ref=f399e840]: 성과
+                - link "트렌드" [ref=f399e842] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/trends/
+                  - generic [ref=f399e843]:
+                    - img [ref=f399e845]
+                    - generic [ref=f399e849]: 트렌드
+                - link "링크 신규" [ref=f399e851] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/links/
+                  - generic [ref=f399e852]:
+                    - img [ref=f399e854]
+                    - generic [ref=f399e859]:
+                      - text: 링크
+                      - generic [ref=f399e860]: 신규
+            - separator [ref=f399e861]
+            - group [ref=f399e863]:
+              - generic "CUSTOM FEEDS" [ref=f399e864] [cursor=pointer]:
+                - generic [ref=f399e866]:
+                  - generic [ref=f399e869]: CUSTOM FEEDS
+                  - img [ref=f399e872]
+              - button "맞춤 피드 만들기" [ref=f399e878] [cursor=pointer]:
+                - generic [ref=f399e879]:
+                  - img [ref=f399e881]
+                  - generic [ref=f399e884]: 맞춤 피드 만들기
+            - separator [ref=f399e885]
+            - group [ref=f399e888]:
+              - generic "최근 방문" [ref=f399e889] [cursor=pointer]:
+                - generic [ref=f399e890]:
+                  - generic [ref=f399e893]: 최근 방문
+                  - img [ref=f399e896]
+              - generic [ref=f399e899]:
+                - link "r/nondestructivetesting" [ref=f399e900] [cursor=pointer]:
+                  - /url: /r/nondestructivetesting/
+                  - generic [ref=f399e901]:
+                    - img [ref=f399e906]
+                    - generic [ref=f399e909]: r/nondestructivetesting
+                - link "r/PriorAuthorization" [ref=f399e910] [cursor=pointer]:
+                  - /url: /r/PriorAuthorization/
+                  - generic [ref=f399e911]:
+                    - img [ref=f399e916]
+                    - generic [ref=f399e919]: r/PriorAuthorization
+            - group [ref=f399e921]:
+              - generic "커뮤니티" [ref=f399e922] [cursor=pointer]:
+                - generic [ref=f399e924]:
+                  - generic [ref=f399e927]: 커뮤니티
+                  - img [ref=f399e930]
+              - link "커뮤니티 관리" [ref=f399e934] [cursor=pointer]:
+                - /url: /user/Lower-Annual-9429/communities
+                - generic [ref=f399e935]:
+                  - img [ref=f399e937]
+                  - generic [ref=f399e940]: 커뮤니티 관리
+            - separator [ref=f399e941]
+            - navigation "Reddit 리소스" [ref=f399e942]:
+              - group [ref=f399e944]:
+                - generic "리소스" [ref=f399e945] [cursor=pointer]:
+                  - generic [ref=f399e947]:
+                    - generic [ref=f399e950]: 리소스
+                    - img [ref=f399e953]
+                - generic [ref=f399e956]:
+                  - link "Reddit 소개" [ref=f399e958] [cursor=pointer]:
+                    - /url: https://www.redditinc.com
+                    - generic [ref=f399e959]:
+                      - img [ref=f399e961]
+                      - generic [ref=f399e965]: Reddit 소개
+                  - link "광고" [ref=f399e967] [cursor=pointer]:
+                    - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=left_nav_cta
+                    - generic [ref=f399e968]:
+                      - img [ref=f399e970]
+                      - generic [ref=f399e974]: 광고
+                  - link "개발자 플랫폼" [ref=f399e976] [cursor=pointer]:
+                    - /url: https://developers.reddit.com/?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=f399e977]:
+                      - img [ref=f399e979]
+                      - generic [ref=f399e983]: 개발자 플랫폼
+                  - link "Reddit Pro 베타" [ref=f399e985] [cursor=pointer]:
+                    - /url: /reddit-pro?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=f399e986]:
+                      - img [ref=f399e988]
+                      - generic [ref=f399e992]:
+                        - generic [ref=f399e993]: Reddit Pro
+                        - generic [ref=f399e994]: 베타
+                  - link "도움말" [ref=f399e996] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc?utm_source=reddit&utm_medium=footer&utm_campaign=evergreen
+                    - generic [ref=f399e997]:
+                      - img [ref=f399e999]
+                      - generic [ref=f399e1003]: 도움말
+                  - link "블로그" [ref=f399e1005] [cursor=pointer]:
+                    - /url: https://redditblog.com/
+                    - generic [ref=f399e1006]:
+                      - img [ref=f399e1008]
+                      - generic [ref=f399e1012]: 블로그
+                  - link "채용" [ref=f399e1014] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/careers
+                    - generic [ref=f399e1015]:
+                      - img [ref=f399e1017]
+                      - generic [ref=f399e1021]: 채용
+                  - link "보도 자료" [ref=f399e1023] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/press
+                    - generic [ref=f399e1024]:
+                      - img [ref=f399e1026]
+                      - generic [ref=f399e1030]: 보도 자료
+                  - separator [ref=f399e1031]
+                  - link "Reddit 베스트 콘텐츠" [ref=f399e1033] [cursor=pointer]:
+                    - /url: https://www.reddit.com/posts/2026/global/
+                    - generic [ref=f399e1034]:
+                      - img [ref=f399e1036]
+                      - generic [ref=f399e1041]: Reddit 베스트 콘텐츠
+                  - separator [ref=f399e1042]
+                  - link "Reddit 콘텐츠 규정" [ref=f399e1044] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                    - generic [ref=f399e1045]:
+                      - img [ref=f399e1047]
+                      - generic [ref=f399e1051]: Reddit 콘텐츠 규정
+                  - link "개인정보 처리방침" [ref=f399e1053] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                    - generic [ref=f399e1054]:
+                      - img [ref=f399e1056]
+                      - generic [ref=f399e1060]: 개인정보 처리방침
+                  - link "이용 약관" [ref=f399e1062] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                    - generic [ref=f399e1063]:
+                      - img [ref=f399e1065]
+                      - generic [ref=f399e1069]: 이용 약관
+                  - link "접근성" [ref=f399e1071] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                    - generic [ref=f399e1072]:
+                      - img [ref=f399e1074]
+                      - generic [ref=f399e1079]: 접근성
+            - link "Reddit, Inc. © 2026. All rights reserved." [ref=f399e1081] [cursor=pointer]:
+              - /url: https://redditinc.com

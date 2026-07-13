@@ -1,0 +1,399 @@
+- generic [active] [ref=f415e1]:
+  - link "메인 콘텐츠로 바로가기" [ref=f415e2] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=f415e4]: 메인 콘텐츠로 바로가기
+  - generic [ref=f415e6]:
+    - generic:
+      - generic [ref=f415e7]:
+        - generic: "\"guess your GGUF\" - Reddit 검색 결과!"
+      - banner [ref=f415e10]:
+        - navigation [ref=f415e11]:
+          - link "홈" [ref=f415e15] [cursor=pointer]:
+            - /url: https://www.reddit.com/
+            - img [ref=f415e17]
+          - search [ref=f415e33]:
+            - generic [ref=f415e35]:
+              - img [ref=f415e38]
+              - generic [ref=f415e41]:
+                - 'button "현재 검색 범위: r/LocalLLaMA" [ref=f415e42] [cursor=pointer]':
+                  - generic [ref=f415e50]: r/LocalLLaMA
+                  - generic [ref=f415e51]:
+                    - generic: "현재 검색 범위: r/LocalLLaMA"
+                - button "r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다" [ref=f415e53] [cursor=pointer]:
+                  - img [ref=f415e56]
+                  - generic [ref=f415e58]:
+                    - generic: r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다
+              - 'textbox "현재 검색 범위: r/LocalLLaMA r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다 검색 초기화" [ref=f415e61]':
+                - /placeholder: "검색 범위: ⁨r/LocalLLaMA⁩"
+                - text: "\"guess your GGUF\""
+              - button "검색 초기화" [ref=f415e63] [cursor=pointer]:
+                - img [ref=f415e66]
+                - generic [ref=f415e69]:
+                  - generic: 검색 초기화
+          - generic [ref=f415e70]:
+            - generic [ref=f415e71]:
+              - link "Reddit에서 광고합니다" [ref=f415e77] [cursor=pointer]:
+                - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=nav_cta
+                - img [ref=f415e80]
+                - generic [ref=f415e82]:
+                  - generic: Reddit에서 광고합니다
+              - button "채팅 열기" [ref=f415e88] [cursor=pointer]:
+                - img [ref=f415e91]
+                - generic [ref=f415e93]:
+                  - generic: 채팅 열기
+              - link "게시물 만들기" [ref=f415e98] [cursor=pointer]:
+                - /url: /r/LocalLLaMA/submit/
+                - generic [ref=f415e99]:
+                  - img [ref=f415e101]
+                  - generic [ref=f415e103]: 만들기
+                - generic [ref=f415e104]:
+                  - generic: 게시물 만들기
+              - generic [ref=f415e106]:
+                - link "받은 편지함 열기" [ref=f415e109] [cursor=pointer]:
+                  - /url: /notifications
+                  - img [ref=f415e112]
+                  - generic [ref=f415e114]:
+                    - generic: 받은 편지함 열기
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: "1"
+            - button "사용자 아바타 사용자 메뉴 펼치기" [ref=f415e119] [cursor=pointer]:
+              - img "사용자 아바타" [ref=f415e127]
+              - generic [ref=f415e129]:
+                - generic: 사용자 메뉴 펼치기
+      - generic "\"guess your GGUF\" - Reddit 검색 결과!"
+      - generic [ref=f415e133]:
+        - generic [ref=f415e134]:
+          - generic [ref=f415e136]:
+            - generic [ref=f415e139]:
+              - tablist [ref=f415e140]:
+                - tab "게시물" [selected] [ref=f415e141]:
+                  - button "게시물" [ref=f415e142] [cursor=pointer]:
+                    - generic [ref=f415e146]: 게시물
+                - tab "댓글" [ref=f415e147]:
+                  - link "댓글" [ref=f415e148] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/search/?q=%22guess+your+GGUF%22&type=comments&iId=815bf9c8-661c-407f-ac96-5b4ee6013b8f
+                    - generic [ref=f415e153]: 댓글
+                - tab "미디어" [ref=f415e154]:
+                  - link "미디어" [ref=f415e155] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/search/?q=%22guess+your+GGUF%22&type=media&iId=815bf9c8-661c-407f-ac96-5b4ee6013b8f
+                    - generic [ref=f415e160]: 미디어
+              - button "forward" [ref=f415e162] [cursor=pointer]:
+                - img [ref=f415e165]
+                - generic [ref=f415e167]:
+                  - generic: forward
+              - button "back" [ref=f415e169] [cursor=pointer]:
+                - img [ref=f415e172]
+                - generic [ref=f415e174]:
+                  - generic: back
+            - generic:
+              - generic:
+                - tabpanel
+            - generic [ref=f415e175]:
+              - button "관련성순" [ref=f415e179] [cursor=pointer]:
+                - generic [ref=f415e182]: 관련성순
+              - button "전체 기간" [ref=f415e188] [cursor=pointer]:
+                - generic [ref=f415e191]: 전체 기간
+              - button "안심 검색 꺼짐" [ref=f415e197] [cursor=pointer]:
+                - generic [ref=f415e200]: 안심 검색 꺼짐
+          - generic [ref=f415e204]:
+            - generic:
+              - generic:
+                - link "탐색 메뉴 바로가기" [ref=f415e205] [cursor=pointer]:
+                  - /url: "#left-sidebar-container"
+                - link "오른쪽 사이드바 바로가기" [ref=f415e206] [cursor=pointer]:
+                  - /url: "#right-sidebar-container"
+          - generic [ref=f415e207]:
+            - main [ref=f415e208]:
+              - generic [ref=f415e209]:
+                - paragraph [ref=f415e212]:
+                  - link "Reddit 전체" [ref=f415e214] [cursor=pointer]:
+                    - /url: /search/?q=%22guess+your+GGUF%22
+                  - text: 의 결과 표시
+                  - img [ref=f415e216]
+                - generic [ref=f415e219]:
+                  - generic:
+                    - heading "We did years of research so you don’t have to guess your GGUF datatypes" [level=2]:
+                      - link "We did years of research so you don’t have to guess your GGUF datatypes" [ref=f415e220] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/comments/1pj7wjd/we_did_years_of_research_so_you_dont_have_to/
+                        - generic [ref=f415e221]:
+                          - generic: We did years of research so you don’t have to guess your GGUF datatypes
+                  - generic [ref=f415e222]:
+                    - generic [ref=f415e225]:
+                      - link "r/LocalLLaMA" [ref=f415e228] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/
+                        - generic [ref=f415e232]: r/LocalLLaMA
+                      - generic [ref=f415e233]: ·
+                      - time [ref=f415e235]: 7개월 전
+                    - link "We did years of research so you don’t have to guess your GGUF datatypes" [ref=f415e236] [cursor=pointer]:
+                      - /url: /r/LocalLLaMA/comments/1pj7wjd/we_did_years_of_research_so_you_dont_have_to/
+                    - generic [ref=f415e237]:
+                      - generic [ref=f415e238]:
+                        - text: 투표
+                        - generic [ref=f415e239]: "281"
+                        - text: 개
+                      - text: ·
+                      - generic [ref=f415e240]:
+                        - text: 댓글
+                        - generic [ref=f415e241]: "84"
+                        - text: 개
+                  - link "We did years of research so you don’t have to guess your GGUF datatypes 썸네일 이미지" [ref=f415e243] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/comments/1pj7wjd/we_did_years_of_research_so_you_dont_have_to/
+                    - img "We did years of research so you don’t have to guess your GGUF datatypes" [ref=f415e248]
+                - separator [ref=f415e249]
+            - generic [ref=f415e250]:
+              - generic [ref=f415e255]:
+                - heading "커뮤니티 정보 섹션" [level=1] [ref=f415e256]
+                - generic [ref=f415e257]:
+                  - generic [ref=f415e258]: LocalLlama
+                  - generic [ref=f415e259]: Subreddit to discuss locally hostable AI.
+                  - generic [ref=f415e260]:
+                    - generic [ref=f415e262]:
+                      - img [ref=f415e263]
+                      - text: "생성일: 2023년 3월 10일"
+                    - generic [ref=f415e266]:
+                      - img [ref=f415e267]
+                      - text: 공개
+                - generic [ref=f415e269]:
+                  - generic [ref=f415e270]:
+                    - strong [ref=f415e272]:
+                      - generic: 92만
+                    - generic [ref=f415e273]: 주간 방문자 수
+                  - generic [ref=f415e274]:
+                    - strong [ref=f415e276]:
+                      - generic: 1.9만
+                    - generic [ref=f415e277]: 주간 기여 수
+              - list [ref=f415e279]:
+                - listitem [ref=f415e280]:
+                  - link "Reddit 콘텐츠 규정" [ref=f415e282] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                - listitem [ref=f415e283]:
+                  - link "개인정보 처리방침" [ref=f415e285] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                - listitem [ref=f415e286]:
+                  - link "이용 약관" [ref=f415e288] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                - listitem [ref=f415e289]:
+                  - link "접근성" [ref=f415e291] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                - listitem [ref=f415e292]:
+                  - link "Reddit, Inc. © 2026. All rights reserved." [ref=f415e293] [cursor=pointer]:
+                    - /url: https://redditinc.com
+        - generic [ref=f415e295]:
+          - button "탐색 메뉴 접기" [ref=f415e298] [cursor=pointer]:
+            - img [ref=f415e301]
+            - generic [ref=f415e303]:
+              - generic: 탐색 메뉴 접기
+          - navigation "기본" [ref=f415e308]:
+            - generic [ref=f415e310]:
+              - link "홈" [ref=f415e312] [cursor=pointer]:
+                - /url: https://www.reddit.com/?feed=home
+                - generic [ref=f415e313]:
+                  - img [ref=f415e315]
+                  - generic [ref=f415e318]: 홈
+              - link "인기" [ref=f415e320] [cursor=pointer]:
+                - /url: https://www.reddit.com/r/popular/
+                - generic [ref=f415e321]:
+                  - img [ref=f415e323]
+                  - generic [ref=f415e326]: 인기
+              - link "뉴스" [ref=f415e327] [cursor=pointer]:
+                - /url: https://www.reddit.com/news/
+                - generic [ref=f415e328]:
+                  - img [ref=f415e330]
+                  - generic [ref=f415e334]: 뉴스
+              - link "둘러보기" [ref=f415e336] [cursor=pointer]:
+                - /url: https://www.reddit.com/explore/
+                - generic [ref=f415e337]:
+                  - img [ref=f415e339]
+                  - generic [ref=f415e342]: 둘러보기
+              - button "커뮤니티 만들기" [ref=f415e343] [cursor=pointer]:
+                - generic [ref=f415e344]:
+                  - img [ref=f415e346]
+                  - generic [ref=f415e349]: 커뮤니티 만들기
+            - separator [ref=f415e350]
+            - group [ref=f415e354]:
+              - generic "REDDIT 게임" [ref=f415e355] [cursor=pointer]:
+                - generic [ref=f415e356]:
+                  - generic [ref=f415e361]:
+                    - generic: REDDIT 게임
+                  - img [ref=f415e364]
+              - generic [ref=f415e367]:
+                - link "추천 게임" [ref=f415e371] [cursor=pointer]:
+                  - /url: https://www.reddit.com/r/ColorPuzzleGame/comments/1ulxfmr?entry_point=games_drawer_featured_game
+                  - generic [ref=f415e373]:
+                    - generic [ref=f415e377]:
+                      - heading "Color Puzzle" [level=3] [ref=f415e378]
+                      - paragraph [ref=f415e379]: Stack the colors to win!
+                      - paragraph [ref=f415e380]:
+                        - text: 월간 플레이어
+                        - generic [ref=f415e381]: 78만
+                        - text: 명
+                    - generic [ref=f415e383]:
+                      - generic: 신규
+                - generic [ref=f415e645]:
+                  - link "Kaboom" [ref=f415e647] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/kaboom_game/comments/1ry7zkq?entry_point=games_drawer_personalized_game
+                    - generic [ref=f415e648]:
+                      - img [ref=f415e653]
+                      - generic [ref=f415e657]: Kaboom
+                  - 'link "Path of Baa: Flocklands" [ref=f415e659] [cursor=pointer]':
+                    - /url: https://www.reddit.com/r/PathOfBaa/comments/1um4kia?entry_point=games_drawer_personalized_game
+                    - generic [ref=f415e660]:
+                      - img [ref=f415e665]
+                      - generic [ref=f415e669]: "Path of Baa: Flocklands"
+                  - link "Spell Royale" [ref=f415e671] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/SpellRoyale/comments/1tcwbwa?entry_point=games_drawer_personalized_game
+                    - generic [ref=f415e672]:
+                      - img [ref=f415e677]
+                      - generic [ref=f415e681]: Spell Royale
+                - link "더 둘러보기" [ref=f415e385] [cursor=pointer]:
+                  - /url: /r/GamesOnReddit
+                  - generic [ref=f415e386]:
+                    - img [ref=f415e388]
+                    - generic [ref=f415e392]: 더 둘러보기
+            - separator [ref=f415e393]
+            - group [ref=f415e395]:
+              - generic "REDDIT PRO" [ref=f415e396] [cursor=pointer]:
+                - generic [ref=f415e397]:
+                  - generic [ref=f415e400]: REDDIT PRO
+                  - img [ref=f415e403]
+              - generic [ref=f415e406]:
+                - link "대시보드" [ref=f415e408] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/dashboard/
+                  - generic [ref=f415e409]:
+                    - img [ref=f415e411]
+                    - generic [ref=f415e415]: 대시보드
+                - link "성과" [ref=f415e417] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/performance/
+                  - generic [ref=f415e418]:
+                    - img [ref=f415e420]
+                    - generic [ref=f415e424]: 성과
+                - link "트렌드" [ref=f415e426] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/trends/
+                  - generic [ref=f415e427]:
+                    - img [ref=f415e429]
+                    - generic [ref=f415e433]: 트렌드
+                - link "링크 신규" [ref=f415e435] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/links/
+                  - generic [ref=f415e436]:
+                    - img [ref=f415e438]
+                    - generic [ref=f415e443]:
+                      - text: 링크
+                      - generic [ref=f415e444]: 신규
+            - separator [ref=f415e445]
+            - group [ref=f415e683]:
+              - generic "CUSTOM FEEDS" [ref=f415e684] [cursor=pointer]:
+                - generic [ref=f415e686]:
+                  - generic [ref=f415e689]: CUSTOM FEEDS
+                  - img [ref=f415e692]
+              - button "맞춤 피드 만들기" [ref=f415e698] [cursor=pointer]:
+                - generic [ref=f415e699]:
+                  - img [ref=f415e701]
+                  - generic [ref=f415e704]: 맞춤 피드 만들기
+            - separator [ref=f415e705]
+            - group [ref=f415e448]:
+              - generic "최근 방문" [ref=f415e449] [cursor=pointer]:
+                - generic [ref=f415e450]:
+                  - generic [ref=f415e453]: 최근 방문
+                  - img [ref=f415e456]
+              - generic [ref=f415e459]:
+                - link "r/nondestructivetesting" [ref=f415e460] [cursor=pointer]:
+                  - /url: /r/nondestructivetesting/
+                  - generic [ref=f415e461]:
+                    - img [ref=f415e466]
+                    - generic [ref=f415e469]: r/nondestructivetesting
+                - link "r/PriorAuthorization" [ref=f415e470] [cursor=pointer]:
+                  - /url: /r/PriorAuthorization/
+                  - generic [ref=f415e471]:
+                    - img [ref=f415e476]
+                    - generic [ref=f415e479]: r/PriorAuthorization
+            - group [ref=f415e481]:
+              - generic "커뮤니티" [ref=f415e482] [cursor=pointer]:
+                - generic [ref=f415e484]:
+                  - generic [ref=f415e487]: 커뮤니티
+                  - img [ref=f415e490]
+              - link "커뮤니티 관리" [ref=f415e494] [cursor=pointer]:
+                - /url: /user/Lower-Annual-9429/communities
+                - generic [ref=f415e495]:
+                  - img [ref=f415e497]
+                  - generic [ref=f415e500]: 커뮤니티 관리
+            - separator [ref=f415e501]
+            - navigation "Reddit 리소스" [ref=f415e502]:
+              - group [ref=f415e504]:
+                - generic "리소스" [ref=f415e505] [cursor=pointer]:
+                  - generic [ref=f415e507]:
+                    - generic [ref=f415e510]: 리소스
+                    - img [ref=f415e513]
+                - generic [ref=f415e516]:
+                  - link "Reddit 소개" [ref=f415e518] [cursor=pointer]:
+                    - /url: https://www.redditinc.com
+                    - generic [ref=f415e519]:
+                      - img [ref=f415e521]
+                      - generic [ref=f415e525]: Reddit 소개
+                  - link "광고" [ref=f415e527] [cursor=pointer]:
+                    - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=left_nav_cta
+                    - generic [ref=f415e528]:
+                      - img [ref=f415e530]
+                      - generic [ref=f415e534]: 광고
+                  - link "개발자 플랫폼" [ref=f415e536] [cursor=pointer]:
+                    - /url: https://developers.reddit.com/?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=f415e537]:
+                      - img [ref=f415e539]
+                      - generic [ref=f415e543]: 개발자 플랫폼
+                  - link "Reddit Pro 베타" [ref=f415e545] [cursor=pointer]:
+                    - /url: /reddit-pro?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=f415e546]:
+                      - img [ref=f415e548]
+                      - generic [ref=f415e552]:
+                        - generic [ref=f415e553]: Reddit Pro
+                        - generic [ref=f415e554]: 베타
+                  - link "도움말" [ref=f415e556] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc?utm_source=reddit&utm_medium=footer&utm_campaign=evergreen
+                    - generic [ref=f415e557]:
+                      - img [ref=f415e559]
+                      - generic [ref=f415e563]: 도움말
+                  - link "블로그" [ref=f415e565] [cursor=pointer]:
+                    - /url: https://redditblog.com/
+                    - generic [ref=f415e566]:
+                      - img [ref=f415e568]
+                      - generic [ref=f415e572]: 블로그
+                  - link "채용" [ref=f415e574] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/careers
+                    - generic [ref=f415e575]:
+                      - img [ref=f415e577]
+                      - generic [ref=f415e581]: 채용
+                  - link "보도 자료" [ref=f415e583] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/press
+                    - generic [ref=f415e584]:
+                      - img [ref=f415e586]
+                      - generic [ref=f415e590]: 보도 자료
+                  - separator [ref=f415e591]
+                  - link "Reddit 베스트 콘텐츠" [ref=f415e593] [cursor=pointer]:
+                    - /url: https://www.reddit.com/posts/2026/global/
+                    - generic [ref=f415e594]:
+                      - img [ref=f415e596]
+                      - generic [ref=f415e601]: Reddit 베스트 콘텐츠
+                  - separator [ref=f415e602]
+                  - link "Reddit 콘텐츠 규정" [ref=f415e604] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                    - generic [ref=f415e605]:
+                      - img [ref=f415e607]
+                      - generic [ref=f415e611]: Reddit 콘텐츠 규정
+                  - link "개인정보 처리방침" [ref=f415e613] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                    - generic [ref=f415e614]:
+                      - img [ref=f415e616]
+                      - generic [ref=f415e620]: 개인정보 처리방침
+                  - link "이용 약관" [ref=f415e622] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                    - generic [ref=f415e623]:
+                      - img [ref=f415e625]
+                      - generic [ref=f415e629]: 이용 약관
+                  - link "접근성" [ref=f415e631] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                    - generic [ref=f415e632]:
+                      - img [ref=f415e634]
+                      - generic [ref=f415e639]: 접근성
+            - link "Reddit, Inc. © 2026. All rights reserved." [ref=f415e641] [cursor=pointer]:
+              - /url: https://redditinc.com

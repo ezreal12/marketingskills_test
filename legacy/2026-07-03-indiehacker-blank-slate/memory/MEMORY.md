@@ -1,0 +1,1 @@
+- [Respond in Korean](feedback_respond_in_korean.md) — default to Korean prose in this project, not English

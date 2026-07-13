@@ -1,0 +1,813 @@
+- generic [active] [ref=f209e1]:
+  - generic [ref=f209e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f209e4]
+    - generic [ref=f209e5]:
+      - main [ref=f209e6]:
+        - generic [ref=f209e8]:
+          - generic [ref=f209e10]:
+            - generic [ref=f209e11]:
+              - link "Go to Semrush home" [ref=f209e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f209e13]
+              - navigation [ref=f209e15]:
+                - link "My apps" [ref=f209e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f209e18]: My apps
+                - link "Store" [ref=f209e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f209e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f209e22]:
+              - link "Exploding Topics" [ref=f209e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f209e25]: Exploding Topics
+            - generic [ref=f209e26]:
+              - link "User manual" [ref=f209e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f209e28]:
+                  - img
+                  - generic [ref=f209e29]: User manual
+              - button "Send feedback" [ref=f209e30] [cursor=pointer]:
+                - generic [ref=f209e31]:
+                  - img
+                  - generic [ref=f209e32]: Send feedback
+              - button "Open the app settings menu" [ref=f209e33] [cursor=pointer]:
+                - img [ref=f209e35]
+          - iframe [ref=f209e38]:
+            - generic [ref=f210e81]:
+              - generic [ref=f210e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f210e83]:
+                  - link [ref=f210e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f210e85]
+                  - link "Dashboard" [ref=f210e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f210e105]
+                    - generic [ref=f210e109]: Dashboard
+                  - link "Trend Tracking" [ref=f210e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f210e112]
+                    - generic [ref=f210e120]: Trend Tracking
+                  - link "Trends Database" [ref=f210e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f210e123]
+                    - generic [ref=f210e128]: Trends Database
+                    - img [ref=f210e129]
+                  - link "TikTok Insights BETA" [ref=f210e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f210e133]
+                    - generic [ref=f210e137]: TikTok Insights
+                    - generic [ref=f210e138]: BETA
+                  - link "Trend Analysis" [ref=f210e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f210e141]
+                    - generic [ref=f210e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f210e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f210e148]
+                    - generic [ref=f210e151]: Trending Startups
+                  - link "Trending Products" [ref=f210e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f210e154]
+                    - generic [ref=f210e161]: Trending Products
+                  - link "Meta Trends" [ref=f210e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f210e164]
+                    - generic [ref=f210e168]: Meta Trends
+                  - link "Reports Library" [ref=f210e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f210e171]
+                    - generic [ref=f210e178]: Reports Library
+                  - link "API Access" [ref=f210e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f210e181]
+                    - generic [ref=f210e185]: API Access
+              - generic [ref=f210e186]:
+                - generic [ref=f210e187]:
+                  - link "Database" [ref=f210e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f210e189]: /
+                  - generic [ref=f210e190]: Entertainment
+                - generic [ref=f210e191]:
+                  - generic [ref=f210e192]: Entertainment Topics
+                  - button "Export Trend Data to CSV" [ref=f210e194] [cursor=pointer]:
+                    - img [ref=f210e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f210e199]:
+                  - generic [ref=f210e200]:
+                    - generic [ref=f210e201]: Sort By
+                    - generic [ref=f210e206] [cursor=pointer]:
+                      - generic [ref=f210e207]: Highest Volume
+                      - img [ref=f210e208]
+                  - generic [ref=f210e210]:
+                    - generic [ref=f210e211]: Timeframe
+                    - generic [ref=f210e216] [cursor=pointer]:
+                      - generic [ref=f210e217]: 5 years
+                      - img [ref=f210e218]
+                  - generic [ref=f210e220]:
+                    - generic [ref=f210e221]: Growth
+                    - generic [ref=f210e226] [cursor=pointer]:
+                      - generic [ref=f210e227]: exploding
+                      - img [ref=f210e228]
+                  - generic [ref=f210e230]:
+                    - generic [ref=f210e231]: Type
+                    - generic [ref=f210e236] [cursor=pointer]:
+                      - generic [ref=f210e237]: brands
+                      - img [ref=f210e238]
+                  - generic [ref=f210e240]:
+                    - generic [ref=f210e241]: Volatility
+                    - generic [ref=f210e246] [cursor=pointer]:
+                      - generic [ref=f210e247]: Volatile + Stable
+                      - img [ref=f210e248]
+                - generic [ref=f210e251]:
+                  - link "CapCut 16.6M Volume +800% Growth Video editing application developed by ByteDance, designed to make video editing accessible and straightforward for users of all skill levels. It offers a variety of features including trimming, splitting, merging, speed adjustment, effects, filters, text, stickers, and a library of music and sound effects, differentiating itself with an intuitive interface and seamless integration with social media platforms. CapCut primarily targets content creators and social media users looking to enhance their video content with professional editing tools. Track Topic" [ref=f210e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/capcut
+                    - link "CapCut 16.6M Volume +800% Growth Video editing application developed by ByteDance, designed to make video editing accessible and straightforward for users of all skill levels. It offers a variety of features including trimming, splitting, merging, speed adjustment, effects, filters, text, stickers, and a library of music and sound effects, differentiating itself with an intuitive interface and seamless integration with social media platforms. CapCut primarily targets content creators and social media users looking to enhance their video content with professional editing tools. Track Topic" [ref=f210e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/capcut
+                      - generic [ref=f210e255]:
+                        - generic [ref=f210e256]:
+                          - generic [ref=f210e258]: CapCut
+                          - generic [ref=f210e261]:
+                            - generic [ref=f210e262]:
+                              - generic [ref=f210e263]: 16.6M
+                              - generic [ref=f210e264]: Volume
+                            - generic [ref=f210e265]:
+                              - generic [ref=f210e266]: +800%
+                              - generic [ref=f210e267]: Growth
+                        - generic [ref=f210e271]:
+                          - generic [ref=f210e272]: Video editing application developed by ByteDance, designed to make video editing accessible and straightforward for users of all skill levels. It offers a variety of features including trimming, splitting, merging, speed adjustment, effects, filters, text, stickers, and a library of music and sound effects, differentiating itself with an intuitive interface and seamless integration with social media platforms. CapCut primarily targets content creators and social media users looking to enhance their video content with professional editing tools.
+                          - generic [ref=f210e276]: Track Topic
+                  - link "Sofascore 7.48M Volume +92% Growth Comprehensive sports app that provides real-time updates on multiple sports events, including football, tennis, basketball, darts, badminton, and more. It offers live scores, statistics, league tables, fixtures, and videos from over 600 soccer leagues and other sports, differentiating itself with extensive coverage and detailed analytics. The app is targeted at sports enthusiasts who want to stay updated about match progress and receive alerts related to their favorite sports events. Track Topic" [ref=f210e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sofascore
+                    - link "Sofascore 7.48M Volume +92% Growth Comprehensive sports app that provides real-time updates on multiple sports events, including football, tennis, basketball, darts, badminton, and more. It offers live scores, statistics, league tables, fixtures, and videos from over 600 soccer leagues and other sports, differentiating itself with extensive coverage and detailed analytics. The app is targeted at sports enthusiasts who want to stay updated about match progress and receive alerts related to their favorite sports events. Track Topic" [ref=f210e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sofascore
+                      - generic [ref=f210e280]:
+                        - generic [ref=f210e281]:
+                          - generic [ref=f210e283]: Sofascore
+                          - generic [ref=f210e286]:
+                            - generic [ref=f210e287]:
+                              - generic [ref=f210e288]: 7.48M
+                              - generic [ref=f210e289]: Volume
+                            - generic [ref=f210e290]:
+                              - generic [ref=f210e291]: +92%
+                              - generic [ref=f210e292]: Growth
+                        - generic [ref=f210e296]:
+                          - generic [ref=f210e297]: Comprehensive sports app that provides real-time updates on multiple sports events, including football, tennis, basketball, darts, badminton, and more. It offers live scores, statistics, league tables, fixtures, and videos from over 600 soccer leagues and other sports, differentiating itself with extensive coverage and detailed analytics. The app is targeted at sports enthusiasts who want to stay updated about match progress and receive alerts related to their favorite sports events.
+                          - generic [ref=f210e301]: Track Topic
+                  - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f210e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stake
+                    - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f210e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stake
+                      - generic [ref=f210e305]:
+                        - generic [ref=f210e306]:
+                          - generic [ref=f210e308]: Stake
+                          - generic [ref=f210e311]:
+                            - generic [ref=f210e312]:
+                              - generic [ref=f210e313]: 7.48M
+                              - generic [ref=f210e314]: Volume
+                            - generic [ref=f210e315]:
+                              - generic [ref=f210e316]: +208%
+                              - generic [ref=f210e317]: Growth
+                        - generic [ref=f210e321]:
+                          - generic [ref=f210e322]: Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios.
+                          - generic [ref=f210e326]: Track Topic
+                  - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f210e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                    - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f210e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                      - generic [ref=f210e330]:
+                        - generic [ref=f210e331]:
+                          - generic [ref=f210e333]: Jellycat
+                          - generic [ref=f210e336]:
+                            - generic [ref=f210e337]:
+                              - generic [ref=f210e338]: 6.12M
+                              - generic [ref=f210e339]: Volume
+                            - generic [ref=f210e340]:
+                              - generic [ref=f210e341]: +1150%
+                              - generic [ref=f210e342]: Growth
+                        - generic [ref=f210e346]:
+                          - generic [ref=f210e347]: London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys.
+                          - generic [ref=f210e351]: Track Topic
+                  - link "Spicychat 3.35M Volume +99X+ Growth Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions. Track Topic" [ref=f210e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spicychat
+                    - link "Spicychat 3.35M Volume +99X+ Growth Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions. Track Topic" [ref=f210e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spicychat
+                      - generic [ref=f210e355]:
+                        - generic [ref=f210e356]:
+                          - generic [ref=f210e358]: Spicychat
+                          - generic [ref=f210e361]:
+                            - generic [ref=f210e362]:
+                              - generic [ref=f210e363]: 3.35M
+                              - generic [ref=f210e364]: Volume
+                            - generic [ref=f210e365]:
+                              - generic [ref=f210e366]: +99X+
+                              - generic [ref=f210e367]: Growth
+                        - generic [ref=f210e371]:
+                          - generic [ref=f210e372]: Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions.
+                          - generic [ref=f210e376]: Track Topic
+                  - link "itchio 2.74M Volume +567% Growth Online marketplace that caters to independent digital creators, particularly those developing indie video games. Itch.io provides a platform for developers to upload, distribute, and sell their games and other digital content, offering flexible pricing models and participation in game jams and bundles. The platform primarily benefits indie game developers and digital content creators seeking a supportive and flexible marketplace to reach their audience. Track Topic" [ref=f210e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/itchio
+                    - link "itchio 2.74M Volume +567% Growth Online marketplace that caters to independent digital creators, particularly those developing indie video games. Itch.io provides a platform for developers to upload, distribute, and sell their games and other digital content, offering flexible pricing models and participation in game jams and bundles. The platform primarily benefits indie game developers and digital content creators seeking a supportive and flexible marketplace to reach their audience. Track Topic" [ref=f210e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/itchio
+                      - generic [ref=f210e380]:
+                        - generic [ref=f210e381]:
+                          - generic [ref=f210e383]: itchio
+                          - generic [ref=f210e386]:
+                            - generic [ref=f210e387]:
+                              - generic [ref=f210e388]: 2.74M
+                              - generic [ref=f210e389]: Volume
+                            - generic [ref=f210e390]:
+                              - generic [ref=f210e391]: +567%
+                              - generic [ref=f210e392]: Growth
+                        - generic [ref=f210e396]:
+                          - generic [ref=f210e397]: Online marketplace that caters to independent digital creators, particularly those developing indie video games. Itch.io provides a platform for developers to upload, distribute, and sell their games and other digital content, offering flexible pricing models and participation in game jams and bundles. The platform primarily benefits indie game developers and digital content creators seeking a supportive and flexible marketplace to reach their audience.
+                          - generic [ref=f210e401]: Track Topic
+                  - link "Bandlab 2.24M Volume +422% Growth BandLab is a cloud-based digital audio workstation (DAW) and social music platform that enables users to create, collaborate, and share music online. Founded in 2015 by BandLab Technologies, it offers a suite of tools including a multi-track Studio, over 330 virtual MIDI instruments, and a vast library of royalty-free loops and samples, facilitating the entire music production process from ideation to distribution. BandLab caters to musicians, producers, and music enthusiasts of all skill levels seeking an accessible and integrated platform for music creation and community engagement. Track Topic" [ref=f210e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bandlab-LS8X9jMf
+                    - link "Bandlab 2.24M Volume +422% Growth BandLab is a cloud-based digital audio workstation (DAW) and social music platform that enables users to create, collaborate, and share music online. Founded in 2015 by BandLab Technologies, it offers a suite of tools including a multi-track Studio, over 330 virtual MIDI instruments, and a vast library of royalty-free loops and samples, facilitating the entire music production process from ideation to distribution. BandLab caters to musicians, producers, and music enthusiasts of all skill levels seeking an accessible and integrated platform for music creation and community engagement. Track Topic" [ref=f210e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bandlab-LS8X9jMf
+                      - generic [ref=f210e405]:
+                        - generic [ref=f210e406]:
+                          - generic [ref=f210e408]: Bandlab
+                          - generic [ref=f210e411]:
+                            - generic [ref=f210e412]:
+                              - generic [ref=f210e413]: 2.24M
+                              - generic [ref=f210e414]: Volume
+                            - generic [ref=f210e415]:
+                              - generic [ref=f210e416]: +422%
+                              - generic [ref=f210e417]: Growth
+                        - generic [ref=f210e421]:
+                          - generic [ref=f210e422]: BandLab is a cloud-based digital audio workstation (DAW) and social music platform that enables users to create, collaborate, and share music online. Founded in 2015 by BandLab Technologies, it offers a suite of tools including a multi-track Studio, over 330 virtual MIDI instruments, and a vast library of royalty-free loops and samples, facilitating the entire music production process from ideation to distribution. BandLab caters to musicians, producers, and music enthusiasts of all skill levels seeking an accessible and integrated platform for music creation and community engagement.
+                          - generic [ref=f210e426]: Track Topic
+                  - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f210e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/owala
+                    - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f210e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/owala
+                      - generic [ref=f210e430]:
+                        - generic [ref=f210e431]:
+                          - generic [ref=f210e433]: Owala
+                          - generic [ref=f210e436]:
+                            - generic [ref=f210e437]:
+                              - generic [ref=f210e438]: 2.24M
+                              - generic [ref=f210e439]: Volume
+                            - generic [ref=f210e440]:
+                              - generic [ref=f210e441]: +6600%
+                              - generic [ref=f210e442]: Growth
+                        - generic [ref=f210e446]:
+                          - generic [ref=f210e447]: Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use.
+                          - generic [ref=f210e451]: Track Topic
+                  - link "Stremio 1.83M Volume +330% Growth Video streaming application that enables users to watch and organize video content from various services, including movies, series, live TV, and video channels. It differentiates itself by offering a unified interface that aggregates content from multiple sources, providing a seamless viewing experience. Stremio is targeted at individuals who seek a comprehensive and user-friendly platform to manage and enjoy diverse video content. Track Topic" [ref=f210e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stremio
+                    - link "Stremio 1.83M Volume +330% Growth Video streaming application that enables users to watch and organize video content from various services, including movies, series, live TV, and video channels. It differentiates itself by offering a unified interface that aggregates content from multiple sources, providing a seamless viewing experience. Stremio is targeted at individuals who seek a comprehensive and user-friendly platform to manage and enjoy diverse video content. Track Topic" [ref=f210e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stremio
+                      - generic [ref=f210e455]:
+                        - generic [ref=f210e456]:
+                          - generic [ref=f210e458]: Stremio
+                          - generic [ref=f210e461]:
+                            - generic [ref=f210e462]:
+                              - generic [ref=f210e463]: 1.83M
+                              - generic [ref=f210e464]: Volume
+                            - generic [ref=f210e465]:
+                              - generic [ref=f210e466]: +330%
+                              - generic [ref=f210e467]: Growth
+                        - generic [ref=f210e471]:
+                          - generic [ref=f210e472]: Video streaming application that enables users to watch and organize video content from various services, including movies, series, live TV, and video channels. It differentiates itself by offering a unified interface that aggregates content from multiple sources, providing a seamless viewing experience. Stremio is targeted at individuals who seek a comprehensive and user-friendly platform to manage and enjoy diverse video content.
+                          - generic [ref=f210e476]: Track Topic
+                  - link "Whoop 1.83M Volume +546% Growth Wearable health and fitness tracker that provides continuous monitoring of various health metrics, including heart rate, sleep, calories, stress levels, exercise duration, and blood oxygen saturation. The latest model, Whoop 4.0, is compatible with Android and iOS devices and typically comes with a subscription service for extended use, differentiating itself with its comprehensive data analytics and personalized insights. Whoop is primarily targeted at athletes, fitness enthusiasts, and individuals seeking detailed health and performance tracking. Track Topic" [ref=f210e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/whoop
+                    - link "Whoop 1.83M Volume +546% Growth Wearable health and fitness tracker that provides continuous monitoring of various health metrics, including heart rate, sleep, calories, stress levels, exercise duration, and blood oxygen saturation. The latest model, Whoop 4.0, is compatible with Android and iOS devices and typically comes with a subscription service for extended use, differentiating itself with its comprehensive data analytics and personalized insights. Whoop is primarily targeted at athletes, fitness enthusiasts, and individuals seeking detailed health and performance tracking. Track Topic" [ref=f210e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/whoop
+                      - generic [ref=f210e480]:
+                        - generic [ref=f210e481]:
+                          - generic [ref=f210e483]: Whoop
+                          - generic [ref=f210e486]:
+                            - generic [ref=f210e487]:
+                              - generic [ref=f210e488]: 1.83M
+                              - generic [ref=f210e489]: Volume
+                            - generic [ref=f210e490]:
+                              - generic [ref=f210e491]: +546%
+                              - generic [ref=f210e492]: Growth
+                        - generic [ref=f210e496]:
+                          - generic [ref=f210e497]: Wearable health and fitness tracker that provides continuous monitoring of various health metrics, including heart rate, sleep, calories, stress levels, exercise duration, and blood oxygen saturation. The latest model, Whoop 4.0, is compatible with Android and iOS devices and typically comes with a subscription service for extended use, differentiating itself with its comprehensive data analytics and personalized insights. Whoop is primarily targeted at athletes, fitness enthusiasts, and individuals seeking detailed health and performance tracking.
+                          - generic [ref=f210e501]: Track Topic
+                  - link "Arc'teryx 1.5M Volume +225% Growth Arc'teryx Equipment Inc. is a company specializing in retailing high-quality sporting goods and outdoor gear. The company offers a wide range of products including clothing, shell jackets, pants, shirts, boots, climbing gear, rope bags, hiking and trekking equipment, as well as hats, caps, and beanies, known for their durability and performance. Arc'teryx primarily targets outdoor enthusiasts and adventurers who require reliable and premium gear for activities such as climbing, hiking, and other outdoor pursuits. Track Topic" [ref=f210e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arcteryx-1
+                    - link "Arc'teryx 1.5M Volume +225% Growth Arc'teryx Equipment Inc. is a company specializing in retailing high-quality sporting goods and outdoor gear. The company offers a wide range of products including clothing, shell jackets, pants, shirts, boots, climbing gear, rope bags, hiking and trekking equipment, as well as hats, caps, and beanies, known for their durability and performance. Arc'teryx primarily targets outdoor enthusiasts and adventurers who require reliable and premium gear for activities such as climbing, hiking, and other outdoor pursuits. Track Topic" [ref=f210e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arcteryx-1
+                      - generic [ref=f210e505]:
+                        - generic [ref=f210e506]:
+                          - generic [ref=f210e508]: Arc'teryx
+                          - generic [ref=f210e511]:
+                            - generic [ref=f210e512]:
+                              - generic [ref=f210e513]: 1.5M
+                              - generic [ref=f210e514]: Volume
+                            - generic [ref=f210e515]:
+                              - generic [ref=f210e516]: +225%
+                              - generic [ref=f210e517]: Growth
+                        - generic [ref=f210e521]:
+                          - generic [ref=f210e522]: Arc'teryx Equipment Inc. is a company specializing in retailing high-quality sporting goods and outdoor gear. The company offers a wide range of products including clothing, shell jackets, pants, shirts, boots, climbing gear, rope bags, hiking and trekking equipment, as well as hats, caps, and beanies, known for their durability and performance. Arc'teryx primarily targets outdoor enthusiasts and adventurers who require reliable and premium gear for activities such as climbing, hiking, and other outdoor pursuits.
+                          - generic [ref=f210e526]: Track Topic
+                  - link "Konami 1.5M Volume +151% Growth Japanese entertainment and gaming company founded in 1969, known for developing and publishing a variety of video games, trading card games, anime, tokusatsu, slot machines, and arcade cabinets. It differentiates itself with famous video game franchises such as 'Metal Gear,' 'Silent Hill,' 'Castlevania,' 'Contra,' and 'Pro Evolution Soccer,' which have garnered a significant following. Konami primarily targets gamers and entertainment enthusiasts worldwide, offering a diverse range of products and experiences. Track Topic" [ref=f210e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/konami
+                    - link "Konami 1.5M Volume +151% Growth Japanese entertainment and gaming company founded in 1969, known for developing and publishing a variety of video games, trading card games, anime, tokusatsu, slot machines, and arcade cabinets. It differentiates itself with famous video game franchises such as 'Metal Gear,' 'Silent Hill,' 'Castlevania,' 'Contra,' and 'Pro Evolution Soccer,' which have garnered a significant following. Konami primarily targets gamers and entertainment enthusiasts worldwide, offering a diverse range of products and experiences. Track Topic" [ref=f210e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/konami
+                      - generic [ref=f210e530]:
+                        - generic [ref=f210e531]:
+                          - generic [ref=f210e533]: Konami
+                          - generic [ref=f210e536]:
+                            - generic [ref=f210e537]:
+                              - generic [ref=f210e538]: 1.5M
+                              - generic [ref=f210e539]: Volume
+                            - generic [ref=f210e540]:
+                              - generic [ref=f210e541]: +151%
+                              - generic [ref=f210e542]: Growth
+                        - generic [ref=f210e546]:
+                          - generic [ref=f210e547]: Japanese entertainment and gaming company founded in 1969, known for developing and publishing a variety of video games, trading card games, anime, tokusatsu, slot machines, and arcade cabinets. It differentiates itself with famous video game franchises such as 'Metal Gear,' 'Silent Hill,' 'Castlevania,' 'Contra,' and 'Pro Evolution Soccer,' which have garnered a significant following. Konami primarily targets gamers and entertainment enthusiasts worldwide, offering a diverse range of products and experiences.
+                          - generic [ref=f210e551]: Track Topic
+                  - link "Toss 673K Volume +58% Growth Toss Payments Co., Ltd is a financial services company offering a range of services including brokerage, investment banking, asset management, research, and securities consulting. The company differentiates itself by providing comprehensive financial solutions tailored to meet the diverse needs of its clients, leveraging advanced technology and expert insights. Toss Payments primarily serves individual investors, businesses, and institutions seeking reliable and innovative financial services. Track Topic" [ref=f210e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/toss
+                    - link "Toss 673K Volume +58% Growth Toss Payments Co., Ltd is a financial services company offering a range of services including brokerage, investment banking, asset management, research, and securities consulting. The company differentiates itself by providing comprehensive financial solutions tailored to meet the diverse needs of its clients, leveraging advanced technology and expert insights. Toss Payments primarily serves individual investors, businesses, and institutions seeking reliable and innovative financial services. Track Topic" [ref=f210e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/toss
+                      - generic [ref=f210e555]:
+                        - generic [ref=f210e556]:
+                          - generic [ref=f210e558]: Toss
+                          - generic [ref=f210e561]:
+                            - generic [ref=f210e562]:
+                              - generic [ref=f210e563]: 673K
+                              - generic [ref=f210e564]: Volume
+                            - generic [ref=f210e565]:
+                              - generic [ref=f210e566]: +58%
+                              - generic [ref=f210e567]: Growth
+                        - generic [ref=f210e571]:
+                          - generic [ref=f210e572]: Toss Payments Co., Ltd is a financial services company offering a range of services including brokerage, investment banking, asset management, research, and securities consulting. The company differentiates itself by providing comprehensive financial solutions tailored to meet the diverse needs of its clients, leveraging advanced technology and expert insights. Toss Payments primarily serves individual investors, businesses, and institutions seeking reliable and innovative financial services.
+                          - generic [ref=f210e576]: Track Topic
+                  - link "Artlist 550K Volume +414% Growth Platform offering over 400,000 digital assets for video creators, including royalty-free music, sound effects, stock footage, video templates, and plugins. It differentiates itself by providing a constantly updated catalog with new content added daily, ensuring a wide variety of high-quality resources for creative projects. Artlist primarily targets video creators, filmmakers, and content producers seeking comprehensive and up-to-date digital assets for their productions. Track Topic" [ref=f210e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/artlist
+                    - link "Artlist 550K Volume +414% Growth Platform offering over 400,000 digital assets for video creators, including royalty-free music, sound effects, stock footage, video templates, and plugins. It differentiates itself by providing a constantly updated catalog with new content added daily, ensuring a wide variety of high-quality resources for creative projects. Artlist primarily targets video creators, filmmakers, and content producers seeking comprehensive and up-to-date digital assets for their productions. Track Topic" [ref=f210e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/artlist
+                      - generic [ref=f210e580]:
+                        - generic [ref=f210e581]:
+                          - generic [ref=f210e583]: Artlist
+                          - generic [ref=f210e586]:
+                            - generic [ref=f210e587]:
+                              - generic [ref=f210e588]: 550K
+                              - generic [ref=f210e589]: Volume
+                            - generic [ref=f210e590]:
+                              - generic [ref=f210e591]: +414%
+                              - generic [ref=f210e592]: Growth
+                        - generic [ref=f210e596]:
+                          - generic [ref=f210e597]: Platform offering over 400,000 digital assets for video creators, including royalty-free music, sound effects, stock footage, video templates, and plugins. It differentiates itself by providing a constantly updated catalog with new content added daily, ensuring a wide variety of high-quality resources for creative projects. Artlist primarily targets video creators, filmmakers, and content producers seeking comprehensive and up-to-date digital assets for their productions.
+                          - generic [ref=f210e601]: Track Topic
+                  - link "Mana 510K Volume +104% Growth Concept that represents a spiritual life force or healing power in Oceanian cultures, and is also used in various other contexts. In Mandaeism, it is equivalent to 'nous', while in religious texts like the Bible and Quran, it refers to an edible substance. In gaming and fantasy literature, mana is commonly used as a resource for magical abilities, appealing to gamers and fantasy enthusiasts. Track Topic" [ref=f210e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mana
+                    - link "Mana 510K Volume +104% Growth Concept that represents a spiritual life force or healing power in Oceanian cultures, and is also used in various other contexts. In Mandaeism, it is equivalent to 'nous', while in religious texts like the Bible and Quran, it refers to an edible substance. In gaming and fantasy literature, mana is commonly used as a resource for magical abilities, appealing to gamers and fantasy enthusiasts. Track Topic" [ref=f210e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mana
+                      - generic [ref=f210e605]:
+                        - generic [ref=f210e606]:
+                          - generic [ref=f210e608]: Mana
+                          - generic [ref=f210e611]:
+                            - generic [ref=f210e612]:
+                              - generic [ref=f210e613]: 510K
+                              - generic [ref=f210e614]: Volume
+                            - generic [ref=f210e615]:
+                              - generic [ref=f210e616]: +104%
+                              - generic [ref=f210e617]: Growth
+                        - generic [ref=f210e621]:
+                          - generic [ref=f210e622]: Concept that represents a spiritual life force or healing power in Oceanian cultures, and is also used in various other contexts. In Mandaeism, it is equivalent to 'nous', while in religious texts like the Bible and Quran, it refers to an edible substance. In gaming and fantasy literature, mana is commonly used as a resource for magical abilities, appealing to gamers and fantasy enthusiasts.
+                          - generic [ref=f210e626]: Track Topic
+                  - link "Cardtrader 450K Volume +1417% Growth Online marketplace where individuals and shops can buy and sell trading cards for games such as Magic the Gathering (MTG), Yu-Gi-Oh!, and Pokémon TCG. It differentiates itself by offering a wide range of cards and a user-friendly platform that facilitates easy transactions between buyers and sellers. The platform primarily targets trading card enthusiasts and collectors looking for a reliable and comprehensive marketplace to buy and sell their cards. Track Topic" [ref=f210e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cardtrader
+                    - link "Cardtrader 450K Volume +1417% Growth Online marketplace where individuals and shops can buy and sell trading cards for games such as Magic the Gathering (MTG), Yu-Gi-Oh!, and Pokémon TCG. It differentiates itself by offering a wide range of cards and a user-friendly platform that facilitates easy transactions between buyers and sellers. The platform primarily targets trading card enthusiasts and collectors looking for a reliable and comprehensive marketplace to buy and sell their cards. Track Topic" [ref=f210e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cardtrader
+                      - generic [ref=f210e630]:
+                        - generic [ref=f210e631]:
+                          - generic [ref=f210e633]: Cardtrader
+                          - generic [ref=f210e636]:
+                            - generic [ref=f210e637]:
+                              - generic [ref=f210e638]: 450K
+                              - generic [ref=f210e639]: Volume
+                            - generic [ref=f210e640]:
+                              - generic [ref=f210e641]: +1417%
+                              - generic [ref=f210e642]: Growth
+                        - generic [ref=f210e646]:
+                          - generic [ref=f210e647]: Online marketplace where individuals and shops can buy and sell trading cards for games such as Magic the Gathering (MTG), Yu-Gi-Oh!, and Pokémon TCG. It differentiates itself by offering a wide range of cards and a user-friendly platform that facilitates easy transactions between buyers and sellers. The platform primarily targets trading card enthusiasts and collectors looking for a reliable and comprehensive marketplace to buy and sell their cards.
+                          - generic [ref=f210e651]: Track Topic
+                  - link "LoyalFans 450K Volume +438% Growth Online platform that allows content creators to share exclusive content with their fans and followers for a fee. It provides various tools and features for creators to monetize their content through subscriptions, pay-per-view content, and direct messaging, differentiating itself by offering a user-friendly interface and multiple revenue streams. LoyalFans primarily targets content creators looking to monetize their work and fans seeking exclusive, personalized content. Track Topic" [ref=f210e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/loyalfans
+                    - link "LoyalFans 450K Volume +438% Growth Online platform that allows content creators to share exclusive content with their fans and followers for a fee. It provides various tools and features for creators to monetize their content through subscriptions, pay-per-view content, and direct messaging, differentiating itself by offering a user-friendly interface and multiple revenue streams. LoyalFans primarily targets content creators looking to monetize their work and fans seeking exclusive, personalized content. Track Topic" [ref=f210e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/loyalfans
+                      - generic [ref=f210e655]:
+                        - generic [ref=f210e656]:
+                          - generic [ref=f210e658]: LoyalFans
+                          - generic [ref=f210e661]:
+                            - generic [ref=f210e662]:
+                              - generic [ref=f210e663]: 450K
+                              - generic [ref=f210e664]: Volume
+                            - generic [ref=f210e665]:
+                              - generic [ref=f210e666]: +438%
+                              - generic [ref=f210e667]: Growth
+                        - generic [ref=f210e671]:
+                          - generic [ref=f210e672]: Online platform that allows content creators to share exclusive content with their fans and followers for a fee. It provides various tools and features for creators to monetize their content through subscriptions, pay-per-view content, and direct messaging, differentiating itself by offering a user-friendly interface and multiple revenue streams. LoyalFans primarily targets content creators looking to monetize their work and fans seeking exclusive, personalized content.
+                          - generic [ref=f210e676]: Track Topic
+                  - link "Qobuz 368K Volume +287% Growth French digital music store and streaming service launched in 2007, offering over 100 million tracks. Known for its high-quality audio, Qobuz provides tracks in CD-quality and Hi-Res quality, distinguishing itself from competitors by focusing on superior sound fidelity. The service primarily targets audiophiles and music enthusiasts who prioritize high-resolution audio experiences. Track Topic" [ref=f210e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/qobuz
+                    - link "Qobuz 368K Volume +287% Growth French digital music store and streaming service launched in 2007, offering over 100 million tracks. Known for its high-quality audio, Qobuz provides tracks in CD-quality and Hi-Res quality, distinguishing itself from competitors by focusing on superior sound fidelity. The service primarily targets audiophiles and music enthusiasts who prioritize high-resolution audio experiences. Track Topic" [ref=f210e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/qobuz
+                      - generic [ref=f210e680]:
+                        - generic [ref=f210e681]:
+                          - generic [ref=f210e683]: Qobuz
+                          - generic [ref=f210e686]:
+                            - generic [ref=f210e687]:
+                              - generic [ref=f210e688]: 368K
+                              - generic [ref=f210e689]: Volume
+                            - generic [ref=f210e690]:
+                              - generic [ref=f210e691]: +287%
+                              - generic [ref=f210e692]: Growth
+                        - generic [ref=f210e696]:
+                          - generic [ref=f210e697]: French digital music store and streaming service launched in 2007, offering over 100 million tracks. Known for its high-quality audio, Qobuz provides tracks in CD-quality and Hi-Res quality, distinguishing itself from competitors by focusing on superior sound fidelity. The service primarily targets audiophiles and music enthusiasts who prioritize high-resolution audio experiences.
+                          - generic [ref=f210e701]: Track Topic
+                  - link "tradeit 368K Volume +523% Growth Enterprise-class ecommerce platform that supports multichannel retailing, global ecommerce, and sophisticated omnichannel strategies. Tradeit is designed to handle a variety of business models, including brand, B2B, D2C, retail, international, or multi-site requirements, offering robust and flexible solutions for complex ecommerce needs. The platform is primarily targeted at businesses seeking a comprehensive and scalable ecommerce solution to manage diverse and intricate retail operations. Track Topic" [ref=f210e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tradeit
+                    - link "tradeit 368K Volume +523% Growth Enterprise-class ecommerce platform that supports multichannel retailing, global ecommerce, and sophisticated omnichannel strategies. Tradeit is designed to handle a variety of business models, including brand, B2B, D2C, retail, international, or multi-site requirements, offering robust and flexible solutions for complex ecommerce needs. The platform is primarily targeted at businesses seeking a comprehensive and scalable ecommerce solution to manage diverse and intricate retail operations. Track Topic" [ref=f210e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tradeit
+                      - generic [ref=f210e705]:
+                        - generic [ref=f210e706]:
+                          - generic [ref=f210e708]: tradeit
+                          - generic [ref=f210e711]:
+                            - generic [ref=f210e712]:
+                              - generic [ref=f210e713]: 368K
+                              - generic [ref=f210e714]: Volume
+                            - generic [ref=f210e715]:
+                              - generic [ref=f210e716]: +523%
+                              - generic [ref=f210e717]: Growth
+                        - generic [ref=f210e721]:
+                          - generic [ref=f210e722]: Enterprise-class ecommerce platform that supports multichannel retailing, global ecommerce, and sophisticated omnichannel strategies. Tradeit is designed to handle a variety of business models, including brand, B2B, D2C, retail, international, or multi-site requirements, offering robust and flexible solutions for complex ecommerce needs. The platform is primarily targeted at businesses seeking a comprehensive and scalable ecommerce solution to manage diverse and intricate retail operations.
+                          - generic [ref=f210e726]: Track Topic
+                  - link "VEED.IO 301K Volume +500% Growth An AI-powered video editor that offers a range of features including text to video, avatars, auto-subtitles, and voice translations. VEED.IO differentiates itself by providing an intuitive platform that allows users to record, edit, and share videos online with ease, making advanced video editing accessible to non-professionals. This tool is particularly beneficial for content creators, marketers, and educators looking for a user-friendly solution to enhance their video content. Track Topic" [ref=f210e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/veedio-1
+                    - link "VEED.IO 301K Volume +500% Growth An AI-powered video editor that offers a range of features including text to video, avatars, auto-subtitles, and voice translations. VEED.IO differentiates itself by providing an intuitive platform that allows users to record, edit, and share videos online with ease, making advanced video editing accessible to non-professionals. This tool is particularly beneficial for content creators, marketers, and educators looking for a user-friendly solution to enhance their video content. Track Topic" [ref=f210e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/veedio-1
+                      - generic [ref=f210e730]:
+                        - generic [ref=f210e731]:
+                          - generic [ref=f210e733]: VEED.IO
+                          - generic [ref=f210e736]:
+                            - generic [ref=f210e737]:
+                              - generic [ref=f210e738]: 301K
+                              - generic [ref=f210e739]: Volume
+                            - generic [ref=f210e740]:
+                              - generic [ref=f210e741]: +500%
+                              - generic [ref=f210e742]: Growth
+                        - generic [ref=f210e746]:
+                          - generic [ref=f210e747]: An AI-powered video editor that offers a range of features including text to video, avatars, auto-subtitles, and voice translations. VEED.IO differentiates itself by providing an intuitive platform that allows users to record, edit, and share videos online with ease, making advanced video editing accessible to non-professionals. This tool is particularly beneficial for content creators, marketers, and educators looking for a user-friendly solution to enhance their video content.
+                          - generic [ref=f210e751]: Track Topic
+                  - link "Bandai 246K Volume +170% Growth Japanese toy manufacturer and producer of plastic model kits and video games. Known for a wide range of products including action figures, model kits, and virtual pets, Bandai differentiates itself with popular lines such as Gundam models, Power Rangers toys, and Tamagotchi. The company primarily targets children, collectors, and hobbyists interested in high-quality, innovative toys and models. Track Topic" [ref=f210e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bandai
+                    - link "Bandai 246K Volume +170% Growth Japanese toy manufacturer and producer of plastic model kits and video games. Known for a wide range of products including action figures, model kits, and virtual pets, Bandai differentiates itself with popular lines such as Gundam models, Power Rangers toys, and Tamagotchi. The company primarily targets children, collectors, and hobbyists interested in high-quality, innovative toys and models. Track Topic" [ref=f210e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bandai
+                      - generic [ref=f210e755]:
+                        - generic [ref=f210e756]:
+                          - generic [ref=f210e758]: Bandai
+                          - generic [ref=f210e761]:
+                            - generic [ref=f210e762]:
+                              - generic [ref=f210e763]: 246K
+                              - generic [ref=f210e764]: Volume
+                            - generic [ref=f210e765]:
+                              - generic [ref=f210e766]: +170%
+                              - generic [ref=f210e767]: Growth
+                        - generic [ref=f210e771]:
+                          - generic [ref=f210e772]: Japanese toy manufacturer and producer of plastic model kits and video games. Known for a wide range of products including action figures, model kits, and virtual pets, Bandai differentiates itself with popular lines such as Gundam models, Power Rangers toys, and Tamagotchi. The company primarily targets children, collectors, and hobbyists interested in high-quality, innovative toys and models.
+                          - generic [ref=f210e776]: Track Topic
+                  - link "Fanfix 246K Volume +1000% Growth Fanfix is a content subscription platform that allows creators to monetize their exclusive content by charging users a monthly fee. It differentiates itself by providing a user-friendly interface and tools for creators from YouTube, Twitch, and other outlets to offer early access to unique videos, blogs, and more. Fanfix primarily targets content creators looking to generate revenue from their dedicated fanbase through exclusive content offerings. Track Topic" [ref=f210e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fanfix
+                    - link "Fanfix 246K Volume +1000% Growth Fanfix is a content subscription platform that allows creators to monetize their exclusive content by charging users a monthly fee. It differentiates itself by providing a user-friendly interface and tools for creators from YouTube, Twitch, and other outlets to offer early access to unique videos, blogs, and more. Fanfix primarily targets content creators looking to generate revenue from their dedicated fanbase through exclusive content offerings. Track Topic" [ref=f210e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fanfix
+                      - generic [ref=f210e780]:
+                        - generic [ref=f210e781]:
+                          - generic [ref=f210e783]: Fanfix
+                          - generic [ref=f210e786]:
+                            - generic [ref=f210e787]:
+                              - generic [ref=f210e788]: 246K
+                              - generic [ref=f210e789]: Volume
+                            - generic [ref=f210e790]:
+                              - generic [ref=f210e791]: +1000%
+                              - generic [ref=f210e792]: Growth
+                        - generic [ref=f210e796]:
+                          - generic [ref=f210e797]: Fanfix is a content subscription platform that allows creators to monetize their exclusive content by charging users a monthly fee. It differentiates itself by providing a user-friendly interface and tools for creators from YouTube, Twitch, and other outlets to offer early access to unique videos, blogs, and more. Fanfix primarily targets content creators looking to generate revenue from their dedicated fanbase through exclusive content offerings.
+                          - generic [ref=f210e801]: Track Topic
+                  - 'link "Leetify 246K Volume +1243% Growth Platform that provides tools and analytics for gamers, particularly those who play competitive games like Counter-Strike: Global Offensive (CS:GO). It helps players improve their skills by analyzing their gameplay, offering insights, and suggesting areas for improvement through advanced algorithms. The platform is primarily targeted at competitive gamers seeking to enhance their performance and gain a deeper understanding of their gameplay. Track Topic" [ref=f210e803] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/leetify
+                    - 'link "Leetify 246K Volume +1243% Growth Platform that provides tools and analytics for gamers, particularly those who play competitive games like Counter-Strike: Global Offensive (CS:GO). It helps players improve their skills by analyzing their gameplay, offering insights, and suggesting areas for improvement through advanced algorithms. The platform is primarily targeted at competitive gamers seeking to enhance their performance and gain a deeper understanding of their gameplay. Track Topic" [ref=f210e804]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/leetify
+                      - generic [ref=f210e805]:
+                        - generic [ref=f210e806]:
+                          - generic [ref=f210e808]: Leetify
+                          - generic [ref=f210e811]:
+                            - generic [ref=f210e812]:
+                              - generic [ref=f210e813]: 246K
+                              - generic [ref=f210e814]: Volume
+                            - generic [ref=f210e815]:
+                              - generic [ref=f210e816]: +1243%
+                              - generic [ref=f210e817]: Growth
+                        - generic [ref=f210e821]:
+                          - generic [ref=f210e822]: "Platform that provides tools and analytics for gamers, particularly those who play competitive games like Counter-Strike: Global Offensive (CS:GO). It helps players improve their skills by analyzing their gameplay, offering insights, and suggesting areas for improvement through advanced algorithms. The platform is primarily targeted at competitive gamers seeking to enhance their performance and gain a deeper understanding of their gameplay."
+                          - generic [ref=f210e826]: Track Topic
+                  - link "Rekordbox 246K Volume +173% Growth DJ software developed by Pioneer DJ to assist DJs in managing their music libraries, preparing tracks for performances, and performing live DJ sets. It offers features such as track analysis, beatgrid editing, cue point setting, and playlist management, and supports various hardware integrations for seamless control using Pioneer DJ equipment. Rekordbox is primarily targeted at professional and aspiring DJs seeking a comprehensive tool for music management and live performance. Track Topic" [ref=f210e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rekordbox
+                    - link "Rekordbox 246K Volume +173% Growth DJ software developed by Pioneer DJ to assist DJs in managing their music libraries, preparing tracks for performances, and performing live DJ sets. It offers features such as track analysis, beatgrid editing, cue point setting, and playlist management, and supports various hardware integrations for seamless control using Pioneer DJ equipment. Rekordbox is primarily targeted at professional and aspiring DJs seeking a comprehensive tool for music management and live performance. Track Topic" [ref=f210e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rekordbox
+                      - generic [ref=f210e830]:
+                        - generic [ref=f210e831]:
+                          - generic [ref=f210e833]: Rekordbox
+                          - generic [ref=f210e836]:
+                            - generic [ref=f210e837]:
+                              - generic [ref=f210e838]: 246K
+                              - generic [ref=f210e839]: Volume
+                            - generic [ref=f210e840]:
+                              - generic [ref=f210e841]: +173%
+                              - generic [ref=f210e842]: Growth
+                        - generic [ref=f210e846]:
+                          - generic [ref=f210e847]: DJ software developed by Pioneer DJ to assist DJs in managing their music libraries, preparing tracks for performances, and performing live DJ sets. It offers features such as track analysis, beatgrid editing, cue point setting, and playlist management, and supports various hardware integrations for seamless control using Pioneer DJ equipment. Rekordbox is primarily targeted at professional and aspiring DJs seeking a comprehensive tool for music management and live performance.
+                          - generic [ref=f210e851]: Track Topic
+                  - link "Ttsmaker 246K Volume +99X+ Growth Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service. Track Topic" [ref=f210e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                    - link "Ttsmaker 246K Volume +99X+ Growth Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service. Track Topic" [ref=f210e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                      - generic [ref=f210e855]:
+                        - generic [ref=f210e856]:
+                          - generic [ref=f210e858]: Ttsmaker
+                          - generic [ref=f210e861]:
+                            - generic [ref=f210e862]:
+                              - generic [ref=f210e863]: 246K
+                              - generic [ref=f210e864]: Volume
+                            - generic [ref=f210e865]:
+                              - generic [ref=f210e866]: +99X+
+                              - generic [ref=f210e867]: Growth
+                        - generic [ref=f210e871]:
+                          - generic [ref=f210e872]: Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service.
+                          - generic [ref=f210e876]: Track Topic
+                  - link "Wooting 246K Volume +814% Growth Company specializing in advanced gaming keyboards designed to enhance gaming performance. Known for features such as low latency, analog input, True 8kHz polling, and Rapid Trigger technology, Wooting's products aim to provide a more precise and responsive gaming experience. The target demographic includes serious gamers and eSports enthusiasts seeking high-performance gaming peripherals. Track Topic" [ref=f210e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wooting
+                    - link "Wooting 246K Volume +814% Growth Company specializing in advanced gaming keyboards designed to enhance gaming performance. Known for features such as low latency, analog input, True 8kHz polling, and Rapid Trigger technology, Wooting's products aim to provide a more precise and responsive gaming experience. The target demographic includes serious gamers and eSports enthusiasts seeking high-performance gaming peripherals. Track Topic" [ref=f210e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wooting
+                      - generic [ref=f210e880]:
+                        - generic [ref=f210e881]:
+                          - generic [ref=f210e883]: Wooting
+                          - generic [ref=f210e886]:
+                            - generic [ref=f210e887]:
+                              - generic [ref=f210e888]: 246K
+                              - generic [ref=f210e889]: Volume
+                            - generic [ref=f210e890]:
+                              - generic [ref=f210e891]: +814%
+                              - generic [ref=f210e892]: Growth
+                        - generic [ref=f210e896]:
+                          - generic [ref=f210e897]: Company specializing in advanced gaming keyboards designed to enhance gaming performance. Known for features such as low latency, analog input, True 8kHz polling, and Rapid Trigger technology, Wooting's products aim to provide a more precise and responsive gaming experience. The target demographic includes serious gamers and eSports enthusiasts seeking high-performance gaming peripherals.
+                          - generic [ref=f210e901]: Track Topic
+                  - link "ryzen 246K Volume +94% Growth Brand of central processing units (CPUs) and accelerated processing units (APUs) designed and marketed by Advanced Micro Devices (AMD). Known for their high performance, multi-core capabilities, and competitive pricing, Ryzen processors offer a strong alternative to Intel's offerings in the CPU market. They are primarily targeted at gamers, content creators, and professionals seeking powerful and cost-effective computing solutions. Track Topic" [ref=f210e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ryzen
+                    - link "ryzen 246K Volume +94% Growth Brand of central processing units (CPUs) and accelerated processing units (APUs) designed and marketed by Advanced Micro Devices (AMD). Known for their high performance, multi-core capabilities, and competitive pricing, Ryzen processors offer a strong alternative to Intel's offerings in the CPU market. They are primarily targeted at gamers, content creators, and professionals seeking powerful and cost-effective computing solutions. Track Topic" [ref=f210e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ryzen
+                      - generic [ref=f210e905]:
+                        - generic [ref=f210e906]:
+                          - generic [ref=f210e908]: ryzen
+                          - generic [ref=f210e911]:
+                            - generic [ref=f210e912]:
+                              - generic [ref=f210e913]: 246K
+                              - generic [ref=f210e914]: Volume
+                            - generic [ref=f210e915]:
+                              - generic [ref=f210e916]: +94%
+                              - generic [ref=f210e917]: Growth
+                        - generic [ref=f210e921]:
+                          - generic [ref=f210e922]: Brand of central processing units (CPUs) and accelerated processing units (APUs) designed and marketed by Advanced Micro Devices (AMD). Known for their high performance, multi-core capabilities, and competitive pricing, Ryzen processors offer a strong alternative to Intel's offerings in the CPU market. They are primarily targeted at gamers, content creators, and professionals seeking powerful and cost-effective computing solutions.
+                          - generic [ref=f210e926]: Track Topic
+                  - link "soundon 246K Volume +1417% Growth Music marketing and distribution platform founded in 2021 by TikTok. It allows users to upload music directly to TikTok to earn royalties while retaining their copyright on the music, and supports distribution to other major music services like Spotify, Apple Music, YouTube Music, and Pandora. SoundOn is targeted at independent artists and musicians seeking to promote their music and earn royalties while maintaining control over their work. Track Topic" [ref=f210e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/soundon
+                    - link "soundon 246K Volume +1417% Growth Music marketing and distribution platform founded in 2021 by TikTok. It allows users to upload music directly to TikTok to earn royalties while retaining their copyright on the music, and supports distribution to other major music services like Spotify, Apple Music, YouTube Music, and Pandora. SoundOn is targeted at independent artists and musicians seeking to promote their music and earn royalties while maintaining control over their work. Track Topic" [ref=f210e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/soundon
+                      - generic [ref=f210e930]:
+                        - generic [ref=f210e931]:
+                          - generic [ref=f210e933]: soundon
+                          - generic [ref=f210e936]:
+                            - generic [ref=f210e937]:
+                              - generic [ref=f210e938]: 246K
+                              - generic [ref=f210e939]: Volume
+                            - generic [ref=f210e940]:
+                              - generic [ref=f210e941]: +1417%
+                              - generic [ref=f210e942]: Growth
+                        - generic [ref=f210e946]:
+                          - generic [ref=f210e947]: Music marketing and distribution platform founded in 2021 by TikTok. It allows users to upload music directly to TikTok to earn royalties while retaining their copyright on the music, and supports distribution to other major music services like Spotify, Apple Music, YouTube Music, and Pandora. SoundOn is targeted at independent artists and musicians seeking to promote their music and earn royalties while maintaining control over their work.
+                          - generic [ref=f210e951]: Track Topic
+                  - link "Beamng 201K Volume +190% Growth Vehicle simulation game that uses soft-body physics to simulate realistic vehicle dynamics and collisions. It features highly detailed and accurate physics algorithms optimized for realistic vehicle behavior, providing an immersive driving experience. The game is popular among simulation enthusiasts who seek a high level of realism in vehicle dynamics and collisions. Track Topic" [ref=f210e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beamng
+                    - link "Beamng 201K Volume +190% Growth Vehicle simulation game that uses soft-body physics to simulate realistic vehicle dynamics and collisions. It features highly detailed and accurate physics algorithms optimized for realistic vehicle behavior, providing an immersive driving experience. The game is popular among simulation enthusiasts who seek a high level of realism in vehicle dynamics and collisions. Track Topic" [ref=f210e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beamng
+                      - generic [ref=f210e955]:
+                        - generic [ref=f210e956]:
+                          - generic [ref=f210e958]: Beamng
+                          - generic [ref=f210e961]:
+                            - generic [ref=f210e962]:
+                              - generic [ref=f210e963]: 201K
+                              - generic [ref=f210e964]: Volume
+                            - generic [ref=f210e965]:
+                              - generic [ref=f210e966]: +190%
+                              - generic [ref=f210e967]: Growth
+                        - generic [ref=f210e971]:
+                          - generic [ref=f210e972]: Vehicle simulation game that uses soft-body physics to simulate realistic vehicle dynamics and collisions. It features highly detailed and accurate physics algorithms optimized for realistic vehicle behavior, providing an immersive driving experience. The game is popular among simulation enthusiasts who seek a high level of realism in vehicle dynamics and collisions.
+                          - generic [ref=f210e976]: Track Topic
+                  - link "BeatStars 201K Volume +67% Growth Global subscription-based music licensing platform founded in 2008 by Abe Batshon. It serves as a digital production marketplace where recording artists and producers can collaborate, license, sell, and distribute their work through various non-exclusive and exclusive license types, differentiating itself by offering a wide range of licensing options and a large community of users. The platform primarily targets music producers and recording artists looking to monetize their work and collaborate with others in the industry. Track Topic" [ref=f210e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beatstars
+                    - link "BeatStars 201K Volume +67% Growth Global subscription-based music licensing platform founded in 2008 by Abe Batshon. It serves as a digital production marketplace where recording artists and producers can collaborate, license, sell, and distribute their work through various non-exclusive and exclusive license types, differentiating itself by offering a wide range of licensing options and a large community of users. The platform primarily targets music producers and recording artists looking to monetize their work and collaborate with others in the industry. Track Topic" [ref=f210e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beatstars
+                      - generic [ref=f210e980]:
+                        - generic [ref=f210e981]:
+                          - generic [ref=f210e983]: BeatStars
+                          - generic [ref=f210e986]:
+                            - generic [ref=f210e987]:
+                              - generic [ref=f210e988]: 201K
+                              - generic [ref=f210e989]: Volume
+                            - generic [ref=f210e990]:
+                              - generic [ref=f210e991]: +67%
+                              - generic [ref=f210e992]: Growth
+                        - generic [ref=f210e996]:
+                          - generic [ref=f210e997]: Global subscription-based music licensing platform founded in 2008 by Abe Batshon. It serves as a digital production marketplace where recording artists and producers can collaborate, license, sell, and distribute their work through various non-exclusive and exclusive license types, differentiating itself by offering a wide range of licensing options and a large community of users. The platform primarily targets music producers and recording artists looking to monetize their work and collaborate with others in the industry.
+                          - generic [ref=f210e1001]: Track Topic
+                - generic [ref=f210e1003]:
+                  - generic [ref=f210e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f210e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f210e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f210e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f210e1008]
+              - contentinfo [ref=f210e1010]:
+                - paragraph [ref=f210e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f209e39]:
+          - list "유용한 링크" [ref=f209e41]:
+            - listitem [ref=f209e42]:
+              - link "쿠키 설정" [ref=f209e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f209e44]:
+              - link "법률 정보" [ref=f209e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f209e46]:
+              - link "문의하기" [ref=f209e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f209e48] [cursor=pointer]
+        - contentinfo [ref=f209e53]:
+          - generic [ref=f209e54]:
+            - generic [ref=f209e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f209e56]
+              - paragraph [ref=f209e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f209e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f209e59]:
+              - generic [ref=f209e60]:
+                - paragraph [ref=f209e61]: Semrush
+                - list [ref=f209e62]:
+                  - listitem [ref=f209e63]:
+                    - link "Semrush One" [ref=f209e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f209e65]:
+                    - link "기능" [ref=f209e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f209e67]:
+                    - link "가격" [ref=f209e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f209e69]:
+                    - link "Semrush 비교" [ref=f209e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f209e71]:
+                    - link "성공사례" [ref=f209e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f209e73]:
+                    - link "통계 자료 및 수치" [ref=f209e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f209e75]:
+                    - link "제휴 프로그램" [ref=f209e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f209e77]:
+                - paragraph [ref=f209e78]: 추가 도구
+                - list [ref=f209e79]:
+                  - listitem [ref=f209e80]:
+                    - link "엔터프라이즈 SEO" [ref=f209e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f209e82]:
+                    - link "엔터프라이즈 AIO" [ref=f209e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f209e84]:
+                    - link "엔터프라이즈 SI" [ref=f209e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f209e86]:
+                    - link "Insights24" [ref=f209e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f209e88]:
+                    - link "Mfour" [ref=f209e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f209e90]:
+                    - link "App Center" [ref=f209e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f209e92]:
+                    - link "상위 웹사이트" [ref=f209e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f209e94]:
+                    - link "무료 도구" [ref=f209e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f209e96]:
+                    - link "Sensor" [ref=f209e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f209e98]:
+                - paragraph [ref=f209e99]: 회사
+                - list [ref=f209e100]:
+                  - listitem [ref=f209e101]:
+                    - link "회사 정보" [ref=f209e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f209e103]:
+                    - link "뉴스" [ref=f209e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f209e105]:
+                    - link "지원 가능 직무" [ref=f209e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f209e107]:
+                    - link "파트너" [ref=f209e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f209e109]:
+                    - link "Semrush Select" [ref=f209e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f209e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f209e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f209e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f209e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f209e115]:
+                    - link "문의하기" [ref=f209e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f209e117]:
+                - generic [ref=f209e118]:
+                  - paragraph [ref=f209e119]: 지원
+                  - list [ref=f209e120]:
+                    - listitem [ref=f209e121]:
+                      - link "지식 베이스" [ref=f209e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f209e123]:
+                      - link "아카데미" [ref=f209e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f209e125]:
+                      - link "Semrush API" [ref=f209e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f209e127]:
+                  - paragraph [ref=f209e128]: 업계 뉴스
+                  - list [ref=f209e129]:
+                    - listitem [ref=f209e130]:
+                      - link "Semrush 블로그" [ref=f209e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f209e132]:
+                      - link "웨비나" [ref=f209e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f209e134]:
+                      - link "앰배서더 프로그램" [ref=f209e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f209e136]:
+              - list [ref=f209e137]:
+                - listitem [ref=f209e138]:
+                  - link "Semrush linkedin" [ref=f209e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f209e140]:
+                  - link "Semrush instagram" [ref=f209e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f209e142]:
+                  - link "Semrush tiktok" [ref=f209e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f209e144]:
+                  - link "Semrush youtube" [ref=f209e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f209e146]:
+                  - link "Semrush facebook" [ref=f209e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f209e148]:
+                  - link "Semrush twitter" [ref=f209e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f209e150]:
+                - link "Adobe" [ref=f209e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f209e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f209e154]:
+              - listitem [ref=f209e155]:
+                - link "개인정보처리방침" [ref=f209e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f209e157]:
+                - link "서비스 약관" [ref=f209e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f209e159]:
+                - link "쿠키 설정" [ref=f209e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f209e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f209e164]:
+    
+  - button "Open Intercom Messenger" [ref=f209e165] [cursor=pointer]:
+    - img [ref=f209e167]
+    - generic:
+      - img

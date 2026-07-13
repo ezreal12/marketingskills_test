@@ -1,0 +1,1650 @@
+- generic [active] [ref=f366e1]:
+  - link "메인 콘텐츠로 바로가기" [ref=f366e2] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=f366e4]: 메인 콘텐츠로 바로가기
+  - generic [ref=f366e6]:
+    - generic:
+      - generic [ref=f366e7]:
+        - generic: "Qwen3.5-35B-A3B running on a Raspberry Pi 5 (16GB and 8GB variants) : r/LocalLLaMA"
+      - banner [ref=f366e10]:
+        - navigation [ref=f366e11]:
+          - link "홈" [ref=f366e15] [cursor=pointer]:
+            - /url: https://www.reddit.com/
+            - img [ref=f366e17]
+          - search [ref=f366e33]:
+            - generic [ref=f366e35]:
+              - img [ref=f366e38]
+              - generic [ref=f366e41]:
+                - 'button "현재 검색 범위: r/LocalLLaMA" [ref=f366e42] [cursor=pointer]':
+                  - generic [ref=f366e50]: r/LocalLLaMA
+                  - generic [ref=f366e51]:
+                    - generic: "현재 검색 범위: r/LocalLLaMA"
+                - button "r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다" [ref=f366e53] [cursor=pointer]:
+                  - img [ref=f366e56]
+                  - generic [ref=f366e58]:
+                    - generic: r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다
+              - 'textbox "현재 검색 범위: r/LocalLLaMA r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다" [ref=f366e61]':
+                - /placeholder: "검색 범위: ⁨r/LocalLLaMA⁩"
+          - generic [ref=f366e62]:
+            - generic [ref=f366e63]:
+              - link "Reddit에서 광고합니다" [ref=f366e69] [cursor=pointer]:
+                - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=nav_cta
+                - img [ref=f366e72]
+                - generic [ref=f366e74]:
+                  - generic: Reddit에서 광고합니다
+              - button "채팅 열기" [ref=f366e80] [cursor=pointer]:
+                - img [ref=f366e83]
+                - generic [ref=f366e85]:
+                  - generic: 채팅 열기
+              - link "게시물 만들기" [ref=f366e90] [cursor=pointer]:
+                - /url: /r/LocalLLaMA/submit/
+                - generic [ref=f366e91]:
+                  - img [ref=f366e93]
+                  - generic [ref=f366e95]: 만들기
+                - generic [ref=f366e96]:
+                  - generic: 게시물 만들기
+              - generic [ref=f366e98]:
+                - link "받은 편지함 열기" [ref=f366e101] [cursor=pointer]:
+                  - /url: /notifications
+                  - img [ref=f366e104]
+                  - generic [ref=f366e106]:
+                    - generic: 받은 편지함 열기
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: "1"
+            - button "사용자 아바타 사용자 메뉴 펼치기" [ref=f366e111] [cursor=pointer]:
+              - img "사용자 아바타" [ref=f366e119]
+              - generic [ref=f366e121]:
+                - generic: 사용자 메뉴 펼치기
+      - generic [ref=f366e122]:
+        - generic [ref=f366e123]:
+          - generic [ref=f366e124]:
+            - generic:
+              - generic:
+                - link "탐색 메뉴 바로가기" [ref=f366e125] [cursor=pointer]:
+                  - /url: "#left-sidebar-container"
+                - link "오른쪽 사이드바 바로가기" [ref=f366e126] [cursor=pointer]:
+                  - /url: "#right-sidebar-container"
+          - generic [ref=f366e127]:
+            - main [ref=f366e128]:
+              - 'generic "Qwen3.5-35B-A3B running on a Raspberry Pi 5 (16GB and 8GB variants) : r/LocalLLaMA"'
+              - generic [ref=f366e129]:
+                - generic [ref=f366e130]:
+                  - generic [ref=f366e131]:
+                    - button "뒤로" [ref=f366e133] [cursor=pointer]:
+                      - img [ref=f366e136]
+                      - generic [ref=f366e138]:
+                        - generic: 뒤로
+                    - link "LocalLLaMA 커뮤니티로 이동" [ref=f366e141] [cursor=pointer]:
+                      - /url: https://www.reddit.com/r/LocalLLaMA/
+                      - generic [ref=f366e145]:
+                        - generic: LocalLLaMA 커뮤니티로 이동
+                    - group [ref=f366e146]:
+                      - generic [ref=f366e147]:
+                        - link "r/LocalLLaMA" [ref=f366e151] [cursor=pointer]:
+                          - /url: https://www.reddit.com/r/LocalLLaMA/
+                        - generic [ref=f366e152]: •
+                        - time [ref=f366e154]: 4개월 전
+                      - generic [ref=f366e155]:
+                        - link "작성자는 jslominski입니다" [ref=f366e160] [cursor=pointer]:
+                          - /url: https://www.reddit.com/user/jslominski/
+                          - generic [ref=f366e161]: jslominski
+                        - 'generic ":Discord: 플레어입니다" [ref=f366e164]':
+                          - img "emoji:Discord:" [ref=f366e168]
+                  - button "사용자 작업 열기" [ref=f366e172] [cursor=pointer]:
+                    - img [ref=f366e175]
+                - generic [ref=f366e178]:
+                  - 'heading "게시물 제목: Qwen3.5-35B-A3B running on a Raspberry Pi 5 (16GB and 8GB variants)" [level=1] [ref=f366e179]': Qwen3.5-35B-A3B running on a Raspberry Pi 5 (16GB and 8GB variants)
+                  - link "Discussion 플레어입니다" [ref=f366e182] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/?f=flair_name%3A%22Discussion%22
+                    - generic "Discussion 플레어입니다" [ref=f366e184]: Discussion
+                - generic [ref=f366e190]:
+                  - generic "동영상 플레이어" [ref=f366e191]
+                  - generic [ref=f366e192]:
+                    - generic:
+                      - button "재생 토글" [ref=f366e194] [cursor=pointer]:
+                        - img [ref=f366e195]
+                      - generic "미디어 시간"
+                      - generic:
+                        - generic:
+                          - generic: 0:14
+                          - generic: / 0:38
+                      - button "캡션 토글" [ref=f366e206] [cursor=pointer]:
+                        - img [ref=f366e207]
+                      - generic:
+                        - generic:
+                          - button "설정" [ref=f366e211] [cursor=pointer]:
+                            - img [ref=f366e212]
+                          - generic:
+                            - button:
+                              - generic:
+                                - img
+                              - generic: 자동 재생
+                            - button:
+                              - generic: 720p
+                            - button:
+                              - generic: 480p
+                            - button:
+                              - generic: 360p
+                            - button:
+                              - generic: 240p
+                            - button:
+                              - generic: 144p
+                            - button:
+                              - generic:
+                                - img
+                              - generic: 자동
+                      - button "전체 화면 토글" [ref=f366e214] [cursor=pointer]:
+                        - img [ref=f366e215]
+                    - button "볼륨 토글" [ref=f366e220] [cursor=pointer]:
+                      - img [ref=f366e221]
+                - generic [ref=f366e227]:
+                  - paragraph [ref=f366e228]:
+                    - strong [ref=f366e229]: "EDIT: project's repo available here:"
+                    - link "https://github.com/slomin/potato-os" [ref=f366e230] [cursor=pointer]:
+                      - /url: https://github.com/slomin/potato-os
+                  - paragraph [ref=f366e231]:
+                    - text: "Since the release of the latest Qwens, I wanted to test something that, at first thought, sounds a bit crazy:"
+                    - strong [ref=f366e232]: running Qwen3.5-35B-A3B on a Raspberry Pi
+                    - text: (re-using my pet project, you can see the device’s telemetry in the right pane). The best I got so far is a bit over
+                    - strong [ref=f366e233]: 3 t/s
+                    - text: on the 16GB variant and over
+                    - strong [ref=f366e234]: 1.5 t/s
+                    - text: on the 8GB RAM version, using 2-bit quants, without an NVMe SSD (just relatively fast SD cards) and, frankly, pretty crap cooling. I had throttling issues on both of my Pis, so I ordered a new cooler and an SSD HAT yesterday, which should help.
+                  - paragraph [ref=f366e235]: I’m also working on a custom llama.cpp build for Pi and experimenting with some tweaks, plus a few experiments with ARM’s KleidiAI (please don’t focus on the example's output since I’m still tweaking, trying different quants and inference params). To be honest, this looks pretty promising for agentic tasks, maybe some education, etc. They run almost as fast as 4-bit variants of Qwen3-4B-VL, which is pretty cool, given hum big those models are relative to the Pi capabilities.
+                - generic "이 게시물에서 실행할 수 있는 작업" [ref=f366e237]:
+                  - generic [ref=f366e240]:
+                    - button "좋아요" [ref=f366e241] [cursor=pointer]:
+                      - img [ref=f366e243]
+                      - generic [ref=f366e245]:
+                        - generic: 좋아요
+                    - generic [ref=f366e247]: "204"
+                    - button "싫어요" [ref=f366e248] [cursor=pointer]:
+                      - img [ref=f366e250]
+                      - generic [ref=f366e252]:
+                        - generic: 싫어요
+                  - button "60 댓글로 이동" [ref=f366e253] [cursor=pointer]:
+                    - generic [ref=f366e254]:
+                      - img [ref=f366e256]
+                      - generic [ref=f366e259]: "60"
+                    - generic [ref=f366e260]:
+                      - generic: 댓글로 이동
+                  - button "어워드 수여" [ref=f366e262] [cursor=pointer]:
+                    - img [ref=f366e267]
+                  - button "공유" [ref=f366e272] [cursor=pointer]:
+                    - generic [ref=f366e273]:
+                      - img [ref=f366e276]
+                      - generic [ref=f366e279]: 공유
+              - generic [ref=f366e281]:
+                - generic:
+                  - textbox [ref=f366e292]:
+                    - /placeholder: 대화에 참여해보세요
+                  - generic [ref=f366e298]:
+                    - generic [ref=f366e300]:
+                      - generic [ref=f366e301]: "정렬 기준:"
+                      - button "정렬 기준 좋아요 비율 높은 순" [ref=f366e306] [cursor=pointer]:
+                        - generic [ref=f366e308]: 좋아요 비율 높은 순
+                    - button "댓글 검색 댓글 검색 펼치기" [ref=f366e315] [cursor=pointer]:
+                      - generic [ref=f366e316]:
+                        - img [ref=f366e319]
+                        - generic [ref=f366e322]: 댓글 검색
+                      - generic [ref=f366e323]:
+                        - generic: 댓글 검색 펼치기
+              - region "댓글" [ref=f366e326]:
+                - heading "댓글 섹션" [level=1] [ref=f366e327]
+                - article "jacek2023 4개월 전 댓글" [ref=f366e329]:
+                  - generic "jacek2023 님의 프로필 --- 아바타 jacek2023 님의 프로필 4개월 전 4개월 전 에 수정됨 llama.cpp 플레어입니다 업적 상위 1% 게시물 작성자의 프로필 배지 상위 1% 게시물 작성자" [ref=f366e330] [cursor=pointer]:
+                    - link "jacek2023 님의 프로필 --- 아바타" [ref=f366e336]:
+                      - /url: https://www.reddit.com/user/jacek2023/
+                      - img [ref=f366e341]
+                    - generic [ref=f366e345]:
+                      - generic [ref=f366e346]:
+                        - link "jacek2023 님의 프로필" [ref=f366e350]:
+                          - /url: https://www.reddit.com/user/jacek2023/
+                          - text: jacek2023
+                        - generic [ref=f366e351]: •
+                        - link "4개월 전" [ref=f366e353]:
+                          - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7phrcf/
+                          - time [ref=f366e355]: 4개월 전
+                        - generic [ref=f366e356]: •
+                        - time [ref=f366e359]: 4개월 전
+                        - text: 에 수정됨
+                      - generic [ref=f366e360]:
+                        - generic "llama.cpp 플레어입니다" [ref=f366e363]: llama.cpp
+                        - generic [ref=f366e365]:
+                          - img "업적 상위 1% 게시물 작성자의 프로필 배지" [ref=f366e366]
+                          - text: 상위 1% 게시물 작성자
+                  - generic [ref=f366e368]:
+                    - generic [ref=f366e371]:
+                      - paragraph [ref=f366e372]: Very impressive results!
+                      - paragraph [ref=f366e373]: Are Potato OS and Potato Chat real names or you just invented them? :)
+                    - img
+                    - 'article "댓글 스레드 수준 1: jslominski 4개월 전 답글" [ref=f366e378]':
+                      - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e379] [cursor=pointer]':
+                        - link "jslominski 님의 프로필 --- 아바타" [ref=f366e385]:
+                          - /url: https://www.reddit.com/user/jslominski/
+                          - img [ref=f366e390]
+                        - generic [ref=f366e394]:
+                          - generic [ref=f366e395]:
+                            - link "jslominski 님의 프로필" [ref=f366e399]:
+                              - /url: https://www.reddit.com/user/jslominski/
+                              - text: jslominski
+                            - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e402]: 원글 작성자
+                            - generic [ref=f366e403]: •
+                            - link "4개월 전" [ref=f366e405]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7phwe6/
+                              - time [ref=f366e407]: 4개월 전
+                          - 'generic ":Discord: 플레어입니다" [ref=f366e411]'
+                      - generic [ref=f366e416]:
+                        - paragraph [ref=f366e420]: they are real on my device and private gh still :)
+                        - img
+                        - generic [ref=f366e423]:
+                          - 'article "댓글 스레드 수준 2: lxe 4개월 전 답글" [ref=f366e425]':
+                            - generic "lxe 님의 프로필 --- 아바타 lxe 님의 프로필 4개월 전" [ref=f366e426] [cursor=pointer]:
+                              - link "lxe 님의 프로필 --- 아바타" [ref=f366e432]:
+                                - /url: https://www.reddit.com/user/lxe/
+                                - img [ref=f366e437]
+                              - generic [ref=f366e442]:
+                                - link "lxe 님의 프로필" [ref=f366e446]:
+                                  - /url: https://www.reddit.com/user/lxe/
+                                  - text: lxe
+                                - generic [ref=f366e447]: •
+                                - link "4개월 전" [ref=f366e449]:
+                                  - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7pzymg/
+                                  - time [ref=f366e451]: 4개월 전
+                            - paragraph [ref=f366e458]: Would love this ui
+                          - 'article "댓글 스레드 수준 2: Mkengine 4개월 전 답글" [ref=f366e462]':
+                            - generic "Mkengine 님의 프로필 --- 아바타 Mkengine 님의 프로필 4개월 전" [ref=f366e463] [cursor=pointer]:
+                              - link "Mkengine 님의 프로필 --- 아바타" [ref=f366e469]:
+                                - /url: https://www.reddit.com/user/Mkengine/
+                                - img "u/Mkengine 님의 아바타입니다" [ref=f366e472]
+                              - generic [ref=f366e476]:
+                                - link "Mkengine 님의 프로필" [ref=f366e480]:
+                                  - /url: https://www.reddit.com/user/Mkengine/
+                                  - text: Mkengine
+                                - generic [ref=f366e481]: •
+                                - link "4개월 전" [ref=f366e483]:
+                                  - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qj6oa/
+                                  - time [ref=f366e485]: 4개월 전
+                            - generic [ref=f366e488]:
+                              - paragraph [ref=f366e492]: How is the prompt processing loading bar calculated? And why is it slower in the end?
+                              - img
+                              - 'article "댓글 스레드 수준 3: jslominski 4개월 전 답글" [ref=f366e497]':
+                                - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e498] [cursor=pointer]':
+                                  - link "jslominski 님의 프로필 --- 아바타" [ref=f366e504]:
+                                    - /url: https://www.reddit.com/user/jslominski/
+                                    - img [ref=f366e509]
+                                  - generic [ref=f366e513]:
+                                    - generic [ref=f366e514]:
+                                      - link "jslominski 님의 프로필" [ref=f366e518]:
+                                        - /url: https://www.reddit.com/user/jslominski/
+                                        - text: jslominski
+                                      - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e521]: 원글 작성자
+                                      - generic [ref=f366e522]: •
+                                      - link "4개월 전" [ref=f366e524]:
+                                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qwuxv/
+                                        - time [ref=f366e526]: 4개월 전
+                                    - 'generic ":Discord: 플레어입니다" [ref=f366e530]'
+                                - paragraph [ref=f366e539]: Good spot, this is being “faked” (a simple algo measuring the mean times, etc.) since I was swapping backends before. And the discrepancies were from me not calibrating it before the demo (fresh build on Pi). But the time at the bottom, TTFS = Time To First Token, is real, so it’s around 10s on a relatively short prompt without utilising the vision encoder.
+                - article "sean_hash 4개월 전 댓글" [ref=f366e543]:
+                  - generic "sean_hash 님의 프로필 --- 아바타 sean_hash 님의 프로필 4개월 전" [ref=f366e544] [cursor=pointer]:
+                    - link "sean_hash 님의 프로필 --- 아바타" [ref=f366e550]:
+                      - /url: https://www.reddit.com/user/sean_hash/
+                      - img "u/sean_hash 님의 아바타입니다" [ref=f366e553]
+                    - generic [ref=f366e557]:
+                      - link "sean_hash 님의 프로필" [ref=f366e561]:
+                        - /url: https://www.reddit.com/user/sean_hash/
+                        - text: sean_hash
+                      - generic [ref=f366e562]: •
+                      - link "4개월 전" [ref=f366e564]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7piidk/
+                        - time [ref=f366e566]: 4개월 전
+                  - generic [ref=f366e569]:
+                    - paragraph [ref=f366e573]: the "active parameters" trick turned MoE from a datacenter architecture into an embedded one and nobody really processed that yet
+                    - img
+                    - generic [ref=f366e576]:
+                      - 'article "댓글 스레드 수준 1: jslominski 4개월 전 답글" [ref=f366e578]':
+                        - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e579] [cursor=pointer]':
+                          - link "jslominski 님의 프로필 --- 아바타" [ref=f366e585]:
+                            - /url: https://www.reddit.com/user/jslominski/
+                            - img [ref=f366e590]
+                          - generic [ref=f366e594]:
+                            - generic [ref=f366e595]:
+                              - link "jslominski 님의 프로필" [ref=f366e599]:
+                                - /url: https://www.reddit.com/user/jslominski/
+                                - text: jslominski
+                              - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e602]: 원글 작성자
+                              - generic [ref=f366e603]: •
+                              - link "4개월 전" [ref=f366e605]:
+                                - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7pj1o6/
+                                - time [ref=f366e607]: 4개월 전
+                            - 'generic ":Discord: 플레어입니다" [ref=f366e611]'
+                        - generic [ref=f366e616]:
+                          - paragraph [ref=f366e620]: Yeah 100% that! If you run it on mobile it bakes the device (did extensive tests with old gemma on an array of androids and iPhones), but works great on Pi where the thermals and power draw are not an issue as much.
+                          - img
+                          - generic [ref=f366e623]:
+                            - 'article "댓글 스레드 수준 2: yami_no_ko 4개월 전 답글" [ref=f366e625]':
+                              - generic "yami_no_ko 님의 프로필 --- 아바타 yami_no_ko 님의 프로필 4개월 전 4개월 전 에 수정됨" [ref=f366e626] [cursor=pointer]:
+                                - link "yami_no_ko 님의 프로필 --- 아바타" [ref=f366e632]:
+                                  - /url: https://www.reddit.com/user/yami_no_ko/
+                                  - img [ref=f366e637]
+                                - generic [ref=f366e642]:
+                                  - link "yami_no_ko 님의 프로필" [ref=f366e646]:
+                                    - /url: https://www.reddit.com/user/yami_no_ko/
+                                    - text: yami_no_ko
+                                  - generic [ref=f366e647]: •
+                                  - link "4개월 전" [ref=f366e649]:
+                                    - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qmb60/
+                                    - time [ref=f366e651]: 4개월 전
+                                  - generic [ref=f366e652]: •
+                                  - time [ref=f366e655]: 4개월 전
+                                  - text: 에 수정됨
+                              - generic [ref=f366e658]:
+                                - generic [ref=f366e661]:
+                                  - paragraph [ref=f366e662]: The issue with the PI is basically swapping on SD.
+                                  - paragraph [ref=f366e663]: I've also used some small LLMs on a PI and they work best, when swap is completely turned off.
+                                  - paragraph [ref=f366e664]: Not just for LLMs... Swapping on SD is a really bad design choice regardless of the workload.
+                                - img
+                                - 'article "댓글 스레드 수준 3: jslominski 4개월 전 답글" [ref=f366e669]':
+                                  - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e670] [cursor=pointer]':
+                                    - link "jslominski 님의 프로필 --- 아바타" [ref=f366e676]:
+                                      - /url: https://www.reddit.com/user/jslominski/
+                                      - img [ref=f366e681]
+                                    - generic [ref=f366e685]:
+                                      - generic [ref=f366e686]:
+                                        - link "jslominski 님의 프로필" [ref=f366e690]:
+                                          - /url: https://www.reddit.com/user/jslominski/
+                                          - text: jslominski
+                                        - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e693]: 원글 작성자
+                                        - generic [ref=f366e694]: •
+                                        - link "4개월 전" [ref=f366e696]:
+                                          - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qxbmm/
+                                          - time [ref=f366e698]: 4개월 전
+                                      - 'generic ":Discord: 플레어입니다" [ref=f366e702]'
+                                  - generic [ref=f366e707]:
+                                    - paragraph [ref=f366e711]:
+                                      - text: "I don't use swap, it's zram:"
+                                      - link "https://pimylifeup.com/raspberry-pi-zram/" [ref=f366e712] [cursor=pointer]:
+                                        - /url: https://pimylifeup.com/raspberry-pi-zram/
+                                      - text: "- still experimenting with it as one of the knobs to turn."
+                                    - img
+                                    - 'article "댓글 스레드 수준 4: TomLucidor 4개월 전 답글" [ref=f366e717]':
+                                      - generic "TomLucidor 님의 프로필 --- 아바타 TomLucidor 님의 프로필 4개월 전" [ref=f366e718] [cursor=pointer]:
+                                        - link "TomLucidor 님의 프로필 --- 아바타" [ref=f366e724]:
+                                          - /url: https://www.reddit.com/user/TomLucidor/
+                                          - img "u/TomLucidor 님의 아바타입니다" [ref=f366e727]
+                                        - generic [ref=f366e731]:
+                                          - link "TomLucidor 님의 프로필" [ref=f366e735]:
+                                            - /url: https://www.reddit.com/user/TomLucidor/
+                                            - text: TomLucidor
+                                          - generic [ref=f366e736]: •
+                                          - link "4개월 전" [ref=f366e738]:
+                                            - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7unmrb/
+                                            - time [ref=f366e740]: 4개월 전
+                                      - paragraph [ref=f366e747]: I wonder when plug-and-play with older RPi boards and ultra-small linear attention models would be possible.
+                            - 'article "댓글 스레드 수준 2: TomLucidor 4개월 전 답글" [ref=f366e751]':
+                              - generic "TomLucidor 님의 프로필 --- 아바타 TomLucidor 님의 프로필 4개월 전" [ref=f366e752] [cursor=pointer]:
+                                - link "TomLucidor 님의 프로필 --- 아바타" [ref=f366e758]:
+                                  - /url: https://www.reddit.com/user/TomLucidor/
+                                  - img "u/TomLucidor 님의 아바타입니다" [ref=f366e761]
+                                - generic [ref=f366e765]:
+                                  - link "TomLucidor 님의 프로필" [ref=f366e769]:
+                                    - /url: https://www.reddit.com/user/TomLucidor/
+                                    - text: TomLucidor
+                                  - generic [ref=f366e770]: •
+                                  - link "4개월 전" [ref=f366e772]:
+                                    - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7unfzt/
+                                    - time [ref=f366e774]: 4개월 전
+                              - paragraph [ref=f366e781]: So it is more laptop-oriented I guess?
+                      - 'article "댓글 스레드 수준 1: Void-07D5 4개월 전 답글" [ref=f366e785]':
+                        - generic "Void-07D5 님의 프로필 --- 아바타 Void-07D5 님의 프로필 4개월 전" [ref=f366e786] [cursor=pointer]:
+                          - link "Void-07D5 님의 프로필 --- 아바타" [ref=f366e792]:
+                            - /url: https://www.reddit.com/user/Void-07D5/
+                            - img "u/Void-07D5 님의 아바타입니다" [ref=f366e795]
+                          - generic [ref=f366e799]:
+                            - link "Void-07D5 님의 프로필" [ref=f366e803]:
+                              - /url: https://www.reddit.com/user/Void-07D5/
+                              - text: Void-07D5
+                            - generic [ref=f366e804]: •
+                            - link "4개월 전" [ref=f366e806]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7ppukj/
+                              - time [ref=f366e808]: 4개월 전
+                        - generic [ref=f366e811]:
+                          - paragraph [ref=f366e815]: Sorry, I'm a bit out of the loop, what happened with MoE? Did something change recently?
+                          - img
+                          - 'article "댓글 스레드 수준 2: jslominski 4개월 전 답글" [ref=f366e820]':
+                            - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e821] [cursor=pointer]':
+                              - link "jslominski 님의 프로필 --- 아바타" [ref=f366e827]:
+                                - /url: https://www.reddit.com/user/jslominski/
+                                - img [ref=f366e832]
+                              - generic [ref=f366e836]:
+                                - generic [ref=f366e837]:
+                                  - link "jslominski 님의 프로필" [ref=f366e841]:
+                                    - /url: https://www.reddit.com/user/jslominski/
+                                    - text: jslominski
+                                  - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e844]: 원글 작성자
+                                  - generic [ref=f366e845]: •
+                                  - link "4개월 전" [ref=f366e847]:
+                                    - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7py83x/
+                                    - time [ref=f366e849]: 4개월 전
+                                - 'generic ":Discord: 플레어입니다" [ref=f366e853]'
+                            - paragraph [ref=f366e862]: This is a good question, I'm not an expert lvl on this but my understanding is that since roughly Qwen2.5-3 release 1. the ability of those "smaller" (in quotes on purpose ;)) models (below 40b params) rose to the lvl making them quite useful for practical tasks (and the great license helped here just like with Mistral/phi) and 2. the whole knowhow about how to work with them/finetune etc had to develop and spread though the industry (see the latest Unlosth guides for example, superb imo). TL;DR step change above 2-4b ones, keeping the performance decent on potato hw.
+                      - 'article "댓글 스레드 수준 1: SkyFeistyLlama8 4개월 전 답글" [ref=f366e866]':
+                        - generic "SkyFeistyLlama8 님의 프로필 --- 아바타 SkyFeistyLlama8 님의 프로필 4개월 전 업적 상위 1% 댓글 작성자의 프로필 배지 상위 1% 댓글 작성자" [ref=f366e867] [cursor=pointer]:
+                          - link "SkyFeistyLlama8 님의 프로필 --- 아바타" [ref=f366e873]:
+                            - /url: https://www.reddit.com/user/SkyFeistyLlama8/
+                            - img "u/SkyFeistyLlama8 님의 아바타입니다" [ref=f366e876]
+                          - generic [ref=f366e879]:
+                            - generic [ref=f366e880]:
+                              - link "SkyFeistyLlama8 님의 프로필" [ref=f366e884]:
+                                - /url: https://www.reddit.com/user/SkyFeistyLlama8/
+                                - text: SkyFeistyLlama8
+                              - generic [ref=f366e885]: •
+                              - link "4개월 전" [ref=f366e887]:
+                                - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7tffr4/
+                                - time [ref=f366e889]: 4개월 전
+                            - generic [ref=f366e892]:
+                              - img "업적 상위 1% 댓글 작성자의 프로필 배지" [ref=f366e893]
+                              - text: 상위 1% 댓글 작성자
+                        - generic [ref=f366e898]:
+                          - paragraph [ref=f366e899]: There are ARM64 optimizations in llama.cpp that should speed up CPU inference on those platforms. You need very fast RAM though.
+                          - paragraph [ref=f366e900]: On Snapdragon X Elite with 135 GB/s DDR5x RAM, I'm getting around 10 t/s for Qwen 35B-A3B, but it's using 45-60W and the fans are spinning up to full speed. A fanless Pi would be hitting thermal limits pretty quick.
+                          - paragraph [ref=f366e901]: Try the old Qwen 3 Coder 30B-A3B. It's smaller and much faster; I'm getting around 30 t/s on the same X Elite hardware.
+                      - 'article "댓글 스레드 수준 1: a235 4개월 전 답글" [ref=f366e905]':
+                        - generic "a235 님의 프로필 --- 아바타 a235 님의 프로필 4개월 전" [ref=f366e906] [cursor=pointer]:
+                          - link "a235 님의 프로필 --- 아바타" [ref=f366e912]:
+                            - /url: https://www.reddit.com/user/a235/
+                            - img [ref=f366e917]
+                          - generic [ref=f366e922]:
+                            - link "a235 님의 프로필" [ref=f366e926]:
+                              - /url: https://www.reddit.com/user/a235/
+                              - text: a235
+                            - generic [ref=f366e927]: •
+                            - link "4개월 전" [ref=f366e929]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qr64q/
+                              - time [ref=f366e931]: 4개월 전
+                        - generic [ref=f366e937]:
+                          - paragraph [ref=f366e938]: You mean offloading inactive experts to the disk? It's not yet widely supported and quite bottlenecked by disk IO. In the case with this Pi experiment relies on an SD card, so I think the model must be fully in RAM.
+                          - paragraph [ref=f366e939]: The only benefit that MoE offers here, that only part of the params are computed. Still, need large, data center like RAM budgets for non-quantised Qwen
+                - article "jslominski 4개월 전 댓글" [ref=f366e943]:
+                  - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e944] [cursor=pointer]':
+                    - link "jslominski 님의 프로필 --- 아바타" [ref=f366e950]:
+                      - /url: https://www.reddit.com/user/jslominski/
+                      - img [ref=f366e955]
+                    - generic [ref=f366e959]:
+                      - generic [ref=f366e960]:
+                        - link "jslominski 님의 프로필" [ref=f366e964]:
+                          - /url: https://www.reddit.com/user/jslominski/
+                          - text: jslominski
+                        - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e967]: 원글 작성자
+                        - generic [ref=f366e968]: •
+                        - link "4개월 전" [ref=f366e970]:
+                          - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7pgaeh/
+                          - time [ref=f366e972]: 4개월 전
+                      - 'generic ":Discord: 플레어입니다" [ref=f366e976]'
+                  - generic [ref=f366e981]:
+                    - generic [ref=f366e984]:
+                      - figure [ref=f366e985]:
+                        - link "댓글 이미지" [ref=f366e986] [cursor=pointer]:
+                          - /url: https://preview.redd.it/qwen3-5-35b-a3b-running-on-a-raspberry-pi-5-16gb-and-8gb-v0-j96gs8lxs1mg1.jpeg?width=1102&format=pjpg&auto=webp&s=47c79904beb3ee373d0677df0231834983b3724b
+                          - img "댓글 이미지" [ref=f366e987]
+                      - paragraph [ref=f366e988]: Here's the 8GB variant with mmap used (2.16t/s on the fastest quant I tested so far).
+                    - img
+                    - generic [ref=f366e991]:
+                      - 'article "댓글 스레드 수준 1: hurrytewer 4개월 전 답글" [ref=f366e993]':
+                        - generic "hurrytewer 님의 프로필 --- 아바타 hurrytewer 님의 프로필 4개월 전" [ref=f366e994] [cursor=pointer]:
+                          - link "hurrytewer 님의 프로필 --- 아바타" [ref=f366e1000]:
+                            - /url: https://www.reddit.com/user/hurrytewer/
+                            - img "u/hurrytewer 님의 아바타입니다" [ref=f366e1003]
+                          - generic [ref=f366e1007]:
+                            - link "hurrytewer 님의 프로필" [ref=f366e1011]:
+                              - /url: https://www.reddit.com/user/hurrytewer/
+                              - text: hurrytewer
+                            - generic [ref=f366e1012]: •
+                            - link "4개월 전" [ref=f366e1014]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7phxo5/
+                              - time [ref=f366e1016]: 4개월 전
+                        - generic [ref=f366e1019]:
+                          - paragraph [ref=f366e1023]: Sweet! That UI looks pretty nice, what is it called?
+                          - img
+                          - 'article "댓글 스레드 수준 2: jslominski 4개월 전 답글" [ref=f366e1028]':
+                            - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e1029] [cursor=pointer]':
+                              - link "jslominski 님의 프로필 --- 아바타" [ref=f366e1035]:
+                                - /url: https://www.reddit.com/user/jslominski/
+                                - img [ref=f366e1040]
+                              - generic [ref=f366e1044]:
+                                - generic [ref=f366e1045]:
+                                  - link "jslominski 님의 프로필" [ref=f366e1049]:
+                                    - /url: https://www.reddit.com/user/jslominski/
+                                    - text: jslominski
+                                  - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e1052]: 원글 작성자
+                                  - generic [ref=f366e1053]: •
+                                  - link "4개월 전" [ref=f366e1055]:
+                                    - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7pihc2/
+                                    - time [ref=f366e1057]: 4개월 전
+                                - 'generic ":Discord: 플레어입니다" [ref=f366e1061]'
+                            - paragraph [ref=f366e1070]: My own pet project, custom trixie distro for RP5 with LLM support baked in and tuned for Cortex-A76.
+                      - 'article "댓글 스레드 수준 1: acertainmoment 4개월 전 답글" [ref=f366e1074]':
+                        - generic "acertainmoment 님의 프로필 --- 아바타 acertainmoment 님의 프로필 4개월 전" [ref=f366e1075] [cursor=pointer]:
+                          - link "acertainmoment 님의 프로필 --- 아바타" [ref=f366e1081]:
+                            - /url: https://www.reddit.com/user/acertainmoment/
+                            - img [ref=f366e1086]
+                          - generic [ref=f366e1091]:
+                            - link "acertainmoment 님의 프로필" [ref=f366e1095]:
+                              - /url: https://www.reddit.com/user/acertainmoment/
+                              - text: acertainmoment
+                            - generic [ref=f366e1096]: •
+                            - link "4개월 전" [ref=f366e1098]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qgwha/
+                              - time [ref=f366e1100]: 4개월 전
+                        - generic [ref=f366e1103]:
+                          - paragraph [ref=f366e1107]: hello, can you share what was the fastest quant you found?
+                          - img
+                          - 'article "댓글 스레드 수준 2: OsmanthusBloom 4개월 전 답글" [ref=f366e1112]':
+                            - generic "OsmanthusBloom 님의 프로필 --- 아바타 OsmanthusBloom 님의 프로필 4개월 전 업적 상위 1% 댓글 작성자의 프로필 배지 상위 1% 댓글 작성자" [ref=f366e1113] [cursor=pointer]:
+                              - link "OsmanthusBloom 님의 프로필 --- 아바타" [ref=f366e1119]:
+                                - /url: https://www.reddit.com/user/OsmanthusBloom/
+                                - img "u/OsmanthusBloom 님의 아바타입니다" [ref=f366e1122]
+                              - generic [ref=f366e1125]:
+                                - generic [ref=f366e1126]:
+                                  - link "OsmanthusBloom 님의 프로필" [ref=f366e1130]:
+                                    - /url: https://www.reddit.com/user/OsmanthusBloom/
+                                    - text: OsmanthusBloom
+                                  - generic [ref=f366e1131]: •
+                                  - link "4개월 전" [ref=f366e1133]:
+                                    - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7vyxhe/
+                                    - time [ref=f366e1135]: 4개월 전
+                                - generic [ref=f366e1138]:
+                                  - img "업적 상위 1% 댓글 작성자의 프로필 배지" [ref=f366e1139]
+                                  - text: 상위 1% 댓글 작성자
+                            - generic [ref=f366e1141]:
+                              - paragraph [ref=f366e1145]: Look at the green message box in the screenshot
+                              - img
+                              - 'article "댓글 스레드 수준 3: acertainmoment 4개월 전 답글" [ref=f366e1150]':
+                                - generic "acertainmoment 님의 프로필 --- 아바타 acertainmoment 님의 프로필 4개월 전" [ref=f366e1151] [cursor=pointer]:
+                                  - link "acertainmoment 님의 프로필 --- 아바타" [ref=f366e1157]:
+                                    - /url: https://www.reddit.com/user/acertainmoment/
+                                    - img [ref=f366e1162]
+                                  - generic [ref=f366e1167]:
+                                    - link "acertainmoment 님의 프로필" [ref=f366e1171]:
+                                      - /url: https://www.reddit.com/user/acertainmoment/
+                                      - text: acertainmoment
+                                    - generic [ref=f366e1172]: •
+                                    - link "4개월 전" [ref=f366e1174]:
+                                      - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7w02vt/
+                                      - time [ref=f366e1176]: 4개월 전
+                                - paragraph [ref=f366e1183]: oops my bad i missed it - thank you
+                - article "bbMnty8 4개월 전 댓글" [ref=f366e1187]:
+                  - generic "bbMnty8 님의 프로필 --- 아바타 bbMnty8 님의 프로필 4개월 전" [ref=f366e1188] [cursor=pointer]:
+                    - link "bbMnty8 님의 프로필 --- 아바타" [ref=f366e1194]:
+                      - /url: https://www.reddit.com/user/bbMnty8/
+                      - img "u/bbMnty8 님의 아바타입니다" [ref=f366e1197]
+                    - generic [ref=f366e1201]:
+                      - link "bbMnty8 님의 프로필" [ref=f366e1205]:
+                        - /url: https://www.reddit.com/user/bbMnty8/
+                        - text: bbMnty8
+                      - generic [ref=f366e1206]: •
+                      - link "4개월 전" [ref=f366e1208]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7pk6al/
+                        - time [ref=f366e1210]: 4개월 전
+                  - generic [ref=f366e1213]:
+                    - paragraph [ref=f366e1217]: This is sweet AF mate. Good Work. Now split those layers across two Pi's - Pipeline and try Q3 or Q4... i know what im doing this weekend now :)
+                    - img
+                    - 'article "댓글 스레드 수준 1: jslominski 4개월 전 답글" [ref=f366e1222]':
+                      - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e1223] [cursor=pointer]':
+                        - link "jslominski 님의 프로필 --- 아바타" [ref=f366e1229]:
+                          - /url: https://www.reddit.com/user/jslominski/
+                          - img [ref=f366e1234]
+                        - generic [ref=f366e1238]:
+                          - generic [ref=f366e1239]:
+                            - link "jslominski 님의 프로필" [ref=f366e1243]:
+                              - /url: https://www.reddit.com/user/jslominski/
+                              - text: jslominski
+                            - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e1246]: 원글 작성자
+                            - generic [ref=f366e1247]: •
+                            - link "4개월 전" [ref=f366e1249]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7pkwau/
+                              - time [ref=f366e1251]: 4개월 전
+                          - 'generic ":Discord: 플레어입니다" [ref=f366e1255]'
+                      - generic [ref=f366e1260]:
+                        - paragraph [ref=f366e1264]: I'll be honest, I think those are purely publicity stunts done by some youtubers/influencers, makes zero sense to run it like that, especially given the latest prices of Pis (they went up like everything due to ram squeeze). I'm pragmatic, wanting something that can do "smart agentic stuff" being fully offline, like some recovery job on an IoT device for example. Cool for demos ofc, and I encourage anyone to do that for fun!
+                        - img
+                        - generic [ref=f366e1267]:
+                          - 'article "댓글 스레드 수준 2: bbMnty8 4개월 전 답글" [ref=f366e1269]':
+                            - generic "bbMnty8 님의 프로필 --- 아바타 bbMnty8 님의 프로필 4개월 전" [ref=f366e1270] [cursor=pointer]:
+                              - link "bbMnty8 님의 프로필 --- 아바타" [ref=f366e1276]:
+                                - /url: https://www.reddit.com/user/bbMnty8/
+                                - img "u/bbMnty8 님의 아바타입니다" [ref=f366e1279]
+                              - generic [ref=f366e1283]:
+                                - link "bbMnty8 님의 프로필" [ref=f366e1287]:
+                                  - /url: https://www.reddit.com/user/bbMnty8/
+                                  - text: bbMnty8
+                                - generic [ref=f366e1288]: •
+                                - link "4개월 전" [ref=f366e1290]:
+                                  - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7pnpdx/
+                                  - time [ref=f366e1292]: 4개월 전
+                            - paragraph [ref=f366e1299]: Fair enough - haven't seen YT doing this but will have a look. Not sure I'm thinking about it as just as a publicity stunt tho - being able to run Qwen3.5-35B-A3B locally for couple of hundred at 4-10w is pretty appealing. Either way will have a tinker this weekend at getting it running just cos I like to do stuff like this :) Oh and good work on the custom OS an UI - looks clean
+                          - 'article "댓글 스레드 수준 2: ProfessionalSpend589 4개월 전 답글" [ref=f366e1303]':
+                            - generic "ProfessionalSpend589 님의 프로필 --- 아바타 ProfessionalSpend589 님의 프로필 4개월 전" [ref=f366e1304] [cursor=pointer]:
+                              - link "ProfessionalSpend589 님의 프로필 --- 아바타" [ref=f366e1310]:
+                                - /url: https://www.reddit.com/user/ProfessionalSpend589/
+                                - img "u/ProfessionalSpend589 님의 아바타입니다" [ref=f366e1313]
+                              - generic [ref=f366e1317]:
+                                - link "ProfessionalSpend589 님의 프로필" [ref=f366e1321]:
+                                  - /url: https://www.reddit.com/user/ProfessionalSpend589/
+                                  - text: ProfessionalSpend589
+                                - generic [ref=f366e1322]: •
+                                - link "4개월 전" [ref=f366e1324]:
+                                  - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7rwfur/
+                                  - time [ref=f366e1326]: 4개월 전
+                            - generic [ref=f366e1329]:
+                              - generic [ref=f366e1332]:
+                                - paragraph [ref=f366e1333]: I have two Strix halos in a pipeline with llama.cpp and get decent speeds. Network bandwidth is not the bottleneck due to the setup - 1 computer works while the other is waiting its turn. Speed of the cluster is a bit less than one computer with same VRAM capacity.
+                                - paragraph [ref=f366e1334]: I fully believe 2, 3 or 4 Pi 5 would offer decent capacity and speed at the cost of one Pi working full time and the others idling.
+                                - paragraph [ref=f366e1335]: It’ll be a ton of fun too - mini portable inference cluster!
+                              - img
+                              - 'article "댓글 스레드 수준 3: jslominski 4개월 전 답글" [ref=f366e1340]':
+                                - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e1341] [cursor=pointer]':
+                                  - link "jslominski 님의 프로필 --- 아바타" [ref=f366e1347]:
+                                    - /url: https://www.reddit.com/user/jslominski/
+                                    - img [ref=f366e1352]
+                                  - generic [ref=f366e1356]:
+                                    - generic [ref=f366e1357]:
+                                      - link "jslominski 님의 프로필" [ref=f366e1361]:
+                                        - /url: https://www.reddit.com/user/jslominski/
+                                        - text: jslominski
+                                      - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e1364]: 원글 작성자
+                                      - generic [ref=f366e1365]: •
+                                      - link "4개월 전" [ref=f366e1367]:
+                                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7s6abu/
+                                        - time [ref=f366e1369]: 4개월 전
+                                    - 'generic ":Discord: 플레어입니다" [ref=f366e1373]'
+                                - generic [ref=f366e1378]:
+                                  - paragraph [ref=f366e1382]: Have you checked the price of Pi5s recently?
+                                  - img
+                                  - 'article "댓글 스레드 수준 4: TomLucidor 4개월 전 답글" [ref=f366e1387]':
+                                    - generic "TomLucidor 님의 프로필 --- 아바타 TomLucidor 님의 프로필 4개월 전" [ref=f366e1388] [cursor=pointer]:
+                                      - link "TomLucidor 님의 프로필 --- 아바타" [ref=f366e1394]:
+                                        - /url: https://www.reddit.com/user/TomLucidor/
+                                        - img "u/TomLucidor 님의 아바타입니다" [ref=f366e1397]
+                                      - generic [ref=f366e1401]:
+                                        - link "TomLucidor 님의 프로필" [ref=f366e1405]:
+                                          - /url: https://www.reddit.com/user/TomLucidor/
+                                          - text: TomLucidor
+                                        - generic [ref=f366e1406]: •
+                                        - link "4개월 전" [ref=f366e1408]:
+                                          - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7unrlu/
+                                          - time [ref=f366e1410]: 4개월 전
+                                    - paragraph [ref=f366e1417]: There is always someone with a pre-squeeze stash.
+                - article "Evening-Piglet-7471 4개월 전 댓글" [ref=f366e1421]:
+                  - generic "Evening-Piglet-7471 님의 프로필 --- 아바타 Evening-Piglet-7471 님의 프로필 4개월 전" [ref=f366e1422] [cursor=pointer]:
+                    - link "Evening-Piglet-7471 님의 프로필 --- 아바타" [ref=f366e1428]:
+                      - /url: https://www.reddit.com/user/Evening-Piglet-7471/
+                      - img [ref=f366e1433]
+                    - generic [ref=f366e1438]:
+                      - link "Evening-Piglet-7471 님의 프로필" [ref=f366e1442]:
+                        - /url: https://www.reddit.com/user/Evening-Piglet-7471/
+                        - text: Evening-Piglet-7471
+                      - generic [ref=f366e1443]: •
+                      - link "4개월 전" [ref=f366e1445]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qfose/
+                        - time [ref=f366e1447]: 4개월 전
+                  - generic [ref=f366e1450]:
+                    - paragraph [ref=f366e1454]: maybe you try rk3588 ?
+                    - img
+                    - 'article "댓글 스레드 수준 1: MoffKalast 4개월 전 답글" [ref=f366e1459]':
+                      - generic "MoffKalast 님의 프로필 --- 아바타 MoffKalast 님의 프로필 4개월 전" [ref=f366e1460] [cursor=pointer]:
+                        - link "MoffKalast 님의 프로필 --- 아바타" [ref=f366e1466]:
+                          - /url: https://www.reddit.com/user/MoffKalast/
+                          - img "u/MoffKalast 님의 아바타입니다" [ref=f366e1469]
+                        - generic [ref=f366e1473]:
+                          - link "MoffKalast 님의 프로필" [ref=f366e1477]:
+                            - /url: https://www.reddit.com/user/MoffKalast/
+                            - text: MoffKalast
+                          - generic [ref=f366e1478]: •
+                          - link "4개월 전" [ref=f366e1480]:
+                            - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7v2fk8/
+                            - time [ref=f366e1482]: 4개월 전
+                      - paragraph [ref=f366e1489]: Those do tend to get expensive, at least I'm seeing the Orange Pi Ultra at 320$. At some point it's less hassle to just buy a Jetson, and at least get CUDA so the non-mainstream projects have a chance of running.
+                - article "antwon-tech 4개월 전 댓글" [ref=f366e1493]:
+                  - generic "antwon-tech 님의 프로필 --- 아바타 antwon-tech 님의 프로필 4개월 전" [ref=f366e1494] [cursor=pointer]:
+                    - link "antwon-tech 님의 프로필 --- 아바타" [ref=f366e1500]:
+                      - /url: https://www.reddit.com/user/antwon-tech/
+                      - img "u/antwon-tech 님의 아바타입니다" [ref=f366e1503]
+                    - generic [ref=f366e1507]:
+                      - link "antwon-tech 님의 프로필" [ref=f366e1511]:
+                        - /url: https://www.reddit.com/user/antwon-tech/
+                        - text: antwon-tech
+                      - generic [ref=f366e1512]: •
+                      - link "4개월 전" [ref=f366e1514]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o8gg9r4/
+                        - time [ref=f366e1516]: 4개월 전
+                  - generic [ref=f366e1519]:
+                    - paragraph [ref=f366e1523]: This is awesome. I will post my results on my Orange Pi. Have you tried out ik_llama.cpp?
+                    - img
+                    - 'article "댓글 스레드 수준 1: jslominski 4개월 전 답글" [ref=f366e1528]':
+                      - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e1529] [cursor=pointer]':
+                        - link "jslominski 님의 프로필 --- 아바타" [ref=f366e1535]:
+                          - /url: https://www.reddit.com/user/jslominski/
+                          - img [ref=f366e1540]
+                        - generic [ref=f366e1544]:
+                          - generic [ref=f366e1545]:
+                            - link "jslominski 님의 프로필" [ref=f366e1549]:
+                              - /url: https://www.reddit.com/user/jslominski/
+                              - text: jslominski
+                            - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e1552]: 원글 작성자
+                            - generic [ref=f366e1553]: •
+                            - link "4개월 전" [ref=f366e1555]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o8hhg87/
+                              - time [ref=f366e1557]: 4개월 전
+                          - 'generic ":Discord: 플레어입니다" [ref=f366e1561]'
+                      - paragraph [ref=f366e1570]: Not yet, on my list, wasn't that optimised for x86 inference?
+                - article "moahmo88 4개월 전 댓글" [ref=f366e1574]:
+                  - generic "moahmo88 님의 프로필 --- 아바타 moahmo88 님의 프로필 4개월 전" [ref=f366e1575] [cursor=pointer]:
+                    - link "moahmo88 님의 프로필 --- 아바타" [ref=f366e1581]:
+                      - /url: https://www.reddit.com/user/moahmo88/
+                      - img "u/moahmo88 님의 아바타입니다" [ref=f366e1584]
+                    - generic [ref=f366e1588]:
+                      - link "moahmo88 님의 프로필" [ref=f366e1592]:
+                        - /url: https://www.reddit.com/user/moahmo88/
+                        - text: moahmo88
+                      - generic [ref=f366e1593]: •
+                      - link "4개월 전" [ref=f366e1595]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7py6cw/
+                        - time [ref=f366e1597]: 4개월 전
+                  - paragraph [ref=f366e1604]: Crazy!
+                - article "segabor 4개월 전 댓글" [ref=f366e1608]:
+                  - generic "segabor 님의 프로필 --- 아바타 segabor 님의 프로필 4개월 전" [ref=f366e1609] [cursor=pointer]:
+                    - link "segabor 님의 프로필 --- 아바타" [ref=f366e1615]:
+                      - /url: https://www.reddit.com/user/segabor/
+                      - img "u/segabor 님의 아바타입니다" [ref=f366e1618]
+                    - generic [ref=f366e1622]:
+                      - link "segabor 님의 프로필" [ref=f366e1626]:
+                        - /url: https://www.reddit.com/user/segabor/
+                        - text: segabor
+                      - generic [ref=f366e1627]: •
+                      - link "4개월 전" [ref=f366e1629]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7rcccd/
+                        - time [ref=f366e1631]: 4개월 전
+                  - generic [ref=f366e1634]:
+                    - paragraph [ref=f366e1638]: Impressive result given it's an RPi 5. I'm making experiments with an Orion O6 which is a stronger SoC but getting poorer results :(
+                    - img
+                    - 'article "댓글 스레드 수준 1: ProfessionalSpend589 4개월 전 답글" [ref=f366e1643]':
+                      - generic "ProfessionalSpend589 님의 프로필 --- 아바타 ProfessionalSpend589 님의 프로필 4개월 전" [ref=f366e1644] [cursor=pointer]:
+                        - link "ProfessionalSpend589 님의 프로필 --- 아바타" [ref=f366e1650]:
+                          - /url: https://www.reddit.com/user/ProfessionalSpend589/
+                          - img "u/ProfessionalSpend589 님의 아바타입니다" [ref=f366e1653]
+                        - generic [ref=f366e1657]:
+                          - link "ProfessionalSpend589 님의 프로필" [ref=f366e1661]:
+                            - /url: https://www.reddit.com/user/ProfessionalSpend589/
+                            - text: ProfessionalSpend589
+                          - generic [ref=f366e1662]: •
+                          - link "4개월 전" [ref=f366e1664]:
+                            - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7rxk95/
+                            - time [ref=f366e1666]: 4개월 전
+                      - generic [ref=f366e1669]:
+                        - generic [ref=f366e1672]:
+                          - paragraph [ref=f366e1673]: Care to share more?
+                          - paragraph [ref=f366e1674]: I saw I could finally purchase it on aliexpress, but at this point I think they were too late and there are better options.
+                        - img
+                        - 'article "댓글 스레드 수준 2: segabor 4개월 전 답글" [ref=f366e1679]':
+                          - generic "segabor 님의 프로필 --- 아바타 segabor 님의 프로필 4개월 전" [ref=f366e1680] [cursor=pointer]:
+                            - link "segabor 님의 프로필 --- 아바타" [ref=f366e1686]:
+                              - /url: https://www.reddit.com/user/segabor/
+                              - img "u/segabor 님의 아바타입니다" [ref=f366e1689]
+                            - generic [ref=f366e1693]:
+                              - link "segabor 님의 프로필" [ref=f366e1697]:
+                                - /url: https://www.reddit.com/user/segabor/
+                                - text: segabor
+                              - generic [ref=f366e1698]: •
+                              - link "4개월 전" [ref=f366e1700]:
+                                - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/oadkghx/
+                                - time [ref=f366e1702]: 4개월 전
+                          - paragraph [ref=f366e1709]:
+                            - text: It is worth the purchase but it's not well supported yet from software side. Particularly it's NPU would deserve more love.
+                            - text: I also bought O6N, 48 GB RAM for 400 bucks is dirt cheap.
+                            - text: Meanwhile I managed to squeeze out 5.4 t/s speed with a 9B Qwen3.5 GGUF model using only CPUs.
+                - article "RelicDerelict 4개월 전 댓글" [ref=f366e1713]:
+                  - generic "RelicDerelict 님의 프로필 --- 아바타 RelicDerelict 님의 프로필 4개월 전 Orca 플레어입니다" [ref=f366e1714] [cursor=pointer]:
+                    - link "RelicDerelict 님의 프로필 --- 아바타" [ref=f366e1720]:
+                      - /url: https://www.reddit.com/user/RelicDerelict/
+                      - img [ref=f366e1725]
+                    - generic [ref=f366e1729]:
+                      - generic [ref=f366e1730]:
+                        - link "RelicDerelict 님의 프로필" [ref=f366e1734]:
+                          - /url: https://www.reddit.com/user/RelicDerelict/
+                          - text: RelicDerelict
+                        - generic [ref=f366e1735]: •
+                        - link "4개월 전" [ref=f366e1737]:
+                          - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7rv82t/
+                          - time [ref=f366e1739]: 4개월 전
+                      - generic "Orca 플레어입니다" [ref=f366e1743]: Orca
+                  - paragraph [ref=f366e1749]: Love this so much 💙
+                - article "silenceimpaired 4개월 전 댓글" [ref=f366e1753]:
+                  - generic "silenceimpaired 님의 프로필 --- 아바타 silenceimpaired 님의 프로필 4개월 전 업적 상위 1% 댓글 작성자의 프로필 배지 상위 1% 댓글 작성자" [ref=f366e1754] [cursor=pointer]:
+                    - link "silenceimpaired 님의 프로필 --- 아바타" [ref=f366e1760]:
+                      - /url: https://www.reddit.com/user/silenceimpaired/
+                      - img "u/silenceimpaired 님의 아바타입니다" [ref=f366e1763]
+                    - generic [ref=f366e1766]:
+                      - generic [ref=f366e1767]:
+                        - link "silenceimpaired 님의 프로필" [ref=f366e1771]:
+                          - /url: https://www.reddit.com/user/silenceimpaired/
+                          - text: silenceimpaired
+                        - generic [ref=f366e1772]: •
+                        - link "4개월 전" [ref=f366e1774]:
+                          - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7s04c7/
+                          - time [ref=f366e1776]: 4개월 전
+                      - generic [ref=f366e1779]:
+                        - img "업적 상위 1% 댓글 작성자의 프로필 배지" [ref=f366e1780]
+                        - text: 상위 1% 댓글 작성자
+                  - paragraph [ref=f366e1786]: I love that prompt processing bar. I wish that existed in KoboldCPP and Text Gen by Oobabooga.
+                - article "segabor 4개월 전 댓글" [ref=f366e1790]:
+                  - generic "segabor 님의 프로필 --- 아바타 segabor 님의 프로필 4개월 전" [ref=f366e1791] [cursor=pointer]:
+                    - link "segabor 님의 프로필 --- 아바타" [ref=f366e1797]:
+                      - /url: https://www.reddit.com/user/segabor/
+                      - img "u/segabor 님의 아바타입니다" [ref=f366e1800]
+                    - generic [ref=f366e1804]:
+                      - link "segabor 님의 프로필" [ref=f366e1808]:
+                        - /url: https://www.reddit.com/user/segabor/
+                        - text: segabor
+                      - generic [ref=f366e1809]: •
+                      - link "4개월 전" [ref=f366e1811]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/oafsuj6/
+                        - time [ref=f366e1813]: 4개월 전
+                  - generic [ref=f366e1816]:
+                    - generic [ref=f366e1819]:
+                      - figure [ref=f366e1820]:
+                        - link "댓글 이미지" [ref=f366e1821] [cursor=pointer]:
+                          - /url: https://preview.redd.it/qwen3-5-35b-a3b-running-on-a-raspberry-pi-5-16gb-and-8gb-v0-magdcqesv1pg1.png?width=1254&format=png&auto=webp&s=39d0bc021d0f29fa5933db872f74caa1308d1726
+                          - img "댓글 이미지" [ref=f366e1822]
+                      - paragraph [ref=f366e1823]: "Executed the same prompt on a Radxa Orion O6N 48 GB SoC board with llama.cpp version: 8206 (5e335ba11). Response was generated at 7.36 t/s."
+                      - paragraph [ref=f366e1824]: "CLI command:"
+                      - paragraph [ref=f366e1825]:
+                        - code [ref=f366e1826]: llama-server \
+                        - code [ref=f366e1827]: "-hf unsloth/Qwen3.5-35B-A3B-GGUF:UD-Q2_K_XL \\"
+                        - code [ref=f366e1828]: "-t 8 \\"
+                        - code [ref=f366e1829]: "--top-k 20 \\"
+                        - code [ref=f366e1830]: "--top-p 0.9 \\"
+                        - code [ref=f366e1831]: "--temperature 1.0 \\"
+                        - code [ref=f366e1832]: "--presence-penalty 1.5 \\"
+                        - code [ref=f366e1833]: "-fa on \\"
+                        - code [ref=f366e1834]: "--host"
+                        - link "0.0.0.0" [ref=f366e1835] [cursor=pointer]:
+                          - /url: http://0.0.0.0
+                          - code [ref=f366e1836]: 0.0.0.0
+                        - code [ref=f366e1837]: "--port 8080"
+                    - img
+                    - 'article "댓글 스레드 수준 1: segabor 4개월 전 답글" [ref=f366e1842]':
+                      - generic "segabor 님의 프로필 --- 아바타 segabor 님의 프로필 4개월 전" [ref=f366e1843] [cursor=pointer]:
+                        - link "segabor 님의 프로필 --- 아바타" [ref=f366e1849]:
+                          - /url: https://www.reddit.com/user/segabor/
+                          - img "u/segabor 님의 아바타입니다" [ref=f366e1852]
+                        - generic [ref=f366e1856]:
+                          - link "segabor 님의 프로필" [ref=f366e1860]:
+                            - /url: https://www.reddit.com/user/segabor/
+                            - text: segabor
+                          - generic [ref=f366e1861]: •
+                          - link "4개월 전" [ref=f366e1863]:
+                            - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/oag32xb/
+                            - time [ref=f366e1865]: 4개월 전
+                      - generic [ref=f366e1868]:
+                        - generic [ref=f366e1871]:
+                          - paragraph [ref=f366e1872]:
+                            - text: Recompiled llama.cpp, performance gained about 1.5x.
+                            - text: Above example now runs at 11.52 t/s !!
+                          - paragraph [ref=f366e1873]:
+                            - text: llama-server --version
+                            - text: "version: 8347 (609ea5002)"
+                        - img
+                        - 'article "댓글 스레드 수준 2: jslominski 4개월 전 답글" [ref=f366e1878]':
+                          - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e1879] [cursor=pointer]':
+                            - link "jslominski 님의 프로필 --- 아바타" [ref=f366e1885]:
+                              - /url: https://www.reddit.com/user/jslominski/
+                              - img [ref=f366e1890]
+                            - generic [ref=f366e1894]:
+                              - generic [ref=f366e1895]:
+                                - link "jslominski 님의 프로필" [ref=f366e1899]:
+                                  - /url: https://www.reddit.com/user/jslominski/
+                                  - text: jslominski
+                                - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e1902]: 원글 작성자
+                                - generic [ref=f366e1903]: •
+                                - link "4개월 전" [ref=f366e1905]:
+                                  - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/obh1fy1/
+                                  - time [ref=f366e1907]: 4개월 전
+                              - 'generic ":Discord: 플레어입니다" [ref=f366e1911]'
+                          - paragraph [ref=f366e1920]: This is awesome result.
+                - article "fimuthorn 3개월 전 댓글" [ref=f366e1924]:
+                  - generic "fimuthorn 님의 프로필 3개월 전 3개월 전 에 수정됨" [ref=f366e1925] [cursor=pointer]:
+                    - img [ref=f366e1927]
+                    - generic [ref=f366e1932]:
+                      - link "fimuthorn 님의 프로필" [ref=f366e1936]:
+                        - /url: https://www.reddit.com/user/fimuthorn/
+                        - text: fimuthorn
+                      - generic [ref=f366e1937]: •
+                      - link "3개월 전" [ref=f366e1939]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/ocpj04a/
+                        - time [ref=f366e1941]: 3개월 전
+                      - generic [ref=f366e1942]: •
+                      - time [ref=f366e1945]: 3개월 전
+                      - text: 에 수정됨
+                - article "VickWildman 4개월 전 댓글" [ref=f366e1949]:
+                  - generic "VickWildman 님의 프로필 --- 아바타 VickWildman 님의 프로필 4개월 전" [ref=f366e1950] [cursor=pointer]:
+                    - link "VickWildman 님의 프로필 --- 아바타" [ref=f366e1956]:
+                      - /url: https://www.reddit.com/user/VickWildman/
+                      - img "u/VickWildman 님의 아바타입니다" [ref=f366e1959]
+                    - generic [ref=f366e1963]:
+                      - link "VickWildman 님의 프로필" [ref=f366e1967]:
+                        - /url: https://www.reddit.com/user/VickWildman/
+                        - text: VickWildman
+                      - generic [ref=f366e1968]: •
+                      - link "4개월 전" [ref=f366e1970]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7q046v/
+                        - time [ref=f366e1972]: 4개월 전
+                  - generic [ref=f366e1975]:
+                    - paragraph [ref=f366e1979]: I should try this model on my phone, it's ought to be faster than 3 t/s given the better cpu (8 Elite), more memory (24 GB) and memory bandwidth (80 Gb/s).
+                    - img
+                    - 'article "댓글 스레드 수준 1: jslominski 4개월 전 답글" [ref=f366e1984]':
+                      - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e1985] [cursor=pointer]':
+                        - link "jslominski 님의 프로필 --- 아바타" [ref=f366e1991]:
+                          - /url: https://www.reddit.com/user/jslominski/
+                          - img [ref=f366e1996]
+                        - generic [ref=f366e2000]:
+                          - generic [ref=f366e2001]:
+                            - link "jslominski 님의 프로필" [ref=f366e2005]:
+                              - /url: https://www.reddit.com/user/jslominski/
+                              - text: jslominski
+                            - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e2008]: 원글 작성자
+                            - generic [ref=f366e2009]: •
+                            - link "4개월 전" [ref=f366e2011]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7q2mxa/
+                              - time [ref=f366e2013]: 4개월 전
+                          - 'generic ":Discord: 플레어입니다" [ref=f366e2017]'
+                      - generic [ref=f366e2022]:
+                        - paragraph [ref=f366e2026]: What phone is that? Right now, I only have access to an iPhone 8 (the 8GB version) and an Android with 12GB and a 2nd-gen Snapdragon. But honestly, I stopped working on local inference on those because I was worried about the battery.
+                        - img
+                        - 'article "댓글 스레드 수준 2: VickWildman 4개월 전 답글" [ref=f366e2031]':
+                          - generic "VickWildman 님의 프로필 --- 아바타 VickWildman 님의 프로필 4개월 전" [ref=f366e2032] [cursor=pointer]:
+                            - link "VickWildman 님의 프로필 --- 아바타" [ref=f366e2038]:
+                              - /url: https://www.reddit.com/user/VickWildman/
+                              - img "u/VickWildman 님의 아바타입니다" [ref=f366e2041]
+                            - generic [ref=f366e2045]:
+                              - link "VickWildman 님의 프로필" [ref=f366e2049]:
+                                - /url: https://www.reddit.com/user/VickWildman/
+                                - text: VickWildman
+                              - generic [ref=f366e2050]: •
+                              - link "4개월 전" [ref=f366e2052]:
+                                - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7q6y4p/
+                                - time [ref=f366e2054]: 4개월 전
+                          - generic [ref=f366e2057]:
+                            - generic [ref=f366e2060]:
+                              - paragraph [ref=f366e2061]: OnePlus 13. With llama.cpp there is a way to use the gpu and npu as well on this chip, although that would only work with a smaller model.
+                              - paragraph [ref=f366e2062]: This phones supports bypass charging, it can be powered without the battery being involved.
+                            - img
+                            - 'article "댓글 스레드 수준 3: SkyFeistyLlama8 4개월 전 답글" [ref=f366e2067]':
+                              - generic "SkyFeistyLlama8 님의 프로필 --- 아바타 SkyFeistyLlama8 님의 프로필 4개월 전 업적 상위 1% 댓글 작성자의 프로필 배지 상위 1% 댓글 작성자" [ref=f366e2068] [cursor=pointer]:
+                                - link "SkyFeistyLlama8 님의 프로필 --- 아바타" [ref=f366e2074]:
+                                  - /url: https://www.reddit.com/user/SkyFeistyLlama8/
+                                  - img "u/SkyFeistyLlama8 님의 아바타입니다" [ref=f366e2077]
+                                - generic [ref=f366e2080]:
+                                  - generic [ref=f366e2081]:
+                                    - link "SkyFeistyLlama8 님의 프로필" [ref=f366e2085]:
+                                      - /url: https://www.reddit.com/user/SkyFeistyLlama8/
+                                      - text: SkyFeistyLlama8
+                                    - generic [ref=f366e2086]: •
+                                    - link "4개월 전" [ref=f366e2088]:
+                                      - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7tg2q4/
+                                      - time [ref=f366e2090]: 4개월 전
+                                  - generic [ref=f366e2093]:
+                                    - img "업적 상위 1% 댓글 작성자의 프로필 배지" [ref=f366e2094]
+                                    - text: 상위 1% 댓글 작성자
+                              - generic [ref=f366e2099]:
+                                - paragraph [ref=f366e2100]: There's preliminary NPU support in llama.cpp for the last few Snapdragon generations but you'll have to build it yourself. I don't know if it works for the 35B-A3B.
+                                - paragraph [ref=f366e2101]: I can get the old 30B-A3B running on Adreno OpenCL GPU on a Snapdragon laptop but the 35B-A3B fails to run.
+                - article "geek_at 4개월 전 댓글" [ref=f366e2105]:
+                  - generic "geek_at 님의 프로필 --- 아바타 geek_at 님의 프로필 4개월 전" [ref=f366e2106] [cursor=pointer]:
+                    - link "geek_at 님의 프로필 --- 아바타" [ref=f366e2112]:
+                      - /url: https://www.reddit.com/user/geek_at/
+                      - img [ref=f366e2117]
+                    - generic [ref=f366e2122]:
+                      - link "geek_at 님의 프로필" [ref=f366e2126]:
+                        - /url: https://www.reddit.com/user/geek_at/
+                        - text: geek_at
+                      - generic [ref=f366e2127]: •
+                      - link "4개월 전" [ref=f366e2129]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qj9un/
+                        - time [ref=f366e2131]: 4개월 전
+                  - generic [ref=f366e2134]:
+                    - paragraph [ref=f366e2138]: How in the world are you running it on a Raspberry Pi with 8 or 16gigs of RAM? When I try the exact model from the video (Q2_K) on my laptop with 32gigs of RAM it fills the ram 30 gigs of ram and then crashes with oom
+                    - img
+                    - generic [ref=f366e2141]:
+                      - 'article "댓글 스레드 수준 1: aguspiza 4개월 전 답글" [ref=f366e2143]':
+                        - generic "aguspiza 님의 프로필 --- 아바타 aguspiza 님의 프로필 4개월 전" [ref=f366e2144] [cursor=pointer]:
+                          - link "aguspiza 님의 프로필 --- 아바타" [ref=f366e2150]:
+                            - /url: https://www.reddit.com/user/aguspiza/
+                            - img "u/aguspiza 님의 아바타입니다" [ref=f366e2153]
+                          - generic [ref=f366e2157]:
+                            - link "aguspiza 님의 프로필" [ref=f366e2161]:
+                              - /url: https://www.reddit.com/user/aguspiza/
+                              - text: aguspiza
+                            - generic [ref=f366e2162]: •
+                            - link "4개월 전" [ref=f366e2164]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qvhh3/
+                              - time [ref=f366e2166]: 4개월 전
+                        - generic [ref=f366e2169]:
+                          - paragraph [ref=f366e2173]: are you using llamacpp as the backend? I can run it (Q2_K) with 16GB... but Q2_K is VERY slow as it needs unpacking in the CPU, Q4_0 (with 32GB) works like a charm though.
+                          - img
+                          - 'article "댓글 스레드 수준 2: jslominski 4개월 전 답글" [ref=f366e2178]':
+                            - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e2179] [cursor=pointer]':
+                              - link "jslominski 님의 프로필 --- 아바타" [ref=f366e2185]:
+                                - /url: https://www.reddit.com/user/jslominski/
+                                - img [ref=f366e2190]
+                              - generic [ref=f366e2194]:
+                                - generic [ref=f366e2195]:
+                                  - link "jslominski 님의 프로필" [ref=f366e2199]:
+                                    - /url: https://www.reddit.com/user/jslominski/
+                                    - text: jslominski
+                                  - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e2202]: 원글 작성자
+                                  - generic [ref=f366e2203]: •
+                                  - link "4개월 전" [ref=f366e2205]:
+                                    - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7reiyr/
+                                    - time [ref=f366e2207]: 4개월 전
+                                - 'generic ":Discord: 플레어입니다" [ref=f366e2211]'
+                            - paragraph [ref=f366e2220]: Yes, I have my own build with KleidiAI optimisations. I’m still working on it. I would advise avoiding cross compilation and building it on the Pi itself, unless you really know what you are doing.
+                      - 'article "댓글 스레드 수준 1: geek_at 4개월 전 답글" [ref=f366e2224]':
+                        - generic "geek_at 님의 프로필 --- 아바타 geek_at 님의 프로필 4개월 전" [ref=f366e2225] [cursor=pointer]:
+                          - link "geek_at 님의 프로필 --- 아바타" [ref=f366e2231]:
+                            - /url: https://www.reddit.com/user/geek_at/
+                            - img [ref=f366e2236]
+                          - generic [ref=f366e2241]:
+                            - link "geek_at 님의 프로필" [ref=f366e2245]:
+                              - /url: https://www.reddit.com/user/geek_at/
+                              - text: geek_at
+                            - generic [ref=f366e2246]: •
+                            - link "4개월 전" [ref=f366e2248]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qmm3h/
+                              - time [ref=f366e2250]: 4개월 전
+                        - generic [ref=f366e2253]:
+                          - paragraph [ref=f366e2257]: nvmnd when I set the context to 2048 it fits in about 30gigs of RAM and get 11.8 t/s. still not sure how you could fit it in 16 though
+                          - img
+                          - 'article "댓글 스레드 수준 2: jslominski 4개월 전 답글" [ref=f366e2262]':
+                            - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e2263] [cursor=pointer]':
+                              - link "jslominski 님의 프로필 --- 아바타" [ref=f366e2269]:
+                                - /url: https://www.reddit.com/user/jslominski/
+                                - img [ref=f366e2274]
+                              - generic [ref=f366e2278]:
+                                - generic [ref=f366e2279]:
+                                  - link "jslominski 님의 프로필" [ref=f366e2283]:
+                                    - /url: https://www.reddit.com/user/jslominski/
+                                    - text: jslominski
+                                  - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e2286]: 원글 작성자
+                                  - generic [ref=f366e2287]: •
+                                  - link "4개월 전" [ref=f366e2289]:
+                                    - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7qxvzy/
+                                    - time [ref=f366e2291]: 4개월 전
+                                - 'generic ":Discord: 플레어입니다" [ref=f366e2295]'
+                            - paragraph [ref=f366e2304]: The demo on the Pi 16GB uses a 16,384 context length. The Pi 8GB one was 8,192.
+                - article "foldl-li 4개월 전 댓글" [ref=f366e2308]:
+                  - 'generic "foldl-li 님의 프로필 --- 아바타 foldl-li 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e2309] [cursor=pointer]':
+                    - link "foldl-li 님의 프로필 --- 아바타" [ref=f366e2315]:
+                      - /url: https://www.reddit.com/user/foldl-li/
+                      - img [ref=f366e2320]
+                    - generic [ref=f366e2324]:
+                      - generic [ref=f366e2325]:
+                        - link "foldl-li 님의 프로필" [ref=f366e2329]:
+                          - /url: https://www.reddit.com/user/foldl-li/
+                          - text: foldl-li
+                        - generic [ref=f366e2330]: •
+                        - link "4개월 전" [ref=f366e2332]:
+                          - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7szjuo/
+                          - time [ref=f366e2334]: 4개월 전
+                      - 'generic ":Discord: 플레어입니다" [ref=f366e2338]'
+                  - generic [ref=f366e2343]:
+                    - paragraph [ref=f366e2347]: I would disable all GUI staff to save RAM.
+                    - img
+                    - 'article "댓글 스레드 수준 1: jslominski 4개월 전 답글" [ref=f366e2352]':
+                      - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e2353] [cursor=pointer]':
+                        - link "jslominski 님의 프로필 --- 아바타" [ref=f366e2359]:
+                          - /url: https://www.reddit.com/user/jslominski/
+                          - img [ref=f366e2364]
+                        - generic [ref=f366e2368]:
+                          - generic [ref=f366e2369]:
+                            - link "jslominski 님의 프로필" [ref=f366e2373]:
+                              - /url: https://www.reddit.com/user/jslominski/
+                              - text: jslominski
+                            - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e2376]: 원글 작성자
+                            - generic [ref=f366e2377]: •
+                            - link "4개월 전" [ref=f366e2379]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7ujn0p/
+                              - time [ref=f366e2381]: 4개월 전
+                          - 'generic ":Discord: 플레어입니다" [ref=f366e2385]'
+                      - paragraph [ref=f366e2394]: This is just a thin server running on Pi, barely taking any memory, gui runs on the client's browser.
+                - article "overflow74 4개월 전 댓글" [ref=f366e2398]:
+                  - generic "overflow74 님의 프로필 --- 아바타 overflow74 님의 프로필 4개월 전" [ref=f366e2399] [cursor=pointer]:
+                    - link "overflow74 님의 프로필 --- 아바타" [ref=f366e2405]:
+                      - /url: https://www.reddit.com/user/overflow74/
+                      - img [ref=f366e2410]
+                    - generic [ref=f366e2415]:
+                      - link "overflow74 님의 프로필" [ref=f366e2419]:
+                        - /url: https://www.reddit.com/user/overflow74/
+                        - text: overflow74
+                      - generic [ref=f366e2420]: •
+                      - link "4개월 전" [ref=f366e2422]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7xgws6/
+                        - time [ref=f366e2424]: 4개월 전
+                  - paragraph [ref=f366e2431]: did anyone try it with the ai hat yet?
+                - article "Vaddieg 4개월 전 댓글" [ref=f366e2435]:
+                  - 'generic "Vaddieg 님의 프로필 --- 아바타 Vaddieg 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e2436] [cursor=pointer]':
+                    - link "Vaddieg 님의 프로필 --- 아바타" [ref=f366e2442]:
+                      - /url: https://www.reddit.com/user/Vaddieg/
+                      - img "u/Vaddieg 님의 아바타입니다" [ref=f366e2445]
+                    - generic [ref=f366e2448]:
+                      - generic [ref=f366e2449]:
+                        - link "Vaddieg 님의 프로필" [ref=f366e2453]:
+                          - /url: https://www.reddit.com/user/Vaddieg/
+                          - text: Vaddieg
+                        - generic [ref=f366e2454]: •
+                        - link "4개월 전" [ref=f366e2456]:
+                          - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7q0bcp/
+                          - time [ref=f366e2458]: 4개월 전
+                      - 'generic ":Discord: 플레어입니다" [ref=f366e2462]'
+                  - generic [ref=f366e2467]:
+                    - paragraph [ref=f366e2471]: Cool experiment, but why? 1.5-3t/s is freaking slow. A used m1/m2 $350 mac mini 16GB will give you 5-10x token generation + full context at fraction of the electricity cost both in active and idle states. It will also free up Raspberry resources for hosting OpenClaw (or similar agent)
+                    - img
+                    - generic [ref=f366e2474]:
+                      - 'article "댓글 스레드 수준 1: the_renaissance_jack 4개월 전 답글" [ref=f366e2476]':
+                        - generic "the_renaissance_jack 님의 프로필 --- 아바타 the_renaissance_jack 님의 프로필 4개월 전" [ref=f366e2477] [cursor=pointer]:
+                          - link "the_renaissance_jack 님의 프로필 --- 아바타" [ref=f366e2483]:
+                            - /url: https://www.reddit.com/user/the_renaissance_jack/
+                            - img [ref=f366e2488]
+                          - generic [ref=f366e2493]:
+                            - link "the_renaissance_jack 님의 프로필" [ref=f366e2497]:
+                              - /url: https://www.reddit.com/user/the_renaissance_jack/
+                              - text: the_renaissance_jack
+                            - generic [ref=f366e2498]: •
+                            - link "4개월 전" [ref=f366e2500]:
+                              - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7q8x6a/
+                              - time [ref=f366e2502]: 4개월 전
+                        - paragraph [ref=f366e2509]: you said it yourself, "experiment". You do things to learn, optimize, and grow, even if you know there's a better thing around the corner.
+                      - 'article "댓글 스레드 수준 1: jslominski 4개월 전 답글" [ref=f366e2513]':
+                        - 'generic "jslominski 님의 프로필 --- 아바타 jslominski 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e2514] [cursor=pointer]':
+                          - link "jslominski 님의 프로필 --- 아바타" [ref=f366e2520]:
+                            - /url: https://www.reddit.com/user/jslominski/
+                            - img [ref=f366e2525]
+                          - generic [ref=f366e2529]:
+                            - generic [ref=f366e2530]:
+                              - link "jslominski 님의 프로필" [ref=f366e2534]:
+                                - /url: https://www.reddit.com/user/jslominski/
+                                - text: jslominski
+                              - generic "원글 작성자 댓글로 구별 표시된 댓글" [ref=f366e2537]: 원글 작성자
+                              - generic [ref=f366e2538]: •
+                              - link "4개월 전" [ref=f366e2540]:
+                                - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7q1dt5/
+                                - time [ref=f366e2542]: 4개월 전
+                            - 'generic ":Discord: 플레어입니다" [ref=f366e2546]'
+                        - generic [ref=f366e2551]:
+                          - paragraph [ref=f366e2555]: "Very simple: agentic work on the Pi as a “Device.” I don’t care if it’s slow if it has to, for example, make some decision at night that might take an hour. Or the device can analyse a security camera frame before raising the alarm, etc. It’s also around 20 times smaller than a Mini and draws a fraction of its power at peak."
+                          - img
+                          - 'article "댓글 스레드 수준 2: Vaddieg 4개월 전 답글" [ref=f366e2560]':
+                            - 'generic "Vaddieg 님의 프로필 --- 아바타 Vaddieg 님의 프로필 4개월 전 :Discord: 플레어입니다" [ref=f366e2561] [cursor=pointer]':
+                              - link "Vaddieg 님의 프로필 --- 아바타" [ref=f366e2567]:
+                                - /url: https://www.reddit.com/user/Vaddieg/
+                                - img "u/Vaddieg 님의 아바타입니다" [ref=f366e2570]
+                              - generic [ref=f366e2573]:
+                                - generic [ref=f366e2574]:
+                                  - link "Vaddieg 님의 프로필" [ref=f366e2578]:
+                                    - /url: https://www.reddit.com/user/Vaddieg/
+                                    - text: Vaddieg
+                                  - generic [ref=f366e2579]: •
+                                  - link "4개월 전" [ref=f366e2581]:
+                                    - /url: https://www.reddit.com/r/LocalLLaMA/comments/1rg87bj/comment/o7q6oub/
+                                    - time [ref=f366e2583]: 4개월 전
+                                - 'generic ":Discord: 플레어입니다" [ref=f366e2587]'
+                            - paragraph [ref=f366e2596]: m1 GPU peaks at ~15W AFAIK, but I got your point about having everything on a tiny device. My pi 3B can't even run open claw. Therefore I vibecode my arduino experiments with zeroclaw using mac as 24/7 LLM backend
+            - generic [ref=f366e2599]:
+              - generic [ref=f366e2602]:
+                - generic:
+                  - generic [ref=f366e2603]:
+                    - generic [ref=f366e2605]:
+                      - heading "커뮤니티 운영에 참여해주세요" [level=2] [ref=f366e2606]
+                      - paragraph [ref=f366e2607]: 모더레이터 지원하기
+                    - generic [ref=f366e2608]:
+                      - button "닫기" [ref=f366e2609] [cursor=pointer]:
+                        - generic [ref=f366e2611]: 닫기
+                      - link "적용" [ref=f366e2612] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/application/
+                        - generic [ref=f366e2614]: 적용
+                  - complementary "커뮤니티 정보" [ref=f366e2615]:
+                    - generic [ref=f366e2616]:
+                      - generic [ref=f366e2618]:
+                        - heading "커뮤니티 정보 섹션" [level=1] [ref=f366e2619]
+                        - generic [ref=f366e2620]:
+                          - generic [ref=f366e2621]:
+                            - link "r/LocalLLaMA" [ref=f366e2622] [cursor=pointer]:
+                              - /url: /r/LocalLLaMA/
+                              - generic [ref=f366e2623]: r/LocalLLaMA
+                            - button "커뮤니티 상태는 https://x.com/localllamasub입니다." [ref=f366e2626] [cursor=pointer]:
+                              - img "Llama" [ref=f366e2627]
+                          - button "가입" [ref=f366e2631] [cursor=pointer]
+                        - generic [ref=f366e2632]:
+                          - generic [ref=f366e2633]: LocalLlama
+                          - generic [ref=f366e2634]: Subreddit to discuss locally hostable AI.
+                          - generic [ref=f366e2635]:
+                            - generic [ref=f366e2637]:
+                              - img [ref=f366e2638]
+                              - text: "생성일: 2023년 3월 10일"
+                            - generic [ref=f366e2641]:
+                              - img [ref=f366e2642]
+                              - text: 공개
+                          - button "커뮤니티 가이드" [ref=f366e2645] [cursor=pointer]:
+                            - generic [ref=f366e2646]:
+                              - img [ref=f366e2648]
+                              - generic [ref=f366e2651]: 커뮤니티 가이드
+                        - generic [ref=f366e2652]:
+                          - generic [ref=f366e2653]:
+                            - strong [ref=f366e2655]:
+                              - generic: 92만
+                            - generic [ref=f366e2656]: Llamas
+                          - generic [ref=f366e2657]:
+                            - strong [ref=f366e2659]:
+                              - generic: 1.9만
+                            - generic [ref=f366e2660]: 주간 기여 수
+                      - separator [ref=f366e2661]
+                      - generic [ref=f366e2662]:
+                        - heading "커뮤니티 북마크" [level=2] [ref=f366e2664]:
+                          - generic [ref=f366e2665]: 커뮤니티 북마크
+                        - generic [ref=f366e2666]:
+                          - link "위키" [ref=f366e2668] [cursor=pointer]:
+                            - /url: /r/LocalLLaMA/wiki/index/
+                            - generic [ref=f366e2671]: 위키
+                          - link "Best LLMs Megathread" [ref=f366e2673] [cursor=pointer]:
+                            - /url: https://www.reddit.com/r/LocalLLaMA/comments/1sknx6n/best_local_llms_apr_2026/
+                            - generic [ref=f366e2676]: Best LLMs Megathread
+                          - link "Best VLMs Megathread" [ref=f366e2678] [cursor=pointer]:
+                            - /url: https://www.reddit.com/r/LocalLLaMA/comments/1p5retd/best_local_vlms_november_2025/
+                            - generic [ref=f366e2681]: Best VLMs Megathread
+                          - link "Best TTS/STT Models" [ref=f366e2683] [cursor=pointer]:
+                            - /url: https://www.reddit.com/r/LocalLLaMA/comments/1r7bsfd/best_audio_models_feb_2026/
+                            - generic [ref=f366e2686]: Best TTS/STT Models
+                      - separator [ref=f366e2687]
+                      - generic [ref=f366e2688]:
+                        - heading "r/LocalLLaMA 이용 수칙" [level=2] [ref=f366e2690]:
+                          - generic [ref=f366e2691]: r/LocalLLaMA 이용 수칙
+                        - generic [ref=f366e2692]:
+                          - group [ref=f366e2694]:
+                            - generic "1 Please search before asking" [ref=f366e2695] [cursor=pointer]:
+                              - generic [ref=f366e2697]:
+                                - generic [ref=f366e2698]:
+                                  - generic [ref=f366e2700]: "1"
+                                  - heading "Please search before asking" [level=2] [ref=f366e2704]
+                                - img [ref=f366e2707]
+                          - group [ref=f366e2710]:
+                            - generic "2 Off-Topic Posts" [ref=f366e2711] [cursor=pointer]:
+                              - generic [ref=f366e2713]:
+                                - generic [ref=f366e2714]:
+                                  - generic [ref=f366e2716]: "2"
+                                  - heading "Off-Topic Posts" [level=2] [ref=f366e2720]
+                                - img [ref=f366e2723]
+                          - group [ref=f366e2726]:
+                            - generic "3 Low Effort Posts" [ref=f366e2727] [cursor=pointer]:
+                              - generic [ref=f366e2729]:
+                                - generic [ref=f366e2730]:
+                                  - generic [ref=f366e2732]: "3"
+                                  - heading "Low Effort Posts" [level=2] [ref=f366e2736]
+                                - img [ref=f366e2739]
+                          - group [ref=f366e2742]:
+                            - generic "4 Limit Self-Promotion" [ref=f366e2743] [cursor=pointer]:
+                              - generic [ref=f366e2745]:
+                                - generic [ref=f366e2746]:
+                                  - generic [ref=f366e2748]: "4"
+                                  - heading "Limit Self-Promotion" [level=2] [ref=f366e2752]
+                                - img [ref=f366e2755]
+                          - group [ref=f366e2758]:
+                            - generic "5 Follow Reddit's Content Policy" [ref=f366e2759] [cursor=pointer]:
+                              - generic [ref=f366e2761]:
+                                - generic [ref=f366e2762]:
+                                  - generic [ref=f366e2764]: "5"
+                                  - heading "Follow Reddit's Content Policy" [level=2] [ref=f366e2768]
+                                - img [ref=f366e2771]
+                      - separator [ref=f366e2773]
+                      - generic [ref=f366e2774]:
+                        - heading "Socials" [level=2] [ref=f366e2776]:
+                          - generic [ref=f366e2777]: Socials
+                        - link [ref=f366e2778] [cursor=pointer]:
+                          - /url: https://x.com/localllamasub
+                      - separator [ref=f366e2779]
+                      - generic [ref=f366e2780]:
+                        - heading "AMA" [level=2] [ref=f366e2782]:
+                          - generic [ref=f366e2783]: AMA
+                        - link [ref=f366e2784] [cursor=pointer]:
+                          - /url: https://discord.gg/4R7xS5hMdN
+                      - separator [ref=f366e2785]
+                      - generic [ref=f366e2786]:
+                        - heading "모더레이터" [level=2] [ref=f366e2788]:
+                          - generic [ref=f366e2789]: 모더레이터
+                        - link "모더레이터에게 메시지 보내기" [ref=f366e2791] [cursor=pointer]:
+                          - /url: https://www.reddit.com/message/compose?to=r/LocalLLaMA
+                          - generic [ref=f366e2792]:
+                            - img [ref=f366e2794]
+                            - generic [ref=f366e2796]: 모더레이터에게 메시지 보내기
+                        - generic [ref=f366e2798]:
+                          - img "u/HOLUPREDICTIONS 님의 아바타입니다" [ref=f366e2803]
+                          - generic [ref=f366e2804]:
+                            - generic [ref=f366e2806]:
+                              - link "u/HOLUPREDICTIONS" [ref=f366e2807] [cursor=pointer]:
+                                - /url: /user/HOLUPREDICTIONS/
+                                - generic [ref=f366e2808]: u/HOLUPREDICTIONS
+                              - 'generic ":X: Sorcerer Supreme 플레어입니다" [ref=f366e2810]':
+                                - generic [ref=f366e2811]: Sorcerer Supreme
+                            - generic [ref=f366e2815]: Yo
+                        - generic [ref=f366e2817]:
+                          - img "u/AskGrok 님의 아바타입니다" [ref=f366e2822]
+                          - generic [ref=f366e2823]:
+                            - link "u/AskGrok" [ref=f366e2826] [cursor=pointer]:
+                              - /url: /user/AskGrok/
+                              - generic [ref=f366e2827]: u/AskGrok
+                            - generic [ref=f366e2829]: Grok
+                        - generic [ref=f366e2831]:
+                          - img [ref=f366e2838]
+                          - link "u/ArcaneThoughts" [ref=f366e2843] [cursor=pointer]:
+                            - /url: /user/ArcaneThoughts/
+                            - generic [ref=f366e2844]: u/ArcaneThoughts
+                        - generic [ref=f366e2846]:
+                          - img "u/Lissanro 님의 아바타입니다" [ref=f366e2851]
+                          - link "u/Lissanro" [ref=f366e2855] [cursor=pointer]:
+                            - /url: /user/Lissanro/
+                            - generic [ref=f366e2856]: u/Lissanro
+                        - generic [ref=f366e2858]:
+                          - generic [ref=f366e2862]:
+                            - img [ref=f366e2864]
+                            - img [ref=f366e2868]
+                            - img [ref=f366e2871]
+                          - link "u/townofsalemfangay" [ref=f366e2876] [cursor=pointer]:
+                            - /url: /user/townofsalemfangay/
+                            - generic [ref=f366e2877]: u/townofsalemfangay
+                        - generic [ref=f366e2879]:
+                          - img "u/XMasterrrr 님의 아바타입니다" [ref=f366e2884]
+                          - generic [ref=f366e2885]:
+                            - generic [ref=f366e2887]:
+                              - link "u/XMasterrrr" [ref=f366e2888] [cursor=pointer]:
+                                - /url: /user/XMasterrrr/
+                                - generic [ref=f366e2889]: u/XMasterrrr
+                              - generic "LocalLLaMA Home Server Final Boss 😎 플레어입니다" [ref=f366e2891]: LocalLLaMA Home Server Final Boss 😎
+                            - generic [ref=f366e2893]: "@TheAhmadOsman"
+                        - generic [ref=f366e2895]:
+                          - img [ref=f366e2902]
+                          - generic [ref=f366e2906]:
+                            - link "u/rm-rf-rm" [ref=f366e2907] [cursor=pointer]:
+                              - /url: /user/rm-rf-rm/
+                              - generic [ref=f366e2908]: u/rm-rf-rm
+                            - 'generic ":Discord: 플레어입니다" [ref=f366e2910]'
+                        - generic [ref=f366e2915]:
+                          - img "u/WithoutReason1729 님의 아바타입니다" [ref=f366e2920]
+                          - link "u/WithoutReason1729" [ref=f366e2924] [cursor=pointer]:
+                            - /url: /user/WithoutReason1729/
+                            - generic [ref=f366e2925]: u/WithoutReason1729
+                        - generic [ref=f366e2927]:
+                          - generic [ref=f366e2931]:
+                            - img [ref=f366e2933]
+                            - img [ref=f366e2937]
+                            - img [ref=f366e2940]
+                          - generic [ref=f366e2944]:
+                            - link "u/No_Afternoon_4260" [ref=f366e2945] [cursor=pointer]:
+                              - /url: /user/No_Afternoon_4260/
+                              - generic [ref=f366e2946]: u/No_Afternoon_4260
+                            - generic "llama.cpp 플레어입니다" [ref=f366e2948]: llama.cpp
+                        - generic [ref=f366e2950]:
+                          - img "u/ttkciar 님의 아바타입니다" [ref=f366e2955]
+                          - generic [ref=f366e2958]:
+                            - link "u/ttkciar" [ref=f366e2959] [cursor=pointer]:
+                              - /url: /user/ttkciar/
+                              - generic [ref=f366e2960]: u/ttkciar
+                            - generic "llama.cpp 플레어입니다" [ref=f366e2962]: llama.cpp
+                        - link "모더레이터 모두 보기" [ref=f366e2963] [cursor=pointer]:
+                          - /url: /mod/LocalLLaMA/moderators/
+                          - generic [ref=f366e2965]: 모더레이터 모두 보기
+                      - separator [ref=f366e2966]
+                      - generic [ref=f366e2967]:
+                        - heading "설치된 앱" [level=2] [ref=f366e2969]:
+                          - generic [ref=f366e2970]: 설치된 앱
+                        - link "Admin Tattler" [ref=f366e2971] [cursor=pointer]:
+                          - /url: https://developers.reddit.com/apps/admin-tattler
+                          - generic [ref=f366e2974]: Admin Tattler
+                          - img [ref=f366e2977]
+                        - link "Bot Bouncer" [ref=f366e2979] [cursor=pointer]:
+                          - /url: https://developers.reddit.com/apps/bot-bouncer
+                          - generic [ref=f366e2982]: Bot Bouncer
+                          - img [ref=f366e2985]
+              - list [ref=f366e2988]:
+                - listitem [ref=f366e2989]:
+                  - link "Reddit 콘텐츠 규정" [ref=f366e2991] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                - listitem [ref=f366e2992]:
+                  - link "개인정보 처리방침" [ref=f366e2994] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                - listitem [ref=f366e2995]:
+                  - link "이용 약관" [ref=f366e2997] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                - listitem [ref=f366e2998]:
+                  - link "접근성" [ref=f366e3000] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                - listitem [ref=f366e3001]:
+                  - link "Reddit, Inc. © 2026. All rights reserved." [ref=f366e3002] [cursor=pointer]:
+                    - /url: https://redditinc.com
+        - generic [ref=f366e3004]:
+          - button "탐색 메뉴 접기" [ref=f366e3007] [cursor=pointer]:
+            - img [ref=f366e3010]
+            - generic [ref=f366e3012]:
+              - generic: 탐색 메뉴 접기
+          - navigation "기본" [ref=f366e3017]:
+            - generic [ref=f366e3019]:
+              - link "홈" [ref=f366e3021] [cursor=pointer]:
+                - /url: https://www.reddit.com/?feed=home
+                - generic [ref=f366e3022]:
+                  - img [ref=f366e3024]
+                  - generic [ref=f366e3027]: 홈
+              - link "인기" [ref=f366e3029] [cursor=pointer]:
+                - /url: https://www.reddit.com/r/popular/
+                - generic [ref=f366e3030]:
+                  - img [ref=f366e3032]
+                  - generic [ref=f366e3035]: 인기
+              - link "뉴스" [ref=f366e3036] [cursor=pointer]:
+                - /url: https://www.reddit.com/news/
+                - generic [ref=f366e3037]:
+                  - img [ref=f366e3039]
+                  - generic [ref=f366e3043]: 뉴스
+              - link "둘러보기" [ref=f366e3045] [cursor=pointer]:
+                - /url: https://www.reddit.com/explore/
+                - generic [ref=f366e3046]:
+                  - img [ref=f366e3048]
+                  - generic [ref=f366e3051]: 둘러보기
+              - button "커뮤니티 만들기" [ref=f366e3052] [cursor=pointer]:
+                - generic [ref=f366e3053]:
+                  - img [ref=f366e3055]
+                  - generic [ref=f366e3058]: 커뮤니티 만들기
+            - separator [ref=f366e3059]
+            - group [ref=f366e3063]:
+              - generic "REDDIT 게임" [ref=f366e3064] [cursor=pointer]:
+                - generic [ref=f366e3065]:
+                  - generic [ref=f366e3070]:
+                    - generic: REDDIT 게임
+                  - img [ref=f366e3073]
+              - generic [ref=f366e3076]:
+                - link "추천 게임" [ref=f366e3080] [cursor=pointer]:
+                  - /url: https://www.reddit.com/r/ColorPuzzleGame/comments/1ulxfmr?entry_point=games_drawer_featured_game
+                  - generic [ref=f366e3082]:
+                    - generic [ref=f366e3086]:
+                      - heading "Color Puzzle" [level=3] [ref=f366e3087]
+                      - paragraph [ref=f366e3088]: Stack the colors to win!
+                      - paragraph [ref=f366e3089]:
+                        - text: 월간 플레이어
+                        - generic [ref=f366e3090]: 78만
+                        - text: 명
+                    - generic [ref=f366e3092]:
+                      - generic: 신규
+                - generic [ref=f366e3094]:
+                  - link "Kaboom" [ref=f366e3096] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/kaboom_game/comments/1ry7zkq?entry_point=games_drawer_personalized_game
+                    - generic [ref=f366e3097]:
+                      - img [ref=f366e3102]
+                      - generic [ref=f366e3106]: Kaboom
+                  - 'link "Path of Baa: Flocklands" [ref=f366e3108] [cursor=pointer]':
+                    - /url: https://www.reddit.com/r/PathOfBaa/comments/1um4kia?entry_point=games_drawer_personalized_game
+                    - generic [ref=f366e3109]:
+                      - img [ref=f366e3114]
+                      - generic [ref=f366e3118]: "Path of Baa: Flocklands"
+                  - link "Spell Royale" [ref=f366e3120] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/SpellRoyale/comments/1tcwbwa?entry_point=games_drawer_personalized_game
+                    - generic [ref=f366e3121]:
+                      - img [ref=f366e3126]
+                      - generic [ref=f366e3130]: Spell Royale
+                - link "더 둘러보기" [ref=f366e3132] [cursor=pointer]:
+                  - /url: /r/GamesOnReddit
+                  - generic [ref=f366e3133]:
+                    - img [ref=f366e3135]
+                    - generic [ref=f366e3139]: 더 둘러보기
+            - separator [ref=f366e3140]
+            - group [ref=f366e3142]:
+              - generic "REDDIT PRO" [ref=f366e3143] [cursor=pointer]:
+                - generic [ref=f366e3144]:
+                  - generic [ref=f366e3147]: REDDIT PRO
+                  - img [ref=f366e3150]
+              - generic [ref=f366e3153]:
+                - link "대시보드" [ref=f366e3155] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/dashboard/
+                  - generic [ref=f366e3156]:
+                    - img [ref=f366e3158]
+                    - generic [ref=f366e3162]: 대시보드
+                - link "성과" [ref=f366e3164] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/performance/
+                  - generic [ref=f366e3165]:
+                    - img [ref=f366e3167]
+                    - generic [ref=f366e3171]: 성과
+                - link "트렌드" [ref=f366e3173] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/trends/
+                  - generic [ref=f366e3174]:
+                    - img [ref=f366e3176]
+                    - generic [ref=f366e3180]: 트렌드
+                - link "링크 신규" [ref=f366e3182] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/links/
+                  - generic [ref=f366e3183]:
+                    - img [ref=f366e3185]
+                    - generic [ref=f366e3190]:
+                      - text: 링크
+                      - generic [ref=f366e3191]: 신규
+            - separator [ref=f366e3192]
+            - group [ref=f366e3194]:
+              - generic "CUSTOM FEEDS" [ref=f366e3195] [cursor=pointer]:
+                - generic [ref=f366e3197]:
+                  - generic [ref=f366e3200]: CUSTOM FEEDS
+                  - img [ref=f366e3203]
+              - button "맞춤 피드 만들기" [ref=f366e3209] [cursor=pointer]:
+                - generic [ref=f366e3210]:
+                  - img [ref=f366e3212]
+                  - generic [ref=f366e3215]: 맞춤 피드 만들기
+            - separator [ref=f366e3216]
+            - group [ref=f366e3219]:
+              - generic "최근 방문" [ref=f366e3220] [cursor=pointer]:
+                - generic [ref=f366e3221]:
+                  - generic [ref=f366e3224]: 최근 방문
+                  - img [ref=f366e3227]
+              - generic [ref=f366e3230]:
+                - link "r/nondestructivetesting" [ref=f366e3231] [cursor=pointer]:
+                  - /url: /r/nondestructivetesting/
+                  - generic [ref=f366e3232]:
+                    - img [ref=f366e3237]
+                    - generic [ref=f366e3240]: r/nondestructivetesting
+                - link "r/PriorAuthorization" [ref=f366e3241] [cursor=pointer]:
+                  - /url: /r/PriorAuthorization/
+                  - generic [ref=f366e3242]:
+                    - img [ref=f366e3247]
+                    - generic [ref=f366e3250]: r/PriorAuthorization
+            - group [ref=f366e3252]:
+              - generic "커뮤니티" [ref=f366e3253] [cursor=pointer]:
+                - generic [ref=f366e3255]:
+                  - generic [ref=f366e3258]: 커뮤니티
+                  - img [ref=f366e3261]
+              - link "커뮤니티 관리" [ref=f366e3265] [cursor=pointer]:
+                - /url: /user/Lower-Annual-9429/communities
+                - generic [ref=f366e3266]:
+                  - img [ref=f366e3268]
+                  - generic [ref=f366e3271]: 커뮤니티 관리
+            - separator [ref=f366e3272]
+            - navigation "Reddit 리소스" [ref=f366e3273]:
+              - group [ref=f366e3275]:
+                - generic "리소스" [ref=f366e3276] [cursor=pointer]:
+                  - generic [ref=f366e3278]:
+                    - generic [ref=f366e3281]: 리소스
+                    - img [ref=f366e3284]
+                - generic [ref=f366e3287]:
+                  - link "Reddit 소개" [ref=f366e3289] [cursor=pointer]:
+                    - /url: https://www.redditinc.com
+                    - generic [ref=f366e3290]:
+                      - img [ref=f366e3292]
+                      - generic [ref=f366e3296]: Reddit 소개
+                  - link "광고" [ref=f366e3298] [cursor=pointer]:
+                    - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=left_nav_cta
+                    - generic [ref=f366e3299]:
+                      - img [ref=f366e3301]
+                      - generic [ref=f366e3305]: 광고
+                  - link "개발자 플랫폼" [ref=f366e3307] [cursor=pointer]:
+                    - /url: https://developers.reddit.com/?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=f366e3308]:
+                      - img [ref=f366e3310]
+                      - generic [ref=f366e3314]: 개발자 플랫폼
+                  - link "Reddit Pro 베타" [ref=f366e3316] [cursor=pointer]:
+                    - /url: /reddit-pro?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=f366e3317]:
+                      - img [ref=f366e3319]
+                      - generic [ref=f366e3323]:
+                        - generic [ref=f366e3324]: Reddit Pro
+                        - generic [ref=f366e3325]: 베타
+                  - link "도움말" [ref=f366e3327] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc?utm_source=reddit&utm_medium=footer&utm_campaign=evergreen
+                    - generic [ref=f366e3328]:
+                      - img [ref=f366e3330]
+                      - generic [ref=f366e3334]: 도움말
+                  - link "블로그" [ref=f366e3336] [cursor=pointer]:
+                    - /url: https://redditblog.com/
+                    - generic [ref=f366e3337]:
+                      - img [ref=f366e3339]
+                      - generic [ref=f366e3343]: 블로그
+                  - link "채용" [ref=f366e3345] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/careers
+                    - generic [ref=f366e3346]:
+                      - img [ref=f366e3348]
+                      - generic [ref=f366e3352]: 채용
+                  - link "보도 자료" [ref=f366e3354] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/press
+                    - generic [ref=f366e3355]:
+                      - img [ref=f366e3357]
+                      - generic [ref=f366e3361]: 보도 자료
+                  - separator [ref=f366e3362]
+                  - link "Reddit 베스트 콘텐츠" [ref=f366e3364] [cursor=pointer]:
+                    - /url: https://www.reddit.com/posts/2026/global/
+                    - generic [ref=f366e3365]:
+                      - img [ref=f366e3367]
+                      - generic [ref=f366e3372]: Reddit 베스트 콘텐츠
+                  - separator [ref=f366e3373]
+                  - link "Reddit 콘텐츠 규정" [ref=f366e3375] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                    - generic [ref=f366e3376]:
+                      - img [ref=f366e3378]
+                      - generic [ref=f366e3382]: Reddit 콘텐츠 규정
+                  - link "개인정보 처리방침" [ref=f366e3384] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                    - generic [ref=f366e3385]:
+                      - img [ref=f366e3387]
+                      - generic [ref=f366e3391]: 개인정보 처리방침
+                  - link "이용 약관" [ref=f366e3393] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                    - generic [ref=f366e3394]:
+                      - img [ref=f366e3396]
+                      - generic [ref=f366e3400]: 이용 약관
+                  - link "접근성" [ref=f366e3402] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                    - generic [ref=f366e3403]:
+                      - img [ref=f366e3405]
+                      - generic [ref=f366e3410]: 접근성
+            - link "Reddit, Inc. © 2026. All rights reserved." [ref=f366e3412] [cursor=pointer]:
+              - /url: https://redditinc.com

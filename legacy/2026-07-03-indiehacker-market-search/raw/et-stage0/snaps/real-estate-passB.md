@@ -1,0 +1,669 @@
+- generic [active] [ref=f212e1]:
+  - generic [ref=f212e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f212e4]
+    - generic [ref=f212e5]:
+      - main [ref=f212e6]:
+        - generic [ref=f212e8]:
+          - generic [ref=f212e10]:
+            - generic [ref=f212e11]:
+              - link "Go to Semrush home" [ref=f212e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f212e13]
+              - navigation [ref=f212e15]:
+                - link "My apps" [ref=f212e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f212e18]: My apps
+                - link "Store" [ref=f212e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f212e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f212e22]:
+              - link "Exploding Topics" [ref=f212e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f212e25]: Exploding Topics
+            - generic [ref=f212e26]:
+              - link "User manual" [ref=f212e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f212e28]:
+                  - img
+                  - generic [ref=f212e29]: User manual
+              - button "Send feedback" [ref=f212e30] [cursor=pointer]:
+                - generic [ref=f212e31]:
+                  - img
+                  - generic [ref=f212e32]: Send feedback
+              - button "Open the app settings menu" [ref=f212e33] [cursor=pointer]:
+                - img [ref=f212e35]
+          - iframe [ref=f212e38]:
+            - generic [ref=f213e81]:
+              - generic [ref=f213e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f213e83]:
+                  - link [ref=f213e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f213e85]
+                  - link "Dashboard" [ref=f213e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f213e105]
+                    - generic [ref=f213e109]: Dashboard
+                  - link "Trend Tracking" [ref=f213e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f213e112]
+                    - generic [ref=f213e120]: Trend Tracking
+                  - link "Trends Database" [ref=f213e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f213e123]
+                    - generic [ref=f213e128]: Trends Database
+                    - img [ref=f213e129]
+                  - link "TikTok Insights BETA" [ref=f213e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f213e133]
+                    - generic [ref=f213e137]: TikTok Insights
+                    - generic [ref=f213e138]: BETA
+                  - link "Trend Analysis" [ref=f213e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f213e141]
+                    - generic [ref=f213e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f213e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f213e148]
+                    - generic [ref=f213e151]: Trending Startups
+                  - link "Trending Products" [ref=f213e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f213e154]
+                    - generic [ref=f213e161]: Trending Products
+                  - link "Meta Trends" [ref=f213e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f213e164]
+                    - generic [ref=f213e168]: Meta Trends
+                  - link "Reports Library" [ref=f213e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f213e171]
+                    - generic [ref=f213e178]: Reports Library
+                  - link "API Access" [ref=f213e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f213e181]
+                    - generic [ref=f213e185]: API Access
+              - generic [ref=f213e186]:
+                - generic [ref=f213e187]:
+                  - link "Database" [ref=f213e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f213e189]: /
+                  - generic [ref=f213e190]: Real Estate
+                - generic [ref=f213e191]:
+                  - generic [ref=f213e192]: Real Estate Topics
+                  - button "Export Trend Data to CSV" [ref=f213e194] [cursor=pointer]:
+                    - img [ref=f213e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f213e199]:
+                  - generic [ref=f213e200]:
+                    - generic [ref=f213e201]: Sort By
+                    - generic [ref=f213e206] [cursor=pointer]:
+                      - generic [ref=f213e207]: Lowest Volume
+                      - img [ref=f213e208]
+                  - generic [ref=f213e210]:
+                    - generic [ref=f213e211]: Timeframe
+                    - generic [ref=f213e216] [cursor=pointer]:
+                      - generic [ref=f213e217]: 5 years
+                      - img [ref=f213e218]
+                  - generic [ref=f213e220]:
+                    - generic [ref=f213e221]: Growth
+                    - generic [ref=f213e226] [cursor=pointer]:
+                      - generic [ref=f213e227]: regular
+                      - img [ref=f213e228]
+                  - generic [ref=f213e230]:
+                    - generic [ref=f213e231]: Type
+                    - generic [ref=f213e236] [cursor=pointer]:
+                      - generic [ref=f213e237]: non-brands
+                      - img [ref=f213e238]
+                  - generic [ref=f213e240]:
+                    - generic [ref=f213e241]: Volatility
+                    - generic [ref=f213e246] [cursor=pointer]:
+                      - generic [ref=f213e247]: Volatile + Stable
+                      - img [ref=f213e248]
+                - generic [ref=f213e251]:
+                  - link "Construction colombia 0-100 Volume +2200% Growth The construction industry in Colombia in 2023 is valued at $55.1 billion. It is expected to grow at an average annual growth rate (AAGR) of more than 5% during the period from 2025 to 2028, driven primarily by investments in transport and energy projects. This sector benefits investors, construction companies, and the Colombian economy by enhancing infrastructure and energy capabilities. Track Topic" [ref=f213e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-colombia
+                    - link "Construction colombia 0-100 Volume +2200% Growth The construction industry in Colombia in 2023 is valued at $55.1 billion. It is expected to grow at an average annual growth rate (AAGR) of more than 5% during the period from 2025 to 2028, driven primarily by investments in transport and energy projects. This sector benefits investors, construction companies, and the Colombian economy by enhancing infrastructure and energy capabilities. Track Topic" [ref=f213e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-colombia
+                      - generic [ref=f213e255]:
+                        - generic [ref=f213e256]:
+                          - generic [ref=f213e258]: Construction colombia
+                          - generic [ref=f213e261]:
+                            - generic [ref=f213e262]:
+                              - generic [ref=f213e263]: 0-100
+                              - generic [ref=f213e264]: Volume
+                            - generic [ref=f213e265]:
+                              - generic [ref=f213e266]: +2200%
+                              - generic [ref=f213e267]: Growth
+                        - generic [ref=f213e271]:
+                          - generic [ref=f213e272]: The construction industry in Colombia in 2023 is valued at $55.1 billion. It is expected to grow at an average annual growth rate (AAGR) of more than 5% during the period from 2025 to 2028, driven primarily by investments in transport and energy projects. This sector benefits investors, construction companies, and the Colombian economy by enhancing infrastructure and energy capabilities.
+                          - generic [ref=f213e276]: Track Topic
+                  - link "Corporate metaverse 10 Volume +3300% Growth The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences. Track Topic" [ref=f213e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/corporate-metaverse
+                    - link "Corporate metaverse 10 Volume +3300% Growth The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences. Track Topic" [ref=f213e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/corporate-metaverse
+                      - generic [ref=f213e280]:
+                        - generic [ref=f213e281]:
+                          - generic [ref=f213e283]: Corporate metaverse
+                          - generic [ref=f213e286]:
+                            - generic [ref=f213e287]:
+                              - generic [ref=f213e288]: "10"
+                              - generic [ref=f213e289]: Volume
+                            - generic [ref=f213e290]:
+                              - generic [ref=f213e291]: +3300%
+                              - generic [ref=f213e292]: Growth
+                        - generic [ref=f213e296]:
+                          - generic [ref=f213e297]: The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences.
+                          - generic [ref=f213e301]: Track Topic
+                  - link "Proptech saas 50 Volume +1500% Growth Software solutions specifically designed for the real estate industry, integrating various business processes into a single system. These platforms often include features such as customer relationship management (CRM), property management, and transaction management, which help improve team collaboration, streamline operations, and aggregate data for better decision-making. Proptech SaaS solutions are particularly valuable for real estate professionals seeking scalable and tailored tools to meet the evolving needs of the industry. Track Topic" [ref=f213e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/proptech-saas
+                    - link "Proptech saas 50 Volume +1500% Growth Software solutions specifically designed for the real estate industry, integrating various business processes into a single system. These platforms often include features such as customer relationship management (CRM), property management, and transaction management, which help improve team collaboration, streamline operations, and aggregate data for better decision-making. Proptech SaaS solutions are particularly valuable for real estate professionals seeking scalable and tailored tools to meet the evolving needs of the industry. Track Topic" [ref=f213e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/proptech-saas
+                      - generic [ref=f213e305]:
+                        - generic [ref=f213e306]:
+                          - generic [ref=f213e308]: Proptech saas
+                          - generic [ref=f213e311]:
+                            - generic [ref=f213e312]:
+                              - generic [ref=f213e313]: "50"
+                              - generic [ref=f213e314]: Volume
+                            - generic [ref=f213e315]:
+                              - generic [ref=f213e316]: +1500%
+                              - generic [ref=f213e317]: Growth
+                        - generic [ref=f213e321]:
+                          - generic [ref=f213e322]: Software solutions specifically designed for the real estate industry, integrating various business processes into a single system. These platforms often include features such as customer relationship management (CRM), property management, and transaction management, which help improve team collaboration, streamline operations, and aggregate data for better decision-making. Proptech SaaS solutions are particularly valuable for real estate professionals seeking scalable and tailored tools to meet the evolving needs of the industry.
+                          - generic [ref=f213e326]: Track Topic
+                  - link "Creditors' rights 480 Volume +107% Growth Legal protections and remedies available to creditors to collect debts owed to them by debtors. These rights can include filing lawsuits, garnishing wages, levying bank accounts, placing liens on property, repossession, and foreclosure, depending on the jurisdiction. Creditors' rights are designed to ensure that creditors can recover debts while balancing protections for debtors against abusive or unfair collection practices. Track Topic" [ref=f213e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/creditors-rights
+                    - link "Creditors' rights 480 Volume +107% Growth Legal protections and remedies available to creditors to collect debts owed to them by debtors. These rights can include filing lawsuits, garnishing wages, levying bank accounts, placing liens on property, repossession, and foreclosure, depending on the jurisdiction. Creditors' rights are designed to ensure that creditors can recover debts while balancing protections for debtors against abusive or unfair collection practices. Track Topic" [ref=f213e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/creditors-rights
+                      - generic [ref=f213e330]:
+                        - generic [ref=f213e331]:
+                          - generic [ref=f213e333]: Creditors' rights
+                          - generic [ref=f213e336]:
+                            - generic [ref=f213e337]:
+                              - generic [ref=f213e338]: "480"
+                              - generic [ref=f213e339]: Volume
+                            - generic [ref=f213e340]:
+                              - generic [ref=f213e341]: +107%
+                              - generic [ref=f213e342]: Growth
+                        - generic [ref=f213e346]:
+                          - generic [ref=f213e347]: Legal protections and remedies available to creditors to collect debts owed to them by debtors. These rights can include filing lawsuits, garnishing wages, levying bank accounts, placing liens on property, repossession, and foreclosure, depending on the jurisdiction. Creditors' rights are designed to ensure that creditors can recover debts while balancing protections for debtors against abusive or unfair collection practices.
+                          - generic [ref=f213e351]: Track Topic
+                  - 'link "Onvest 480 Volume +32% Growth Company that owns and develops real estate properties and holds interests in three main business areas: Real Estate, Steel Services, and Industrial Holdings. Onvest differentiates itself by managing a diverse portfolio that spans across multiple industries, providing stability and growth opportunities through its varied investments. The company primarily targets investors and businesses looking for reliable real estate and industrial investment opportunities. Track Topic" [ref=f213e353] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/onvest
+                    - 'link "Onvest 480 Volume +32% Growth Company that owns and develops real estate properties and holds interests in three main business areas: Real Estate, Steel Services, and Industrial Holdings. Onvest differentiates itself by managing a diverse portfolio that spans across multiple industries, providing stability and growth opportunities through its varied investments. The company primarily targets investors and businesses looking for reliable real estate and industrial investment opportunities. Track Topic" [ref=f213e354]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/onvest
+                      - generic [ref=f213e355]:
+                        - generic [ref=f213e356]:
+                          - generic [ref=f213e358]: Onvest
+                          - generic [ref=f213e361]:
+                            - generic [ref=f213e362]:
+                              - generic [ref=f213e363]: "480"
+                              - generic [ref=f213e364]: Volume
+                            - generic [ref=f213e365]:
+                              - generic [ref=f213e366]: +32%
+                              - generic [ref=f213e367]: Growth
+                        - generic [ref=f213e371]:
+                          - generic [ref=f213e372]: "Company that owns and develops real estate properties and holds interests in three main business areas: Real Estate, Steel Services, and Industrial Holdings. Onvest differentiates itself by managing a diverse portfolio that spans across multiple industries, providing stability and growth opportunities through its varied investments. The company primarily targets investors and businesses looking for reliable real estate and industrial investment opportunities."
+                          - generic [ref=f213e376]: Track Topic
+                  - link "Ai mapping 5.4K Volume +1900% Growth The use of artificial intelligence in mapping enhances the creation and analysis of maps across diverse environments, including indoor, outdoor, underwater, and outer space settings. AI mapping improves the accuracy and efficiency of mapping systems by leveraging advanced AI technologies, which can process large datasets and provide real-time updates. This technology is particularly beneficial for industries and professionals involved in navigation, geospatial analysis, and environmental monitoring. Track Topic" [ref=f213e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-mapping-wtcst5jF
+                    - link "Ai mapping 5.4K Volume +1900% Growth The use of artificial intelligence in mapping enhances the creation and analysis of maps across diverse environments, including indoor, outdoor, underwater, and outer space settings. AI mapping improves the accuracy and efficiency of mapping systems by leveraging advanced AI technologies, which can process large datasets and provide real-time updates. This technology is particularly beneficial for industries and professionals involved in navigation, geospatial analysis, and environmental monitoring. Track Topic" [ref=f213e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-mapping-wtcst5jF
+                      - generic [ref=f213e380]:
+                        - generic [ref=f213e381]:
+                          - generic [ref=f213e383]: Ai mapping
+                          - generic [ref=f213e386]:
+                            - generic [ref=f213e387]:
+                              - generic [ref=f213e388]: 5.4K
+                              - generic [ref=f213e389]: Volume
+                            - generic [ref=f213e390]:
+                              - generic [ref=f213e391]: +1900%
+                              - generic [ref=f213e392]: Growth
+                        - generic [ref=f213e396]:
+                          - generic [ref=f213e397]: The use of artificial intelligence in mapping enhances the creation and analysis of maps across diverse environments, including indoor, outdoor, underwater, and outer space settings. AI mapping improves the accuracy and efficiency of mapping systems by leveraging advanced AI technologies, which can process large datasets and provide real-time updates. This technology is particularly beneficial for industries and professionals involved in navigation, geospatial analysis, and environmental monitoring.
+                          - generic [ref=f213e401]: Track Topic
+                  - link "hcol 5.4K Volume +143% Growth High Cost of Living (HCOL) refers to regions where the expenses for basic necessities such as housing, food, healthcare, and transportation are significantly higher than the national average. These areas often offer higher wages and more job opportunities, but the increased cost of living can offset these benefits, making it challenging for residents to save money or afford luxuries. HCOL areas typically attract professionals and individuals seeking higher-paying jobs, but they can also pose financial challenges for those with lower incomes. Track Topic" [ref=f213e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hcol
+                    - link "hcol 5.4K Volume +143% Growth High Cost of Living (HCOL) refers to regions where the expenses for basic necessities such as housing, food, healthcare, and transportation are significantly higher than the national average. These areas often offer higher wages and more job opportunities, but the increased cost of living can offset these benefits, making it challenging for residents to save money or afford luxuries. HCOL areas typically attract professionals and individuals seeking higher-paying jobs, but they can also pose financial challenges for those with lower incomes. Track Topic" [ref=f213e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hcol
+                      - generic [ref=f213e405]:
+                        - generic [ref=f213e406]:
+                          - generic [ref=f213e408]: hcol
+                          - generic [ref=f213e411]:
+                            - generic [ref=f213e412]:
+                              - generic [ref=f213e413]: 5.4K
+                              - generic [ref=f213e414]: Volume
+                            - generic [ref=f213e415]:
+                              - generic [ref=f213e416]: +143%
+                              - generic [ref=f213e417]: Growth
+                        - generic [ref=f213e421]:
+                          - generic [ref=f213e422]: High Cost of Living (HCOL) refers to regions where the expenses for basic necessities such as housing, food, healthcare, and transportation are significantly higher than the national average. These areas often offer higher wages and more job opportunities, but the increased cost of living can offset these benefits, making it challenging for residents to save money or afford luxuries. HCOL areas typically attract professionals and individuals seeking higher-paying jobs, but they can also pose financial challenges for those with lower incomes.
+                          - generic [ref=f213e426]: Track Topic
+                  - link "quadplex 12.1K Volume +27% Growth A multi-family home that consists of four separate living spaces, each with its own entrance. These units can be arranged in various configurations, such as four-story buildings with one apartment per floor or side-by-side apartments on a single lot that share a common wall, providing flexibility in design and usage. Quadplexes are ideal for property investors and families looking for rental income opportunities or multi-generational living arrangements. Track Topic" [ref=f213e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/quadplex
+                    - link "quadplex 12.1K Volume +27% Growth A multi-family home that consists of four separate living spaces, each with its own entrance. These units can be arranged in various configurations, such as four-story buildings with one apartment per floor or side-by-side apartments on a single lot that share a common wall, providing flexibility in design and usage. Quadplexes are ideal for property investors and families looking for rental income opportunities or multi-generational living arrangements. Track Topic" [ref=f213e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/quadplex
+                      - generic [ref=f213e430]:
+                        - generic [ref=f213e431]:
+                          - generic [ref=f213e433]: quadplex
+                          - generic [ref=f213e436]:
+                            - generic [ref=f213e437]:
+                              - generic [ref=f213e438]: 12.1K
+                              - generic [ref=f213e439]: Volume
+                            - generic [ref=f213e440]:
+                              - generic [ref=f213e441]: +27%
+                              - generic [ref=f213e442]: Growth
+                        - generic [ref=f213e446]:
+                          - generic [ref=f213e447]: A multi-family home that consists of four separate living spaces, each with its own entrance. These units can be arranged in various configurations, such as four-story buildings with one apartment per floor or side-by-side apartments on a single lot that share a common wall, providing flexibility in design and usage. Quadplexes are ideal for property investors and families looking for rental income opportunities or multi-generational living arrangements.
+                          - generic [ref=f213e451]: Track Topic
+                  - link "lienholder 18.1K Volume +80% Growth A person or entity that has a legal right or interest in another's property due to a loan or financial obligation. This right, known as a lien, allows the lienholder to take possession of the property if the borrower defaults on the loan. Lienholders can be banks, financial institutions, or individuals, and they have specific rights and responsibilities related to the lien. Track Topic" [ref=f213e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lienholder
+                    - link "lienholder 18.1K Volume +80% Growth A person or entity that has a legal right or interest in another's property due to a loan or financial obligation. This right, known as a lien, allows the lienholder to take possession of the property if the borrower defaults on the loan. Lienholders can be banks, financial institutions, or individuals, and they have specific rights and responsibilities related to the lien. Track Topic" [ref=f213e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lienholder
+                      - generic [ref=f213e455]:
+                        - generic [ref=f213e456]:
+                          - generic [ref=f213e458]: lienholder
+                          - generic [ref=f213e461]:
+                            - generic [ref=f213e462]:
+                              - generic [ref=f213e463]: 18.1K
+                              - generic [ref=f213e464]: Volume
+                            - generic [ref=f213e465]:
+                              - generic [ref=f213e466]: +80%
+                              - generic [ref=f213e467]: Growth
+                        - generic [ref=f213e471]:
+                          - generic [ref=f213e472]: A person or entity that has a legal right or interest in another's property due to a loan or financial obligation. This right, known as a lien, allows the lienholder to take possession of the property if the borrower defaults on the loan. Lienholders can be banks, financial institutions, or individuals, and they have specific rights and responsibilities related to the lien.
+                          - generic [ref=f213e476]: Track Topic
+                  - link "Interior AI 27.1K Volume +4600% Growth Interior AI is a concept that leverages artificial intelligence to design and optimize interior spaces for aesthetic appeal, functionality, and personalization. Using algorithms, machine learning, and data analysis, Interior AI provides tailored recommendations or complete design solutions based on user preferences, spatial constraints, and design trends, distinguishing itself by its speed and ability to adapt to various styles and needs. The concept primarily targets homeowners, interior designers, and real estate professionals seeking efficient, innovative, and cost-effective solutions for interior design. Track Topic" [ref=f213e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/interior-ai
+                    - link "Interior AI 27.1K Volume +4600% Growth Interior AI is a concept that leverages artificial intelligence to design and optimize interior spaces for aesthetic appeal, functionality, and personalization. Using algorithms, machine learning, and data analysis, Interior AI provides tailored recommendations or complete design solutions based on user preferences, spatial constraints, and design trends, distinguishing itself by its speed and ability to adapt to various styles and needs. The concept primarily targets homeowners, interior designers, and real estate professionals seeking efficient, innovative, and cost-effective solutions for interior design. Track Topic" [ref=f213e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/interior-ai
+                      - generic [ref=f213e480]:
+                        - generic [ref=f213e481]:
+                          - generic [ref=f213e483]: Interior AI
+                          - generic [ref=f213e486]:
+                            - generic [ref=f213e487]:
+                              - generic [ref=f213e488]: 27.1K
+                              - generic [ref=f213e489]: Volume
+                            - generic [ref=f213e490]:
+                              - generic [ref=f213e491]: +4600%
+                              - generic [ref=f213e492]: Growth
+                        - generic [ref=f213e496]:
+                          - generic [ref=f213e497]: Interior AI is a concept that leverages artificial intelligence to design and optimize interior spaces for aesthetic appeal, functionality, and personalization. Using algorithms, machine learning, and data analysis, Interior AI provides tailored recommendations or complete design solutions based on user preferences, spatial constraints, and design trends, distinguishing itself by its speed and ability to adapt to various styles and needs. The concept primarily targets homeowners, interior designers, and real estate professionals seeking efficient, innovative, and cost-effective solutions for interior design.
+                          - generic [ref=f213e501]: Track Topic
+                  - link "extra space 33.1K Volume +55% Growth Extra Space Storage is a company that provides self-storage solutions for personal, business, and vehicle storage needs. The company differentiates itself by offering a wide range of unit sizes, climate-controlled options, and advanced security features, ensuring the safety and accessibility of stored items. Extra Space Storage primarily serves individuals and businesses looking for secure and convenient storage solutions. Track Topic" [ref=f213e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/extra-space
+                    - link "extra space 33.1K Volume +55% Growth Extra Space Storage is a company that provides self-storage solutions for personal, business, and vehicle storage needs. The company differentiates itself by offering a wide range of unit sizes, climate-controlled options, and advanced security features, ensuring the safety and accessibility of stored items. Extra Space Storage primarily serves individuals and businesses looking for secure and convenient storage solutions. Track Topic" [ref=f213e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/extra-space
+                      - generic [ref=f213e505]:
+                        - generic [ref=f213e506]:
+                          - generic [ref=f213e508]: extra space
+                          - generic [ref=f213e511]:
+                            - generic [ref=f213e512]:
+                              - generic [ref=f213e513]: 33.1K
+                              - generic [ref=f213e514]: Volume
+                            - generic [ref=f213e515]:
+                              - generic [ref=f213e516]: +55%
+                              - generic [ref=f213e517]: Growth
+                        - generic [ref=f213e521]:
+                          - generic [ref=f213e522]: Extra Space Storage is a company that provides self-storage solutions for personal, business, and vehicle storage needs. The company differentiates itself by offering a wide range of unit sizes, climate-controlled options, and advanced security features, ensuring the safety and accessibility of stored items. Extra Space Storage primarily serves individuals and businesses looking for secure and convenient storage solutions.
+                          - generic [ref=f213e526]: Track Topic
+                  - link "Earnest payment 40.5K Volume +107% Growth A sum of money given by a buyer to a seller to demonstrate serious intent to purchase a property. This payment is held in escrow and applied to the down payment or closing costs if the sale is completed, but may be forfeited if the buyer withdraws from the deal. Earnest payments are primarily used in real estate transactions to show commitment and secure the property during the negotiation process. Track Topic" [ref=f213e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/earnest-payment
+                    - link "Earnest payment 40.5K Volume +107% Growth A sum of money given by a buyer to a seller to demonstrate serious intent to purchase a property. This payment is held in escrow and applied to the down payment or closing costs if the sale is completed, but may be forfeited if the buyer withdraws from the deal. Earnest payments are primarily used in real estate transactions to show commitment and secure the property during the negotiation process. Track Topic" [ref=f213e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/earnest-payment
+                      - generic [ref=f213e530]:
+                        - generic [ref=f213e531]:
+                          - generic [ref=f213e533]: Earnest payment
+                          - generic [ref=f213e536]:
+                            - generic [ref=f213e537]:
+                              - generic [ref=f213e538]: 40.5K
+                              - generic [ref=f213e539]: Volume
+                            - generic [ref=f213e540]:
+                              - generic [ref=f213e541]: +107%
+                              - generic [ref=f213e542]: Growth
+                        - generic [ref=f213e546]:
+                          - generic [ref=f213e547]: A sum of money given by a buyer to a seller to demonstrate serious intent to purchase a property. This payment is held in escrow and applied to the down payment or closing costs if the sale is completed, but may be forfeited if the buyer withdraws from the deal. Earnest payments are primarily used in real estate transactions to show commitment and secure the property during the negotiation process.
+                          - generic [ref=f213e551]: Track Topic
+                  - link "Short term rentals 49.5K Volume +13% Growth Short-term rentals refer to properties rented out for brief periods, typically less than 30 consecutive days. These rentals are often facilitated through online platforms like Airbnb, Vrbo, and Booking.com, offering flexible and often more affordable accommodation options compared to traditional hotels. They are popular among travelers seeking home-like amenities and the ability to stay in residential neighborhoods. Track Topic" [ref=f213e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/short-term-rentals
+                    - link "Short term rentals 49.5K Volume +13% Growth Short-term rentals refer to properties rented out for brief periods, typically less than 30 consecutive days. These rentals are often facilitated through online platforms like Airbnb, Vrbo, and Booking.com, offering flexible and often more affordable accommodation options compared to traditional hotels. They are popular among travelers seeking home-like amenities and the ability to stay in residential neighborhoods. Track Topic" [ref=f213e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/short-term-rentals
+                      - generic [ref=f213e555]:
+                        - generic [ref=f213e556]:
+                          - generic [ref=f213e558]: Short term rentals
+                          - generic [ref=f213e561]:
+                            - generic [ref=f213e562]:
+                              - generic [ref=f213e563]: 49.5K
+                              - generic [ref=f213e564]: Volume
+                            - generic [ref=f213e565]:
+                              - generic [ref=f213e566]: +13%
+                              - generic [ref=f213e567]: Growth
+                        - generic [ref=f213e571]:
+                          - generic [ref=f213e572]: Short-term rentals refer to properties rented out for brief periods, typically less than 30 consecutive days. These rentals are often facilitated through online platforms like Airbnb, Vrbo, and Booking.com, offering flexible and often more affordable accommodation options compared to traditional hotels. They are popular among travelers seeking home-like amenities and the ability to stay in residential neighborhoods.
+                          - generic [ref=f213e576]: Track Topic
+                  - link "Vertical Farming 60.5K Volume +7% Growth Agricultural process where crops are grown in stacked layers, often integrated into structures like skyscrapers or repurposed warehouses. This method conserves space and results in higher crop yields per square foot, utilizing controlled-environment agriculture (CEA) technologies such as hydroponics, aquaponics, and aeroponics to optimize plant growth. Vertical farming is particularly beneficial for urban areas, reducing the distance food travels from farm to table and minimizing the need for water and pesticides. Track Topic" [ref=f213e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vertical-farming
+                    - link "Vertical Farming 60.5K Volume +7% Growth Agricultural process where crops are grown in stacked layers, often integrated into structures like skyscrapers or repurposed warehouses. This method conserves space and results in higher crop yields per square foot, utilizing controlled-environment agriculture (CEA) technologies such as hydroponics, aquaponics, and aeroponics to optimize plant growth. Vertical farming is particularly beneficial for urban areas, reducing the distance food travels from farm to table and minimizing the need for water and pesticides. Track Topic" [ref=f213e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vertical-farming
+                      - generic [ref=f213e580]:
+                        - generic [ref=f213e581]:
+                          - generic [ref=f213e583]: Vertical Farming
+                          - generic [ref=f213e586]:
+                            - generic [ref=f213e587]:
+                              - generic [ref=f213e588]: 60.5K
+                              - generic [ref=f213e589]: Volume
+                            - generic [ref=f213e590]:
+                              - generic [ref=f213e591]: +7%
+                              - generic [ref=f213e592]: Growth
+                        - generic [ref=f213e596]:
+                          - generic [ref=f213e597]: Agricultural process where crops are grown in stacked layers, often integrated into structures like skyscrapers or repurposed warehouses. This method conserves space and results in higher crop yields per square foot, utilizing controlled-environment agriculture (CEA) technologies such as hydroponics, aquaponics, and aeroponics to optimize plant growth. Vertical farming is particularly beneficial for urban areas, reducing the distance food travels from farm to table and minimizing the need for water and pesticides.
+                          - generic [ref=f213e601]: Track Topic
+                  - link "Care home 90.5K Volume +86% Growth A residential facility that provides 24-hour care for older people, senior citizens, or disabled individuals. These facilities offer personal care, home management, social and recreational activities, and other support services to ensure the well-being and quality of life for their residents. Care homes primarily serve elderly individuals or those with disabilities who require continuous assistance and supervision. Track Topic" [ref=f213e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/care-home
+                    - link "Care home 90.5K Volume +86% Growth A residential facility that provides 24-hour care for older people, senior citizens, or disabled individuals. These facilities offer personal care, home management, social and recreational activities, and other support services to ensure the well-being and quality of life for their residents. Care homes primarily serve elderly individuals or those with disabilities who require continuous assistance and supervision. Track Topic" [ref=f213e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/care-home
+                      - generic [ref=f213e605]:
+                        - generic [ref=f213e606]:
+                          - generic [ref=f213e608]: Care home
+                          - generic [ref=f213e611]:
+                            - generic [ref=f213e612]:
+                              - generic [ref=f213e613]: 90.5K
+                              - generic [ref=f213e614]: Volume
+                            - generic [ref=f213e615]:
+                              - generic [ref=f213e616]: +86%
+                              - generic [ref=f213e617]: Growth
+                        - generic [ref=f213e621]:
+                          - generic [ref=f213e622]: A residential facility that provides 24-hour care for older people, senior citizens, or disabled individuals. These facilities offer personal care, home management, social and recreational activities, and other support services to ensure the well-being and quality of life for their residents. Care homes primarily serve elderly individuals or those with disabilities who require continuous assistance and supervision.
+                          - generic [ref=f213e626]: Track Topic
+                  - link "Passive income 90.5K Volume +22% Growth Passive income refers to earnings generated with minimal active involvement, often derived from investments, rental properties, or business ventures. It provides financial benefits by creating a steady stream of income without the need for continuous effort, differentiating it from active income which requires ongoing work. This type of income is particularly appealing to individuals seeking financial independence, retirees, and those looking to diversify their income sources. Track Topic" [ref=f213e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/passive-income-1
+                    - link "Passive income 90.5K Volume +22% Growth Passive income refers to earnings generated with minimal active involvement, often derived from investments, rental properties, or business ventures. It provides financial benefits by creating a steady stream of income without the need for continuous effort, differentiating it from active income which requires ongoing work. This type of income is particularly appealing to individuals seeking financial independence, retirees, and those looking to diversify their income sources. Track Topic" [ref=f213e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/passive-income-1
+                      - generic [ref=f213e630]:
+                        - generic [ref=f213e631]:
+                          - generic [ref=f213e633]: Passive income
+                          - generic [ref=f213e636]:
+                            - generic [ref=f213e637]:
+                              - generic [ref=f213e638]: 90.5K
+                              - generic [ref=f213e639]: Volume
+                            - generic [ref=f213e640]:
+                              - generic [ref=f213e641]: +22%
+                              - generic [ref=f213e642]: Growth
+                        - generic [ref=f213e646]:
+                          - generic [ref=f213e647]: Passive income refers to earnings generated with minimal active involvement, often derived from investments, rental properties, or business ventures. It provides financial benefits by creating a steady stream of income without the need for continuous effort, differentiating it from active income which requires ongoing work. This type of income is particularly appealing to individuals seeking financial independence, retirees, and those looking to diversify their income sources.
+                          - generic [ref=f213e651]: Track Topic
+                  - link "scammer 90.5K Volume +7% Growth Individuals or groups who engage in fraudulent activities to deceive people and steal their money, personal information, or other valuable assets. They use various tactics, such as phishing emails, fake websites, phone calls, and social engineering, to trick their victims. Scammers often exploit people's trust, fear, or greed to achieve their goals. Track Topic" [ref=f213e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scammer
+                    - link "scammer 90.5K Volume +7% Growth Individuals or groups who engage in fraudulent activities to deceive people and steal their money, personal information, or other valuable assets. They use various tactics, such as phishing emails, fake websites, phone calls, and social engineering, to trick their victims. Scammers often exploit people's trust, fear, or greed to achieve their goals. Track Topic" [ref=f213e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scammer
+                      - generic [ref=f213e655]:
+                        - generic [ref=f213e656]:
+                          - generic [ref=f213e658]: scammer
+                          - generic [ref=f213e661]:
+                            - generic [ref=f213e662]:
+                              - generic [ref=f213e663]: 90.5K
+                              - generic [ref=f213e664]: Volume
+                            - generic [ref=f213e665]:
+                              - generic [ref=f213e666]: +7%
+                              - generic [ref=f213e667]: Growth
+                        - generic [ref=f213e671]:
+                          - generic [ref=f213e672]: Individuals or groups who engage in fraudulent activities to deceive people and steal their money, personal information, or other valuable assets. They use various tactics, such as phishing emails, fake websites, phone calls, and social engineering, to trick their victims. Scammers often exploit people's trust, fear, or greed to achieve their goals.
+                          - generic [ref=f213e676]: Track Topic
+                  - link "Money supply 201K Volume +37% Growth The total amount of monetary assets available in an economy at a specific time, categorized into measures like M0, M1, M2, and M3. Central banks manage the money supply to control inflation, manage employment, and stabilize the currency, making it a crucial aspect of economic policy. The primary beneficiaries of money supply management are the general public, businesses, and financial institutions, as it influences economic stability and growth. Track Topic" [ref=f213e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/money-supply
+                    - link "Money supply 201K Volume +37% Growth The total amount of monetary assets available in an economy at a specific time, categorized into measures like M0, M1, M2, and M3. Central banks manage the money supply to control inflation, manage employment, and stabilize the currency, making it a crucial aspect of economic policy. The primary beneficiaries of money supply management are the general public, businesses, and financial institutions, as it influences economic stability and growth. Track Topic" [ref=f213e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/money-supply
+                      - generic [ref=f213e680]:
+                        - generic [ref=f213e681]:
+                          - generic [ref=f213e683]: Money supply
+                          - generic [ref=f213e686]:
+                            - generic [ref=f213e687]:
+                              - generic [ref=f213e688]: 201K
+                              - generic [ref=f213e689]: Volume
+                            - generic [ref=f213e690]:
+                              - generic [ref=f213e691]: +37%
+                              - generic [ref=f213e692]: Growth
+                        - generic [ref=f213e696]:
+                          - generic [ref=f213e697]: The total amount of monetary assets available in an economy at a specific time, categorized into measures like M0, M1, M2, and M3. Central banks manage the money supply to control inflation, manage employment, and stabilize the currency, making it a crucial aspect of economic policy. The primary beneficiaries of money supply management are the general public, businesses, and financial institutions, as it influences economic stability and growth.
+                          - generic [ref=f213e701]: Track Topic
+                  - link "reits 201K Volume +59% Growth Companies that own, operate, or finance income-producing real estate across various property sectors. They allow individual investors to earn a share of the income produced through commercial real estate ownership without having to buy, manage, or finance properties themselves. REITs are particularly beneficial for investors seeking regular income, diversification, and liquidity in their investment portfolios. Track Topic" [ref=f213e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reits
+                    - link "reits 201K Volume +59% Growth Companies that own, operate, or finance income-producing real estate across various property sectors. They allow individual investors to earn a share of the income produced through commercial real estate ownership without having to buy, manage, or finance properties themselves. REITs are particularly beneficial for investors seeking regular income, diversification, and liquidity in their investment portfolios. Track Topic" [ref=f213e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reits
+                      - generic [ref=f213e705]:
+                        - generic [ref=f213e706]:
+                          - generic [ref=f213e708]: reits
+                          - generic [ref=f213e711]:
+                            - generic [ref=f213e712]:
+                              - generic [ref=f213e713]: 201K
+                              - generic [ref=f213e714]: Volume
+                            - generic [ref=f213e715]:
+                              - generic [ref=f213e716]: +59%
+                              - generic [ref=f213e717]: Growth
+                        - generic [ref=f213e721]:
+                          - generic [ref=f213e722]: Companies that own, operate, or finance income-producing real estate across various property sectors. They allow individual investors to earn a share of the income produced through commercial real estate ownership without having to buy, manage, or finance properties themselves. REITs are particularly beneficial for investors seeking regular income, diversification, and liquidity in their investment portfolios.
+                          - generic [ref=f213e726]: Track Topic
+                  - link "Eviction 246K Volume +12% Growth Legal process by which a landlord removes a tenant from rental property. This process typically occurs when the tenant has violated the terms of the lease agreement, such as by failing to pay rent, causing significant damage to the property, or engaging in illegal activities on the premises. The specific procedures and laws governing eviction can vary by jurisdiction, but generally, the process involves a notice to quit, filing an eviction lawsuit, a court hearing, an eviction order, and enforcement by law enforcement officers. Track Topic" [ref=f213e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/eviction
+                    - link "Eviction 246K Volume +12% Growth Legal process by which a landlord removes a tenant from rental property. This process typically occurs when the tenant has violated the terms of the lease agreement, such as by failing to pay rent, causing significant damage to the property, or engaging in illegal activities on the premises. The specific procedures and laws governing eviction can vary by jurisdiction, but generally, the process involves a notice to quit, filing an eviction lawsuit, a court hearing, an eviction order, and enforcement by law enforcement officers. Track Topic" [ref=f213e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/eviction
+                      - generic [ref=f213e730]:
+                        - generic [ref=f213e731]:
+                          - generic [ref=f213e733]: Eviction
+                          - generic [ref=f213e736]:
+                            - generic [ref=f213e737]:
+                              - generic [ref=f213e738]: 246K
+                              - generic [ref=f213e739]: Volume
+                            - generic [ref=f213e740]:
+                              - generic [ref=f213e741]: +12%
+                              - generic [ref=f213e742]: Growth
+                        - generic [ref=f213e746]:
+                          - generic [ref=f213e747]: Legal process by which a landlord removes a tenant from rental property. This process typically occurs when the tenant has violated the terms of the lease agreement, such as by failing to pay rent, causing significant damage to the property, or engaging in illegal activities on the premises. The specific procedures and laws governing eviction can vary by jurisdiction, but generally, the process involves a notice to quit, filing an eviction lawsuit, a court hearing, an eviction order, and enforcement by law enforcement officers.
+                          - generic [ref=f213e751]: Track Topic
+                  - link "Roomies 301K Volume +17% Growth American sitcom television series created by Sy Rosen, which aired on NBC from March 19 until May 15, 1987. The show centers around the comedic interactions between a college student and his much older roommate, exploring themes of generational differences and friendship. Roomies primarily targets viewers who enjoy light-hearted, character-driven comedy series. Track Topic" [ref=f213e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/roomies
+                    - link "Roomies 301K Volume +17% Growth American sitcom television series created by Sy Rosen, which aired on NBC from March 19 until May 15, 1987. The show centers around the comedic interactions between a college student and his much older roommate, exploring themes of generational differences and friendship. Roomies primarily targets viewers who enjoy light-hearted, character-driven comedy series. Track Topic" [ref=f213e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/roomies
+                      - generic [ref=f213e755]:
+                        - generic [ref=f213e756]:
+                          - generic [ref=f213e758]: Roomies
+                          - generic [ref=f213e761]:
+                            - generic [ref=f213e762]:
+                              - generic [ref=f213e763]: 301K
+                              - generic [ref=f213e764]: Volume
+                            - generic [ref=f213e765]:
+                              - generic [ref=f213e766]: +17%
+                              - generic [ref=f213e767]: Growth
+                        - generic [ref=f213e771]:
+                          - generic [ref=f213e772]: American sitcom television series created by Sy Rosen, which aired on NBC from March 19 until May 15, 1987. The show centers around the comedic interactions between a college student and his much older roommate, exploring themes of generational differences and friendship. Roomies primarily targets viewers who enjoy light-hearted, character-driven comedy series.
+                          - generic [ref=f213e776]: Track Topic
+                  - link "Real estate investing 550K Volume +56% Growth Investment strategy involving the purchase, ownership, management, rental, and/or sale of real estate for profit. It encompasses various types of properties such as residential, commercial, industrial, and land, with strategies including buy and hold, flipping, wholesaling, and investing in REITs. Real estate investing is primarily targeted at individuals and institutions seeking to diversify their investment portfolios and achieve long-term financial gains. Track Topic" [ref=f213e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/real-estate-investing
+                    - link "Real estate investing 550K Volume +56% Growth Investment strategy involving the purchase, ownership, management, rental, and/or sale of real estate for profit. It encompasses various types of properties such as residential, commercial, industrial, and land, with strategies including buy and hold, flipping, wholesaling, and investing in REITs. Real estate investing is primarily targeted at individuals and institutions seeking to diversify their investment portfolios and achieve long-term financial gains. Track Topic" [ref=f213e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/real-estate-investing
+                      - generic [ref=f213e780]:
+                        - generic [ref=f213e781]:
+                          - generic [ref=f213e783]: Real estate investing
+                          - generic [ref=f213e786]:
+                            - generic [ref=f213e787]:
+                              - generic [ref=f213e788]: 550K
+                              - generic [ref=f213e789]: Volume
+                            - generic [ref=f213e790]:
+                              - generic [ref=f213e791]: +56%
+                              - generic [ref=f213e792]: Growth
+                        - generic [ref=f213e796]:
+                          - generic [ref=f213e797]: Investment strategy involving the purchase, ownership, management, rental, and/or sale of real estate for profit. It encompasses various types of properties such as residential, commercial, industrial, and land, with strategies including buy and hold, flipping, wholesaling, and investing in REITs. Real estate investing is primarily targeted at individuals and institutions seeking to diversify their investment portfolios and achieve long-term financial gains.
+                          - generic [ref=f213e801]: Track Topic
+                - generic [ref=f213e804] [cursor=pointer]: "1"
+              - contentinfo [ref=f213e805]:
+                - paragraph [ref=f213e806]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f212e39]:
+          - list "유용한 링크" [ref=f212e41]:
+            - listitem [ref=f212e42]:
+              - link "쿠키 설정" [ref=f212e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f212e44]:
+              - link "법률 정보" [ref=f212e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f212e46]:
+              - link "문의하기" [ref=f212e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f212e48] [cursor=pointer]
+        - contentinfo [ref=f212e53]:
+          - generic [ref=f212e54]:
+            - generic [ref=f212e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f212e56]
+              - paragraph [ref=f212e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f212e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f212e59]:
+              - generic [ref=f212e60]:
+                - paragraph [ref=f212e61]: Semrush
+                - list [ref=f212e62]:
+                  - listitem [ref=f212e63]:
+                    - link "Semrush One" [ref=f212e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f212e65]:
+                    - link "기능" [ref=f212e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f212e67]:
+                    - link "가격" [ref=f212e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f212e69]:
+                    - link "Semrush 비교" [ref=f212e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f212e71]:
+                    - link "성공사례" [ref=f212e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f212e73]:
+                    - link "통계 자료 및 수치" [ref=f212e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f212e75]:
+                    - link "제휴 프로그램" [ref=f212e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f212e77]:
+                - paragraph [ref=f212e78]: 추가 도구
+                - list [ref=f212e79]:
+                  - listitem [ref=f212e80]:
+                    - link "엔터프라이즈 SEO" [ref=f212e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f212e82]:
+                    - link "엔터프라이즈 AIO" [ref=f212e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f212e84]:
+                    - link "엔터프라이즈 SI" [ref=f212e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f212e86]:
+                    - link "Insights24" [ref=f212e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f212e88]:
+                    - link "Mfour" [ref=f212e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f212e90]:
+                    - link "App Center" [ref=f212e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f212e92]:
+                    - link "상위 웹사이트" [ref=f212e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f212e94]:
+                    - link "무료 도구" [ref=f212e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f212e96]:
+                    - link "Sensor" [ref=f212e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f212e98]:
+                - paragraph [ref=f212e99]: 회사
+                - list [ref=f212e100]:
+                  - listitem [ref=f212e101]:
+                    - link "회사 정보" [ref=f212e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f212e103]:
+                    - link "뉴스" [ref=f212e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f212e105]:
+                    - link "지원 가능 직무" [ref=f212e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f212e107]:
+                    - link "파트너" [ref=f212e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f212e109]:
+                    - link "Semrush Select" [ref=f212e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f212e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f212e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f212e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f212e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f212e115]:
+                    - link "문의하기" [ref=f212e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f212e117]:
+                - generic [ref=f212e118]:
+                  - paragraph [ref=f212e119]: 지원
+                  - list [ref=f212e120]:
+                    - listitem [ref=f212e121]:
+                      - link "지식 베이스" [ref=f212e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f212e123]:
+                      - link "아카데미" [ref=f212e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f212e125]:
+                      - link "Semrush API" [ref=f212e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f212e127]:
+                  - paragraph [ref=f212e128]: 업계 뉴스
+                  - list [ref=f212e129]:
+                    - listitem [ref=f212e130]:
+                      - link "Semrush 블로그" [ref=f212e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f212e132]:
+                      - link "웨비나" [ref=f212e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f212e134]:
+                      - link "앰배서더 프로그램" [ref=f212e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f212e136]:
+              - list [ref=f212e137]:
+                - listitem [ref=f212e138]:
+                  - link "Semrush linkedin" [ref=f212e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f212e140]:
+                  - link "Semrush instagram" [ref=f212e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f212e142]:
+                  - link "Semrush tiktok" [ref=f212e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f212e144]:
+                  - link "Semrush youtube" [ref=f212e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f212e146]:
+                  - link "Semrush facebook" [ref=f212e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f212e148]:
+                  - link "Semrush twitter" [ref=f212e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f212e150]:
+                - link "Adobe" [ref=f212e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f212e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f212e154]:
+              - listitem [ref=f212e155]:
+                - link "개인정보처리방침" [ref=f212e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f212e157]:
+                - link "서비스 약관" [ref=f212e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f212e159]:
+                - link "쿠키 설정" [ref=f212e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f212e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f212e164]:
+    
+  - button "Open Intercom Messenger" [ref=f212e165] [cursor=pointer]:
+    - img [ref=f212e167]
+    - generic:
+      - img

@@ -1,0 +1,1573 @@
+- generic [ref=f482e1]:
+  - dialog "쿠키 동의 배너" [ref=f482e2]:
+    - button "이 대화 상자 닫기" [active] [ref=f482e3] [cursor=pointer]:
+      - img "이 대화 상자 닫기" [ref=f482e4]
+    - generic [ref=f482e5]:
+      - generic [ref=f482e6]: 이 웹사이트는 분석, 개인화 및 표적 광고뿐만 아니라 필수 사이트 기능을 활성화하기 위해 쿠키와 같은 기술을 활용합니다. 언제든지 설정을 변경하거나 기본 설정을 그대로 사용할 수 있습니다. 필수 쿠키만 계속 사용하려면 이 배너를 닫을 수 있습니다.
+      - link "쿠키 정책" [ref=f482e7] [cursor=pointer]:
+        - /url: https://legal.g2.com/cookie-policy
+      - paragraph [ref=f482e8]:
+        - link "저장 환경 설정" [ref=f482e9] [cursor=pointer]:
+          - /url: "#bda4fad3-a313-47b9-b5f0-a1ec4bc31e0d"
+      - group "저장 환경 설정" [ref=f482e10]:
+        - list "저장 환경 설정" [ref=f482e11]:
+          - listitem [ref=f482e12]:
+            - generic [ref=f482e13]:
+              - switch "표적 광고" [ref=f482e14]
+              - generic [ref=f482e16]: 표적 광고
+          - listitem [ref=f482e17]:
+            - generic [ref=f482e18]:
+              - switch "개인화" [ref=f482e19]
+              - generic [ref=f482e21]: 개인화
+          - listitem [ref=f482e22]:
+            - generic [ref=f482e23]:
+              - switch "분석" [ref=f482e24]
+              - generic [ref=f482e26]: 분석
+    - generic [ref=f482e27]:
+      - button "저장" [ref=f482e28] [cursor=pointer]
+      - button "모두 동의" [ref=f482e29] [cursor=pointer]
+      - button "필수적이지 않은 항목 거부" [ref=f482e30] [cursor=pointer]
+  - generic [ref=f482e31]:
+    - complementary [ref=f482e32]
+    - generic [ref=f482e33]:
+      - navigation "Skip links":
+        - link "Skip to Content" [ref=f482e34] [cursor=pointer]:
+          - /url: "#main"
+        - link "Skip to Navigation" [ref=f482e35] [cursor=pointer]:
+          - /url: "#nav"
+      - generic [ref=f482e36]:
+        - generic [ref=f482e37]:
+          - navigation "G2 Top Navigation Menu" [ref=f482e40]:
+            - link "G2 - Business Software Reviews" [ref=f482e42] [cursor=pointer]:
+              - /url: /
+              - img "G2 - Business Software Reviews" [ref=f482e43]
+            - search [ref=f482e49]:
+              - generic [ref=f482e50]:
+                - img [ref=f482e52]
+                - generic [ref=f482e54]: Ask a question...
+                - textbox "Ask a question..." [ref=f482e55]
+            - menubar "G2 Top Navigation Menu" [ref=f482e56]:
+              - link:
+                - /url: /login?form=signup
+              - menuitem "Software Expand/Collapse Software" [ref=f482e57] [cursor=pointer]:
+                - text: Software
+                - img "Expand/Collapse Software" [ref=f482e58]
+              - menuitem "AI Agents" [ref=f482e60] [cursor=pointer]
+              - menuitem "Services Expand/Collapse Services" [ref=f482e61] [cursor=pointer]:
+                - text: Services
+                - img "Expand/Collapse Services" [ref=f482e62]
+              - menuitem "Sell on G2 Expand/Collapse vendor" [ref=f482e64] [cursor=pointer]:
+                - text: Sell on G2
+                - img "Expand/Collapse vendor" [ref=f482e65]
+              - menuitem "Deals" [ref=f482e67] [cursor=pointer]:
+                - generic [ref=f482e68]: Deals
+              - menuitem "Research Boards" [ref=f482e69] [cursor=pointer]:
+                - img [ref=f482e70]
+              - listitem [ref=f482e72]:
+                - link "Leave a Review" [ref=f482e73] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fireflies-ai/review_modalities/new
+              - listitem [ref=f482e74]:
+                - link "Join or Log In" [ref=f482e75] [cursor=pointer]:
+                  - /url: /login?form=signup
+          - generic [ref=f482e76]:
+            - generic [ref=f482e77]:
+              - navigation "Breadcrumb" [ref=f482e81]:
+                - list [ref=f482e82]:
+                  - listitem [ref=f482e83]:
+                    - link "Home" [ref=f482e84] [cursor=pointer]:
+                      - /url: https://www.g2.com/
+                    - img [ref=f482e85]
+                  - listitem [ref=f482e87]:
+                    - link "Sales Acceleration Software" [ref=f482e88] [cursor=pointer]:
+                      - /url: https://www.g2.com/categories/sales-acceleration
+                    - img [ref=f482e89]
+                  - listitem [ref=f482e91]:
+                    - link "Conversation Intelligence Software" [ref=f482e92] [cursor=pointer]:
+                      - /url: https://www.g2.com/categories/conversation-intelligence
+                    - img [ref=f482e93]
+                  - listitem [ref=f482e95]:
+                    - link "Fireflies.ai" [ref=f482e96] [cursor=pointer]:
+                      - /url: https://www.g2.com/products/fireflies-ai/reviews
+                    - img [ref=f482e97]
+                  - listitem [ref=f482e99]:
+                    - generic: Fireflies.ai Reviews
+              - generic [ref=f482e100]:
+                - img "Fireflies.ai" [ref=f482e102]
+                - generic [ref=f482e105]:
+                  - generic [ref=f482e106]:
+                    - generic [ref=f482e107]:
+                      - img "Product Avatar Image" [ref=f482e109]
+                      - link [ref=f482e113] [cursor=pointer]:
+                        - /url: /assistant/preview?product_slug=fireflies-ai&source=pdp_avatar
+                        - img [ref=f482e114]
+                    - generic [ref=f482e116]:
+                      - generic [ref=f482e117]: Fireflies.ai
+                      - paragraph [ref=f482e118]:
+                        - text: By
+                        - link "Fireflies.ai" [ref=f482e119] [cursor=pointer]:
+                          - /url: https://www.g2.com/sellers/fireflies-ai
+                      - generic [ref=f482e121] [cursor=pointer]:
+                        - img [ref=f482e122]
+                        - img [ref=f482e124]
+                        - img [ref=f482e126]
+                        - img [ref=f482e128]
+                        - img [ref=f482e130]
+                        - generic [ref=f482e134]:
+                          - generic [ref=f482e136]: 4.7/5
+                          - generic [ref=f482e138]: (751)
+                  - link "Product Avatar Image Sponsored G2 MCP for HubSpot Learn More" [ref=f482e143] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=f482e145]:
+                      - img "Product Avatar Image" [ref=f482e147]
+                      - generic [ref=f482e148]:
+                        - generic [ref=f482e149]:
+                          - generic [ref=f482e150]: Sponsored
+                          - img [ref=f482e151]
+                        - generic [ref=f482e154]: G2 MCP for HubSpot
+                        - generic [ref=f482e155]:
+                          - generic [ref=f482e156]: Learn More
+                          - img [ref=f482e157]
+            - generic [ref=f482e161]:
+              - navigation [ref=f482e162]:
+                - link "Product Information" [ref=f482e163] [cursor=pointer]:
+                  - /url: "#product-header"
+                  - generic [ref=f482e164]: Product Information
+                - link "Reviews" [ref=f482e165] [cursor=pointer]:
+                  - /url: "#reviews"
+                  - generic [ref=f482e166]: Reviews
+                - link "Discussions" [ref=f482e167] [cursor=pointer]:
+                  - /url: "#discussions"
+                  - generic [ref=f482e168]: Discussions
+                - link "Pricing" [ref=f482e169] [cursor=pointer]:
+                  - /url: "#pricing"
+                  - generic [ref=f482e170]: Pricing
+                - link "Features" [ref=f482e171] [cursor=pointer]:
+                  - /url: "#features"
+                  - generic [ref=f482e172]: Features
+                - link "Implementation" [ref=f482e173] [cursor=pointer]:
+                  - /url: /products/fireflies-ai/implementation
+                  - generic [ref=f482e174]: Implementation
+                - link "Leave a Review" [ref=f482e176] [cursor=pointer]:
+                  - /url: https://www.g2.com/products/fireflies-ai/review_modalities/new
+                  - generic [ref=f482e178]: Leave a Review
+              - main [ref=f482e179]:
+                - generic [ref=f482e181]:
+                  - generic [ref=f482e183]:
+                    - generic [ref=f482e184]:
+                      - generic [ref=f482e185]: Compare this with other tools
+                      - generic [ref=f482e186]: Save it to your board and evaluate your options side by side.
+                    - link "Save to board" [ref=f482e187] [cursor=pointer]:
+                      - /url: /assistant/preview?product_slug=fireflies-ai&source=pdp_save_banner
+                      - img [ref=f482e188]
+                      - text: Save to board
+                  - generic [ref=f482e190]:
+                    - generic [ref=f482e191]:
+                      - generic [ref=f482e192]:
+                        - generic [ref=f482e193]:
+                          - generic [ref=f482e194]:
+                            - generic [ref=f482e196]:
+                              - heading "Fireflies.ai Reviews & Product Details" [level=1] [ref=f482e198]
+                              - button "Claimed" [ref=f482e201] [cursor=pointer]:
+                                - generic [ref=f482e202]:
+                                  - img [ref=f482e203]
+                                  - generic [ref=f482e206]: Claimed
+                            - generic [ref=f482e209]:
+                              - region [ref=f482e210]:
+                                - generic [ref=f482e212]:
+                                  - paragraph [ref=f482e213]: "Fireflies is an AI voice assistant that helps transcribe, summarize take notes, and complete actions during meetings. Our AI assistant, Fred, integrates with all the leading web-conferencing platforms in the world like Zoom, Google Meet, Webex, & Microsoft Teams along with business applications like Hubspot, Slack, Trello, Asana, Salesforce, and more. Record: Instantly record meetings across all major web-conferencing platforms. Invite Fireflies or have it automatically capture them. Transcribe: Fireflies can transcribe live meetings or audio files that you upload. Skim the transcripts & listen to the audio simultaneously. Summarize: AI Super Summaries provides you with detailed meeting overviews, outlines, meeting notes, keywords and action items. Quickly track and skim through an entire meeting in 5 minutes! Collaborate: Add comments & flag important moments on calls for teammates to easily review. Search: Review an hour long call in less than 5 minutes. Filter to action items, dates, metrics, and other important topics. Integrate: Your meeting notes, transcripts, and recordings are more valuable when they are automatically synced with tools and platforms you already use. Log meeting notes, transcripts, and recordings in your CRM & collaboration apps like Salesforce, Hubspot, Slack, Zapier, and lots more. Analyze: Conversation Intelligence generates insights around talk time, topic trends, sentiment, and much more. The conversation intelligence suite allows you to identify what’s working and what is not on calls. Insights help you coach your sales team to close more deals. They help your recruiters hire top talent faster by identifying trends across candidate interviews. Your entire organization can build better products by tuning into the voice of your customer. Discover what messaging works and what doesn’t from customer and team interactions."
+                                  - separator [ref=f482e214]
+                                  - generic [ref=f482e215]:
+                                    - generic [ref=f482e216]: Seller
+                                    - link [ref=f482e217] [cursor=pointer]:
+                                      - /url: https://www.g2.com/sellers/fireflies-ai
+                                      - text: Fireflies.ai
+                                  - generic [ref=f482e218]:
+                                    - generic [ref=f482e219]: Discussions
+                                    - link [ref=f482e220] [cursor=pointer]:
+                                      - /url: https://www.g2.com/products/fireflies-ai/discuss
+                                      - text: Fireflies.ai Community
+                                  - generic [ref=f482e221]:
+                                    - generic [ref=f482e222]: Languages Supported
+                                    - paragraph [ref=f482e223]: Afrikaans, Amharic, Arabic, Assamese, Azerbaijani, Bashkir, Belarusian, Bengali, Bosnian, Bulgarian, Catalan, Czech, Welsh, Danish, German, Greek, English, Estonian, Basque, Sinhala, Sindhi, Somali, Sundanese, Swahili, Swedish, Yoruba
+                                  - generic [ref=f482e224]:
+                                    - generic [ref=f482e225]: Solution Type
+                                    - generic [ref=f482e226]:
+                                      - generic [ref=f482e227]: All-in-One
+                                      - button [ref=f482e228] [cursor=pointer]:
+                                        - img [ref=f482e229]
+                                  - generic [ref=f482e232]:
+                                    - generic [ref=f482e233]: Overview by
+                                    - link [ref=f482e234] [cursor=pointer]:
+                                      - /url: https://www.g2.com/users/6b00b6c3-500a-4396-aae0-75da48c9b000
+                                      - text: Nishant Kumar (Partnerships and Integrations @ Fireflies.ai)
+                              - button "Show More" [ref=f482e235] [cursor=pointer]:
+                                - generic [ref=f482e236]:
+                                  - generic [ref=f482e237]: Show More
+                                  - img [ref=f482e238]
+                          - generic [ref=f482e241]:
+                            - generic [ref=f482e243]:
+                              - heading "Pricing" [level=2] [ref=f482e245]
+                              - generic [ref=f482e246]:
+                                - paragraph
+                                - paragraph [ref=f482e247]: Pricing provided by Fireflies.ai.
+                            - generic [ref=f482e249]:
+                              - generic [ref=f482e251]:
+                                - heading "Free" [level=3] [ref=f482e252]
+                                - generic [ref=f482e253]: Free
+                              - generic [ref=f482e255]:
+                                - heading "Pro" [level=3] [ref=f482e256]
+                                - generic [ref=f482e257]: Starting at $10.00
+                                - generic [ref=f482e258]: Per Month
+                            - link "View More Pricing Information" [ref=f482e261] [cursor=pointer]:
+                              - /url: https://www.g2.com/products/fireflies-ai/pricing
+                              - generic [ref=f482e263]: View More Pricing Information
+                        - generic [ref=f482e265]:
+                          - heading "Top-Rated Alternatives" [level=2] [ref=f482e269]
+                          - generic [ref=f482e271]:
+                            - link "Product Avatar Image Sponsored G2 MCP for HubSpot Learn More" [ref=f482e273] [cursor=pointer]:
+                              - /url: javascript:void(0)
+                              - generic [ref=f482e275]:
+                                - img "Product Avatar Image" [ref=f482e277]
+                                - generic [ref=f482e278]:
+                                  - generic [ref=f482e279]:
+                                    - generic [ref=f482e280]: Sponsored
+                                    - img [ref=f482e281]
+                                  - generic [ref=f482e284]: G2 MCP for HubSpot
+                                  - generic [ref=f482e285]:
+                                    - generic [ref=f482e286]: Learn More
+                                    - img [ref=f482e287]
+                            - link "Fathom Fathom 5/5 (6,891)" [ref=f482e290] [cursor=pointer]:
+                              - /url: https://www.g2.com/products/fathom-video/reviews
+                              - generic [ref=f482e291]:
+                                - img "Fathom" [ref=f482e293]
+                                - generic [ref=f482e294]:
+                                  - generic [ref=f482e295]: Fathom
+                                  - generic [ref=f482e296]:
+                                    - img [ref=f482e297]
+                                    - img [ref=f482e299]
+                                    - img [ref=f482e301]
+                                    - img [ref=f482e303]
+                                    - img [ref=f482e305]
+                                    - generic [ref=f482e307]:
+                                      - generic [ref=f482e309]: 5/5
+                                      - generic [ref=f482e311]: (6,891)
+                            - link "tl;dv tl;dv 4.7/5 (518)" [ref=f482e313] [cursor=pointer]:
+                              - /url: https://www.g2.com/products/tl-dv/reviews
+                              - generic [ref=f482e314]:
+                                - img "tl;dv" [ref=f482e316]
+                                - generic [ref=f482e317]:
+                                  - generic [ref=f482e318]: tl;dv
+                                  - generic [ref=f482e319]:
+                                    - img [ref=f482e320]
+                                    - img [ref=f482e322]
+                                    - img [ref=f482e324]
+                                    - img [ref=f482e326]
+                                    - img [ref=f482e328]
+                                    - generic [ref=f482e332]:
+                                      - generic [ref=f482e334]: 4.7/5
+                                      - generic [ref=f482e336]: (518)
+                            - link "Otter.ai Otter.ai 4.4/5 (495)" [ref=f482e338] [cursor=pointer]:
+                              - /url: https://www.g2.com/products/otter-ai/reviews
+                              - generic [ref=f482e339]:
+                                - img "Otter.ai" [ref=f482e341]
+                                - generic [ref=f482e342]:
+                                  - generic [ref=f482e343]: Otter.ai
+                                  - generic [ref=f482e344]:
+                                    - img [ref=f482e345]
+                                    - img [ref=f482e347]
+                                    - img [ref=f482e349]
+                                    - img [ref=f482e351]
+                                    - img [ref=f482e353]
+                                    - generic [ref=f482e357]:
+                                      - generic [ref=f482e359]: 4.4/5
+                                      - generic [ref=f482e361]: (495)
+                          - link "View All Alternatives" [ref=f482e364] [cursor=pointer]:
+                            - /url: https://www.g2.com/products/fireflies-ai/competitors/alternatives
+                            - generic [ref=f482e366]: View All Alternatives
+                      - generic [ref=f482e368]:
+                        - generic [ref=f482e369]:
+                          - generic [ref=f482e370]:
+                            - heading "Fireflies.ai Integrations" [level=2] [ref=f482e371]
+                            - generic [ref=f482e372]: (16)
+                          - button [ref=f482e375] [cursor=pointer]:
+                            - img [ref=f482e376]
+                        - text: Integration information sourced from real user reviews.
+                        - generic [ref=f482e379]:
+                          - region [ref=f482e380]:
+                            - generic [ref=f482e382]:
+                              - link [ref=f482e383] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/airtable/reviews
+                                - generic [ref=f482e384]:
+                                  - img [ref=f482e386]
+                                  - generic [ref=f482e388]: Airtable
+                              - link [ref=f482e389] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/calendly/reviews
+                                - generic [ref=f482e390]:
+                                  - img [ref=f482e392]
+                                  - generic [ref=f482e394]: Calendly
+                              - link [ref=f482e395] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/cal-id/reviews
+                                - generic [ref=f482e396]:
+                                  - img [ref=f482e398]
+                                  - generic [ref=f482e400]: Cal ID
+                              - link [ref=f482e401] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/callhippo/reviews
+                                - generic [ref=f482e402]:
+                                  - img [ref=f482e404]
+                                  - generic [ref=f482e406]: CallHippo
+                              - link [ref=f482e407] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/chatgpt/reviews
+                                - generic [ref=f482e408]:
+                                  - img [ref=f482e410]
+                                  - generic [ref=f482e412]: ChatGPT
+                              - link [ref=f482e413] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/google-classroom/reviews
+                                - generic [ref=f482e414]:
+                                  - img [ref=f482e416]
+                                  - generic [ref=f482e418]: Google Classroom
+                              - link [ref=f482e419] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/google-meet/reviews
+                                - generic [ref=f482e420]:
+                                  - img [ref=f482e422]
+                                  - generic [ref=f482e424]: Google Meet
+                              - link [ref=f482e425] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/google-workspace/reviews
+                                - generic [ref=f482e426]:
+                                  - img [ref=f482e428]
+                                  - generic [ref=f482e430]: Google Workspace
+                              - link [ref=f482e431] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/hubspot-sales-hub/reviews
+                                - generic [ref=f482e432]:
+                                  - img [ref=f482e434]
+                                  - generic [ref=f482e436]: HubSpot Sales Hub
+                              - link [ref=f482e437] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/jira/reviews
+                                - generic [ref=f482e438]:
+                                  - img [ref=f482e440]
+                                  - generic [ref=f482e442]: Jira
+                              - link [ref=f482e443] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/microsoft-teams/reviews
+                                - generic [ref=f482e444]:
+                                  - img [ref=f482e446]
+                                  - generic [ref=f482e448]: Microsoft Teams
+                              - link [ref=f482e449] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/n8n/reviews
+                                - generic [ref=f482e450]:
+                                  - img [ref=f482e452]
+                                  - generic [ref=f482e454]: n8n
+                              - link [ref=f482e455] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/notion/reviews
+                                - generic [ref=f482e456]:
+                                  - img [ref=f482e458]
+                                  - generic [ref=f482e460]: Notion
+                              - link [ref=f482e461] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/revenue-hub/reviews
+                                - generic [ref=f482e462]:
+                                  - img [ref=f482e464]
+                                  - generic [ref=f482e466]: Revenue Hub
+                              - link [ref=f482e467] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/slack/reviews
+                                - generic [ref=f482e468]:
+                                  - img [ref=f482e470]
+                                  - generic [ref=f482e472]: Slack
+                              - link [ref=f482e473] [cursor=pointer]:
+                                - /url: https://www.g2.com/products/zoom-workplace/reviews
+                                - generic [ref=f482e474]:
+                                  - img [ref=f482e476]
+                                  - generic [ref=f482e478]: Zoom Workplace
+                          - button "Show More" [ref=f482e479] [cursor=pointer]:
+                            - generic [ref=f482e480]:
+                              - generic [ref=f482e481]: Show More
+                              - img [ref=f482e482]
+                      - generic [ref=f482e484]:
+                        - heading "Fireflies.ai Media" [level=2] [ref=f482e485]
+                        - generic [ref=f482e486]:
+                          - generic [ref=f482e487]:
+                            - generic [ref=f482e488]:
+                              - group "1 / 5" [ref=f482e489]:
+                                - link "Fireflies Meeting Recording and Transcription" [ref=f482e492] [cursor=pointer]:
+                                  - /url: https://images.g2crowd.com/uploads/attachment/file/1235146/Home.jpg
+                                  - img "Fireflies.ai Demo - Fireflies.ai Dashboard Home" [ref=f482e493]
+                              - group "2 / 5" [ref=f482e494]:
+                                - link "Automatic Meeting Notes and Summaries for your and your team's meetings." [ref=f482e497] [cursor=pointer]:
+                                  - /url: https://images.g2crowd.com/uploads/attachment/file/1235147/Notepad.jpg
+                                  - img "Fireflies.ai Demo - Fireflies Notebook" [ref=f482e498]
+                              - group "3 / 5" [ref=f482e499]:
+                                - link "Automate your workflows. Integrate with all the tools you already use." [ref=f482e502] [cursor=pointer]:
+                                  - /url: https://images.g2crowd.com/uploads/attachment/file/1235148/Integration.jpg
+                                  - img "Fireflies.ai Demo - Fireflies.ai Integrations" [ref=f482e503]
+                              - group "4 / 5" [ref=f482e504]:
+                                - link "Organize your and your team's meetings with public and private channels." [ref=f482e507] [cursor=pointer]:
+                                  - /url: https://images.g2crowd.com/uploads/attachment/file/1235149/Channel.jpg
+                                  - img "Fireflies.ai Demo - Fireflies.ai Channels" [ref=f482e508]
+                              - group "5 / 5" [ref=f482e509]:
+                                - link "Get insights from your meeting data with Fireflies Conversation Analytics." [ref=f482e512] [cursor=pointer]:
+                                  - /url: https://images.g2crowd.com/uploads/attachment/file/1235150/Analytics.jpg
+                                  - img "Fireflies.ai Demo - Fireflies.ai Conversation Analytics" [ref=f482e513]
+                            - generic:
+                              - button "Previous slide" [disabled]: prev
+                              - button "Next slide" [ref=f482e514] [cursor=pointer]: next
+                          - generic [ref=f482e516]:
+                            - group "1 / 5" [ref=f482e517]:
+                              - img "Fireflies.ai provided thumbnail" [ref=f482e518]
+                            - group "2 / 5" [ref=f482e519]:
+                              - img "Fireflies.ai provided thumbnail" [ref=f482e520]
+                            - group "3 / 5" [ref=f482e521]:
+                              - img "Fireflies.ai provided thumbnail" [ref=f482e522]
+                            - group "4 / 5" [ref=f482e523]:
+                              - img "Fireflies.ai provided thumbnail" [ref=f482e524]
+                            - group "5 / 5" [ref=f482e525]:
+                              - img "Fireflies.ai provided thumbnail" [ref=f482e526]
+                    - generic [ref=f482e530]:
+                      - generic [ref=f482e531]:
+                        - img "Product Avatar Image" [ref=f482e533]
+                        - generic [ref=f482e534]:
+                          - heading "Have you used Fireflies.ai before?" [level=3] [ref=f482e535]
+                          - paragraph [ref=f482e536]: Answer a few questions to help the Fireflies.ai community
+                      - generic [ref=f482e537]:
+                        - link "Yes" [ref=f482e538] [cursor=pointer]:
+                          - /url: https://www.g2.com/authorize?form=signup&return_to=https%3A%2F%2Fwww.g2.com%2Fproducts%2Ffireflies-ai%2Freviews%3Fsmall_ask%3Dfireflies-ai
+                          - generic [ref=f482e539]:
+                            - img [ref=f482e540]
+                            - generic [ref=f482e542]: "Yes"
+                        - button "No" [ref=f482e543] [cursor=pointer]:
+                          - generic [ref=f482e544]:
+                            - img [ref=f482e545]
+                            - generic [ref=f482e547]: "No"
+                - generic [ref=f482e552]:
+                  - generic [ref=f482e553]:
+                    - heading "Fireflies.ai Reviews (751)" [level=3] [ref=f482e555]
+                    - generic [ref=f482e558]:
+                      - generic [ref=f482e559]:
+                        - generic [ref=f482e560]:
+                          - generic [ref=f482e561]: "4.7"
+                          - generic [ref=f482e562]:
+                            - img [ref=f482e563]
+                            - img [ref=f482e565]
+                            - img [ref=f482e567]
+                            - img [ref=f482e569]
+                            - img [ref=f482e571]
+                          - generic [ref=f482e575]: 751 reviews
+                          - link "Leave a Review" [ref=f482e577] [cursor=pointer]:
+                            - /url: https://www.g2.com/products/fireflies-ai/review_modalities/new
+                            - generic [ref=f482e578]: Leave a Review
+                        - group [ref=f482e579]:
+                          - generic [ref=f482e580] [cursor=pointer]:
+                            - radio "695" [ref=f482e581]
+                            - generic [ref=f482e582]:
+                              - img [ref=f482e583]
+                              - img [ref=f482e585]
+                              - img [ref=f482e587]
+                              - img [ref=f482e589]
+                              - img [ref=f482e591]
+                            - generic [ref=f482e596]: "695"
+                          - generic [ref=f482e597] [cursor=pointer]:
+                            - radio "34" [ref=f482e598]
+                            - generic [ref=f482e599]:
+                              - img [ref=f482e600]
+                              - img [ref=f482e602]
+                              - img [ref=f482e604]
+                              - img [ref=f482e606]
+                              - img [ref=f482e608]
+                            - generic [ref=f482e613]: "34"
+                          - generic [ref=f482e614] [cursor=pointer]:
+                            - radio "6" [ref=f482e615]
+                            - generic [ref=f482e616]:
+                              - img [ref=f482e617]
+                              - img [ref=f482e619]
+                              - img [ref=f482e621]
+                              - img [ref=f482e623]
+                              - img [ref=f482e625]
+                            - generic [ref=f482e630]: "6"
+                          - generic [ref=f482e631] [cursor=pointer]:
+                            - radio "3" [ref=f482e632]
+                            - generic [ref=f482e633]:
+                              - img [ref=f482e634]
+                              - img [ref=f482e636]
+                              - img [ref=f482e638]
+                              - img [ref=f482e640]
+                              - img [ref=f482e642]
+                            - generic [ref=f482e647]: "3"
+                          - generic [ref=f482e648] [cursor=pointer]:
+                            - radio "13" [ref=f482e649]
+                            - generic [ref=f482e650]:
+                              - img [ref=f482e651]
+                              - img [ref=f482e653]
+                              - img [ref=f482e655]
+                              - img [ref=f482e657]
+                              - img [ref=f482e659]
+                            - generic [ref=f482e664]: "13"
+                      - generic [ref=f482e665]:
+                        - generic [ref=f482e666]:
+                          - heading "What do users say?" [level=4] [ref=f482e667]
+                          - generic [ref=f482e668]: Generated using AI from real user reviews
+                          - generic [ref=f482e669]:
+                            - text: Users consistently praise the
+                            - strong [ref=f482e670]: accuracy of transcriptions
+                            - text: and
+                            - strong [ref=f482e671]: automated meeting summaries
+                            - text: ", which allow them to focus on discussions without the distraction of note-taking. The seamless integration with tools like Zoom and Slack enhances productivity by providing quick access to key insights and action items. However, some users note that transcription accuracy can falter in noisy environments or with multiple speakers."
+                        - generic [ref=f482e672]:
+                          - group "Pros & Cons Generated from real user reviews" [ref=f482e673]:
+                            - generic [ref=f482e674]:
+                              - heading "Pros & Cons" [level=4] [ref=f482e675]
+                              - generic [ref=f482e676]: Generated from real user reviews
+                            - generic [ref=f482e677] [cursor=pointer]:
+                              - radio "AI Summary (102)" [ref=f482e678]
+                              - img [ref=f482e679]
+                              - generic [ref=f482e681]: AI Summary (102)
+                            - generic [ref=f482e682] [cursor=pointer]:
+                              - radio "Ease of Use (89)" [ref=f482e683]
+                              - img [ref=f482e684]
+                              - generic [ref=f482e686]: Ease of Use (89)
+                            - generic [ref=f482e687] [cursor=pointer]:
+                              - radio "Transcription (86)" [ref=f482e688]
+                              - img [ref=f482e689]
+                              - generic [ref=f482e691]: Transcription (86)
+                            - generic [ref=f482e692] [cursor=pointer]:
+                              - radio "Time-saving (84)" [ref=f482e693]
+                              - img [ref=f482e694]
+                              - generic [ref=f482e696]: Time-saving (84)
+                            - generic [ref=f482e697] [cursor=pointer]:
+                              - radio "Transcripts (78)" [ref=f482e698]
+                              - img [ref=f482e699]
+                              - generic [ref=f482e701]: Transcripts (78)
+                            - generic [ref=f482e702] [cursor=pointer]:
+                              - radio "AI Inaccuracy (39)" [ref=f482e703]
+                              - img [ref=f482e704]
+                              - generic [ref=f482e706]: AI Inaccuracy (39)
+                            - generic [ref=f482e707] [cursor=pointer]:
+                              - radio "Meeting Management (32)" [ref=f482e708]
+                              - img [ref=f482e709]
+                              - generic [ref=f482e711]: Meeting Management (32)
+                            - generic [ref=f482e712] [cursor=pointer]:
+                              - radio "Expensive (26)" [ref=f482e713]
+                              - img [ref=f482e714]
+                              - generic [ref=f482e716]: Expensive (26)
+                            - generic [ref=f482e717] [cursor=pointer]:
+                              - radio "AI Limitations (23)" [ref=f482e718]
+                              - img [ref=f482e719]
+                              - generic [ref=f482e721]: AI Limitations (23)
+                            - generic [ref=f482e722] [cursor=pointer]:
+                              - radio "Poor Summarization (21)" [ref=f482e723]
+                              - img [ref=f482e724]
+                              - generic [ref=f482e726]: Poor Summarization (21)
+                          - link "View All Pros and Cons" [ref=f482e727] [cursor=pointer]:
+                            - /url: https://www.g2.com/products/fireflies-ai/reviews?qs=pros-and-cons
+                            - generic [ref=f482e729]: View All Pros and Cons
+                    - generic [ref=f482e730]:
+                      - generic [ref=f482e732]:
+                        - generic:
+                          - img "Search reviews"
+                        - textbox "Search reviews" [ref=f482e733]
+                      - generic [ref=f482e735]:
+                        - generic [ref=f482e737]:
+                          - generic [ref=f482e738]:
+                            - img
+                          - combobox [ref=f482e739] [cursor=pointer]:
+                            - listbox [ref=f482e741]:
+                              - option "G2 Sort" [selected] [ref=f482e742]
+                        - button "View Filters" [ref=f482e744] [cursor=pointer]:
+                          - generic [ref=f482e746]:
+                            - img [ref=f482e747]
+                            - generic [ref=f482e749]: View Filters
+                  - generic [ref=f482e750]:
+                    - img [ref=f482e751]
+                    - generic [ref=f482e755]: G2 reviews are authentic and verified.
+                    - link "Here's how." [ref=f482e756] [cursor=pointer]:
+                      - /url: "#modal-0c252a093b40c6db38fa"
+                      - generic [ref=f482e757]: Here's how.
+                  - generic [ref=f482e759]:
+                    - article [ref=f482e760]:
+                      - generic [ref=f482e761]:
+                        - generic [ref=f482e762]:
+                          - generic [ref=f482e763]:
+                            - link "Pasi R." [ref=f482e764] [cursor=pointer]:
+                              - /url: https://www.g2.com/users/779f5301-2798-4026-8163-04f640aae3e1
+                              - img "Pasi R." [ref=f482e766]
+                            - generic [ref=f482e767]:
+                              - generic [ref=f482e769]: Pasi R.
+                              - generic [ref=f482e770]: Head of Sales
+                              - generic [ref=f482e771]: Small-Business (50 or fewer emp.)
+                          - generic [ref=f482e774]: 7/2/2026
+                        - img "More Options" [ref=f482e777] [cursor=pointer]
+                      - generic [ref=f482e779]:
+                        - generic [ref=f482e781]: "\"Fireflies Keeps Me 100% Present—Accurate Summaries, Simple UI, Seamless CRM Integration\""
+                        - generic [ref=f482e782]:
+                          - generic [ref=f482e784]:
+                            - img [ref=f482e785]
+                            - img [ref=f482e787]
+                            - img [ref=f482e789]
+                            - img [ref=f482e791]
+                            - img [ref=f482e793]
+                            - generic [ref=f482e799]: 4.5/5
+                          - generic [ref=f482e800]:
+                            - generic [ref=f482e801]:
+                              - generic [ref=f482e802]: What do you like best about Fireflies.ai?
+                              - paragraph [ref=f482e803]: my experience with Fireflies because, as a salesperson, it has completely changed how I do my job. My absolute highest priority during a meeting is to focus entirely on the client—watching how they say things and reading the room. Before Fireflies, I was always distracted by trying to scribble down notes. Now, I can be 100% present in the conversation, which is honestly priceless to me.
+                              - paragraph [ref=f482e804]: The AI features are probably the best part. The way it summarizes the meetings and captures the actual meaning of what was said is incredibly accurate. It automatically creates tasks and outlines exactly what needs to be done next, which cuts out all that time-consuming, administrative busywork that used to clog up my day.
+                              - paragraph [ref=f482e805]: On top of that, the UI is super simple, very clear, and easy to use, even if you aren’t a tech person. But the real game-changer for me is how seamlessly it integrates with our CRM.
+                              - paragraph [ref=f482e806]: Performance-wise, it couldn't be better. Everything is always instant—no delays and no slowdowns whatsoever.
+                              - paragraph [ref=f482e807]: When it comes to pricing, it’s not exactly cheap, but it’s not the most expensive either, so it's really good value for what you get. I actually haven't even needed to use their support because the onboarding was so simple for our entire internal team to get through.
+                              - paragraph [ref=f482e808]:
+                                - text: If you want to stop worrying about note-taking and actually focus on your clients, I can’t recommend it enough.
+                                - generic: Review collected by and hosted on G2.com.
+                            - generic [ref=f482e809]:
+                              - generic [ref=f482e810]: What do you dislike about Fireflies.ai?
+                              - paragraph [ref=f482e811]:
+                                - text: Maybe the data you sync to the CRM coud be easier to modify, as after a while, you want to tweak the reports of fhe meetings and maybe add some action items too (this might be there, just haven't spent enough time with the settings as it works so well of the box)
+                                - generic: Review collected by and hosted on G2.com.
+                          - generic [ref=f482e812]:
+                            - generic [ref=f482e814]:
+                              - generic [ref=f482e815]: What problems is Fireflies.ai solving and how is that benefiting you?
+                              - paragraph [ref=f482e816]: Before Fireflies, I struggled to stay present with clients because I was too distracted trying to take accurate notes. Now, I can focus 100% on how the client speaks and reads the room, while the AI automatically handles the summaries and tasks. This seamless CRM integration and instant performance have eliminated hours of manual data entry every week, turning administrative busywork into pure selling time.
+                            - button "Show More" [ref=f482e817] [cursor=pointer]:
+                              - generic [ref=f482e818]:
+                                - generic [ref=f482e819]: Show More
+                                - img [ref=f482e820]
+                      - generic [ref=f482e822]:
+                        - generic [ref=f482e823]:
+                          - button "Current User" [ref=f482e824] [cursor=pointer]:
+                            - generic [ref=f482e826]: Current User
+                          - button "Validated Reviewer" [ref=f482e827] [cursor=pointer]:
+                            - generic [ref=f482e829]: Validated Reviewer
+                          - 'button "Source: Organic Review from User Profile" [ref=f482e830] [cursor=pointer]':
+                            - generic [ref=f482e832]: "Source: Organic Review from User Profile"
+                        - generic "Copy Review URL" [ref=f482e834]:
+                          - button [ref=f482e835] [cursor=pointer]:
+                            - img [ref=f482e836]
+                    - article [ref=f482e838]:
+                      - generic [ref=f482e839]:
+                        - generic [ref=f482e840]:
+                          - generic [ref=f482e841]:
+                            - link "Denis M." [ref=f482e842] [cursor=pointer]:
+                              - /url: https://www.g2.com/users/den
+                              - img "Denis M." [ref=f482e844]
+                            - generic [ref=f482e845]:
+                              - generic [ref=f482e847]: Denis M.
+                              - generic [ref=f482e848]: HR Product Manager | Talent Acquisition Partner
+                              - generic [ref=f482e849]: Mid-Market (51-1000 emp.)
+                          - generic [ref=f482e852]: 5/5/2026
+                        - img "More Options" [ref=f482e855] [cursor=pointer]
+                      - generic [ref=f482e857]:
+                        - generic [ref=f482e859]: "\"Great Automated Summaries, Seamless Slack/CRM Sync, and a Lifesaving Global Search\""
+                        - generic [ref=f482e860]:
+                          - generic [ref=f482e862]:
+                            - img [ref=f482e863]
+                            - img [ref=f482e865]
+                            - img [ref=f482e867]
+                            - img [ref=f482e869]
+                            - img [ref=f482e871]
+                            - generic [ref=f482e875]: 4/5
+                          - generic [ref=f482e876]:
+                            - generic [ref=f482e877]:
+                              - generic [ref=f482e878]: What do you like best about Fireflies.ai?
+                              - paragraph [ref=f482e879]:
+                                - text: "The automated meeting summaries and action-item extraction are absolutely fantastic. They eliminate the need for anyone to take manual notes during client calls or internal team syncs, which means everyone can stay fully present in the conversation. I also really appreciate how seamlessly it fits into our existing tech stack: it automatically pushes meeting recaps straight to our Slack channels and logs transcripts into our CRM. On top of that, the global search feature — which lets you find specific spoken words across months of past meetings — is a total lifesaver. Fireflies MCP + ChatGPT Agents is insane combo for productivity"
+                                - generic: Review collected by and hosted on G2.com.
+                            - generic [ref=f482e880]:
+                              - generic [ref=f482e881]: What do you dislike about Fireflies.ai?
+                              - paragraph [ref=f482e882]:
+                                - text: The bot’s auto-join behavior can feel pretty aggressive by default. If you’re not extremely careful with your calendar permissions and your Fireflies dashboard settings, it may end up joining private 1-on-1s meetings uninvited, which can be awkward. On the flip side, there are also times when the bot doesn’t join a meeting at all, and there’s no clear reason why. And while the transcription engine is generally very accurate, it still struggles a lot with heavy accents or when multiple people talk over each other
+                                - generic: Review collected by and hosted on G2.com.
+                          - generic [ref=f482e883]:
+                            - generic [ref=f482e885]:
+                              - generic [ref=f482e886]: What problems is Fireflies.ai solving and how is that benefiting you?
+                              - paragraph [ref=f482e887]: It solves the huge problem of lost context and the constant “who agreed to do what?” that comes up after long meetings. We use it to keep a searchable, permanent archive of all our video and audio calls, so it’s easy to look back and confirm decisions. The biggest benefit for us is better focus during meetings and clear, reliable traceability of action items, without having to dedicate human resources to manual documentation
+                            - button "Show More" [ref=f482e888] [cursor=pointer]:
+                              - generic [ref=f482e889]:
+                                - generic [ref=f482e890]: Show More
+                                - img [ref=f482e891]
+                      - generic [ref=f482e893]:
+                        - generic [ref=f482e894]:
+                          - button "Current User" [ref=f482e895] [cursor=pointer]:
+                            - generic [ref=f482e897]: Current User
+                          - button "Validated Reviewer" [ref=f482e898] [cursor=pointer]:
+                            - generic [ref=f482e900]: Validated Reviewer
+                          - button "Incentivized" [ref=f482e901] [cursor=pointer]:
+                            - generic [ref=f482e903]: Incentivized
+                          - 'button "Source: G2 invite" [ref=f482e904] [cursor=pointer]':
+                            - generic [ref=f482e906]: "Source: G2 invite"
+                        - generic "Copy Review URL" [ref=f482e908]:
+                          - button [ref=f482e909] [cursor=pointer]:
+                            - img [ref=f482e910]
+                    - article [ref=f482e912]:
+                      - generic [ref=f482e913]:
+                        - generic [ref=f482e914]:
+                          - generic [ref=f482e915]:
+                            - link "Çağrı P." [ref=f482e916] [cursor=pointer]:
+                              - /url: https://www.g2.com/users/ba28f95f-6a72-4f00-bda3-f623918b0c80
+                              - img "Çağrı P." [ref=f482e918]
+                            - generic [ref=f482e919]:
+                              - generic [ref=f482e921]: Çağrı P.
+                              - generic [ref=f482e922]: Founder &amp; CEO
+                              - generic [ref=f482e923]: Small-Business (50 or fewer emp.)
+                          - generic [ref=f482e926]: 4/28/2026
+                        - img "More Options" [ref=f482e929] [cursor=pointer]
+                      - generic [ref=f482e931]:
+                        - generic [ref=f482e933]: "\"Fast, Accurate Transcription for Voice Notes and Meetings\""
+                        - generic [ref=f482e934]:
+                          - generic [ref=f482e936]:
+                            - img [ref=f482e937]
+                            - img [ref=f482e939]
+                            - img [ref=f482e941]
+                            - img [ref=f482e943]
+                            - img [ref=f482e945]
+                            - generic [ref=f482e951]: 4.5/5
+                          - generic [ref=f482e952]:
+                            - generic [ref=f482e953]:
+                              - generic [ref=f482e954]: What do you like best about Fireflies.ai?
+                              - paragraph [ref=f482e955]: I use it to record my voice. I have a lot of voice notes, and sometimes I talk through my ideas and use it to keep track of them. I also use it for meetings, including personal meetings. Some meetings are one or two hours long, and I use it to record them so I can remember the whole conversation. I sometimes use it for group meetings or workshops as well. Most of the time I’m able to record the entire workshop, and if there aren’t too many speakers in the room—if it’s just one, two, or three people talking—it captures almost everything and transcribes it.
+                              - paragraph
+                              - paragraph [ref=f482e956]:
+                                - text: I also use it for online meetings on Google Meet and Zoom. It can capture the video feature too. We have the business plan, and with that plan it not only transcribes the audio, but also saves the meeting as a video file. Then we can review the video along with the audio, the transcription, the speakers, and data such as which speakers talk the most, what the most-used keywords are, and who speaks in which areas, so we can analyze these kinds of things in general. I like it. It’s good, and it successfully transcribes audio. Sometimes it even transcribes multiple languages. It doesn't have a nice UX/UI on the desktop or on the web page in the platform. Also, on the phone it doesn't have the best UX/UI, but it is nice. Performance-wise, it is very fast. It is very fast to transcribe the audio when sometimes I speak for one hour, and it is able to transcribe this one hour or two in a couple of minutes. The onboarding was also very easy, and they support startups with credits. I use the business plan. Pricing-wise, it is average with other competitors.
+                                - generic: Review collected by and hosted on G2.com.
+                            - generic [ref=f482e957]:
+                              - generic [ref=f482e958]: What do you dislike about Fireflies.ai?
+                              - paragraph [ref=f482e959]: What I dislike is that the UI is not really nice on the phone and on the desktop. I don't like that, when in a Google Meet or Zoom video meeting, the bot is asking permission to join the meetings. Also, in the meetings you see that this is like this person's note takers from five places taking notes. I don't mind the privacy issues, because I always notify people that I am recording.
+                              - paragraph
+                              - paragraph [ref=f482e960]:
+                                - text: When I am in a one-to-one meeting, but the person has not takers, I have to note not takers. On my screen I am seeing like six people I am talking to, which is not really looking nice. Those things make things a little bit complicated, but other than this everything works fine.
+                                - generic: Review collected by and hosted on G2.com.
+                          - generic [ref=f482e961]:
+                            - generic [ref=f482e963]:
+                              - generic [ref=f482e964]: What problems is Fireflies.ai solving and how is that benefiting you?
+                              - paragraph [ref=f482e965]: "So fireflies basically don't make me remember or take notes in the meetings. It is recording everything and taking notes, also showing me:"
+                              - paragraph [ref=f482e966]: "- where each speaker talks"
+                              - paragraph [ref=f482e967]: "- how much time they talk"
+                              - paragraph [ref=f482e968]: "- what percentage of the time they use each keyword"
+                              - paragraph [ref=f482e969]: "- how fast they speak"
+                              - paragraph [ref=f482e970]: Because we are recording everything as a video, I can go back to every meeting and see what people say, so all the documentation is not lost. This is a very big problem, because when you meet with other people, they promise you something but they might not be delivering those promises, so it is very good to keep documentation and keep proof of your work.
+                            - button "Show More" [ref=f482e971] [cursor=pointer]:
+                              - generic [ref=f482e972]:
+                                - generic [ref=f482e973]: Show More
+                                - img [ref=f482e974]
+                      - generic [ref=f482e976]:
+                        - generic [ref=f482e977]:
+                          - button "Current User" [ref=f482e978] [cursor=pointer]:
+                            - generic [ref=f482e980]: Current User
+                          - button "Validated Reviewer" [ref=f482e981] [cursor=pointer]:
+                            - generic [ref=f482e983]: Validated Reviewer
+                          - 'button "Source: Organic" [ref=f482e984] [cursor=pointer]':
+                            - generic [ref=f482e986]: "Source: Organic"
+                        - generic "Copy Review URL" [ref=f482e988]:
+                          - button [ref=f482e989] [cursor=pointer]:
+                            - img [ref=f482e990]
+                    - article [ref=f482e992]:
+                      - generic [ref=f482e993]:
+                        - generic [ref=f482e994]:
+                          - generic [ref=f482e995]:
+                            - link "Peter B." [ref=f482e996] [cursor=pointer]:
+                              - /url: https://www.g2.com/users/940dcaf6-3201-4b0c-8de8-046c5c7f5244
+                              - img "Peter B." [ref=f482e998]
+                            - generic [ref=f482e999]:
+                              - generic [ref=f482e1001]: Peter B.
+                              - generic [ref=f482e1002]: Director, CX Acceleration
+                              - generic [ref=f482e1003]: Mid-Market (51-1000 emp.)
+                          - generic [ref=f482e1006]: 5/19/2026
+                        - img "More Options" [ref=f482e1009] [cursor=pointer]
+                      - generic [ref=f482e1011]:
+                        - generic [ref=f482e1013]: "\"Accurate Speaker Attribution Makes Meeting Follow-Ups Effortless\""
+                        - generic [ref=f482e1014]:
+                          - generic [ref=f482e1016]:
+                            - img [ref=f482e1017]
+                            - img [ref=f482e1019]
+                            - img [ref=f482e1021]
+                            - img [ref=f482e1023]
+                            - img [ref=f482e1025]
+                            - generic [ref=f482e1031]: 4.5/5
+                          - generic [ref=f482e1032]:
+                            - generic [ref=f482e1033]:
+                              - generic [ref=f482e1034]: What do you like best about Fireflies.ai?
+                              - paragraph [ref=f482e1035]:
+                                - text: Unlike other AI notetakers, Fireflies is able to (relatively accurately) decipher who is speaking in a video call and attribute their words to them. This is super helpful when it comes to delegating tasks and ensuring the right people are alerted and accountable. It also gives me the option to download video, audio, and/or a transcript of the meeting.
+                                - generic: Review collected by and hosted on G2.com.
+                            - generic [ref=f482e1036]:
+                              - generic [ref=f482e1037]: What do you dislike about Fireflies.ai?
+                              - paragraph [ref=f482e1038]:
+                                - text: If multiple people are logged into a meeting using the same camera, e.g. in a conference room, this is when Fireflies is (understandably) unable to do a great job of determining who is speaking.
+                                - generic: Review collected by and hosted on G2.com.
+                          - generic [ref=f482e1039]:
+                            - generic [ref=f482e1041]:
+                              - generic [ref=f482e1042]: What problems is Fireflies.ai solving and how is that benefiting you?
+                              - paragraph [ref=f482e1043]: When I have multiple meetings scheduled that overlap, or if I'm late to a meeting, Fireflies saves me time by letting me know what I missed after the meeting concludes.
+                            - button "Show More" [ref=f482e1044] [cursor=pointer]:
+                              - generic [ref=f482e1045]:
+                                - generic [ref=f482e1046]: Show More
+                                - img [ref=f482e1047]
+                      - generic [ref=f482e1049]:
+                        - generic [ref=f482e1050]:
+                          - button "Current User" [ref=f482e1051] [cursor=pointer]:
+                            - generic [ref=f482e1053]: Current User
+                          - button "Validated Reviewer" [ref=f482e1054] [cursor=pointer]:
+                            - generic [ref=f482e1056]: Validated Reviewer
+                          - button "Incentivized" [ref=f482e1057] [cursor=pointer]:
+                            - generic [ref=f482e1059]: Incentivized
+                          - 'button "Source: G2 invite" [ref=f482e1060] [cursor=pointer]':
+                            - generic [ref=f482e1062]: "Source: G2 invite"
+                        - generic "Copy Review URL" [ref=f482e1064]:
+                          - button [ref=f482e1065] [cursor=pointer]:
+                            - img [ref=f482e1066]
+                    - article [ref=f482e1068]:
+                      - generic [ref=f482e1069]:
+                        - generic [ref=f482e1070]:
+                          - generic [ref=f482e1071]:
+                            - link "Nic K." [ref=f482e1072] [cursor=pointer]:
+                              - /url: https://www.g2.com/users/94b990b8-62d1-422b-a45d-181cdd97a683
+                              - img "Nic K." [ref=f482e1074]
+                            - generic [ref=f482e1075]:
+                              - generic [ref=f482e1077]: Nic K.
+                              - generic [ref=f482e1078]: Managing Director
+                              - generic [ref=f482e1079]: Small-Business (50 or fewer emp.)
+                          - generic [ref=f482e1082]: 5/31/2026
+                        - img "More Options" [ref=f482e1085] [cursor=pointer]
+                      - generic [ref=f482e1087]:
+                        - generic [ref=f482e1089]: "\"Flexible and Reliable, Needs UX Polish\""
+                        - generic [ref=f482e1090]:
+                          - generic [ref=f482e1092]:
+                            - img [ref=f482e1093]
+                            - img [ref=f482e1095]
+                            - img [ref=f482e1097]
+                            - img [ref=f482e1099]
+                            - img [ref=f482e1103]
+                            - generic [ref=f482e1107]: 3.5/5
+                          - generic [ref=f482e1108]:
+                            - generic [ref=f482e1109]:
+                              - generic [ref=f482e1110]: What do you like best about Fireflies.ai?
+                              - paragraph [ref=f482e1111]:
+                                - text: I like how fast and flexible Fireflies.ai is. Its reliability stands out for me, and I'm impressed by its ability to handle both virtual and in-person meetings, unlike many other solutions. It's also quite valuable because it's cross-platform, so I can use it on both iOS and Windows, which is a big plus for me. Another thing I value is the ability to record in-person meetings directly from my phone, which most other solutions don't offer.
+                                - generic: Review collected by and hosted on G2.com.
+                            - generic [ref=f482e1112]:
+                              - generic [ref=f482e1113]: What do you dislike about Fireflies.ai?
+                              - paragraph [ref=f482e1114]:
+                                - text: I don't like the user experience. I think it looks like it hasn't improved a whole lot. It looks a little dated and a bit like it was built by a startup. I think they could invest more in UX.
+                                - generic: Review collected by and hosted on G2.com.
+                          - generic [ref=f482e1115]:
+                            - generic [ref=f482e1117]:
+                              - generic [ref=f482e1118]: What problems is Fireflies.ai solving and how is that benefiting you?
+                              - paragraph [ref=f482e1119]: I use Fireflies.ai for transcribing meetings and connecting to Claude, which helps drive projects. It handles both virtual and in-person meetings, unlike some other solutions. It's fast, flexible, reliable, and cross-platform, supporting iOS and Windows.
+                            - button "Show More" [ref=f482e1120] [cursor=pointer]:
+                              - generic [ref=f482e1121]:
+                                - generic [ref=f482e1122]: Show More
+                                - img [ref=f482e1123]
+                      - generic [ref=f482e1125]:
+                        - generic [ref=f482e1126]:
+                          - button "Validated Reviewer" [ref=f482e1127] [cursor=pointer]:
+                            - generic [ref=f482e1129]: Validated Reviewer
+                          - 'button "Source: Organic" [ref=f482e1130] [cursor=pointer]':
+                            - generic [ref=f482e1132]: "Source: Organic"
+                        - generic "Copy Review URL" [ref=f482e1134]:
+                          - button [ref=f482e1135] [cursor=pointer]:
+                            - img [ref=f482e1136]
+                    - article [ref=f482e1138]:
+                      - generic [ref=f482e1139]:
+                        - generic [ref=f482e1140]:
+                          - generic [ref=f482e1141]:
+                            - link "Rafael A." [ref=f482e1142] [cursor=pointer]:
+                              - /url: https://www.g2.com/users/fae6969e-fccf-4fde-bd83-f8bca893b523
+                              - img "Rafael A." [ref=f482e1144]
+                            - generic [ref=f482e1145]:
+                              - generic [ref=f482e1147]: Rafael A.
+                              - generic [ref=f482e1148]: Sales Manager
+                              - generic [ref=f482e1149]: Small-Business (50 or fewer emp.)
+                          - generic [ref=f482e1152]: 4/23/2026
+                        - img "More Options" [ref=f482e1155] [cursor=pointer]
+                      - generic [ref=f482e1157]:
+                        - generic [ref=f482e1159]: "\"Fireflies.ai Saves Time with Clean UI, Accurate Summaries, and Smooth Integrations\""
+                        - generic [ref=f482e1160]:
+                          - generic [ref=f482e1162]:
+                            - img [ref=f482e1163]
+                            - img [ref=f482e1165]
+                            - img [ref=f482e1167]
+                            - img [ref=f482e1169]
+                            - img [ref=f482e1171]
+                            - generic [ref=f482e1177]: 4.5/5
+                          - generic [ref=f482e1178]:
+                            - generic [ref=f482e1179]:
+                              - generic [ref=f482e1180]: What do you like best about Fireflies.ai?
+                              - paragraph [ref=f482e1181]:
+                                - text: What I like most about Fireflies.ai is that it automatically records, transcribes, and summarizes meetings, which ends up saving me a lot of time. The UI feels clean and easy to navigate, the summaries are surprisingly accurate, and it integrates smoothly with tools like Zoom and Google Meet.
+                                - generic: Review collected by and hosted on G2.com.
+                            - generic [ref=f482e1182]:
+                              - generic [ref=f482e1183]: What do you dislike about Fireflies.ai?
+                              - paragraph [ref=f482e1184]:
+                                - text: One drawback of Fireflies.ai is that the transcription isn’t always completely accurate, particularly when there are strong accents or background noise in the audio. In addition, some of the more advanced features are restricted to higher pricing tiers, which can become costly over time.
+                                - generic: Review collected by and hosted on G2.com.
+                          - generic [ref=f482e1185]:
+                            - generic [ref=f482e1187]:
+                              - generic [ref=f482e1188]: What problems is Fireflies.ai solving and how is that benefiting you?
+                              - paragraph [ref=f482e1189]: Fireflies.ai solves the hassle of manually taking notes during meetings and worrying about missing important details. It lets me stay focused on the conversation while it automatically captures everything, which saves me time and makes follow-ups much more efficient.
+                            - button "Show More" [ref=f482e1190] [cursor=pointer]:
+                              - generic [ref=f482e1191]:
+                                - generic [ref=f482e1192]: Show More
+                                - img [ref=f482e1193]
+                      - generic [ref=f482e1195]:
+                        - generic [ref=f482e1196]:
+                          - button "Current User" [ref=f482e1197] [cursor=pointer]:
+                            - generic [ref=f482e1199]: Current User
+                          - button "Validated Reviewer" [ref=f482e1200] [cursor=pointer]:
+                            - generic [ref=f482e1202]: Validated Reviewer
+                          - button "Incentivized" [ref=f482e1203] [cursor=pointer]:
+                            - generic [ref=f482e1205]: Incentivized
+                          - 'button "Source: G2 invite" [ref=f482e1206] [cursor=pointer]':
+                            - generic [ref=f482e1208]: "Source: G2 invite"
+                        - generic "Copy Review URL" [ref=f482e1210]:
+                          - button [ref=f482e1211] [cursor=pointer]:
+                            - img [ref=f482e1212]
+                    - article [ref=f482e1214]:
+                      - generic [ref=f482e1215]:
+                        - generic [ref=f482e1216]:
+                          - generic [ref=f482e1217]:
+                            - link "José V." [ref=f482e1218] [cursor=pointer]:
+                              - /url: https://www.g2.com/users/73eb34a4-825b-4376-bd66-988059d75cf3
+                              - img "José V." [ref=f482e1220]
+                            - generic [ref=f482e1221]:
+                              - generic [ref=f482e1223]: José V.
+                              - generic [ref=f482e1224]: Scrum Master
+                              - generic [ref=f482e1225]: Mid-Market (51-1000 emp.)
+                          - generic [ref=f482e1228]: 5/23/2026
+                        - img "More Options" [ref=f482e1231] [cursor=pointer]
+                      - generic [ref=f482e1233]:
+                        - generic [ref=f482e1235]: "\"Easily Revisit Meetings and Get Actionable, Detail-Specific Insights\""
+                        - generic [ref=f482e1236]:
+                          - generic [ref=f482e1238]:
+                            - img [ref=f482e1239]
+                            - img [ref=f482e1241]
+                            - img [ref=f482e1243]
+                            - img [ref=f482e1245]
+                            - img [ref=f482e1247]
+                            - generic [ref=f482e1253]: 4.5/5
+                          - generic [ref=f482e1254]:
+                            - generic [ref=f482e1255]:
+                              - generic [ref=f482e1256]: What do you like best about Fireflies.ai?
+                              - paragraph [ref=f482e1257]:
+                                - text: I can go back to any meeting and ask questions about specific details, as well as get suggestions related to those details, so I can use the results to do my work.
+                                - generic: Review collected by and hosted on G2.com.
+                            - generic [ref=f482e1258]:
+                              - generic [ref=f482e1259]: What do you dislike about Fireflies.ai?
+                              - paragraph [ref=f482e1260]:
+                                - text: For the purpose I use it, I don't think there's something I dislike so far.
+                                - generic: Review collected by and hosted on G2.com.
+                          - generic [ref=f482e1261]:
+                            - generic [ref=f482e1263]:
+                              - generic [ref=f482e1264]: What problems is Fireflies.ai solving and how is that benefiting you?
+                              - paragraph [ref=f482e1265]: It takes notes during my meetings very clearly, regardless of the accents or nationalities of the people in the meeting. This benefits me because if I don’t fully understand something and the meeting has to move on, I can come back to the transcript later. I can also ask questions in natural language and get an explanation, which helps me fully understand what I missed.
+                            - button "Show More" [ref=f482e1266] [cursor=pointer]:
+                              - generic [ref=f482e1267]:
+                                - generic [ref=f482e1268]: Show More
+                                - img [ref=f482e1269]
+                      - generic [ref=f482e1271]:
+                        - generic [ref=f482e1272]:
+                          - button "Current User" [ref=f482e1273] [cursor=pointer]:
+                            - generic [ref=f482e1275]: Current User
+                          - button "Validated Reviewer" [ref=f482e1276] [cursor=pointer]:
+                            - generic [ref=f482e1278]: Validated Reviewer
+                          - button "Incentivized" [ref=f482e1279] [cursor=pointer]:
+                            - generic [ref=f482e1281]: Incentivized
+                          - 'button "Source: G2 invite" [ref=f482e1282] [cursor=pointer]':
+                            - generic [ref=f482e1284]: "Source: G2 invite"
+                        - generic "Copy Review URL" [ref=f482e1286]:
+                          - button [ref=f482e1287] [cursor=pointer]:
+                            - img [ref=f482e1288]
+                    - article [ref=f482e1290]:
+                      - generic [ref=f482e1291]:
+                        - generic [ref=f482e1292]:
+                          - generic [ref=f482e1293]:
+                            - link "Maggie K." [ref=f482e1294] [cursor=pointer]:
+                              - /url: https://www.g2.com/users/6b2f10ac-eb44-490f-bbec-79e773de51f6
+                              - img "Maggie K." [ref=f482e1296]
+                            - generic [ref=f482e1297]:
+                              - generic [ref=f482e1299]: Maggie K.
+                              - generic [ref=f482e1300]: Account Manager
+                              - generic [ref=f482e1301]: Mid-Market (51-1000 emp.)
+                          - generic [ref=f482e1304]: 4/30/2026
+                        - img "More Options" [ref=f482e1307] [cursor=pointer]
+                      - generic [ref=f482e1309]:
+                        - generic [ref=f482e1311]: "\"Fireflies.ai: A Game-Changer for Call Recording, Insights, and To-Dos\""
+                        - generic [ref=f482e1312]:
+                          - generic [ref=f482e1314]:
+                            - img [ref=f482e1315]
+                            - img [ref=f482e1317]
+                            - img [ref=f482e1319]
+                            - img [ref=f482e1321]
+                            - img [ref=f482e1323]
+                            - generic [ref=f482e1327]: 5/5
+                          - generic [ref=f482e1328]:
+                            - generic [ref=f482e1329]:
+                              - generic [ref=f482e1330]: What do you like best about Fireflies.ai?
+                              - paragraph [ref=f482e1331]:
+                                - text: Fireflies.ai is a game changer when recording calls! I am able to go back, listen to what was talked about, and pull quick insights from the interface. It also pulls out the to-dos from the meeting, and helps me create my personal to-do list for the week. Its performance is unmatched! I am also so grateful it integrates with Google Calendar - saves me so much time having to manually add in a recorder.
+                                - generic: Review collected by and hosted on G2.com.
+                            - generic [ref=f482e1332]:
+                              - generic [ref=f482e1333]: What do you dislike about Fireflies.ai?
+                              - paragraph [ref=f482e1334]:
+                                - text: I truly do not have any dislikes about fireflies.ai, it is the best!
+                                - generic: Review collected by and hosted on G2.com.
+                          - generic [ref=f482e1335]:
+                            - generic [ref=f482e1337]:
+                              - generic [ref=f482e1338]: What problems is Fireflies.ai solving and how is that benefiting you?
+                              - paragraph [ref=f482e1339]: It helps my pull quick insights from my client calls, and uses AI to spin up recaps so quickly! It truly saves me so much time in my work day
+                            - button "Show More" [ref=f482e1340] [cursor=pointer]:
+                              - generic [ref=f482e1341]:
+                                - generic [ref=f482e1342]: Show More
+                                - img [ref=f482e1343]
+                      - generic [ref=f482e1345]:
+                        - generic [ref=f482e1346]:
+                          - button "Current User" [ref=f482e1347] [cursor=pointer]:
+                            - generic [ref=f482e1349]: Current User
+                          - button "Validated Reviewer" [ref=f482e1350] [cursor=pointer]:
+                            - generic [ref=f482e1352]: Validated Reviewer
+                          - button "Incentivized" [ref=f482e1353] [cursor=pointer]:
+                            - generic [ref=f482e1355]: Incentivized
+                          - 'button "Source: G2 invite" [ref=f482e1356] [cursor=pointer]':
+                            - generic [ref=f482e1358]: "Source: G2 invite"
+                        - generic "Copy Review URL" [ref=f482e1360]:
+                          - button [ref=f482e1361] [cursor=pointer]:
+                            - img [ref=f482e1362]
+                    - article [ref=f482e1364]:
+                      - generic [ref=f482e1365]:
+                        - generic [ref=f482e1366]:
+                          - generic [ref=f482e1367]:
+                            - link "Pamela R." [ref=f482e1368] [cursor=pointer]:
+                              - /url: https://www.g2.com/users/pamrod
+                              - img "Pamela R." [ref=f482e1370]
+                            - generic [ref=f482e1371]:
+                              - generic [ref=f482e1373]: Pamela R.
+                              - generic [ref=f482e1374]: Project Manager
+                              - generic [ref=f482e1375]: Information Technology and Services
+                              - generic [ref=f482e1376]: Small-Business (50 or fewer emp.)
+                          - generic [ref=f482e1379]: 6/4/2026
+                        - img "More Options" [ref=f482e1382] [cursor=pointer]
+                      - generic [ref=f482e1384]:
+                        - generic [ref=f482e1386]: "\"Organized Meeting Notes and Integrations, Though Transcripts Need Occasional Review\""
+                        - generic [ref=f482e1387]:
+                          - generic [ref=f482e1389]:
+                            - img [ref=f482e1390]
+                            - img [ref=f482e1392]
+                            - img [ref=f482e1394]
+                            - img [ref=f482e1396]
+                            - img [ref=f482e1400]
+                            - generic [ref=f482e1404]: 3.5/5
+                          - generic [ref=f482e1405]:
+                            - generic [ref=f482e1406]:
+                              - generic [ref=f482e1407]: What do you like best about Fireflies.ai?
+                              - paragraph [ref=f482e1408]:
+                                - text: What I liked most about Fireflies.ai was its ability to automatically capture meeting notes, transcriptions, and action items in a very organized way. It helped reduce manual note-taking and made follow-ups much easier across teams. I also appreciated the integrations and searchable meeting history.
+                                - generic: Review collected by and hosted on G2.com.
+                            - generic [ref=f482e1409]:
+                              - generic [ref=f482e1410]: What do you dislike about Fireflies.ai?
+                              - paragraph [ref=f482e1411]:
+                                - text: One challenge I experienced with Fireflies.ai was that, at times, the transcription accuracy and meeting summaries required additional manual review, especially in fast-paced conversations or meetings with multiple speakers.
+                                - generic: Review collected by and hosted on G2.com.
+                          - generic [ref=f482e1412]:
+                            - generic [ref=f482e1414]:
+                              - generic [ref=f482e1415]: What problems is Fireflies.ai solving and how is that benefiting you?
+                              - paragraph [ref=f482e1416]: helps solve the problem of manual meeting documentation and information loss by automatically recording, transcribing, and summarizing conversations
+                            - button "Show More" [ref=f482e1417] [cursor=pointer]:
+                              - generic [ref=f482e1418]:
+                                - generic [ref=f482e1419]: Show More
+                                - img [ref=f482e1420]
+                      - generic [ref=f482e1422]:
+                        - generic [ref=f482e1423]:
+                          - button "Rating Updated (6/10/2026)" [ref=f482e1425] [cursor=pointer]:
+                            - generic [ref=f482e1427]: Rating Updated (6/10/2026)
+                          - button "Current User" [ref=f482e1428] [cursor=pointer]:
+                            - generic [ref=f482e1430]: Current User
+                          - button "Validated Reviewer" [ref=f482e1431] [cursor=pointer]:
+                            - generic [ref=f482e1433]: Validated Reviewer
+                          - button "Incentivized" [ref=f482e1434] [cursor=pointer]:
+                            - generic [ref=f482e1436]: Incentivized
+                          - 'button "Source: G2 invite" [ref=f482e1437] [cursor=pointer]':
+                            - generic [ref=f482e1439]: "Source: G2 invite"
+                        - generic "Copy Review URL" [ref=f482e1441]:
+                          - button [ref=f482e1442] [cursor=pointer]:
+                            - img [ref=f482e1443]
+                    - article [ref=f482e1445]:
+                      - generic [ref=f482e1446]:
+                        - generic [ref=f482e1447]:
+                          - generic [ref=f482e1448]:
+                            - link "Harjoth S." [ref=f482e1449] [cursor=pointer]:
+                              - /url: https://www.g2.com/users/4dbdde80-9027-45ec-af45-a09dc3e6cb10
+                              - img "Harjoth S." [ref=f482e1451]
+                            - generic [ref=f482e1452]:
+                              - generic [ref=f482e1454]: Harjoth S.
+                              - generic [ref=f482e1455]: Business Lead
+                              - generic [ref=f482e1456]: Information Technology and Services
+                              - generic [ref=f482e1457]: Mid-Market (51-1000 emp.)
+                          - generic [ref=f482e1460]: 2/12/2026
+                        - img "More Options" [ref=f482e1463] [cursor=pointer]
+                      - generic [ref=f482e1465]:
+                        - generic [ref=f482e1467]: "\"Effortless Meeting Summaries, Needs Transcription Accuracy\""
+                        - generic [ref=f482e1468]:
+                          - generic [ref=f482e1470]:
+                            - img [ref=f482e1471]
+                            - img [ref=f482e1473]
+                            - img [ref=f482e1475]
+                            - img [ref=f482e1477]
+                            - img [ref=f482e1479]
+                            - generic [ref=f482e1485]: 4.5/5
+                          - generic [ref=f482e1486]:
+                            - generic [ref=f482e1487]:
+                              - generic [ref=f482e1488]: What do you like best about Fireflies.ai?
+                              - paragraph [ref=f482e1489]:
+                                - text: I use Fireflies.ai to record, transcribe, and summarize my meetings automatically. I like the AI-generated meeting summaries the most because they help in meetings where I can't join, but I still get the discussion details. These summaries provide the crux of long meetings in just a few paragraphs. Meeting recordings help in doing quality checks of our sales teams, as client meeting recordings provide more insights and help us make better decisions. The initial setup was easy, and I use it with Google Meet and Zoom calls.
+                                - generic: Review collected by and hosted on G2.com.
+                            - generic [ref=f482e1490]:
+                              - generic [ref=f482e1491]: What do you dislike about Fireflies.ai?
+                              - paragraph [ref=f482e1492]:
+                                - text: Sometimes the transcriptions are totally wrong and change the correct meaning of the things discussed in the meeting.
+                                - generic: Review collected by and hosted on G2.com.
+                          - generic [ref=f482e1493]:
+                            - generic [ref=f482e1495]:
+                              - generic [ref=f482e1496]: What problems is Fireflies.ai solving and how is that benefiting you?
+                              - paragraph [ref=f482e1497]: I use Fireflies.ai to record, transcribe, and summarize meetings automatically, solving the problem of missing important points. It helps me recall details and provides insights from recordings. The AI-generated summaries capture the crux of discussions and keep me informed even if I miss meetings.
+                            - button "Show More" [ref=f482e1498] [cursor=pointer]:
+                              - generic [ref=f482e1499]:
+                                - generic [ref=f482e1500]: Show More
+                                - img [ref=f482e1501]
+                      - generic [ref=f482e1503]:
+                        - generic [ref=f482e1504]:
+                          - button "Current User" [ref=f482e1505] [cursor=pointer]:
+                            - generic [ref=f482e1507]: Current User
+                          - button "Validated Reviewer" [ref=f482e1508] [cursor=pointer]:
+                            - generic [ref=f482e1510]: Validated Reviewer
+                          - button "Incentivized" [ref=f482e1511] [cursor=pointer]:
+                            - generic [ref=f482e1513]: Incentivized
+                          - 'button "Source: G2 invite" [ref=f482e1514] [cursor=pointer]':
+                            - generic [ref=f482e1516]: "Source: G2 invite"
+                        - generic "Copy Review URL" [ref=f482e1518]:
+                          - button [ref=f482e1519] [cursor=pointer]:
+                            - img [ref=f482e1520]
+                    - navigation "Pagination" [ref=f482e1523]:
+                      - listitem [ref=f482e1524]:
+                        - img "&lsaquo; Prev" [ref=f482e1526]
+                      - listitem [ref=f482e1528]: "1"
+                      - listitem [ref=f482e1529]:
+                        - link "2" [ref=f482e1530] [cursor=pointer]:
+                          - /url: /products/fireflies-ai/reviews?page=2&qs=pros-and-cons#reviews
+                      - listitem [ref=f482e1531]:
+                        - link "3" [ref=f482e1532] [cursor=pointer]:
+                          - /url: /products/fireflies-ai/reviews?page=3&qs=pros-and-cons#reviews
+                      - listitem [ref=f482e1533]:
+                        - link "4" [ref=f482e1534] [cursor=pointer]:
+                          - /url: /products/fireflies-ai/reviews?page=4&qs=pros-and-cons#reviews
+                      - listitem [ref=f482e1535]:
+                        - link "5" [ref=f482e1536] [cursor=pointer]:
+                          - /url: /products/fireflies-ai/reviews?page=5&qs=pros-and-cons#reviews
+                      - listitem: …
+                      - listitem [ref=f482e1537]:
+                        - link "9" [ref=f482e1538] [cursor=pointer]:
+                          - /url: /products/fireflies-ai/reviews?page=9&qs=pros-and-cons#reviews
+                      - listitem [ref=f482e1539]:
+                        - link "10" [ref=f482e1540] [cursor=pointer]:
+                          - /url: /products/fireflies-ai/reviews?page=10&qs=pros-and-cons#reviews
+                      - listitem [ref=f482e1541]:
+                        - link "Next &rsaquo;" [ref=f482e1542] [cursor=pointer]:
+                          - /url: /products/fireflies-ai/reviews?page=2&qs=pros-and-cons#reviews
+                          - img "Next &rsaquo;" [ref=f482e1544]
+                - generic [ref=f482e1548]:
+                  - generic [ref=f482e1550]:
+                    - generic [ref=f482e1553]:
+                      - heading "Questions about Fireflies.ai? Ask real users or explore answers from the community" [level=2] [ref=f482e1554]
+                      - paragraph [ref=f482e1555]: Get practical answers, real workflows, and honest pros and cons from the G2 community or share your insights.
+                    - link "Ask about Fireflies.ai" [ref=f482e1558] [cursor=pointer]:
+                      - /url: https://www.g2.com/products/fireflies-ai/discussions/new
+                      - generic [ref=f482e1560]: Ask about Fireflies.ai
+                  - generic [ref=f482e1562]:
+                    - generic [ref=f482e1564]:
+                      - generic [ref=f482e1565]:
+                        - generic [ref=f482e1568]: GU
+                        - generic [ref=f482e1569]: Guest User
+                        - generic [ref=f482e1570]: •
+                        - generic [ref=f482e1571]: Last activity over 1 year ago
+                      - paragraph [ref=f482e1572]: Does fireflies AI work with teams?
+                      - generic [ref=f482e1574]:
+                        - generic [ref=f482e1575]:
+                          - generic [ref=f482e1576]:
+                            - img [ref=f482e1577]
+                            - generic [ref=f482e1579]: 1 Upvote
+                          - generic [ref=f482e1580]:
+                            - img [ref=f482e1581]
+                            - generic [ref=f482e1583]: "2"
+                        - link "Join the conversation" [ref=f482e1584] [cursor=pointer]:
+                          - /url: https://www.g2.com/discussions/fireflies-ai-does-fireflies-ai-work-with-teams
+                          - generic [ref=f482e1586]: Join the conversation
+                    - generic [ref=f482e1588]:
+                      - generic [ref=f482e1589]:
+                        - generic [ref=f482e1592]: GU
+                        - generic [ref=f482e1593]: Guest User
+                        - generic [ref=f482e1594]: •
+                        - generic [ref=f482e1595]: Last activity 2 months ago
+                      - paragraph [ref=f482e1596]: Does fireflies Ai record video?
+                      - generic [ref=f482e1598]:
+                        - generic [ref=f482e1599]:
+                          - generic [ref=f482e1600]:
+                            - img [ref=f482e1601]
+                            - generic [ref=f482e1603]: 2 Upvotes
+                          - generic [ref=f482e1604]:
+                            - img [ref=f482e1605]
+                            - generic [ref=f482e1607]: "5"
+                        - link "Join the conversation" [ref=f482e1608] [cursor=pointer]:
+                          - /url: https://www.g2.com/discussions/does-fireflies-ai-record-video
+                          - generic [ref=f482e1610]: Join the conversation
+                  - link "View all Discussions" [ref=f482e1613] [cursor=pointer]:
+                    - /url: https://www.g2.com/products/fireflies-ai/discuss
+                    - generic [ref=f482e1615]: View all Discussions
+                - generic [ref=f482e1618]:
+                  - generic [ref=f482e1621]:
+                    - generic [ref=f482e1623]:
+                      - heading "Pricing Options" [level=2] [ref=f482e1625]
+                      - generic [ref=f482e1626]:
+                        - paragraph
+                        - paragraph [ref=f482e1627]: Pricing provided by Fireflies.ai.
+                        - paragraph
+                    - generic [ref=f482e1629]:
+                      - generic [ref=f482e1631]:
+                        - heading "Free" [level=3] [ref=f482e1632]
+                        - generic [ref=f482e1633]: Free
+                      - generic [ref=f482e1635]:
+                        - heading "Pro" [level=3] [ref=f482e1636]
+                        - generic [ref=f482e1637]: Starting at $10.00
+                        - generic [ref=f482e1638]: Per Month
+                      - generic [ref=f482e1640]:
+                        - heading "Business" [level=3] [ref=f482e1641]
+                        - generic [ref=f482e1642]: Starting at $19.00
+                        - generic [ref=f482e1643]: Per Month
+                    - link "View More Pricing Information" [ref=f482e1646] [cursor=pointer]:
+                      - /url: https://www.g2.com/products/fireflies-ai/pricing
+                      - generic [ref=f482e1648]: View More Pricing Information
+                  - generic [ref=f482e1649]:
+                    - generic [ref=f482e1653]: Fireflies.ai Comparisons
+                    - generic [ref=f482e1655]:
+                      - generic [ref=f482e1657]:
+                        - generic [ref=f482e1658]:
+                          - img "Product Avatar Image" [ref=f482e1660]
+                          - generic [ref=f482e1661]:
+                            - generic [ref=f482e1662]: Fathom
+                            - generic [ref=f482e1663]:
+                              - img [ref=f482e1664]
+                              - img [ref=f482e1666]
+                              - img [ref=f482e1668]
+                              - img [ref=f482e1670]
+                              - img [ref=f482e1672]
+                              - generic [ref=f482e1674]:
+                                - generic [ref=f482e1676]: 5/5
+                                - generic [ref=f482e1678]: (6,912)
+                        - link "Compare Now" [ref=f482e1679] [cursor=pointer]:
+                          - /url: https://www.g2.com/compare/fathom-video-vs-fireflies-ai
+                          - generic [ref=f482e1681]: Compare Now
+                      - generic [ref=f482e1683]:
+                        - generic [ref=f482e1684]:
+                          - img "Product Avatar Image" [ref=f482e1686]
+                          - generic [ref=f482e1687]:
+                            - generic [ref=f482e1688]: Otter.ai
+                            - generic [ref=f482e1689]:
+                              - img [ref=f482e1690]
+                              - img [ref=f482e1692]
+                              - img [ref=f482e1694]
+                              - img [ref=f482e1696]
+                              - img [ref=f482e1698]
+                              - generic [ref=f482e1702]:
+                                - generic [ref=f482e1704]: 4.4/5
+                                - generic [ref=f482e1706]: (498)
+                        - link "Compare Now" [ref=f482e1707] [cursor=pointer]:
+                          - /url: https://www.g2.com/compare/fireflies-ai-vs-otter-ai
+                          - generic [ref=f482e1709]: Compare Now
+                      - generic [ref=f482e1711]:
+                        - generic [ref=f482e1712]:
+                          - img "Product Avatar Image" [ref=f482e1714]
+                          - generic [ref=f482e1715]:
+                            - generic [ref=f482e1716]: tl;dv
+                            - generic [ref=f482e1717]:
+                              - img [ref=f482e1718]
+                              - img [ref=f482e1720]
+                              - img [ref=f482e1722]
+                              - img [ref=f482e1724]
+                              - img [ref=f482e1726]
+                              - generic [ref=f482e1730]:
+                                - generic [ref=f482e1732]: 4.7/5
+                                - generic [ref=f482e1734]: (520)
+                        - link "Compare Now" [ref=f482e1735] [cursor=pointer]:
+                          - /url: https://www.g2.com/compare/fireflies-ai-vs-tl-dv
+                          - generic [ref=f482e1737]: Compare Now
+                - generic [ref=f482e1740]:
+                  - generic [ref=f482e1743]:
+                    - heading [level=5]
+                    - heading "Fireflies.ai Features" [level=5] [ref=f482e1744]
+                  - generic [ref=f482e1746]:
+                    - generic [ref=f482e1747]:
+                      - generic [ref=f482e1748]: Voice
+                      - generic [ref=f482e1749]:
+                        - generic [ref=f482e1750]:
+                          - img [ref=f482e1751]
+                          - generic [ref=f482e1753]: Dictation
+                        - generic [ref=f482e1754]:
+                          - img [ref=f482e1755]
+                          - generic [ref=f482e1757]: Accuracy
+                    - generic [ref=f482e1758]:
+                      - generic [ref=f482e1759]: Transcription
+                      - generic [ref=f482e1760]:
+                        - generic [ref=f482e1761]:
+                          - img [ref=f482e1762]
+                          - generic [ref=f482e1764]: Speaker Identification
+                        - generic [ref=f482e1765]:
+                          - img [ref=f482e1766]
+                          - generic [ref=f482e1768]: Timecode Management
+                        - generic [ref=f482e1769]:
+                          - img [ref=f482e1770]
+                          - generic [ref=f482e1772]: Closed Captioning
+                    - generic [ref=f482e1773]:
+                      - generic [ref=f482e1774]: Editing
+                      - generic [ref=f482e1775]:
+                        - generic [ref=f482e1776]:
+                          - img [ref=f482e1777]
+                          - generic [ref=f482e1779]: Collaboration
+                        - generic [ref=f482e1780]:
+                          - img [ref=f482e1781]
+                          - generic [ref=f482e1783]: Spell Check and Punctuation
+                        - generic [ref=f482e1784]:
+                          - img [ref=f482e1785]
+                          - generic [ref=f482e1787]: Text Editing
+                    - generic [ref=f482e1788]:
+                      - generic [ref=f482e1789]: Meeting Prep - AI Meeting Assistants
+                      - generic [ref=f482e1791]:
+                        - img [ref=f482e1792]
+                        - generic [ref=f482e1794]: Agenda Management
+                  - link "View More Features" [ref=f482e1797] [cursor=pointer]:
+                    - /url: https://www.g2.com/products/fireflies-ai/features
+                    - generic [ref=f482e1799]: View More Features
+                - generic [ref=f482e1803]:
+                  - generic [ref=f482e1805]:
+                    - heading "Categories on G2" [level=5] [ref=f482e1809]
+                    - generic [ref=f482e1811]:
+                      - link "AI Note-Taking Software" [ref=f482e1812] [cursor=pointer]:
+                        - /url: https://www.g2.com/categories/ai-note-taking-software
+                        - generic [ref=f482e1814]: AI Note-Taking Software
+                      - link "Conversation Intelligence" [ref=f482e1815] [cursor=pointer]:
+                        - /url: https://www.g2.com/categories/conversation-intelligence
+                        - generic [ref=f482e1817]: Conversation Intelligence
+                      - link "AI Meeting Assistants" [ref=f482e1818] [cursor=pointer]:
+                        - /url: https://www.g2.com/categories/ai-meeting-assistants
+                        - generic [ref=f482e1820]: AI Meeting Assistants
+                      - generic [ref=f482e1821]:
+                        - generic [ref=f482e1823]:
+                          - link [ref=f482e1824] [cursor=pointer]:
+                            - /url: https://www.g2.com/categories/sales-coaching
+                            - generic [ref=f482e1826]: Sales Coaching
+                          - link [ref=f482e1827] [cursor=pointer]:
+                            - /url: https://www.g2.com/categories/transcription
+                            - generic [ref=f482e1829]: Transcription
+                        - button "Show More" [ref=f482e1830] [cursor=pointer]:
+                          - generic [ref=f482e1831]:
+                            - generic [ref=f482e1832]: Show More
+                            - img [ref=f482e1833]
+                  - generic [ref=f482e1836]:
+                    - heading "Explore More" [level=5] [ref=f482e1840]
+                    - generic [ref=f482e1842]:
+                      - generic [ref=f482e1843]:
+                        - link "What platform provides the best analytics for billing performance?" [ref=f482e1844] [cursor=pointer]:
+                          - /url: https://www.g2.com/discussions/what-platform-provides-the-best-analytics-for-billing-performance
+                          - generic [ref=f482e1846]: What platform provides the best analytics for billing performance?
+                        - link "What is the best platform for managing visitor check-ins?" [ref=f482e1847] [cursor=pointer]:
+                          - /url: https://www.g2.com/discussions/what-is-the-best-platform-for-managing-visitor-check-ins
+                          - generic [ref=f482e1849]: What is the best platform for managing visitor check-ins?
+                        - link "Best AI code generation tools for accelerating boilerplate and API development" [ref=f482e1850] [cursor=pointer]:
+                          - /url: https://www.g2.com/discussions/best-ai-code-generation-tools-for-accelerating-boilerplate-and-api-development
+                          - generic [ref=f482e1852]: Best AI code generation tools for accelerating boilerplate and API development
+                      - generic [ref=f482e1853]:
+                        - link "Best e-commerce platform for my small business" [ref=f482e1854] [cursor=pointer]:
+                          - /url: https://www.g2.com/discussions/best-e-commerce-platforms-for-small-businesses
+                          - generic [ref=f482e1856]: Best e-commerce platform for my small business
+                        - link "Best app for automatic dialing in sales teams" [ref=f482e1857] [cursor=pointer]:
+                          - /url: https://www.g2.com/discussions/best-app-for-automatic-dialing-in-sales-teams
+                          - generic [ref=f482e1859]: Best app for automatic dialing in sales teams
+                        - link "Pros and Cons Details" [ref=f482e1860] [cursor=pointer]:
+                          - /url: https://www.g2.com/products/fireflies-ai/reviews?qs=pros-and-cons
+                          - generic [ref=f482e1862]: Pros and Cons Details
+            - generic [ref=f482e1866]:
+              - generic [ref=f482e1867]:
+                - img "Product Avatar Image" [ref=f482e1869]
+                - generic [ref=f482e1870]:
+                  - generic [ref=f482e1871]: Fireflies.ai
+                  - generic [ref=f482e1872]:
+                    - img [ref=f482e1873]
+                    - img [ref=f482e1875]
+                    - img [ref=f482e1877]
+                    - img [ref=f482e1879]
+                    - img [ref=f482e1881]
+                    - generic [ref=f482e1885]:
+                      - generic [ref=f482e1887]: 4.7/5
+                      - generic [ref=f482e1889]: (751)
+              - link "Save to Research Board" [ref=f482e1893] [cursor=pointer]:
+                - /url: /assistant/preview?product_slug=fireflies-ai&source=sticky_header_pin
+                - img [ref=f482e1894]
+                - generic [ref=f482e1896]: Save to Research Board
+        - contentinfo [ref=f482e1897]:
+          - generic [ref=f482e1899]:
+            - generic [ref=f482e1900]:
+              - link "G2":
+                - /url: "#"
+                - generic:
+                  - img
+                  - generic: G2
+              - list [ref=f482e1901]:
+                - listitem [ref=f482e1902]:
+                  - link "G2 Deals" [ref=f482e1903] [cursor=pointer]:
+                    - /url: https://www.g2.com/deals
+                - listitem [ref=f482e1904]:
+                  - link "TechBlend" [ref=f482e1905] [cursor=pointer]:
+                    - /url: https://www.g2.com/techblend
+                - listitem [ref=f482e1906]:
+                  - link "Learning Hub" [ref=f482e1907] [cursor=pointer]:
+                    - /url: https://learn.g2.com
+                - listitem [ref=f482e1908]:
+                  - link "Software Reviews" [ref=f482e1909] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories
+                - listitem [ref=f482e1910]:
+                  - link "Add Your Product/Service" [ref=f482e1911] [cursor=pointer]:
+                    - /url: https://www.g2.com/products/new
+                - listitem [ref=f482e1912]:
+                  - link "Research Hub" [ref=f482e1913] [cursor=pointer]:
+                    - /url: https://research.g2.com
+                - listitem [ref=f482e1914]:
+                  - link "Research Agenda" [ref=f482e1915] [cursor=pointer]:
+                    - /url: https://research.g2.com/research-agenda
+                - listitem [ref=f482e1916]:
+                  - link "Compare Software" [ref=f482e1917] [cursor=pointer]:
+                    - /url: https://www.g2.com/compare
+                - listitem [ref=f482e1918]:
+                  - link "Technology Glossary" [ref=f482e1919] [cursor=pointer]:
+                    - /url: https://www.g2.com/glossary
+                - listitem [ref=f482e1920]:
+                  - link "Best Software Companies" [ref=f482e1921] [cursor=pointer]:
+                    - /url: https://www.g2.com/best
+                - listitem [ref=f482e1922]:
+                  - link "Seller Info" [ref=f482e1923] [cursor=pointer]:
+                    - /url: https://sell.g2.com
+                - listitem [ref=f482e1924]:
+                  - link "AI/LLM Information Page" [ref=f482e1925] [cursor=pointer]:
+                    - /url: https://www.g2.com/llm-info
+            - generic [ref=f482e1926]:
+              - link "Top Categories":
+                - /url: "#"
+                - generic:
+                  - img
+                  - generic: Top Categories
+              - list [ref=f482e1927]:
+                - listitem [ref=f482e1928]:
+                  - link "AI Chatbots Software" [ref=f482e1929] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories/ai-chatbots
+                - listitem [ref=f482e1930]:
+                  - link "CRM Software" [ref=f482e1931] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories/crm
+                - listitem [ref=f482e1932]:
+                  - link "Project Management Software" [ref=f482e1933] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories/project-management
+                - listitem [ref=f482e1934]:
+                  - link "Expense Management Software" [ref=f482e1935] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories/expense-management
+                - listitem [ref=f482e1936]:
+                  - link "Video Conferencing Software" [ref=f482e1937] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories/video-conferencing
+                - listitem [ref=f482e1938]:
+                  - link "Online Backup Software" [ref=f482e1939] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories/online-backup
+                - listitem [ref=f482e1940]:
+                  - link "E-Commerce Platforms" [ref=f482e1941] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories/e-commerce-platforms
+                - listitem [ref=f482e1942]:
+                  - link "Accounting Software" [ref=f482e1943] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories/accounting
+                - listitem [ref=f482e1944]:
+                  - link "ERP Systems" [ref=f482e1945] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories/erp-systems
+                - listitem [ref=f482e1946]:
+                  - link "Marketing Automation Software" [ref=f482e1947] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories/marketing-automation
+                - listitem [ref=f482e1948]:
+                  - link "All Categories" [ref=f482e1949] [cursor=pointer]:
+                    - /url: https://www.g2.com/categories
+            - generic [ref=f482e1950]:
+              - link "Company":
+                - /url: "#"
+                - generic:
+                  - img
+                  - generic: Company
+              - list [ref=f482e1951]:
+                - listitem [ref=f482e1952]:
+                  - link "About" [ref=f482e1953] [cursor=pointer]:
+                    - /url: https://company.g2.com/about
+                - listitem [ref=f482e1954]:
+                  - link "Customer Support portal" [ref=f482e1955] [cursor=pointer]:
+                    - /url: https://support.g2.com/s/
+                - listitem [ref=f482e1956]:
+                  - link "G2 Gives" [ref=f482e1957] [cursor=pointer]:
+                    - /url: https://company.g2.com/gives
+                - listitem [ref=f482e1958]:
+                  - link "Careers" [ref=f482e1959] [cursor=pointer]:
+                    - /url: https://company.g2.com/careers
+                - listitem [ref=f482e1960]:
+                  - link "Teams" [ref=f482e1961] [cursor=pointer]:
+                    - /url: https://company.g2.com/teams
+                - listitem [ref=f482e1962]:
+                  - link "News" [ref=f482e1963] [cursor=pointer]:
+                    - /url: https://news.g2.com
+                - listitem [ref=f482e1964]:
+                  - link "Contact" [ref=f482e1965] [cursor=pointer]:
+                    - /url: https://company.g2.com/contact
+                - listitem [ref=f482e1966]:
+                  - generic [ref=f482e1967]:
+                    - text: G2
+                    - generic [ref=f482e1968]:
+                      - generic [ref=f482e1969]:
+                        - text: 100 S Wacker Dr
+                        - text: STE 600
+                      - text: Chicago, IL 60606
+                - listitem [ref=f482e1970]:
+                  - link "Twitter" [ref=f482e1971] [cursor=pointer]:
+                    - /url: https://twitter.com/G2dotcom
+                    - img "Twitter" [ref=f482e1972]
+                  - link "Facebook" [ref=f482e1973] [cursor=pointer]:
+                    - /url: https://www.facebook.com/G2dotcom
+                    - img "Facebook" [ref=f482e1974]
+                  - link "LinkedIn®" [ref=f482e1975] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/g2dotcom
+                    - img "LinkedIn®" [ref=f482e1976]
+            - generic [ref=f482e1977]:
+              - link "Policies":
+                - /url: "#"
+                - generic:
+                  - img
+                  - generic: Policies
+              - list [ref=f482e1978]:
+                - listitem [ref=f482e1979]:
+                  - link "Community Guidelines" [ref=f482e1980] [cursor=pointer]:
+                    - /url: https://legal.g2.com/community-guidelines
+                - listitem [ref=f482e1981]:
+                  - link "G2 Scoring Methodologies" [ref=f482e1982] [cursor=pointer]:
+                    - /url: https://research.g2.com/methodology/scoring
+                - listitem [ref=f482e1983]:
+                  - link "Terms of Use" [ref=f482e1984] [cursor=pointer]:
+                    - /url: https://legal.g2.com/terms-of-use
+                - listitem [ref=f482e1985]:
+                  - link "Privacy Policy" [ref=f482e1986] [cursor=pointer]:
+                    - /url: https://legal.g2.com/privacy-policy
+                - listitem [ref=f482e1987]:
+                  - link "Your Privacy Choices" [ref=f482e1988] [cursor=pointer]:
+                    - /url: https://www.g2.com/user_consents/opt_out_form
+                    - text: Your Privacy Choices
+                    - img [ref=f482e1989]
+                - listitem [ref=f482e1994]:
+                  - link "Legal" [ref=f482e1995] [cursor=pointer]:
+                    - /url: https://legal.g2.com
+                - listitem [ref=f482e1996]:
+                  - link "Trust & Security" [ref=f482e1997] [cursor=pointer]:
+                    - /url: https://trust.g2.com
+                - listitem [ref=f482e1998]:
+                  - link "Cookie Preferences" [ref=f482e1999] [cursor=pointer]:
+                    - /url: javascript:void(0)
+          - generic [ref=f482e2001]:
+            - button "More Language Options" [ref=f482e2004] [cursor=pointer]:
+              - img "Language Selector" [ref=f482e2005]
+              - generic [ref=f482e2007]: EN
+            - generic [ref=f482e2008]: © 2026 G2.com, Inc. All rights reserved

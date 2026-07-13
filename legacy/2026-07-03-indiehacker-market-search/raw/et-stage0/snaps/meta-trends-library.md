@@ -1,0 +1,2346 @@
+- generic [active] [ref=f245e1]:
+  - generic [ref=f245e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f245e4]
+    - generic [ref=f245e5]:
+      - main [ref=f245e6]:
+        - generic [ref=f245e8]:
+          - generic [ref=f245e10]:
+            - generic [ref=f245e11]:
+              - link "Go to Semrush home" [ref=f245e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f245e13]
+              - navigation [ref=f245e15]:
+                - link "My apps" [ref=f245e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f245e18]: My apps
+                - link "Store" [ref=f245e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f245e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f245e22]:
+              - link "Exploding Topics" [ref=f245e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f245e25]: Exploding Topics
+            - generic [ref=f245e26]:
+              - link "User manual" [ref=f245e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f245e28]:
+                  - img
+                  - generic [ref=f245e29]: User manual
+              - button "Send feedback" [ref=f245e30] [cursor=pointer]:
+                - generic [ref=f245e31]:
+                  - img
+                  - generic [ref=f245e32]: Send feedback
+              - button "Open the app settings menu" [ref=f245e33] [cursor=pointer]:
+                - img [ref=f245e35]
+          - iframe [ref=f245e38]:
+            - generic [ref=f246e81]:
+              - generic [ref=f246e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f246e83]:
+                  - link [ref=f246e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f246e85]
+                  - link "Dashboard" [ref=f246e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f246e105]
+                    - generic [ref=f246e109]: Dashboard
+                  - link "Trend Tracking" [ref=f246e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f246e112]
+                    - generic [ref=f246e120]: Trend Tracking
+                  - link "Trends Database" [ref=f246e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f246e123]
+                    - generic [ref=f246e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f246e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f246e131]
+                    - generic [ref=f246e135]: TikTok Insights
+                    - generic [ref=f246e136]: BETA
+                  - link "Trend Analysis" [ref=f246e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f246e139]
+                    - generic [ref=f246e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f246e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f246e146]
+                    - generic [ref=f246e149]: Trending Startups
+                  - link "Trending Products" [ref=f246e150] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f246e152]
+                    - generic [ref=f246e159]: Trending Products
+                  - link "Meta Trends" [ref=f246e160] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f246e162]
+                    - generic [ref=f246e166]: Meta Trends
+                    - img [ref=f246e167]
+                  - link "Reports Library" [ref=f246e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f246e171]
+                    - generic [ref=f246e178]: Reports Library
+                  - link "API Access" [ref=f246e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f246e181]
+                    - generic [ref=f246e185]: API Access
+              - generic [ref=f246e186]:
+                - generic [ref=f246e188]:
+                  - text: Meta Trends
+                  - img [ref=f246e191]
+                - generic [ref=f246e194]:
+                  - generic [ref=f246e195]:
+                    - generic [ref=f246e196]:
+                      - generic [ref=f246e197]:
+                        - img [ref=f246e199]
+                        - generic [ref=f246e203]: Trending
+                      - link "All Meta Trends" [ref=f246e205] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends
+                    - generic [ref=f246e206]:
+                      - link [ref=f246e208] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/holiday-tech-gifts
+                        - generic [ref=f246e209]:
+                          - heading "Holiday Tech Gifts" [level=5] [ref=f246e210]
+                          - generic [ref=f246e212]:
+                            - paragraph [ref=f246e213]: Global holiday tech spending reached $142 billion, up 7.5% year-over-year. Smart home devices—such as video doorbells, robot vacuums, and connected lighting—saw a 14% sales increase, driven by rising home automation interest. Wearables, especially smartwatches and fitness trackers, remained top sellers, with Apple, Garmin, and Whoop leading category growth.
+                            - paragraph [ref=f246e214]: Notably, AI-powered gadgets—like smart assistants and translation earbuds—experienced a 28% uptick, indicating rising consumer comfort with emerging tech. Gifting trends are also increasingly influenced by sustainability, with brands offering energy-efficient tech and recycled packaging seeing higher conversion rates.
+                            - paragraph [ref=f246e215]: Gen Z and Millennials are the largest drivers of this trend, favoring multifunctional and health-centric devices. As holiday shoppers seek out practical yet cutting-edge presents, tech gifts are cementing their place as seasonal staples across global markets.
+                          - generic [ref=f246e216]:
+                            - generic [ref=f246e217]: View Analysis
+                            - img [ref=f246e218]
+                      - link "Futuristic Home Products View Analysis" [ref=f246e221] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/futuristic-home-products
+                        - generic [ref=f246e222]:
+                          - heading "Futuristic Home Products" [level=5] [ref=f246e223]
+                          - generic [ref=f246e224]:
+                            - generic [ref=f246e225]: View Analysis
+                            - img [ref=f246e226]
+                      - link "Next Gen Face Care View Analysis" [ref=f246e229] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-face-care
+                        - generic [ref=f246e230]:
+                          - heading "Next Gen Face Care" [level=5] [ref=f246e231]
+                          - generic [ref=f246e232]:
+                            - generic [ref=f246e233]: View Analysis
+                            - img [ref=f246e234]
+                      - link "Everything is AI View Analysis" [ref=f246e237] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/everything-is-ai
+                        - generic [ref=f246e238]:
+                          - heading "Everything is AI" [level=5] [ref=f246e239]
+                          - generic [ref=f246e240]:
+                            - generic [ref=f246e241]: View Analysis
+                            - img [ref=f246e242]
+                      - link "AI Marketing Tools View Analysis" [ref=f246e245] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-marketing-tools
+                        - generic [ref=f246e246]:
+                          - heading "AI Marketing Tools" [level=5] [ref=f246e247]
+                          - generic [ref=f246e248]:
+                            - generic [ref=f246e249]: View Analysis
+                            - img [ref=f246e250]
+                      - link "AI Infused Products View Analysis" [ref=f246e253] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-infused-products
+                        - generic [ref=f246e254]:
+                          - heading "AI Infused Products" [level=5] [ref=f246e255]
+                          - generic [ref=f246e256]:
+                            - generic [ref=f246e257]: View Analysis
+                            - img [ref=f246e258]
+                      - link "Travel eSIM View Analysis" [ref=f246e261] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/travel-esim
+                        - generic [ref=f246e262]:
+                          - heading "Travel eSIM" [level=5] [ref=f246e263]
+                          - generic [ref=f246e264]:
+                            - generic [ref=f246e265]: View Analysis
+                            - img [ref=f246e266]
+                  - generic [ref=f246e268]:
+                    - generic [ref=f246e269]:
+                      - generic [ref=f246e271]:
+                        - img [ref=f246e273]
+                        - generic [ref=f246e278]: Technology
+                      - generic [ref=f246e279]:
+                        - link "DevOps Spinoffs View Analysis" [ref=f246e281] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/DevOps-Spinoffs
+                          - generic [ref=f246e282]:
+                            - heading "DevOps Spinoffs" [level=5] [ref=f246e283]
+                            - generic [ref=f246e284]:
+                              - generic [ref=f246e285]: View Analysis
+                              - img [ref=f246e286]
+                        - link "Climate FinTech View Analysis" [ref=f246e289] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/climate-fintech
+                          - generic [ref=f246e290]:
+                            - heading "Climate FinTech" [level=5] [ref=f246e291]
+                            - generic [ref=f246e292]:
+                              - generic [ref=f246e293]: View Analysis
+                              - img [ref=f246e294]
+                        - link "Accessible Martech View Analysis" [ref=f246e297] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Accessible-Martech
+                          - generic [ref=f246e298]:
+                            - heading "Accessible Martech" [level=5] [ref=f246e299]
+                            - generic [ref=f246e300]:
+                              - generic [ref=f246e301]: View Analysis
+                              - img [ref=f246e302]
+                        - link "Workflow Automation Tools View Analysis" [ref=f246e305] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Workflow-Automation-Tools
+                          - generic [ref=f246e306]:
+                            - heading "Workflow Automation Tools" [level=5] [ref=f246e307]
+                            - generic [ref=f246e308]:
+                              - generic [ref=f246e309]: View Analysis
+                              - img [ref=f246e310]
+                        - link "Content Monetization Platforms View Analysis" [ref=f246e313] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/content-monetization-platforms
+                          - generic [ref=f246e314]:
+                            - heading "Content Monetization Platforms" [level=5] [ref=f246e315]
+                            - generic [ref=f246e316]:
+                              - generic [ref=f246e317]: View Analysis
+                              - img [ref=f246e318]
+                        - link "Headless CMS View Analysis" [ref=f246e321] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/headless-cms
+                          - generic [ref=f246e322]:
+                            - heading "Headless CMS" [level=5] [ref=f246e323]
+                            - generic [ref=f246e324]:
+                              - generic [ref=f246e325]: View Analysis
+                              - img [ref=f246e326]
+                        - link "Solar Integration View Analysis" [ref=f246e329] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/solar-integration
+                          - generic [ref=f246e330]:
+                            - heading "Solar Integration" [level=5] [ref=f246e331]
+                            - generic [ref=f246e332]:
+                              - generic [ref=f246e333]: View Analysis
+                              - img [ref=f246e334]
+                    - generic [ref=f246e336]:
+                      - generic [ref=f246e338]:
+                        - img [ref=f246e340]
+                        - generic [ref=f246e343]: Wellness
+                      - generic [ref=f246e344]:
+                        - link "Electrolyte Supplements View Analysis" [ref=f246e346] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/electrolyte-supplements
+                          - generic [ref=f246e347]:
+                            - heading "Electrolyte Supplements" [level=5] [ref=f246e348]
+                            - generic [ref=f246e349]:
+                              - generic [ref=f246e350]: View Analysis
+                              - img [ref=f246e351]
+                        - link "ADHD Products View Analysis" [ref=f246e354] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/adhd-products
+                          - generic [ref=f246e355]:
+                            - heading "ADHD Products" [level=5] [ref=f246e356]
+                            - generic [ref=f246e357]:
+                              - generic [ref=f246e358]: View Analysis
+                              - img [ref=f246e359]
+                        - link "Focus Supplements View Analysis" [ref=f246e362] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/focus-supplements
+                          - generic [ref=f246e363]:
+                            - heading "Focus Supplements" [level=5] [ref=f246e364]
+                            - generic [ref=f246e365]:
+                              - generic [ref=f246e366]: View Analysis
+                              - img [ref=f246e367]
+                        - link "Breastfeeding Tech View Analysis" [ref=f246e370] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Breastfeeding-tech
+                          - generic [ref=f246e371]:
+                            - heading "Breastfeeding Tech" [level=5] [ref=f246e372]
+                            - generic [ref=f246e373]:
+                              - generic [ref=f246e374]: View Analysis
+                              - img [ref=f246e375]
+                        - link "Cold Exposure Products View Analysis" [ref=f246e378] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/cold-exposure-products
+                          - generic [ref=f246e379]:
+                            - heading "Cold Exposure Products" [level=5] [ref=f246e380]
+                            - generic [ref=f246e381]:
+                              - generic [ref=f246e382]: View Analysis
+                              - img [ref=f246e383]
+                        - link "Sleep Tech View Analysis" [ref=f246e386] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/sleep-tech
+                          - generic [ref=f246e387]:
+                            - heading "Sleep Tech" [level=5] [ref=f246e388]
+                            - generic [ref=f246e389]:
+                              - generic [ref=f246e390]: View Analysis
+                              - img [ref=f246e391]
+                  - generic [ref=f246e393]:
+                    - generic [ref=f246e394]:
+                      - generic [ref=f246e396]:
+                        - img [ref=f246e398]
+                        - generic [ref=f246e406]: AI
+                      - generic [ref=f246e407]:
+                        - link "AI Transcription View Analysis" [ref=f246e409] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-transcription
+                          - generic [ref=f246e410]:
+                            - heading "AI Transcription" [level=5] [ref=f246e411]
+                            - generic [ref=f246e412]:
+                              - generic [ref=f246e413]: View Analysis
+                              - img [ref=f246e414]
+                        - link "Blog Post To Video View Analysis" [ref=f246e417] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/blog-post-to-video
+                          - generic [ref=f246e418]:
+                            - heading "Blog Post To Video" [level=5] [ref=f246e419]
+                            - generic [ref=f246e420]:
+                              - generic [ref=f246e421]: View Analysis
+                              - img [ref=f246e422]
+                        - link "AI Presentation Makers View Analysis" [ref=f246e425] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-presentation-makers
+                          - generic [ref=f246e426]:
+                            - heading "AI Presentation Makers" [level=5] [ref=f246e427]
+                            - generic [ref=f246e428]:
+                              - generic [ref=f246e429]: View Analysis
+                              - img [ref=f246e430]
+                        - link "AI-Assisted Coding View Analysis" [ref=f246e433] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-assisted-coding
+                          - generic [ref=f246e434]:
+                            - heading "AI-Assisted Coding" [level=5] [ref=f246e435]
+                            - generic [ref=f246e436]:
+                              - generic [ref=f246e437]: View Analysis
+                              - img [ref=f246e438]
+                        - link "AI-Enhanced Learning View Analysis" [ref=f246e441] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-enhanced-learning
+                          - generic [ref=f246e442]:
+                            - heading "AI-Enhanced Learning" [level=5] [ref=f246e443]
+                            - generic [ref=f246e444]:
+                              - generic [ref=f246e445]: View Analysis
+                              - img [ref=f246e446]
+                        - link "Short-Form Video Editors View Analysis" [ref=f246e449] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/short-form-video-editors
+                          - generic [ref=f246e450]:
+                            - heading "Short-Form Video Editors" [level=5] [ref=f246e451]
+                            - generic [ref=f246e452]:
+                              - generic [ref=f246e453]: View Analysis
+                              - img [ref=f246e454]
+                        - link "Enterprise Generative AI View Analysis" [ref=f246e457] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/enterprise-generative-ai
+                          - generic [ref=f246e458]:
+                            - heading "Enterprise Generative AI" [level=5] [ref=f246e459]
+                            - generic [ref=f246e460]:
+                              - generic [ref=f246e461]: View Analysis
+                              - img [ref=f246e462]
+                        - link "MLOps Toolchain View Analysis" [ref=f246e465] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/MLOps-Toolchain
+                          - generic [ref=f246e466]:
+                            - heading "MLOps Toolchain" [level=5] [ref=f246e467]
+                            - generic [ref=f246e468]:
+                              - generic [ref=f246e469]: View Analysis
+                              - img [ref=f246e470]
+                        - link "AI Attorneys View Analysis" [ref=f246e473] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/AI-Attorneys
+                          - generic [ref=f246e474]:
+                            - heading "AI Attorneys" [level=5] [ref=f246e475]
+                            - generic [ref=f246e476]:
+                              - generic [ref=f246e477]: View Analysis
+                              - img [ref=f246e478]
+                        - link "AI-Powered Content Generating Tools View Analysis" [ref=f246e481] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/AI-Powered-Content-Generating-Tools
+                          - generic [ref=f246e482]:
+                            - heading "AI-Powered Content Generating Tools" [level=5] [ref=f246e483]
+                            - generic [ref=f246e484]:
+                              - generic [ref=f246e485]: View Analysis
+                              - img [ref=f246e486]
+                        - link "AI-Powered Customer Support View Analysis" [ref=f246e489] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-powered-customer-support
+                          - generic [ref=f246e490]:
+                            - heading "AI-Powered Customer Support" [level=5] [ref=f246e491]
+                            - generic [ref=f246e492]:
+                              - generic [ref=f246e493]: View Analysis
+                              - img [ref=f246e494]
+                        - link "AI Sales Tools View Analysis" [ref=f246e497] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-sales-tools
+                          - generic [ref=f246e498]:
+                            - heading "AI Sales Tools" [level=5] [ref=f246e499]
+                            - generic [ref=f246e500]:
+                              - generic [ref=f246e501]: View Analysis
+                              - img [ref=f246e502]
+                        - link "AI Video Enhancers View Analysis" [ref=f246e505] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-video-enhancers
+                          - generic [ref=f246e506]:
+                            - heading "AI Video Enhancers" [level=5] [ref=f246e507]
+                            - generic [ref=f246e508]:
+                              - generic [ref=f246e509]: View Analysis
+                              - img [ref=f246e510]
+                        - link "AI Partners View Analysis" [ref=f246e513] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-partners
+                          - generic [ref=f246e514]:
+                            - heading "AI Partners" [level=5] [ref=f246e515]
+                            - generic [ref=f246e516]:
+                              - generic [ref=f246e517]: View Analysis
+                              - img [ref=f246e518]
+                        - link "Generative Music View Analysis" [ref=f246e521] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/generative-music
+                          - generic [ref=f246e522]:
+                            - heading "Generative Music" [level=5] [ref=f246e523]
+                            - generic [ref=f246e524]:
+                              - generic [ref=f246e525]: View Analysis
+                              - img [ref=f246e526]
+                    - generic [ref=f246e528]:
+                      - generic [ref=f246e530]:
+                        - img [ref=f246e532]
+                        - generic [ref=f246e536]: Beauty
+                      - generic [ref=f246e537]:
+                        - link "Specialty Lotions View Analysis" [ref=f246e539] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/specialty-lotions
+                          - generic [ref=f246e540]:
+                            - heading "Specialty Lotions" [level=5] [ref=f246e541]
+                            - generic [ref=f246e542]:
+                              - generic [ref=f246e543]: View Analysis
+                              - img [ref=f246e544]
+                        - link "TikTok Hair Care View Analysis" [ref=f246e547] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/tiktok-hair-care
+                          - generic [ref=f246e548]:
+                            - heading "TikTok Hair Care" [level=5] [ref=f246e549]
+                            - generic [ref=f246e550]:
+                              - generic [ref=f246e551]: View Analysis
+                              - img [ref=f246e552]
+                        - link "Snail Mucin Skincare View Analysis" [ref=f246e555] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/snail-mucin-skincare
+                          - generic [ref=f246e556]:
+                            - heading "Snail Mucin Skincare" [level=5] [ref=f246e557]
+                            - generic [ref=f246e558]:
+                              - generic [ref=f246e559]: View Analysis
+                              - img [ref=f246e560]
+                        - link "Rice Water Beauty Routine View Analysis" [ref=f246e563] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/rice-water-beauty-routine
+                          - generic [ref=f246e564]:
+                            - heading "Rice Water Beauty Routine" [level=5] [ref=f246e565]
+                            - generic [ref=f246e566]:
+                              - generic [ref=f246e567]: View Analysis
+                              - img [ref=f246e568]
+                        - link "Ceramide Skincare View Analysis" [ref=f246e571] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ceramide-skincare
+                          - generic [ref=f246e572]:
+                            - heading "Ceramide Skincare" [level=5] [ref=f246e573]
+                            - generic [ref=f246e574]:
+                              - generic [ref=f246e575]: View Analysis
+                              - img [ref=f246e576]
+                        - link "Ingredient-Led Skincare View Analysis" [ref=f246e579] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Ingredient-Led-Skincare
+                          - generic [ref=f246e580]:
+                            - heading "Ingredient-Led Skincare" [level=5] [ref=f246e581]
+                            - generic [ref=f246e582]:
+                              - generic [ref=f246e583]: View Analysis
+                              - img [ref=f246e584]
+                        - link "Acid Skincare View Analysis" [ref=f246e587] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Acid-Skincare
+                          - generic [ref=f246e588]:
+                            - heading "Acid Skincare" [level=5] [ref=f246e589]
+                            - generic [ref=f246e590]:
+                              - generic [ref=f246e591]: View Analysis
+                              - img [ref=f246e592]
+                        - link "TikTok Skincare View Analysis" [ref=f246e595] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-skincare
+                          - generic [ref=f246e596]:
+                            - heading "TikTok Skincare" [level=5] [ref=f246e597]
+                            - generic [ref=f246e598]:
+                              - generic [ref=f246e599]: View Analysis
+                              - img [ref=f246e600]
+                        - link "Hair Wellness View Analysis" [ref=f246e603] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Hair-Wellness
+                          - generic [ref=f246e604]:
+                            - heading "Hair Wellness" [level=5] [ref=f246e605]
+                            - generic [ref=f246e606]:
+                              - generic [ref=f246e607]: View Analysis
+                              - img [ref=f246e608]
+                        - link "Antioxidant Skincare View Analysis" [ref=f246e611] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Antioxidant-Skincare
+                          - generic [ref=f246e612]:
+                            - heading "Antioxidant Skincare" [level=5] [ref=f246e613]
+                            - generic [ref=f246e614]:
+                              - generic [ref=f246e615]: View Analysis
+                              - img [ref=f246e616]
+                        - link "Social Media-First Nails View Analysis" [ref=f246e619] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/social-media-first-nails
+                          - generic [ref=f246e620]:
+                            - heading "Social Media-First Nails" [level=5] [ref=f246e621]
+                            - generic [ref=f246e622]:
+                              - generic [ref=f246e623]: View Analysis
+                              - img [ref=f246e624]
+                        - link "Face Care Tech View Analysis" [ref=f246e627] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/face-care-tech
+                          - generic [ref=f246e628]:
+                            - heading "Face Care Tech" [level=5] [ref=f246e629]
+                            - generic [ref=f246e630]:
+                              - generic [ref=f246e631]: View Analysis
+                              - img [ref=f246e632]
+                        - link "Gen Alpha Skincare View Analysis" [ref=f246e635] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/gen-alpha-skincare
+                          - generic [ref=f246e636]:
+                            - heading "Gen Alpha Skincare" [level=5] [ref=f246e637]
+                            - generic [ref=f246e638]:
+                              - generic [ref=f246e639]: View Analysis
+                              - img [ref=f246e640]
+                  - generic [ref=f246e642]:
+                    - generic [ref=f246e643]:
+                      - generic [ref=f246e645]:
+                        - img [ref=f246e647]
+                        - generic [ref=f246e653]: B2B
+                      - generic [ref=f246e654]:
+                        - link "Construction Tech View Analysis" [ref=f246e656] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Construction-Tech
+                          - generic [ref=f246e657]:
+                            - heading "Construction Tech" [level=5] [ref=f246e658]
+                            - generic [ref=f246e659]:
+                              - generic [ref=f246e660]: View Analysis
+                              - img [ref=f246e661]
+                        - link "SaaS Management Platforms View Analysis" [ref=f246e664] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/saas-management-platforms
+                          - generic [ref=f246e665]:
+                            - heading "SaaS Management Platforms" [level=5] [ref=f246e666]
+                            - generic [ref=f246e667]:
+                              - generic [ref=f246e668]: View Analysis
+                              - img [ref=f246e669]
+                        - link "Expertise as a Service View Analysis" [ref=f246e672] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/expertise-as-a-service
+                          - generic [ref=f246e673]:
+                            - heading "Expertise as a Service" [level=5] [ref=f246e674]
+                            - generic [ref=f246e675]:
+                              - generic [ref=f246e676]: View Analysis
+                              - img [ref=f246e677]
+                        - link "Restaurant Management Software View Analysis" [ref=f246e680] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/restaurant-management-software
+                          - generic [ref=f246e681]:
+                            - heading "Restaurant Management Software" [level=5] [ref=f246e682]
+                            - generic [ref=f246e683]:
+                              - generic [ref=f246e684]: View Analysis
+                              - img [ref=f246e685]
+                        - link "Cybersecurity Stack View Analysis" [ref=f246e688] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/cybersecurity-stack
+                          - generic [ref=f246e689]:
+                            - heading "Cybersecurity Stack" [level=5] [ref=f246e690]
+                            - generic [ref=f246e691]:
+                              - generic [ref=f246e692]: View Analysis
+                              - img [ref=f246e693]
+                    - generic [ref=f246e695]:
+                      - generic [ref=f246e697]:
+                        - img [ref=f246e699]
+                        - generic [ref=f246e704]: Food and Beverage
+                      - generic [ref=f246e705]:
+                        - link "Functional Beverages View Analysis" [ref=f246e707] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/functional-beverages
+                          - generic [ref=f246e708]:
+                            - heading "Functional Beverages" [level=5] [ref=f246e709]
+                            - generic [ref=f246e710]:
+                              - generic [ref=f246e711]: View Analysis
+                              - img [ref=f246e712]
+                        - link "Premium Snacks View Analysis" [ref=f246e715] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/premium-snacks
+                          - generic [ref=f246e716]:
+                            - heading "Premium Snacks" [level=5] [ref=f246e717]
+                            - generic [ref=f246e718]:
+                              - generic [ref=f246e719]: View Analysis
+                              - img [ref=f246e720]
+                        - link "Coffee Alternatives View Analysis" [ref=f246e723] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/coffee-alternatives
+                          - generic [ref=f246e724]:
+                            - heading "Coffee Alternatives" [level=5] [ref=f246e725]
+                            - generic [ref=f246e726]:
+                              - generic [ref=f246e727]: View Analysis
+                              - img [ref=f246e728]
+                        - link "TikTok Tastes View Analysis" [ref=f246e731] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/tiktok-tastes
+                          - generic [ref=f246e732]:
+                            - heading "TikTok Tastes" [level=5] [ref=f246e733]
+                            - generic [ref=f246e734]:
+                              - generic [ref=f246e735]: View Analysis
+                              - img [ref=f246e736]
+                        - link "Mushrooms Everywhere View Analysis" [ref=f246e739] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mushrooms-everywhere
+                          - generic [ref=f246e740]:
+                            - heading "Mushrooms Everywhere" [level=5] [ref=f246e741]
+                            - generic [ref=f246e742]:
+                              - generic [ref=f246e743]: View Analysis
+                              - img [ref=f246e744]
+                  - generic [ref=f246e747]:
+                    - generic [ref=f246e749]:
+                      - img [ref=f246e751]
+                      - generic [ref=f246e757]: DTC
+                    - generic [ref=f246e758]:
+                      - link "Social Media-First Jewelry View Analysis" [ref=f246e760] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/social-media-first-jewelry
+                        - generic [ref=f246e761]:
+                          - heading "Social Media-First Jewelry" [level=5] [ref=f246e762]
+                          - generic [ref=f246e763]:
+                            - generic [ref=f246e764]: View Analysis
+                            - img [ref=f246e765]
+                      - link "Physical Product Long Tail View Analysis" [ref=f246e768] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/physical-product-long-tail
+                        - generic [ref=f246e769]:
+                          - heading "Physical Product Long Tail" [level=5] [ref=f246e770]
+                          - generic [ref=f246e771]:
+                            - generic [ref=f246e772]: View Analysis
+                            - img [ref=f246e773]
+                      - link "DTC Self-Care Products View Analysis" [ref=f246e776] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/DTC-Self-Care-Products
+                        - generic [ref=f246e777]:
+                          - heading "DTC Self-Care Products" [level=5] [ref=f246e778]
+                          - generic [ref=f246e779]:
+                            - generic [ref=f246e780]: View Analysis
+                            - img [ref=f246e781]
+                      - link "Secondhand Ecommerce Platforms View Analysis" [ref=f246e784] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Secondhand-Ecommerce-Platforms
+                        - generic [ref=f246e785]:
+                          - heading "Secondhand Ecommerce Platforms" [level=5] [ref=f246e786]
+                          - generic [ref=f246e787]:
+                            - generic [ref=f246e788]: View Analysis
+                            - img [ref=f246e789]
+                      - link "TikTok-First Products View Analysis" [ref=f246e792] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-Products
+                        - generic [ref=f246e793]:
+                          - heading "TikTok-First Products" [level=5] [ref=f246e794]
+                          - generic [ref=f246e795]:
+                            - generic [ref=f246e796]: View Analysis
+                            - img [ref=f246e797]
+                      - link "Talent-Led DTC Brands View Analysis" [ref=f246e800] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/talent-led-dtc-brands
+                        - generic [ref=f246e801]:
+                          - heading "Talent-Led DTC Brands" [level=5] [ref=f246e802]
+                          - generic [ref=f246e803]:
+                            - generic [ref=f246e804]: View Analysis
+                            - img [ref=f246e805]
+                      - link "Premium Deodorant View Analysis" [ref=f246e808] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/premium-deodorant
+                        - generic [ref=f246e809]:
+                          - heading "Premium Deodorant" [level=5] [ref=f246e810]
+                          - generic [ref=f246e811]:
+                            - generic [ref=f246e812]: View Analysis
+                            - img [ref=f246e813]
+                      - link "Comfort-Focused Bras View Analysis" [ref=f246e816] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/comfort-focused-bras
+                        - generic [ref=f246e817]:
+                          - heading "Comfort-Focused Bras" [level=5] [ref=f246e818]
+                          - generic [ref=f246e819]:
+                            - generic [ref=f246e820]: View Analysis
+                            - img [ref=f246e821]
+                      - link "Sustainable Feminine Care View Analysis" [ref=f246e824] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Sustainable-Feminine-Care
+                        - generic [ref=f246e825]:
+                          - heading "Sustainable Feminine Care" [level=5] [ref=f246e826]
+                          - generic [ref=f246e827]:
+                            - generic [ref=f246e828]: View Analysis
+                            - img [ref=f246e829]
+                      - link "Digital Nomad Products View Analysis" [ref=f246e832] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-products
+                        - generic [ref=f246e833]:
+                          - heading "Digital Nomad Products" [level=5] [ref=f246e834]
+                          - generic [ref=f246e835]:
+                            - generic [ref=f246e836]: View Analysis
+                            - img [ref=f246e837]
+                      - link "Digital Nomad Services View Analysis" [ref=f246e840] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-services
+                        - generic [ref=f246e841]:
+                          - heading "Digital Nomad Services" [level=5] [ref=f246e842]
+                          - generic [ref=f246e843]:
+                            - generic [ref=f246e844]: View Analysis
+                            - img [ref=f246e845]
+                  - generic [ref=f246e848]:
+                    - generic [ref=f246e850]:
+                      - img [ref=f246e852]
+                      - generic [ref=f246e859]: All Meta Trends
+                    - generic [ref=f246e860]:
+                      - link "Trending Car Accessories View Analysis" [ref=f246e862] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/trending-car-accessories
+                        - generic [ref=f246e863]:
+                          - heading "Trending Car Accessories" [level=5] [ref=f246e864]
+                          - generic [ref=f246e865]:
+                            - generic [ref=f246e866]: View Analysis
+                            - img [ref=f246e867]
+                      - link "Bike Accessories Trending in 2026 View Analysis" [ref=f246e870] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/bike-accessories-2026
+                        - generic [ref=f246e871]:
+                          - heading "Bike Accessories Trending in 2026" [level=5] [ref=f246e872]
+                          - generic [ref=f246e873]:
+                            - generic [ref=f246e874]: View Analysis
+                            - img [ref=f246e875]
+                      - link "The Smart Kitchen Revolution View Analysis" [ref=f246e878] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/smart-kitchen-revolutiom
+                        - generic [ref=f246e879]:
+                          - heading "The Smart Kitchen Revolution" [level=5] [ref=f246e880]
+                          - generic [ref=f246e881]:
+                            - generic [ref=f246e882]: View Analysis
+                            - img [ref=f246e883]
+                      - link "Pet Products View Analysis" [ref=f246e886] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/pet-products
+                        - generic [ref=f246e887]:
+                          - heading "Pet Products" [level=5] [ref=f246e888]
+                          - generic [ref=f246e889]:
+                            - generic [ref=f246e890]: View Analysis
+                            - img [ref=f246e891]
+                      - link "Barrier Repair Skincare View Analysis" [ref=f246e894] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/barrier-repair-skincare
+                        - generic [ref=f246e895]:
+                          - heading "Barrier Repair Skincare" [level=5] [ref=f246e896]
+                          - generic [ref=f246e897]:
+                            - generic [ref=f246e898]: View Analysis
+                            - img [ref=f246e899]
+                      - link "Doomsday Preparation View Analysis" [ref=f246e902] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/doomsday-prep
+                        - generic [ref=f246e903]:
+                          - heading "Doomsday Preparation" [level=5] [ref=f246e904]
+                          - generic [ref=f246e905]:
+                            - generic [ref=f246e906]: View Analysis
+                            - img [ref=f246e907]
+                      - link "Next Gen Beauty View Analysis" [ref=f246e910] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-beauty
+                        - generic [ref=f246e911]:
+                          - heading "Next Gen Beauty" [level=5] [ref=f246e912]
+                          - generic [ref=f246e913]:
+                            - generic [ref=f246e914]: View Analysis
+                            - img [ref=f246e915]
+                      - link "Beauty Devices & Hardware View Analysis" [ref=f246e918] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/beauty-devices-hardware
+                        - generic [ref=f246e919]:
+                          - heading "Beauty Devices & Hardware" [level=5] [ref=f246e920]
+                          - generic [ref=f246e921]:
+                            - generic [ref=f246e922]: View Analysis
+                            - img [ref=f246e923]
+                      - link "AI Marketing Tools View Analysis" [ref=f246e926] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-marketing-tools
+                        - generic [ref=f246e927]:
+                          - heading "AI Marketing Tools" [level=5] [ref=f246e928]
+                          - generic [ref=f246e929]:
+                            - generic [ref=f246e930]: View Analysis
+                            - img [ref=f246e931]
+                      - link "AI Infused Products View Analysis" [ref=f246e934] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-infused-products
+                        - generic [ref=f246e935]:
+                          - heading "AI Infused Products" [level=5] [ref=f246e936]
+                          - generic [ref=f246e937]:
+                            - generic [ref=f246e938]: View Analysis
+                            - img [ref=f246e939]
+                      - link "Trending Beverages View Analysis" [ref=f246e942] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/trending-beverages
+                        - generic [ref=f246e943]:
+                          - heading "Trending Beverages" [level=5] [ref=f246e944]
+                          - generic [ref=f246e945]:
+                            - generic [ref=f246e946]: View Analysis
+                            - img [ref=f246e947]
+                      - link "Batteries Everywhere View Analysis" [ref=f246e950] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/batteries-everywhere
+                        - generic [ref=f246e951]:
+                          - heading "Batteries Everywhere" [level=5] [ref=f246e952]
+                          - generic [ref=f246e953]:
+                            - generic [ref=f246e954]: View Analysis
+                            - img [ref=f246e955]
+                      - link "Natural Anti Inflammatories View Analysis" [ref=f246e958] [cursor=pointer]:
+                        - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/natural-anti-inflammatories "
+                        - generic [ref=f246e959]:
+                          - heading "Natural Anti Inflammatories" [level=5] [ref=f246e960]
+                          - generic [ref=f246e961]:
+                            - generic [ref=f246e962]: View Analysis
+                            - img [ref=f246e963]
+                      - link "Docking and Charging View Analysis" [ref=f246e966] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/docking-charging
+                        - generic [ref=f246e967]:
+                          - heading "Docking and Charging" [level=5] [ref=f246e968]
+                          - generic [ref=f246e969]:
+                            - generic [ref=f246e970]: View Analysis
+                            - img [ref=f246e971]
+                      - link "Travel Gadgets View Analysis" [ref=f246e974] [cursor=pointer]:
+                        - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/travel-gadgets "
+                        - generic [ref=f246e975]:
+                          - heading "Travel Gadgets" [level=5] [ref=f246e976]
+                          - generic [ref=f246e977]:
+                            - generic [ref=f246e978]: View Analysis
+                            - img [ref=f246e979]
+                      - link "Longevity Skincare View Analysis" [ref=f246e982] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/longevity-skincare
+                        - generic [ref=f246e983]:
+                          - heading "Longevity Skincare" [level=5] [ref=f246e984]
+                          - generic [ref=f246e985]:
+                            - generic [ref=f246e986]: View Analysis
+                            - img [ref=f246e987]
+                      - link "Longevity Supplements View Analysis" [ref=f246e990] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/longevity-supplements
+                        - generic [ref=f246e991]:
+                          - heading "Longevity Supplements" [level=5] [ref=f246e992]
+                          - generic [ref=f246e993]:
+                            - generic [ref=f246e994]: View Analysis
+                            - img [ref=f246e995]
+                      - link "Collagen Craze View Analysis" [ref=f246e998] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/collagen-craze
+                        - generic [ref=f246e999]:
+                          - heading "Collagen Craze" [level=5] [ref=f246e1000]
+                          - generic [ref=f246e1001]:
+                            - generic [ref=f246e1002]: View Analysis
+                            - img [ref=f246e1003]
+                      - link "Natural Ozempic Alternatives View Analysis" [ref=f246e1006] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/natural-ozempic-alternatives
+                        - generic [ref=f246e1007]:
+                          - heading "Natural Ozempic Alternatives" [level=5] [ref=f246e1008]
+                          - generic [ref=f246e1009]:
+                            - generic [ref=f246e1010]: View Analysis
+                            - img [ref=f246e1011]
+                      - link "Protein Everywhere View Analysis" [ref=f246e1014] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/protein-everywhere
+                        - generic [ref=f246e1015]:
+                          - heading "Protein Everywhere" [level=5] [ref=f246e1016]
+                          - generic [ref=f246e1017]:
+                            - generic [ref=f246e1018]: View Analysis
+                            - img [ref=f246e1019]
+                      - link "Man's Best Friend View Analysis" [ref=f246e1022] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mans-best-friend
+                        - generic [ref=f246e1023]:
+                          - heading "Man's Best Friend" [level=5] [ref=f246e1024]
+                          - generic [ref=f246e1025]:
+                            - generic [ref=f246e1026]: View Analysis
+                            - img [ref=f246e1027]
+                      - link "Furniture Essentials View Analysis" [ref=f246e1030] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/furniture-essentials
+                        - generic [ref=f246e1031]:
+                          - heading "Furniture Essentials" [level=5] [ref=f246e1032]
+                          - generic [ref=f246e1033]:
+                            - generic [ref=f246e1034]: View Analysis
+                            - img [ref=f246e1035]
+                      - link "Hydration Essentials View Analysis" [ref=f246e1038] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/hydration-essentials
+                        - generic [ref=f246e1039]:
+                          - heading "Hydration Essentials" [level=5] [ref=f246e1040]
+                          - generic [ref=f246e1041]:
+                            - generic [ref=f246e1042]: View Analysis
+                            - img [ref=f246e1043]
+                      - link "Peptides Everywhere View Analysis" [ref=f246e1046] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/peptides-everywhere
+                        - generic [ref=f246e1047]:
+                          - heading "Peptides Everywhere" [level=5] [ref=f246e1048]
+                          - generic [ref=f246e1049]:
+                            - generic [ref=f246e1050]: View Analysis
+                            - img [ref=f246e1051]
+                      - link "Sleep Tight View Analysis" [ref=f246e1054] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/sleep-tight
+                        - generic [ref=f246e1055]:
+                          - heading "Sleep Tight" [level=5] [ref=f246e1056]
+                          - generic [ref=f246e1057]:
+                            - generic [ref=f246e1058]: View Analysis
+                            - img [ref=f246e1059]
+                      - link "Meditation Essentials View Analysis" [ref=f246e1062] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/meditation-essentials
+                        - generic [ref=f246e1063]:
+                          - heading "Meditation Essentials" [level=5] [ref=f246e1064]
+                          - generic [ref=f246e1065]:
+                            - generic [ref=f246e1066]: View Analysis
+                            - img [ref=f246e1067]
+                      - link "Travel Friendly Skincare View Analysis" [ref=f246e1070] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/travel-friendly-skincare
+                        - generic [ref=f246e1071]:
+                          - heading "Travel Friendly Skincare" [level=5] [ref=f246e1072]
+                          - generic [ref=f246e1073]:
+                            - generic [ref=f246e1074]: View Analysis
+                            - img [ref=f246e1075]
+                      - link "Next Gen Haircare View Analysis" [ref=f246e1078] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-haircare
+                        - generic [ref=f246e1079]:
+                          - heading "Next Gen Haircare" [level=5] [ref=f246e1080]
+                          - generic [ref=f246e1081]:
+                            - generic [ref=f246e1082]: View Analysis
+                            - img [ref=f246e1083]
+                      - link "Game Night View Analysis" [ref=f246e1086] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/game-night
+                        - generic [ref=f246e1087]:
+                          - heading "Game Night" [level=5] [ref=f246e1088]
+                          - generic [ref=f246e1089]:
+                            - generic [ref=f246e1090]: View Analysis
+                            - img [ref=f246e1091]
+                      - link "Geek Gifts and Gadgets View Analysis" [ref=f246e1094] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/geek-gifts-gadgets
+                        - generic [ref=f246e1095]:
+                          - heading "Geek Gifts and Gadgets" [level=5] [ref=f246e1096]
+                          - generic [ref=f246e1097]:
+                            - generic [ref=f246e1098]: View Analysis
+                            - img [ref=f246e1099]
+                      - link "Pet Accessories View Analysis" [ref=f246e1102] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/pet-accessories
+                        - generic [ref=f246e1103]:
+                          - heading "Pet Accessories" [level=5] [ref=f246e1104]
+                          - generic [ref=f246e1105]:
+                            - generic [ref=f246e1106]: View Analysis
+                            - img [ref=f246e1107]
+                      - link "New Fitness and Nutrition Trends View Analysis" [ref=f246e1110] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/new-fitness-nutrition-trends
+                        - generic [ref=f246e1111]:
+                          - heading "New Fitness and Nutrition Trends" [level=5] [ref=f246e1112]
+                          - generic [ref=f246e1113]:
+                            - generic [ref=f246e1114]: View Analysis
+                            - img [ref=f246e1115]
+                      - link "Apartment-Friendly Fitness View Analysis" [ref=f246e1118] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/apartment-friendly-fitness
+                        - generic [ref=f246e1119]:
+                          - heading "Apartment-Friendly Fitness" [level=5] [ref=f246e1120]
+                          - generic [ref=f246e1121]:
+                            - generic [ref=f246e1122]: View Analysis
+                            - img [ref=f246e1123]
+                      - link "Backyard Micro-Escapes View Analysis" [ref=f246e1126] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/backyard-micro-escapes
+                        - generic [ref=f246e1127]:
+                          - heading "Backyard Micro-Escapes" [level=5] [ref=f246e1128]
+                          - generic [ref=f246e1129]:
+                            - generic [ref=f246e1130]: View Analysis
+                            - img [ref=f246e1131]
+                      - link "DIY Content Creator Audio View Analysis" [ref=f246e1134] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/diy-content-creator-audio
+                        - generic [ref=f246e1135]:
+                          - heading "DIY Content Creator Audio" [level=5] [ref=f246e1136]
+                          - generic [ref=f246e1137]:
+                            - generic [ref=f246e1138]: View Analysis
+                            - img [ref=f246e1139]
+                      - link "ADHD-Friendly Productivity Tools View Analysis" [ref=f246e1142] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/adhd-friendly-productivity-tools
+                        - generic [ref=f246e1143]:
+                          - heading "ADHD-Friendly Productivity Tools" [level=5] [ref=f246e1144]
+                          - generic [ref=f246e1145]:
+                            - generic [ref=f246e1146]: View Analysis
+                            - img [ref=f246e1147]
+                      - link "Holiday Tech Gifts View Analysis" [ref=f246e1150] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/holiday-tech-gifts
+                        - generic [ref=f246e1151]:
+                          - heading "Holiday Tech Gifts" [level=5] [ref=f246e1152]
+                          - generic [ref=f246e1153]:
+                            - generic [ref=f246e1154]: View Analysis
+                            - img [ref=f246e1155]
+                      - link "Home Scent & Mood View Analysis" [ref=f246e1158] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/home-scent-mood
+                        - generic [ref=f246e1159]:
+                          - heading "Home Scent & Mood" [level=5] [ref=f246e1160]
+                          - generic [ref=f246e1161]:
+                            - generic [ref=f246e1162]: View Analysis
+                            - img [ref=f246e1163]
+                      - link "Cozy Reading Nooks View Analysis" [ref=f246e1166] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/cozy-reading-nooks
+                        - generic [ref=f246e1167]:
+                          - heading "Cozy Reading Nooks" [level=5] [ref=f246e1168]
+                          - generic [ref=f246e1169]:
+                            - generic [ref=f246e1170]: View Analysis
+                            - img [ref=f246e1171]
+                      - link "Travel-Friendly Wellness View Analysis" [ref=f246e1174] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/travel-friendly-wellness
+                        - generic [ref=f246e1175]:
+                          - heading "Travel-Friendly Wellness" [level=5] [ref=f246e1176]
+                          - generic [ref=f246e1177]:
+                            - generic [ref=f246e1178]: View Analysis
+                            - img [ref=f246e1179]
+                      - link "Vanlife Power & Water View Analysis" [ref=f246e1182] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/vanlife-power-water
+                        - generic [ref=f246e1183]:
+                          - heading "Vanlife Power & Water" [level=5] [ref=f246e1184]
+                          - generic [ref=f246e1185]:
+                            - generic [ref=f246e1186]: View Analysis
+                            - img [ref=f246e1187]
+                      - link "Smart Sleep Upgrades View Analysis" [ref=f246e1190] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/smart-sleep-upgrades
+                        - generic [ref=f246e1191]:
+                          - heading "Smart Sleep Upgrades" [level=5] [ref=f246e1192]
+                          - generic [ref=f246e1193]:
+                            - generic [ref=f246e1194]: View Analysis
+                            - img [ref=f246e1195]
+                      - link "Skin Barrier Strengthener View Analysis" [ref=f246e1198] [cursor=pointer]:
+                        - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/skin-barrier-strengthener "
+                        - generic [ref=f246e1199]:
+                          - heading "Skin Barrier Strengthener" [level=5] [ref=f246e1200]
+                          - generic [ref=f246e1201]:
+                            - generic [ref=f246e1202]: View Analysis
+                            - img [ref=f246e1203]
+                      - link "Next Gen Face Care View Analysis" [ref=f246e1206] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-face-care
+                        - generic [ref=f246e1207]:
+                          - heading "Next Gen Face Care" [level=5] [ref=f246e1208]
+                          - generic [ref=f246e1209]:
+                            - generic [ref=f246e1210]: View Analysis
+                            - img [ref=f246e1211]
+                      - link "Focus Enhancement View Analysis" [ref=f246e1214] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/focus-enhancement
+                        - generic [ref=f246e1215]:
+                          - heading "Focus Enhancement" [level=5] [ref=f246e1216]
+                          - generic [ref=f246e1217]:
+                            - generic [ref=f246e1218]: View Analysis
+                            - img [ref=f246e1219]
+                      - link "Scent Upgrades View Analysis" [ref=f246e1222] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/scent-upgrades
+                        - generic [ref=f246e1223]:
+                          - heading "Scent Upgrades" [level=5] [ref=f246e1224]
+                          - generic [ref=f246e1225]:
+                            - generic [ref=f246e1226]: View Analysis
+                            - img [ref=f246e1227]
+                      - link "E-Readers and Digital Notepads View Analysis" [ref=f246e1230] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/e-readers-and-digital-notepads
+                        - generic [ref=f246e1231]:
+                          - heading "E-Readers and Digital Notepads" [level=5] [ref=f246e1232]
+                          - generic [ref=f246e1233]:
+                            - generic [ref=f246e1234]: View Analysis
+                            - img [ref=f246e1235]
+                      - link "Next Gen Video Creation View Analysis" [ref=f246e1238] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-video-creation
+                        - generic [ref=f246e1239]:
+                          - heading "Next Gen Video Creation" [level=5] [ref=f246e1240]
+                          - generic [ref=f246e1241]:
+                            - generic [ref=f246e1242]: View Analysis
+                            - img [ref=f246e1243]
+                      - link "Remote Work Tech View Analysis" [ref=f246e1246] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/remote-work-tech
+                        - generic [ref=f246e1247]:
+                          - heading "Remote Work Tech" [level=5] [ref=f246e1248]
+                          - generic [ref=f246e1249]:
+                            - generic [ref=f246e1250]: View Analysis
+                            - img [ref=f246e1251]
+                      - link "Futuristic Home Products View Analysis" [ref=f246e1254] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/futuristic-home-products
+                        - generic [ref=f246e1255]:
+                          - heading "Futuristic Home Products" [level=5] [ref=f246e1256]
+                          - generic [ref=f246e1257]:
+                            - generic [ref=f246e1258]: View Analysis
+                            - img [ref=f246e1259]
+                      - link "DIY Home Improvement Finds View Analysis" [ref=f246e1262] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/diy-home-improvement-finds
+                        - generic [ref=f246e1263]:
+                          - heading "DIY Home Improvement Finds" [level=5] [ref=f246e1264]
+                          - generic [ref=f246e1265]:
+                            - generic [ref=f246e1266]: View Analysis
+                            - img [ref=f246e1267]
+                      - link "Compact Home Gym Gear View Analysis" [ref=f246e1270] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/compact-home-gym-gear
+                        - generic [ref=f246e1271]:
+                          - heading "Compact Home Gym Gear" [level=5] [ref=f246e1272]
+                          - generic [ref=f246e1273]:
+                            - generic [ref=f246e1274]: View Analysis
+                            - img [ref=f246e1275]
+                      - link "Beauty Supplements View Analysis" [ref=f246e1278] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/beauty-supplements
+                        - generic [ref=f246e1279]:
+                          - heading "Beauty Supplements" [level=5] [ref=f246e1280]
+                          - generic [ref=f246e1281]:
+                            - generic [ref=f246e1282]: View Analysis
+                            - img [ref=f246e1283]
+                      - link "AI Protection View Analysis" [ref=f246e1286] [cursor=pointer]:
+                        - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/ai-protection "
+                        - generic [ref=f246e1287]:
+                          - heading "AI Protection" [level=5] [ref=f246e1288]
+                          - generic [ref=f246e1289]:
+                            - generic [ref=f246e1290]: View Analysis
+                            - img [ref=f246e1291]
+                      - link "Home Office Upgrades View Analysis" [ref=f246e1294] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/home-office-upgrades
+                        - generic [ref=f246e1295]:
+                          - heading "Home Office Upgrades" [level=5] [ref=f246e1296]
+                          - generic [ref=f246e1297]:
+                            - generic [ref=f246e1298]: View Analysis
+                            - img [ref=f246e1299]
+                      - link "Home Decor View Analysis" [ref=f246e1302] [cursor=pointer]:
+                        - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/home-decor "
+                        - generic [ref=f246e1303]:
+                          - heading "Home Decor" [level=5] [ref=f246e1304]
+                          - generic [ref=f246e1305]:
+                            - generic [ref=f246e1306]: View Analysis
+                            - img [ref=f246e1307]
+                      - link "Everything is AI View Analysis" [ref=f246e1310] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/everything-is-ai
+                        - generic [ref=f246e1311]:
+                          - heading "Everything is AI" [level=5] [ref=f246e1312]
+                          - generic [ref=f246e1313]:
+                            - generic [ref=f246e1314]: View Analysis
+                            - img [ref=f246e1315]
+                      - link "Mindfulness & Meditation Tools View Analysis" [ref=f246e1318] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mindfulness-meditation-tools
+                        - generic [ref=f246e1319]:
+                          - heading "Mindfulness & Meditation Tools" [level=5] [ref=f246e1320]
+                          - generic [ref=f246e1321]:
+                            - generic [ref=f246e1322]: View Analysis
+                            - img [ref=f246e1323]
+                      - link "Smart Kitchen Upgrades View Analysis" [ref=f246e1326] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/smart-kitche-upgrades
+                        - generic [ref=f246e1327]:
+                          - heading "Smart Kitchen Upgrades" [level=5] [ref=f246e1328]
+                          - generic [ref=f246e1329]:
+                            - generic [ref=f246e1330]: View Analysis
+                            - img [ref=f246e1331]
+                      - link "Face Masks View Analysis" [ref=f246e1334] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/face-masks
+                        - generic [ref=f246e1335]:
+                          - heading "Face Masks" [level=5] [ref=f246e1336]
+                          - generic [ref=f246e1337]:
+                            - generic [ref=f246e1338]: View Analysis
+                            - img [ref=f246e1339]
+                      - link "Hydration Hacks View Analysis" [ref=f246e1342] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/hydration-hacks
+                        - generic [ref=f246e1343]:
+                          - heading "Hydration Hacks" [level=5] [ref=f246e1344]
+                          - generic [ref=f246e1345]:
+                            - generic [ref=f246e1346]: View Analysis
+                            - img [ref=f246e1347]
+                      - link "Outdoor Entertainment Essentials View Analysis" [ref=f246e1350] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/outdoor-entertainment-essentials
+                        - generic [ref=f246e1351]:
+                          - heading "Outdoor Entertainment Essentials" [level=5] [ref=f246e1352]
+                          - generic [ref=f246e1353]:
+                            - generic [ref=f246e1354]: View Analysis
+                            - img [ref=f246e1355]
+                      - link "At-Home Spa Essentials View Analysis" [ref=f246e1358] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/at-home-spa-essentials
+                        - generic [ref=f246e1359]:
+                          - heading "At-Home Spa Essentials" [level=5] [ref=f246e1360]
+                          - generic [ref=f246e1361]:
+                            - generic [ref=f246e1362]: View Analysis
+                            - img [ref=f246e1363]
+                      - link "Pet Travel Must-Haves View Analysis" [ref=f246e1366] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Pet-Travel-Must-Haves
+                        - generic [ref=f246e1367]:
+                          - heading "Pet Travel Must-Haves" [level=5] [ref=f246e1368]
+                          - generic [ref=f246e1369]:
+                            - generic [ref=f246e1370]: View Analysis
+                            - img [ref=f246e1371]
+                      - link "Healthy Snacks View Analysis" [ref=f246e1374] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/healthy-snacks
+                        - generic [ref=f246e1375]:
+                          - heading "Healthy Snacks" [level=5] [ref=f246e1376]
+                          - generic [ref=f246e1377]:
+                            - generic [ref=f246e1378]: View Analysis
+                            - img [ref=f246e1379]
+                      - link "Gen Alpha Gaming View Analysis" [ref=f246e1382] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/gen-alpha-gaming
+                        - generic [ref=f246e1383]:
+                          - heading "Gen Alpha Gaming" [level=5] [ref=f246e1384]
+                          - generic [ref=f246e1385]:
+                            - generic [ref=f246e1386]: View Analysis
+                            - img [ref=f246e1387]
+                      - link "Trending Mobile Accessories View Analysis" [ref=f246e1390] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mobile-accessories
+                        - generic [ref=f246e1391]:
+                          - heading "Trending Mobile Accessories" [level=5] [ref=f246e1392]
+                          - generic [ref=f246e1393]:
+                            - generic [ref=f246e1394]: View Analysis
+                            - img [ref=f246e1395]
+                      - link "Trending Gifts for Her View Analysis" [ref=f246e1398] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/trending-gifts-for-her
+                        - generic [ref=f246e1399]:
+                          - heading "Trending Gifts for Her" [level=5] [ref=f246e1400]
+                          - generic [ref=f246e1401]:
+                            - generic [ref=f246e1402]: View Analysis
+                            - img [ref=f246e1403]
+                      - link "Wrinkle Removers View Analysis" [ref=f246e1406] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/wrinkle-removers
+                        - generic [ref=f246e1407]:
+                          - heading "Wrinkle Removers" [level=5] [ref=f246e1408]
+                          - generic [ref=f246e1409]:
+                            - generic [ref=f246e1410]: View Analysis
+                            - img [ref=f246e1411]
+                      - link "High Tech Fashion View Analysis" [ref=f246e1414] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/high-tech-fashion
+                        - generic [ref=f246e1415]:
+                          - heading "High Tech Fashion" [level=5] [ref=f246e1416]
+                          - generic [ref=f246e1417]:
+                            - generic [ref=f246e1418]: View Analysis
+                            - img [ref=f246e1419]
+                      - link "Viral Hair Protection View Analysis" [ref=f246e1422] [cursor=pointer]:
+                        - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/viral-hair-protection "
+                        - generic [ref=f246e1423]:
+                          - heading "Viral Hair Protection" [level=5] [ref=f246e1424]
+                          - generic [ref=f246e1425]:
+                            - generic [ref=f246e1426]: View Analysis
+                            - img [ref=f246e1427]
+                      - link "Physical Therapy View Analysis" [ref=f246e1430] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/physical-therapy
+                        - generic [ref=f246e1431]:
+                          - heading "Physical Therapy" [level=5] [ref=f246e1432]
+                          - generic [ref=f246e1433]:
+                            - generic [ref=f246e1434]: View Analysis
+                            - img [ref=f246e1435]
+                      - link "Movie Night View Analysis" [ref=f246e1438] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/movie-night
+                        - generic [ref=f246e1439]:
+                          - heading "Movie Night" [level=5] [ref=f246e1440]
+                          - generic [ref=f246e1441]:
+                            - generic [ref=f246e1442]: View Analysis
+                            - img [ref=f246e1443]
+                      - link "Interior Design View Analysis" [ref=f246e1446] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/interior-design
+                        - generic [ref=f246e1447]:
+                          - heading "Interior Design" [level=5] [ref=f246e1448]
+                          - generic [ref=f246e1449]:
+                            - generic [ref=f246e1450]: View Analysis
+                            - img [ref=f246e1451]
+                      - link "Let's Go Hiking View Analysis" [ref=f246e1454] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/lets-go-hiking
+                        - generic [ref=f246e1455]:
+                          - heading "Let's Go Hiking" [level=5] [ref=f246e1456]
+                          - generic [ref=f246e1457]:
+                            - generic [ref=f246e1458]: View Analysis
+                            - img [ref=f246e1459]
+                      - link "Eco-Friendly Gadgets View Analysis" [ref=f246e1462] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/eco-friendly-gadgets
+                        - generic [ref=f246e1463]:
+                          - heading "Eco-Friendly Gadgets" [level=5] [ref=f246e1464]
+                          - generic [ref=f246e1465]:
+                            - generic [ref=f246e1466]: View Analysis
+                            - img [ref=f246e1467]
+                      - link "Home Accessories View Analysis" [ref=f246e1470] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/home-accessories
+                        - generic [ref=f246e1471]:
+                          - heading "Home Accessories" [level=5] [ref=f246e1472]
+                          - generic [ref=f246e1473]:
+                            - generic [ref=f246e1474]: View Analysis
+                            - img [ref=f246e1475]
+                      - link "Camping Essentials View Analysis" [ref=f246e1478] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/camping-essentials
+                        - generic [ref=f246e1479]:
+                          - heading "Camping Essentials" [level=5] [ref=f246e1480]
+                          - generic [ref=f246e1481]:
+                            - generic [ref=f246e1482]: View Analysis
+                            - img [ref=f246e1483]
+                      - link "Road Trip Accessories View Analysis" [ref=f246e1486] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/road-trip-accessories
+                        - generic [ref=f246e1487]:
+                          - heading "Road Trip Accessories" [level=5] [ref=f246e1488]
+                          - generic [ref=f246e1489]:
+                            - generic [ref=f246e1490]: View Analysis
+                            - img [ref=f246e1491]
+                      - link "Cooking Accessories View Analysis" [ref=f246e1494] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/cooking-accessories
+                        - generic [ref=f246e1495]:
+                          - heading "Cooking Accessories" [level=5] [ref=f246e1496]
+                          - generic [ref=f246e1497]:
+                            - generic [ref=f246e1498]: View Analysis
+                            - img [ref=f246e1499]
+                      - link "Collagen Boosters View Analysis" [ref=f246e1502] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/collagen-boosters
+                        - generic [ref=f246e1503]:
+                          - heading "Collagen Boosters" [level=5] [ref=f246e1504]
+                          - generic [ref=f246e1505]:
+                            - generic [ref=f246e1506]: View Analysis
+                            - img [ref=f246e1507]
+                      - link "Gummies Everywhere View Analysis" [ref=f246e1510] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/gummies-everywhere
+                        - generic [ref=f246e1511]:
+                          - heading "Gummies Everywhere" [level=5] [ref=f246e1512]
+                          - generic [ref=f246e1513]:
+                            - generic [ref=f246e1514]: View Analysis
+                            - img [ref=f246e1515]
+                      - link "Healthy Hearts View Analysis" [ref=f246e1518] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/healthy-hearts
+                        - generic [ref=f246e1519]:
+                          - heading "Healthy Hearts" [level=5] [ref=f246e1520]
+                          - generic [ref=f246e1521]:
+                            - generic [ref=f246e1522]: View Analysis
+                            - img [ref=f246e1523]
+                      - link "Fitness Recovery View Analysis" [ref=f246e1526] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/fitness-recovery
+                        - generic [ref=f246e1527]:
+                          - heading "Fitness Recovery" [level=5] [ref=f246e1528]
+                          - generic [ref=f246e1529]:
+                            - generic [ref=f246e1530]: View Analysis
+                            - img [ref=f246e1531]
+                      - link "Work Gadgets View Analysis" [ref=f246e1534] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/work-gadgets
+                        - generic [ref=f246e1535]:
+                          - heading "Work Gadgets" [level=5] [ref=f246e1536]
+                          - generic [ref=f246e1537]:
+                            - generic [ref=f246e1538]: View Analysis
+                            - img [ref=f246e1539]
+                      - link "Pet Supplies View Analysis" [ref=f246e1542] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/pet-supplies
+                        - generic [ref=f246e1543]:
+                          - heading "Pet Supplies" [level=5] [ref=f246e1544]
+                          - generic [ref=f246e1545]:
+                            - generic [ref=f246e1546]: View Analysis
+                            - img [ref=f246e1547]
+                      - link "Trending Supplements View Analysis" [ref=f246e1550] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/trending-supplements
+                        - generic [ref=f246e1551]:
+                          - heading "Trending Supplements" [level=5] [ref=f246e1552]
+                          - generic [ref=f246e1553]:
+                            - generic [ref=f246e1554]: View Analysis
+                            - img [ref=f246e1555]
+                      - link "Sleep Tight View Analysis" [ref=f246e1558] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/sleep-tight
+                        - generic [ref=f246e1559]:
+                          - heading "Sleep Tight" [level=5] [ref=f246e1560]
+                          - generic [ref=f246e1561]:
+                            - generic [ref=f246e1562]: View Analysis
+                            - img [ref=f246e1563]
+                      - link "Summer Vacation View Analysis" [ref=f246e1566] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/summer-vacation
+                        - generic [ref=f246e1567]:
+                          - heading "Summer Vacation" [level=5] [ref=f246e1568]
+                          - generic [ref=f246e1569]:
+                            - generic [ref=f246e1570]: View Analysis
+                            - img [ref=f246e1571]
+                      - link "Sunscreen Everywhere View Analysis" [ref=f246e1574] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/sunscreen-everywhere
+                        - generic [ref=f246e1575]:
+                          - heading "Sunscreen Everywhere" [level=5] [ref=f246e1576]
+                          - generic [ref=f246e1577]:
+                            - generic [ref=f246e1578]: View Analysis
+                            - img [ref=f246e1579]
+                      - link "Smart Living View Analysis" [ref=f246e1582] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/smart-living
+                        - generic [ref=f246e1583]:
+                          - heading "Smart Living" [level=5] [ref=f246e1584]
+                          - generic [ref=f246e1585]:
+                            - generic [ref=f246e1586]: View Analysis
+                            - img [ref=f246e1587]
+                      - link "Geek Gifts View Analysis" [ref=f246e1590] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/geek-gifts
+                        - generic [ref=f246e1591]:
+                          - heading "Geek Gifts" [level=5] [ref=f246e1592]
+                          - generic [ref=f246e1593]:
+                            - generic [ref=f246e1594]: View Analysis
+                            - img [ref=f246e1595]
+                      - link "Biking Accessories View Analysis" [ref=f246e1598] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/biking-accessories
+                        - generic [ref=f246e1599]:
+                          - heading "Biking Accessories" [level=5] [ref=f246e1600]
+                          - generic [ref=f246e1601]:
+                            - generic [ref=f246e1602]: View Analysis
+                            - img [ref=f246e1603]
+                      - link "Anti Inflammatory Solutions View Analysis" [ref=f246e1606] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/anti-inflammatory-solutions
+                        - generic [ref=f246e1607]:
+                          - heading "Anti Inflammatory Solutions" [level=5] [ref=f246e1608]
+                          - generic [ref=f246e1609]:
+                            - generic [ref=f246e1610]: View Analysis
+                            - img [ref=f246e1611]
+                      - link "Maternity Trends View Analysis" [ref=f246e1614] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/maternity-trends
+                        - generic [ref=f246e1615]:
+                          - heading "Maternity Trends" [level=5] [ref=f246e1616]
+                          - generic [ref=f246e1617]:
+                            - generic [ref=f246e1618]: View Analysis
+                            - img [ref=f246e1619]
+                      - link "DTC Sports View Analysis" [ref=f246e1622] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/dtc-sports
+                        - generic [ref=f246e1623]:
+                          - heading "DTC Sports" [level=5] [ref=f246e1624]
+                          - generic [ref=f246e1625]:
+                            - generic [ref=f246e1626]: View Analysis
+                            - img [ref=f246e1627]
+                      - link "Education Devices View Analysis" [ref=f246e1630] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/education-devices
+                        - generic [ref=f246e1631]:
+                          - heading "Education Devices" [level=5] [ref=f246e1632]
+                          - generic [ref=f246e1633]:
+                            - generic [ref=f246e1634]: View Analysis
+                            - img [ref=f246e1635]
+                      - link "Flavortown View Analysis" [ref=f246e1638] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/flavortown
+                        - generic [ref=f246e1639]:
+                          - heading "Flavortown" [level=5] [ref=f246e1640]
+                          - generic [ref=f246e1641]:
+                            - generic [ref=f246e1642]: View Analysis
+                            - img [ref=f246e1643]
+                      - link "Baby on board View Analysis" [ref=f246e1646] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/baby-on-board
+                        - generic [ref=f246e1647]:
+                          - heading "Baby on board" [level=5] [ref=f246e1648]
+                          - generic [ref=f246e1649]:
+                            - generic [ref=f246e1650]: View Analysis
+                            - img [ref=f246e1651]
+                      - link "Rejuvination Beauty Essentials View Analysis" [ref=f246e1654] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/rejuvination-beauty-essentials
+                        - generic [ref=f246e1655]:
+                          - heading "Rejuvination Beauty Essentials" [level=5] [ref=f246e1656]
+                          - generic [ref=f246e1657]:
+                            - generic [ref=f246e1658]: View Analysis
+                            - img [ref=f246e1659]
+                      - link "Gadgets for Men View Analysis" [ref=f246e1662] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/gadgets-for-men
+                        - generic [ref=f246e1663]:
+                          - heading "Gadgets for Men" [level=5] [ref=f246e1664]
+                          - generic [ref=f246e1665]:
+                            - generic [ref=f246e1666]: View Analysis
+                            - img [ref=f246e1667]
+                      - link "Content Creator Essentials View Analysis" [ref=f246e1670] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/content-creator-essentials
+                        - generic [ref=f246e1671]:
+                          - heading "Content Creator Essentials" [level=5] [ref=f246e1672]
+                          - generic [ref=f246e1673]:
+                            - generic [ref=f246e1674]: View Analysis
+                            - img [ref=f246e1675]
+                      - link "Car Accessories View Analysis" [ref=f246e1678] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/car-accessories
+                        - generic [ref=f246e1679]:
+                          - heading "Car Accessories" [level=5] [ref=f246e1680]
+                          - generic [ref=f246e1681]:
+                            - generic [ref=f246e1682]: View Analysis
+                            - img [ref=f246e1683]
+                      - link "Coffee Accessories View Analysis" [ref=f246e1686] [cursor=pointer]:
+                        - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/coffee-accessories "
+                        - generic [ref=f246e1687]:
+                          - heading "Coffee Accessories" [level=5] [ref=f246e1688]
+                          - generic [ref=f246e1689]:
+                            - generic [ref=f246e1690]: View Analysis
+                            - img [ref=f246e1691]
+                      - link "Tween Gifts View Analysis" [ref=f246e1694] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/tween-gifts
+                        - generic [ref=f246e1695]:
+                          - heading "Tween Gifts" [level=5] [ref=f246e1696]
+                          - generic [ref=f246e1697]:
+                            - generic [ref=f246e1698]: View Analysis
+                            - img [ref=f246e1699]
+                      - link "Kitchen Gadgets View Analysis" [ref=f246e1702] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/kitchen-gadgets
+                        - generic [ref=f246e1703]:
+                          - heading "Kitchen Gadgets" [level=5] [ref=f246e1704]
+                          - generic [ref=f246e1705]:
+                            - generic [ref=f246e1706]: View Analysis
+                            - img [ref=f246e1707]
+                      - link "Futuristic Cleaning View Analysis" [ref=f246e1710] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/futuristic-cleaning
+                        - generic [ref=f246e1711]:
+                          - heading "Futuristic Cleaning" [level=5] [ref=f246e1712]
+                          - generic [ref=f246e1713]:
+                            - generic [ref=f246e1714]: View Analysis
+                            - img [ref=f246e1715]
+                      - link "Hair Growth Treatments View Analysis" [ref=f246e1718] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/hair-growth-treatments
+                        - generic [ref=f246e1719]:
+                          - heading "Hair Growth Treatments" [level=5] [ref=f246e1720]
+                          - generic [ref=f246e1721]:
+                            - generic [ref=f246e1722]: View Analysis
+                            - img [ref=f246e1723]
+                      - link "Legal AI Tools View Analysis" [ref=f246e1726] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/legal-ai-tools
+                        - generic [ref=f246e1727]:
+                          - heading "Legal AI Tools" [level=5] [ref=f246e1728]
+                          - generic [ref=f246e1729]:
+                            - generic [ref=f246e1730]: View Analysis
+                            - img [ref=f246e1731]
+                      - link "Non-alcoholic alcohol View Analysis" [ref=f246e1734] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Non-alcoholic-alcohol
+                        - generic [ref=f246e1735]:
+                          - heading "Non-alcoholic alcohol" [level=5] [ref=f246e1736]
+                          - generic [ref=f246e1737]:
+                            - generic [ref=f246e1738]: View Analysis
+                            - img [ref=f246e1739]
+                      - link "Odor Control View Analysis" [ref=f246e1742] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/odor-control
+                        - generic [ref=f246e1743]:
+                          - heading "Odor Control" [level=5] [ref=f246e1744]
+                          - generic [ref=f246e1745]:
+                            - generic [ref=f246e1746]: View Analysis
+                            - img [ref=f246e1747]
+                      - link "Trending Furniture View Analysis" [ref=f246e1750] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/trending-furniture
+                        - generic [ref=f246e1751]:
+                          - heading "Trending Furniture" [level=5] [ref=f246e1752]
+                          - generic [ref=f246e1753]:
+                            - generic [ref=f246e1754]: View Analysis
+                            - img [ref=f246e1755]
+                      - link "Sustainable Home Finds View Analysis" [ref=f246e1758] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/sustainable-home-finds
+                        - generic [ref=f246e1759]:
+                          - heading "Sustainable Home Finds" [level=5] [ref=f246e1760]
+                          - generic [ref=f246e1761]:
+                            - generic [ref=f246e1762]: View Analysis
+                            - img [ref=f246e1763]
+                      - link "AR and VR Experiences View Analysis" [ref=f246e1766] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ar-vr-experiences
+                        - generic [ref=f246e1767]:
+                          - heading "AR and VR Experiences" [level=5] [ref=f246e1768]
+                          - generic [ref=f246e1769]:
+                            - generic [ref=f246e1770]: View Analysis
+                            - img [ref=f246e1771]
+                      - link "Mental Health Day View Analysis" [ref=f246e1774] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mental-health-day
+                        - generic [ref=f246e1775]:
+                          - heading "Mental Health Day" [level=5] [ref=f246e1776]
+                          - generic [ref=f246e1777]:
+                            - generic [ref=f246e1778]: View Analysis
+                            - img [ref=f246e1779]
+                      - link "Playful Learning View Analysis" [ref=f246e1782] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/playful-learning
+                        - generic [ref=f246e1783]:
+                          - heading "Playful Learning" [level=5] [ref=f246e1784]
+                          - generic [ref=f246e1785]:
+                            - generic [ref=f246e1786]: View Analysis
+                            - img [ref=f246e1787]
+                      - link "Men's Essentials View Analysis" [ref=f246e1790] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mens-essentials
+                        - generic [ref=f246e1791]:
+                          - heading "Men's Essentials" [level=5] [ref=f246e1792]
+                          - generic [ref=f246e1793]:
+                            - generic [ref=f246e1794]: View Analysis
+                            - img [ref=f246e1795]
+                      - link "Post-Workout Snacks View Analysis" [ref=f246e1798] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/post-workout-snacks
+                        - generic [ref=f246e1799]:
+                          - heading "Post-Workout Snacks" [level=5] [ref=f246e1800]
+                          - generic [ref=f246e1801]:
+                            - generic [ref=f246e1802]: View Analysis
+                            - img [ref=f246e1803]
+                      - link "THC Everywhere View Analysis" [ref=f246e1806] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/thc-everywhere
+                        - generic [ref=f246e1807]:
+                          - heading "THC Everywhere" [level=5] [ref=f246e1808]
+                          - generic [ref=f246e1809]:
+                            - generic [ref=f246e1810]: View Analysis
+                            - img [ref=f246e1811]
+                      - link "Serenity Essentials View Analysis" [ref=f246e1814] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/serenity-essentials
+                        - generic [ref=f246e1815]:
+                          - heading "Serenity Essentials" [level=5] [ref=f246e1816]
+                          - generic [ref=f246e1817]:
+                            - generic [ref=f246e1818]: View Analysis
+                            - img [ref=f246e1819]
+                      - link "All-In-One Products View Analysis" [ref=f246e1822] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/all-in-one-products
+                        - generic [ref=f246e1823]:
+                          - heading "All-In-One Products" [level=5] [ref=f246e1824]
+                          - generic [ref=f246e1825]:
+                            - generic [ref=f246e1826]: View Analysis
+                            - img [ref=f246e1827]
+                      - link "AI Artist Toolkit View Analysis" [ref=f246e1830] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-artist-toolkit
+                        - generic [ref=f246e1831]:
+                          - heading "AI Artist Toolkit" [level=5] [ref=f246e1832]
+                          - generic [ref=f246e1833]:
+                            - generic [ref=f246e1834]: View Analysis
+                            - img [ref=f246e1835]
+                      - link "Pet Supplements View Analysis" [ref=f246e1838] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/pet-supplements
+                        - generic [ref=f246e1839]:
+                          - heading "Pet Supplements" [level=5] [ref=f246e1840]
+                          - generic [ref=f246e1841]:
+                            - generic [ref=f246e1842]: View Analysis
+                            - img [ref=f246e1843]
+                      - link "DTC Pet Accessories View Analysis" [ref=f246e1846] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/dtc-pet-accessories
+                        - generic [ref=f246e1847]:
+                          - heading "DTC Pet Accessories" [level=5] [ref=f246e1848]
+                          - generic [ref=f246e1849]:
+                            - generic [ref=f246e1850]: View Analysis
+                            - img [ref=f246e1851]
+                      - link "Plant Based Supplements View Analysis" [ref=f246e1854] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/plant-based-supplements
+                        - generic [ref=f246e1855]:
+                          - heading "Plant Based Supplements" [level=5] [ref=f246e1856]
+                          - generic [ref=f246e1857]:
+                            - generic [ref=f246e1858]: View Analysis
+                            - img [ref=f246e1859]
+                      - link "Renter Friendly Essentials View Analysis" [ref=f246e1862] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/renter-friendly-essentials
+                        - generic [ref=f246e1863]:
+                          - heading "Renter Friendly Essentials" [level=5] [ref=f246e1864]
+                          - generic [ref=f246e1865]:
+                            - generic [ref=f246e1866]: View Analysis
+                            - img [ref=f246e1867]
+                      - link "Bathroom Essentials View Analysis" [ref=f246e1870] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/bathroom-essentials
+                        - generic [ref=f246e1871]:
+                          - heading "Bathroom Essentials" [level=5] [ref=f246e1872]
+                          - generic [ref=f246e1873]:
+                            - generic [ref=f246e1874]: View Analysis
+                            - img [ref=f246e1875]
+                      - link "Bedroom Essentials View Analysis" [ref=f246e1878] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/bedroom-essentials
+                        - generic [ref=f246e1879]:
+                          - heading "Bedroom Essentials" [level=5] [ref=f246e1880]
+                          - generic [ref=f246e1881]:
+                            - generic [ref=f246e1882]: View Analysis
+                            - img [ref=f246e1883]
+                      - link "Home Workouts View Analysis" [ref=f246e1886] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/home-workouts
+                        - generic [ref=f246e1887]:
+                          - heading "Home Workouts" [level=5] [ref=f246e1888]
+                          - generic [ref=f246e1889]:
+                            - generic [ref=f246e1890]: View Analysis
+                            - img [ref=f246e1891]
+                      - link "Home Office Perfection View Analysis" [ref=f246e1894] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/home-office-perfection
+                        - generic [ref=f246e1895]:
+                          - heading "Home Office Perfection" [level=5] [ref=f246e1896]
+                          - generic [ref=f246e1897]:
+                            - generic [ref=f246e1898]: View Analysis
+                            - img [ref=f246e1899]
+                      - link "AI Chatbots View Analysis" [ref=f246e1902] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-chatbots
+                        - generic [ref=f246e1903]:
+                          - heading "AI Chatbots" [level=5] [ref=f246e1904]
+                          - generic [ref=f246e1905]:
+                            - generic [ref=f246e1906]: View Analysis
+                            - img [ref=f246e1907]
+                      - link "Robots Everywhere View Analysis" [ref=f246e1910] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/robots-everywhere
+                        - generic [ref=f246e1911]:
+                          - heading "Robots Everywhere" [level=5] [ref=f246e1912]
+                          - generic [ref=f246e1913]:
+                            - generic [ref=f246e1914]: View Analysis
+                            - img [ref=f246e1915]
+                      - link "Smart Products Everywhere View Analysis" [ref=f246e1918] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/smart-products-everywhere
+                        - generic [ref=f246e1919]:
+                          - heading "Smart Products Everywhere" [level=5] [ref=f246e1920]
+                          - generic [ref=f246e1921]:
+                            - generic [ref=f246e1922]: View Analysis
+                            - img [ref=f246e1923]
+                      - link "Caffeine Everywhere View Analysis" [ref=f246e1926] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/caffeine-everywhere
+                        - generic [ref=f246e1927]:
+                          - heading "Caffeine Everywhere" [level=5] [ref=f246e1928]
+                          - generic [ref=f246e1929]:
+                            - generic [ref=f246e1930]: View Analysis
+                            - img [ref=f246e1931]
+                      - link "Video Marketing View Analysis" [ref=f246e1934] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/video-marketing
+                        - generic [ref=f246e1935]:
+                          - heading "Video Marketing" [level=5] [ref=f246e1936]
+                          - generic [ref=f246e1937]:
+                            - generic [ref=f246e1938]: View Analysis
+                            - img [ref=f246e1939]
+                      - link "Education Platforms View Analysis" [ref=f246e1942] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/education-platforms
+                        - generic [ref=f246e1943]:
+                          - heading "Education Platforms" [level=5] [ref=f246e1944]
+                          - generic [ref=f246e1945]:
+                            - generic [ref=f246e1946]: View Analysis
+                            - img [ref=f246e1947]
+                      - link "Gaming Tech View Analysis" [ref=f246e1950] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/gaming-tech
+                        - generic [ref=f246e1951]:
+                          - heading "Gaming Tech" [level=5] [ref=f246e1952]
+                          - generic [ref=f246e1953]:
+                            - generic [ref=f246e1954]: View Analysis
+                            - img [ref=f246e1955]
+                      - link "Gaming Supplements View Analysis" [ref=f246e1958] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/gaming-supplements
+                        - generic [ref=f246e1959]:
+                          - heading "Gaming Supplements" [level=5] [ref=f246e1960]
+                          - generic [ref=f246e1961]:
+                            - generic [ref=f246e1962]: View Analysis
+                            - img [ref=f246e1963]
+                      - link "Crypto Management View Analysis" [ref=f246e1966] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/crypto-management
+                        - generic [ref=f246e1967]:
+                          - heading "Crypto Management" [level=5] [ref=f246e1968]
+                          - generic [ref=f246e1969]:
+                            - generic [ref=f246e1970]: View Analysis
+                            - img [ref=f246e1971]
+                      - link "Mobile Accessories View Analysis" [ref=f246e1974] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mobile-accessories
+                        - generic [ref=f246e1975]:
+                          - heading "Mobile Accessories" [level=5] [ref=f246e1976]
+                          - generic [ref=f246e1977]:
+                            - generic [ref=f246e1978]: View Analysis
+                            - img [ref=f246e1979]
+                      - link "Property Management Platforms View Analysis" [ref=f246e1982] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/property-management-platforms
+                        - generic [ref=f246e1983]:
+                          - heading "Property Management Platforms" [level=5] [ref=f246e1984]
+                          - generic [ref=f246e1985]:
+                            - generic [ref=f246e1986]: View Analysis
+                            - img [ref=f246e1987]
+                      - link "Travel Gadgets View Analysis" [ref=f246e1990] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/travel-gadgets
+                        - generic [ref=f246e1991]:
+                          - heading "Travel Gadgets" [level=5] [ref=f246e1992]
+                          - generic [ref=f246e1993]:
+                            - generic [ref=f246e1994]: View Analysis
+                            - img [ref=f246e1995]
+                      - link "Everything Automotive View Analysis" [ref=f246e1998] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/everything-automotive
+                        - generic [ref=f246e1999]:
+                          - heading "Everything Automotive" [level=5] [ref=f246e2000]
+                          - generic [ref=f246e2001]:
+                            - generic [ref=f246e2002]: View Analysis
+                            - img [ref=f246e2003]
+                      - link "AI-Powered Products View Analysis" [ref=f246e2006] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-powered-products
+                        - generic [ref=f246e2007]:
+                          - heading "AI-Powered Products" [level=5] [ref=f246e2008]
+                          - generic [ref=f246e2009]:
+                            - generic [ref=f246e2010]: View Analysis
+                            - img [ref=f246e2011]
+                      - link "Portable Everything View Analysis" [ref=f246e2014] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Portable-Everything
+                        - generic [ref=f246e2015]:
+                          - heading "Portable Everything" [level=5] [ref=f246e2016]
+                          - generic [ref=f246e2017]:
+                            - generic [ref=f246e2018]: View Analysis
+                            - img [ref=f246e2019]
+                      - link "Cleantech View Analysis" [ref=f246e2022] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/cleantech
+                        - generic [ref=f246e2023]:
+                          - heading "Cleantech" [level=5] [ref=f246e2024]
+                          - generic [ref=f246e2025]:
+                            - generic [ref=f246e2026]: View Analysis
+                            - img [ref=f246e2027]
+                      - link "Wearable Tech View Analysis" [ref=f246e2030] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/wearable-tech
+                        - generic [ref=f246e2031]:
+                          - heading "Wearable Tech" [level=5] [ref=f246e2032]
+                          - generic [ref=f246e2033]:
+                            - generic [ref=f246e2034]: View Analysis
+                            - img [ref=f246e2035]
+                      - link "Immunity Boosters View Analysis" [ref=f246e2038] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/immunity-boosters
+                        - generic [ref=f246e2039]:
+                          - heading "Immunity Boosters" [level=5] [ref=f246e2040]
+                          - generic [ref=f246e2041]:
+                            - generic [ref=f246e2042]: View Analysis
+                            - img [ref=f246e2043]
+                      - link "Collagen Care View Analysis" [ref=f246e2046] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/collagen-care
+                        - generic [ref=f246e2047]:
+                          - heading "Collagen Care" [level=5] [ref=f246e2048]
+                          - generic [ref=f246e2049]:
+                            - generic [ref=f246e2050]: View Analysis
+                            - img [ref=f246e2051]
+                      - link "Fitness Supplements View Analysis" [ref=f246e2054] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/fitness-supplements
+                        - generic [ref=f246e2055]:
+                          - heading "Fitness Supplements" [level=5] [ref=f246e2056]
+                          - generic [ref=f246e2057]:
+                            - generic [ref=f246e2058]: View Analysis
+                            - img [ref=f246e2059]
+                      - link "AI Meeting Assistants View Analysis" [ref=f246e2062] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-meeting-assistants
+                        - generic [ref=f246e2063]:
+                          - heading "AI Meeting Assistants" [level=5] [ref=f246e2064]
+                          - generic [ref=f246e2065]:
+                            - generic [ref=f246e2066]: View Analysis
+                            - img [ref=f246e2067]
+                      - link "Korean Skincare View Analysis" [ref=f246e2070] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/korean-skincare
+                        - generic [ref=f246e2071]:
+                          - heading "Korean Skincare" [level=5] [ref=f246e2072]
+                          - generic [ref=f246e2073]:
+                            - generic [ref=f246e2074]: View Analysis
+                            - img [ref=f246e2075]
+                      - link "Skin Barrier Boosters View Analysis" [ref=f246e2078] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/skin-barrier-boosters
+                        - generic [ref=f246e2079]:
+                          - heading "Skin Barrier Boosters" [level=5] [ref=f246e2080]
+                          - generic [ref=f246e2081]:
+                            - generic [ref=f246e2082]: View Analysis
+                            - img [ref=f246e2083]
+                      - link "AI Marketing Tools View Analysis" [ref=f246e2086] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-marketing-tools
+                        - generic [ref=f246e2087]:
+                          - heading "AI Marketing Tools" [level=5] [ref=f246e2088]
+                          - generic [ref=f246e2089]:
+                            - generic [ref=f246e2090]: View Analysis
+                            - img [ref=f246e2091]
+                      - link "TikTok-First Products View Analysis" [ref=f246e2094] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-Products
+                        - generic [ref=f246e2095]:
+                          - heading "TikTok-First Products" [level=5] [ref=f246e2096]
+                          - generic [ref=f246e2097]:
+                            - generic [ref=f246e2098]: View Analysis
+                            - img [ref=f246e2099]
+                      - link "Premium Snacks View Analysis" [ref=f246e2102] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/premium-snacks
+                        - generic [ref=f246e2103]:
+                          - heading "Premium Snacks" [level=5] [ref=f246e2104]
+                          - generic [ref=f246e2105]:
+                            - generic [ref=f246e2106]: View Analysis
+                            - img [ref=f246e2107]
+                      - link "AI-Assisted Coding View Analysis" [ref=f246e2110] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-assisted-coding
+                        - generic [ref=f246e2111]:
+                          - heading "AI-Assisted Coding" [level=5] [ref=f246e2112]
+                          - generic [ref=f246e2113]:
+                            - generic [ref=f246e2114]: View Analysis
+                            - img [ref=f246e2115]
+                      - link "Gummy Supplements View Analysis" [ref=f246e2118] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/gummy-supplements
+                        - generic [ref=f246e2119]:
+                          - heading "Gummy Supplements" [level=5] [ref=f246e2120]
+                          - generic [ref=f246e2121]:
+                            - generic [ref=f246e2122]: View Analysis
+                            - img [ref=f246e2123]
+                      - link "Climate FinTech View Analysis" [ref=f246e2126] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/climate-fintech
+                        - generic [ref=f246e2127]:
+                          - heading "Climate FinTech" [level=5] [ref=f246e2128]
+                          - generic [ref=f246e2129]:
+                            - generic [ref=f246e2130]: View Analysis
+                            - img [ref=f246e2131]
+                      - link "TikTok Skincare View Analysis" [ref=f246e2134] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-skincare
+                        - generic [ref=f246e2135]:
+                          - heading "TikTok Skincare" [level=5] [ref=f246e2136]
+                          - generic [ref=f246e2137]:
+                            - generic [ref=f246e2138]: View Analysis
+                            - img [ref=f246e2139]
+                      - link "Acid Skincare View Analysis" [ref=f246e2142] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Acid-Skincare
+                        - generic [ref=f246e2143]:
+                          - heading "Acid Skincare" [level=5] [ref=f246e2144]
+                          - generic [ref=f246e2145]:
+                            - generic [ref=f246e2146]: View Analysis
+                            - img [ref=f246e2147]
+                      - link "Breastfeeding Tech View Analysis" [ref=f246e2150] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Breastfeeding-tech
+                        - generic [ref=f246e2151]:
+                          - heading "Breastfeeding Tech" [level=5] [ref=f246e2152]
+                          - generic [ref=f246e2153]:
+                            - generic [ref=f246e2154]: View Analysis
+                            - img [ref=f246e2155]
+                      - link "Antioxidant Skincare View Analysis" [ref=f246e2158] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Antioxidant-Skincare
+                        - generic [ref=f246e2159]:
+                          - heading "Antioxidant Skincare" [level=5] [ref=f246e2160]
+                          - generic [ref=f246e2161]:
+                            - generic [ref=f246e2162]: View Analysis
+                            - img [ref=f246e2163]
+                      - link "Hair Wellness View Analysis" [ref=f246e2166] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Hair-Wellness
+                        - generic [ref=f246e2167]:
+                          - heading "Hair Wellness" [level=5] [ref=f246e2168]
+                          - generic [ref=f246e2169]:
+                            - generic [ref=f246e2170]: View Analysis
+                            - img [ref=f246e2171]
+                      - link "DTC Pet Food View Analysis" [ref=f246e2174] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/DTC-pet-food
+                        - generic [ref=f246e2175]:
+                          - heading "DTC Pet Food" [level=5] [ref=f246e2176]
+                          - generic [ref=f246e2177]:
+                            - generic [ref=f246e2178]: View Analysis
+                            - img [ref=f246e2179]
+                      - link "Gen Alpha Skincare View Analysis" [ref=f246e2182] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/gen-alpha-skincare
+                        - generic [ref=f246e2183]:
+                          - heading "Gen Alpha Skincare" [level=5] [ref=f246e2184]
+                          - generic [ref=f246e2185]:
+                            - generic [ref=f246e2186]: View Analysis
+                            - img [ref=f246e2187]
+                      - link "Generative Music View Analysis" [ref=f246e2190] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/generative-music
+                        - generic [ref=f246e2191]:
+                          - heading "Generative Music" [level=5] [ref=f246e2192]
+                          - generic [ref=f246e2193]:
+                            - generic [ref=f246e2194]: View Analysis
+                            - img [ref=f246e2195]
+                      - link "Face Care Tech View Analysis" [ref=f246e2198] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/face-care-tech
+                        - generic [ref=f246e2199]:
+                          - heading "Face Care Tech" [level=5] [ref=f246e2200]
+                          - generic [ref=f246e2201]:
+                            - generic [ref=f246e2202]: View Analysis
+                            - img [ref=f246e2203]
+                      - link "AI Video Enhancers View Analysis" [ref=f246e2206] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-video-enhancers
+                        - generic [ref=f246e2207]:
+                          - heading "AI Video Enhancers" [level=5] [ref=f246e2208]
+                          - generic [ref=f246e2209]:
+                            - generic [ref=f246e2210]: View Analysis
+                            - img [ref=f246e2211]
+                      - link "Digital Nomad Services View Analysis" [ref=f246e2214] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-services
+                        - generic [ref=f246e2215]:
+                          - heading "Digital Nomad Services" [level=5] [ref=f246e2216]
+                          - generic [ref=f246e2217]:
+                            - generic [ref=f246e2218]: View Analysis
+                            - img [ref=f246e2219]
+                      - link "Digital Nomad Products View Analysis" [ref=f246e2222] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-products
+                        - generic [ref=f246e2223]:
+                          - heading "Digital Nomad Products" [level=5] [ref=f246e2224]
+                          - generic [ref=f246e2225]:
+                            - generic [ref=f246e2226]: View Analysis
+                            - img [ref=f246e2227]
+                      - link "AI Presentation Makers View Analysis" [ref=f246e2230] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-presentation-makers
+                        - generic [ref=f246e2231]:
+                          - heading "AI Presentation Makers" [level=5] [ref=f246e2232]
+                          - generic [ref=f246e2233]:
+                            - generic [ref=f246e2234]: View Analysis
+                            - img [ref=f246e2235]
+                      - link "Cold Exposure Products View Analysis" [ref=f246e2238] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/cold-exposure-products
+                        - generic [ref=f246e2239]:
+                          - heading "Cold Exposure Products" [level=5] [ref=f246e2240]
+                          - generic [ref=f246e2241]:
+                            - generic [ref=f246e2242]: View Analysis
+                            - img [ref=f246e2243]
+                      - link "Boucle Fabric View Analysis" [ref=f246e2246] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/boucle-fabric
+                        - generic [ref=f246e2247]:
+                          - heading "Boucle Fabric" [level=5] [ref=f246e2248]
+                          - generic [ref=f246e2249]:
+                            - generic [ref=f246e2250]: View Analysis
+                            - img [ref=f246e2251]
+                      - link "Sleep Tech View Analysis" [ref=f246e2254] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/sleep-tech
+                        - generic [ref=f246e2255]:
+                          - heading "Sleep Tech" [level=5] [ref=f246e2256]
+                          - generic [ref=f246e2257]:
+                            - generic [ref=f246e2258]: View Analysis
+                            - img [ref=f246e2259]
+                      - link "Coffee Alternatives View Analysis" [ref=f246e2262] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/coffee-alternatives
+                        - generic [ref=f246e2263]:
+                          - heading "Coffee Alternatives" [level=5] [ref=f246e2264]
+                          - generic [ref=f246e2265]:
+                            - generic [ref=f246e2266]: View Analysis
+                            - img [ref=f246e2267]
+                      - link "Restaurant Management Software View Analysis" [ref=f246e2270] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/restaurant-management-software
+                        - generic [ref=f246e2271]:
+                          - heading "Restaurant Management Software" [level=5] [ref=f246e2272]
+                          - generic [ref=f246e2273]:
+                            - generic [ref=f246e2274]: View Analysis
+                            - img [ref=f246e2275]
+                      - link "Cybersecurity Stack View Analysis" [ref=f246e2278] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/cybersecurity-stack
+                        - generic [ref=f246e2279]:
+                          - heading "Cybersecurity Stack" [level=5] [ref=f246e2280]
+                          - generic [ref=f246e2281]:
+                            - generic [ref=f246e2282]: View Analysis
+                            - img [ref=f246e2283]
+                      - link "Headless CMS View Analysis" [ref=f246e2286] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/headless-cms
+                        - generic [ref=f246e2287]:
+                          - heading "Headless CMS" [level=5] [ref=f246e2288]
+                          - generic [ref=f246e2289]:
+                            - generic [ref=f246e2290]: View Analysis
+                            - img [ref=f246e2291]
+                      - link "TikTok Tastes View Analysis" [ref=f246e2294] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/tiktok-tastes
+                        - generic [ref=f246e2295]:
+                          - heading "TikTok Tastes" [level=5] [ref=f246e2296]
+                          - generic [ref=f246e2297]:
+                            - generic [ref=f246e2298]: View Analysis
+                            - img [ref=f246e2299]
+                      - link "Mushrooms Everywhere View Analysis" [ref=f246e2302] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mushrooms-everywhere
+                        - generic [ref=f246e2303]:
+                          - heading "Mushrooms Everywhere" [level=5] [ref=f246e2304]
+                          - generic [ref=f246e2305]:
+                            - generic [ref=f246e2306]: View Analysis
+                            - img [ref=f246e2307]
+                      - link "AI Sales Tools View Analysis" [ref=f246e2310] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-sales-tools
+                        - generic [ref=f246e2311]:
+                          - heading "AI Sales Tools" [level=5] [ref=f246e2312]
+                          - generic [ref=f246e2313]:
+                            - generic [ref=f246e2314]: View Analysis
+                            - img [ref=f246e2315]
+                      - link "Social Media Manicure Inspiration View Analysis" [ref=f246e2318] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/social-media-first-nails
+                        - generic [ref=f246e2319]:
+                          - heading "Social Media Manicure Inspiration" [level=5] [ref=f246e2320]
+                          - generic [ref=f246e2321]:
+                            - generic [ref=f246e2322]: View Analysis
+                            - img [ref=f246e2323]
+                      - link "Premium Deodorant View Analysis" [ref=f246e2326] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/premium-deodorant
+                        - generic [ref=f246e2327]:
+                          - heading "Premium Deodorant" [level=5] [ref=f246e2328]
+                          - generic [ref=f246e2329]:
+                            - generic [ref=f246e2330]: View Analysis
+                            - img [ref=f246e2331]
+                      - link "Comfort-Focused Bras View Analysis" [ref=f246e2334] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/comfort-focused-bras
+                        - generic [ref=f246e2335]:
+                          - heading "Comfort-Focused Bras" [level=5] [ref=f246e2336]
+                          - generic [ref=f246e2337]:
+                            - generic [ref=f246e2338]: View Analysis
+                            - img [ref=f246e2339]
+                      - link "Content Monetization Platforms View Analysis" [ref=f246e2342] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/content-monetization-platforms
+                        - generic [ref=f246e2343]:
+                          - heading "Content Monetization Platforms" [level=5] [ref=f246e2344]
+                          - generic [ref=f246e2345]:
+                            - generic [ref=f246e2346]: View Analysis
+                            - img [ref=f246e2347]
+                      - link "TikTok Fashion View Analysis" [ref=f246e2350] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/tiktok-fashion
+                        - generic [ref=f246e2351]:
+                          - heading "TikTok Fashion" [level=5] [ref=f246e2352]
+                          - generic [ref=f246e2353]:
+                            - generic [ref=f246e2354]: View Analysis
+                            - img [ref=f246e2355]
+                      - link "SaaS Management Platforms View Analysis" [ref=f246e2358] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/saas-management-platforms
+                        - generic [ref=f246e2359]:
+                          - heading "SaaS Management Platforms" [level=5] [ref=f246e2360]
+                          - generic [ref=f246e2361]:
+                            - generic [ref=f246e2362]: View Analysis
+                            - img [ref=f246e2363]
+                      - link "Talent-Led DTC Brands View Analysis" [ref=f246e2366] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/talent-led-dtc-brands
+                        - generic [ref=f246e2367]:
+                          - heading "Talent-Led DTC Brands" [level=5] [ref=f246e2368]
+                          - generic [ref=f246e2369]:
+                            - generic [ref=f246e2370]: View Analysis
+                            - img [ref=f246e2371]
+                      - link "AI-Powered Customer Support View Analysis" [ref=f246e2374] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-powered-customer-support
+                        - generic [ref=f246e2375]:
+                          - heading "AI-Powered Customer Support" [level=5] [ref=f246e2376]
+                          - generic [ref=f246e2377]:
+                            - generic [ref=f246e2378]: View Analysis
+                            - img [ref=f246e2379]
+                      - link "Travel eSIM View Analysis" [ref=f246e2382] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/travel-esim
+                        - generic [ref=f246e2383]:
+                          - heading "Travel eSIM" [level=5] [ref=f246e2384]
+                          - generic [ref=f246e2385]:
+                            - generic [ref=f246e2386]: View Analysis
+                            - img [ref=f246e2387]
+                      - link "Short-Term Rental Software View Analysis" [ref=f246e2390] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/short-term-rental-software
+                        - generic [ref=f246e2391]:
+                          - heading "Short-Term Rental Software" [level=5] [ref=f246e2392]
+                          - generic [ref=f246e2393]:
+                            - generic [ref=f246e2394]: View Analysis
+                            - img [ref=f246e2395]
+                      - link "TikTok Hair Care View Analysis" [ref=f246e2398] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/tiktok-hair-care
+                        - generic [ref=f246e2399]:
+                          - heading "TikTok Hair Care" [level=5] [ref=f246e2400]
+                          - generic [ref=f246e2401]:
+                            - generic [ref=f246e2402]: View Analysis
+                            - img [ref=f246e2403]
+                      - link "Specialty Lotions View Analysis" [ref=f246e2406] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/specialty-lotions
+                        - generic [ref=f246e2407]:
+                          - heading "Specialty Lotions" [level=5] [ref=f246e2408]
+                          - generic [ref=f246e2409]:
+                            - generic [ref=f246e2410]: View Analysis
+                            - img [ref=f246e2411]
+                      - link "AI Transcription View Analysis" [ref=f246e2414] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-transcription
+                        - generic [ref=f246e2415]:
+                          - heading "AI Transcription" [level=5] [ref=f246e2416]
+                          - generic [ref=f246e2417]:
+                            - generic [ref=f246e2418]: View Analysis
+                            - img [ref=f246e2419]
+                      - link "Text-to-Video Tools View Analysis" [ref=f246e2422] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/blog-post-to-video
+                        - generic [ref=f246e2423]:
+                          - heading "Text-to-Video Tools" [level=5] [ref=f246e2424]
+                          - generic [ref=f246e2425]:
+                            - generic [ref=f246e2426]: View Analysis
+                            - img [ref=f246e2427]
+                      - link "Snail Mucin Skincare View Analysis" [ref=f246e2430] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/snail-mucin-skincare
+                        - generic [ref=f246e2431]:
+                          - heading "Snail Mucin Skincare" [level=5] [ref=f246e2432]
+                          - generic [ref=f246e2433]:
+                            - generic [ref=f246e2434]: View Analysis
+                            - img [ref=f246e2435]
+                      - link "Rice Water Beauty Routine View Analysis" [ref=f246e2438] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/rice-water-beauty-routine
+                        - generic [ref=f246e2439]:
+                          - heading "Rice Water Beauty Routine" [level=5] [ref=f246e2440]
+                          - generic [ref=f246e2441]:
+                            - generic [ref=f246e2442]: View Analysis
+                            - img [ref=f246e2443]
+                      - link "ADHD Products View Analysis" [ref=f246e2446] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/adhd-products
+                        - generic [ref=f246e2447]:
+                          - heading "ADHD Products" [level=5] [ref=f246e2448]
+                          - generic [ref=f246e2449]:
+                            - generic [ref=f246e2450]: View Analysis
+                            - img [ref=f246e2451]
+                      - link "Ceramide Skincare View Analysis" [ref=f246e2454] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ceramide-skincare
+                        - generic [ref=f246e2455]:
+                          - heading "Ceramide Skincare" [level=5] [ref=f246e2456]
+                          - generic [ref=f246e2457]:
+                            - generic [ref=f246e2458]: View Analysis
+                            - img [ref=f246e2459]
+                      - link "AI in Education View Analysis" [ref=f246e2462] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-enhanced-learning
+                        - generic [ref=f246e2463]:
+                          - heading "AI in Education" [level=5] [ref=f246e2464]
+                          - generic [ref=f246e2465]:
+                            - generic [ref=f246e2466]: View Analysis
+                            - img [ref=f246e2467]
+                      - link "Electrolyte Supplements View Analysis" [ref=f246e2470] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/electrolyte-supplements
+                        - generic [ref=f246e2471]:
+                          - heading "Electrolyte Supplements" [level=5] [ref=f246e2472]
+                          - generic [ref=f246e2473]:
+                            - generic [ref=f246e2474]: View Analysis
+                            - img [ref=f246e2475]
+                      - link "Enterprise Generative AI View Analysis" [ref=f246e2478] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/enterprise-generative-ai
+                        - generic [ref=f246e2479]:
+                          - heading "Enterprise Generative AI" [level=5] [ref=f246e2480]
+                          - generic [ref=f246e2481]:
+                            - generic [ref=f246e2482]: View Analysis
+                            - img [ref=f246e2483]
+                      - link "Functional Beverages View Analysis" [ref=f246e2486] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/functional-beverages
+                        - generic [ref=f246e2487]:
+                          - heading "Functional Beverages" [level=5] [ref=f246e2488]
+                          - generic [ref=f246e2489]:
+                            - generic [ref=f246e2490]: View Analysis
+                            - img [ref=f246e2491]
+                      - link "Pickleball Accessories View Analysis" [ref=f246e2494] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/pickleball-accessories
+                        - generic [ref=f246e2495]:
+                          - heading "Pickleball Accessories" [level=5] [ref=f246e2496]
+                          - generic [ref=f246e2497]:
+                            - generic [ref=f246e2498]: View Analysis
+                            - img [ref=f246e2499]
+                      - link "Short-Form Video Editors View Analysis" [ref=f246e2502] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/short-form-video-editors
+                        - generic [ref=f246e2503]:
+                          - heading "Short-Form Video Editors" [level=5] [ref=f246e2504]
+                          - generic [ref=f246e2505]:
+                            - generic [ref=f246e2506]: View Analysis
+                            - img [ref=f246e2507]
+                      - link "Focus Supplements View Analysis" [ref=f246e2510] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/focus-supplements
+                        - generic [ref=f246e2511]:
+                          - heading "Focus Supplements" [level=5] [ref=f246e2512]
+                          - generic [ref=f246e2513]:
+                            - generic [ref=f246e2514]: View Analysis
+                            - img [ref=f246e2515]
+                      - link "MLOps Toolchain View Analysis" [ref=f246e2518] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/MLOps-Toolchain
+                        - generic [ref=f246e2519]:
+                          - heading "MLOps Toolchain" [level=5] [ref=f246e2520]
+                          - generic [ref=f246e2521]:
+                            - generic [ref=f246e2522]: View Analysis
+                            - img [ref=f246e2523]
+                      - link "Physical Product Long Tail View Analysis" [ref=f246e2526] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/physical-product-long-tail
+                        - generic [ref=f246e2527]:
+                          - heading "Physical Product Long Tail" [level=5] [ref=f246e2528]
+                          - generic [ref=f246e2529]:
+                            - generic [ref=f246e2530]: View Analysis
+                            - img [ref=f246e2531]
+                      - link "Accessible Martech View Analysis" [ref=f246e2534] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Accessible-Martech
+                        - generic [ref=f246e2535]:
+                          - heading "Accessible Martech" [level=5] [ref=f246e2536]
+                          - generic [ref=f246e2537]:
+                            - generic [ref=f246e2538]: View Analysis
+                            - img [ref=f246e2539]
+                      - link "DTC Self-Care Products View Analysis" [ref=f246e2542] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/DTC-Self-Care-Products
+                        - generic [ref=f246e2543]:
+                          - heading "DTC Self-Care Products" [level=5] [ref=f246e2544]
+                          - generic [ref=f246e2545]:
+                            - generic [ref=f246e2546]: View Analysis
+                            - img [ref=f246e2547]
+                      - link "API-first Software View Analysis" [ref=f246e2550] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/API-first-Software
+                        - generic [ref=f246e2551]:
+                          - heading "API-first Software" [level=5] [ref=f246e2552]
+                          - generic [ref=f246e2553]:
+                            - generic [ref=f246e2554]: View Analysis
+                            - img [ref=f246e2555]
+                      - link "AI for Attorneys View Analysis" [ref=f246e2558] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/AI-Attorneys
+                        - generic [ref=f246e2559]:
+                          - heading "AI for Attorneys" [level=5] [ref=f246e2560]
+                          - generic [ref=f246e2561]:
+                            - generic [ref=f246e2562]: View Analysis
+                            - img [ref=f246e2563]
+                      - link "eSports Training and Accessories View Analysis" [ref=f246e2566] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/eSports-training-and-accessories
+                        - generic [ref=f246e2567]:
+                          - heading "eSports Training and Accessories" [level=5] [ref=f246e2568]
+                          - generic [ref=f246e2569]:
+                            - generic [ref=f246e2570]: View Analysis
+                            - img [ref=f246e2571]
+                      - link "Construction Tech View Analysis" [ref=f246e2574] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Construction-Tech
+                        - generic [ref=f246e2575]:
+                          - heading "Construction Tech" [level=5] [ref=f246e2576]
+                          - generic [ref=f246e2577]:
+                            - generic [ref=f246e2578]: View Analysis
+                            - img [ref=f246e2579]
+                      - link "DevOps Spinoffs View Analysis" [ref=f246e2582] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/DevOps-Spinoffs
+                        - generic [ref=f246e2583]:
+                          - heading "DevOps Spinoffs" [level=5] [ref=f246e2584]
+                          - generic [ref=f246e2585]:
+                            - generic [ref=f246e2586]: View Analysis
+                            - img [ref=f246e2587]
+                      - link "Workflow Automation Tools View Analysis" [ref=f246e2590] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Workflow-Automation-Tools
+                        - generic [ref=f246e2591]:
+                          - heading "Workflow Automation Tools" [level=5] [ref=f246e2592]
+                          - generic [ref=f246e2593]:
+                            - generic [ref=f246e2594]: View Analysis
+                            - img [ref=f246e2595]
+                      - link "Ingredient-Led Skincare View Analysis" [ref=f246e2598] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Ingredient-Led-Skincare
+                        - generic [ref=f246e2599]:
+                          - heading "Ingredient-Led Skincare" [level=5] [ref=f246e2600]
+                          - generic [ref=f246e2601]:
+                            - generic [ref=f246e2602]: View Analysis
+                            - img [ref=f246e2603]
+                      - link "AI-Powered Content Generating Tools View Analysis" [ref=f246e2606] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/AI-Powered-Content-Generating-Tools
+                        - generic [ref=f246e2607]:
+                          - heading "AI-Powered Content Generating Tools" [level=5] [ref=f246e2608]
+                          - generic [ref=f246e2609]:
+                            - generic [ref=f246e2610]: View Analysis
+                            - img [ref=f246e2611]
+                      - link "Sustainable Feminine Care View Analysis" [ref=f246e2614] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Sustainable-Feminine-Care
+                        - generic [ref=f246e2615]:
+                          - heading "Sustainable Feminine Care" [level=5] [ref=f246e2616]
+                          - generic [ref=f246e2617]:
+                            - generic [ref=f246e2618]: View Analysis
+                            - img [ref=f246e2619]
+                      - link "Secondhand Ecommerce Platforms View Analysis" [ref=f246e2622] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Secondhand-Ecommerce-Platforms
+                        - generic [ref=f246e2623]:
+                          - heading "Secondhand Ecommerce Platforms" [level=5] [ref=f246e2624]
+                          - generic [ref=f246e2625]:
+                            - generic [ref=f246e2626]: View Analysis
+                            - img [ref=f246e2627]
+              - contentinfo [ref=f246e2629]:
+                - paragraph [ref=f246e2630]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f245e39]:
+          - list "유용한 링크" [ref=f245e41]:
+            - listitem [ref=f245e42]:
+              - link "쿠키 설정" [ref=f245e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f245e44]:
+              - link "법률 정보" [ref=f245e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f245e46]:
+              - link "문의하기" [ref=f245e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f245e48] [cursor=pointer]
+        - contentinfo [ref=f245e53]:
+          - generic [ref=f245e54]:
+            - generic [ref=f245e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f245e56]
+              - paragraph [ref=f245e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f245e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f245e59]:
+              - generic [ref=f245e60]:
+                - paragraph [ref=f245e61]: Semrush
+                - list [ref=f245e62]:
+                  - listitem [ref=f245e63]:
+                    - link "Semrush One" [ref=f245e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f245e65]:
+                    - link "기능" [ref=f245e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f245e67]:
+                    - link "가격" [ref=f245e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f245e69]:
+                    - link "Semrush 비교" [ref=f245e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f245e71]:
+                    - link "성공사례" [ref=f245e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f245e73]:
+                    - link "통계 자료 및 수치" [ref=f245e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f245e75]:
+                    - link "제휴 프로그램" [ref=f245e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f245e77]:
+                - paragraph [ref=f245e78]: 추가 도구
+                - list [ref=f245e79]:
+                  - listitem [ref=f245e80]:
+                    - link "엔터프라이즈 SEO" [ref=f245e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f245e82]:
+                    - link "엔터프라이즈 AIO" [ref=f245e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f245e84]:
+                    - link "엔터프라이즈 SI" [ref=f245e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f245e86]:
+                    - link "Insights24" [ref=f245e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f245e88]:
+                    - link "Mfour" [ref=f245e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f245e90]:
+                    - link "App Center" [ref=f245e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f245e92]:
+                    - link "상위 웹사이트" [ref=f245e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f245e94]:
+                    - link "무료 도구" [ref=f245e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f245e96]:
+                    - link "Sensor" [ref=f245e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f245e98]:
+                - paragraph [ref=f245e99]: 회사
+                - list [ref=f245e100]:
+                  - listitem [ref=f245e101]:
+                    - link "회사 정보" [ref=f245e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f245e103]:
+                    - link "뉴스" [ref=f245e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f245e105]:
+                    - link "지원 가능 직무" [ref=f245e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f245e107]:
+                    - link "파트너" [ref=f245e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f245e109]:
+                    - link "Semrush Select" [ref=f245e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f245e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f245e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f245e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f245e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f245e115]:
+                    - link "문의하기" [ref=f245e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f245e117]:
+                - generic [ref=f245e118]:
+                  - paragraph [ref=f245e119]: 지원
+                  - list [ref=f245e120]:
+                    - listitem [ref=f245e121]:
+                      - link "지식 베이스" [ref=f245e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f245e123]:
+                      - link "아카데미" [ref=f245e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f245e125]:
+                      - link "Semrush API" [ref=f245e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f245e127]:
+                  - paragraph [ref=f245e128]: 업계 뉴스
+                  - list [ref=f245e129]:
+                    - listitem [ref=f245e130]:
+                      - link "Semrush 블로그" [ref=f245e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f245e132]:
+                      - link "웨비나" [ref=f245e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f245e134]:
+                      - link "앰배서더 프로그램" [ref=f245e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f245e136]:
+              - list [ref=f245e137]:
+                - listitem [ref=f245e138]:
+                  - link "Semrush linkedin" [ref=f245e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f245e140]:
+                  - link "Semrush instagram" [ref=f245e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f245e142]:
+                  - link "Semrush tiktok" [ref=f245e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f245e144]:
+                  - link "Semrush youtube" [ref=f245e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f245e146]:
+                  - link "Semrush facebook" [ref=f245e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f245e148]:
+                  - link "Semrush twitter" [ref=f245e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f245e150]:
+                - link "Adobe" [ref=f245e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f245e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f245e154]:
+              - listitem [ref=f245e155]:
+                - link "개인정보처리방침" [ref=f245e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f245e157]:
+                - link "서비스 약관" [ref=f245e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f245e159]:
+                - link "쿠키 설정" [ref=f245e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f245e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f245e164]:
+    
+  - button "Open Intercom Messenger" [ref=f245e165] [cursor=pointer]:
+    - img [ref=f245e167]
+    - generic:
+      - img

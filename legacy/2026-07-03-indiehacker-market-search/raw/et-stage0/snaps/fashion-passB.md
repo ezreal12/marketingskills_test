@@ -1,0 +1,813 @@
+- generic [active] [ref=f14e1]:
+  - generic [ref=f14e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f14e4]
+    - generic [ref=f14e5]:
+      - main [ref=f14e6]:
+        - generic [ref=f14e8]:
+          - generic [ref=f14e10]:
+            - generic [ref=f14e11]:
+              - link "Go to Semrush home" [ref=f14e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f14e13]
+              - navigation [ref=f14e15]:
+                - link "My apps" [ref=f14e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f14e18]: My apps
+                - link "Store" [ref=f14e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f14e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f14e22]:
+              - link "Exploding Topics" [ref=f14e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f14e25]: Exploding Topics
+            - generic [ref=f14e26]:
+              - link "User manual" [ref=f14e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f14e28]:
+                  - img
+                  - generic [ref=f14e29]: User manual
+              - button "Send feedback" [ref=f14e30] [cursor=pointer]:
+                - generic [ref=f14e31]:
+                  - img
+                  - generic [ref=f14e32]: Send feedback
+              - button "Open the app settings menu" [ref=f14e33] [cursor=pointer]:
+                - img [ref=f14e35]
+          - iframe [ref=f14e38]:
+            - generic [ref=f15e81]:
+              - generic [ref=f15e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f15e83]:
+                  - link [ref=f15e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f15e85]
+                  - link "Dashboard" [ref=f15e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f15e105]
+                    - generic [ref=f15e109]: Dashboard
+                  - link "Trend Tracking" [ref=f15e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f15e112]
+                    - generic [ref=f15e120]: Trend Tracking
+                  - link "Trends Database" [ref=f15e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f15e123]
+                    - generic [ref=f15e128]: Trends Database
+                    - img [ref=f15e129]
+                  - link "TikTok Insights BETA" [ref=f15e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f15e133]
+                    - generic [ref=f15e137]: TikTok Insights
+                    - generic [ref=f15e138]: BETA
+                  - link "Trend Analysis" [ref=f15e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f15e141]
+                    - generic [ref=f15e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f15e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f15e148]
+                    - generic [ref=f15e151]: Trending Startups
+                  - link "Trending Products" [ref=f15e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f15e154]
+                    - generic [ref=f15e161]: Trending Products
+                  - link "Meta Trends" [ref=f15e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f15e164]
+                    - generic [ref=f15e168]: Meta Trends
+                  - link "Reports Library" [ref=f15e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f15e171]
+                    - generic [ref=f15e178]: Reports Library
+                  - link "API Access" [ref=f15e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f15e181]
+                    - generic [ref=f15e185]: API Access
+              - generic [ref=f15e186]:
+                - generic [ref=f15e187]:
+                  - link "Database" [ref=f15e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f15e189]: /
+                  - generic [ref=f15e190]: Fashion
+                - generic [ref=f15e191]:
+                  - generic [ref=f15e192]: Fashion Topics
+                  - button "Export Trend Data to CSV" [ref=f15e194] [cursor=pointer]:
+                    - img [ref=f15e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f15e199]:
+                  - generic [ref=f15e200]:
+                    - generic [ref=f15e201]: Sort By
+                    - generic [ref=f15e206] [cursor=pointer]:
+                      - generic [ref=f15e207]: Lowest Volume
+                      - img [ref=f15e208]
+                  - generic [ref=f15e210]:
+                    - generic [ref=f15e211]: Timeframe
+                    - generic [ref=f15e216] [cursor=pointer]:
+                      - generic [ref=f15e217]: 5 years
+                      - img [ref=f15e218]
+                  - generic [ref=f15e220]:
+                    - generic [ref=f15e221]: Growth
+                    - generic [ref=f15e226] [cursor=pointer]:
+                      - generic [ref=f15e227]: regular
+                      - img [ref=f15e228]
+                  - generic [ref=f15e230]:
+                    - generic [ref=f15e231]: Type
+                    - generic [ref=f15e236] [cursor=pointer]:
+                      - generic [ref=f15e237]: non-brands
+                      - img [ref=f15e238]
+                  - generic [ref=f15e240]:
+                    - generic [ref=f15e241]: Volatility
+                    - generic [ref=f15e246] [cursor=pointer]:
+                      - generic [ref=f15e247]: Volatile + Stable
+                      - img [ref=f15e248]
+                - generic [ref=f15e251]:
+                  - link "Earcuff 40 Volume +100% Growth A type of jewelry that wraps around the outer edge of the ear, creating the illusion of multiple piercings without the need for actual piercings. Earcuffs come in various designs, from minimalist and delicate to bold statement pieces, and are often used to complement hairstyles that show off the ears. They are popular among individuals looking to enhance their ear aesthetics without committing to permanent piercings. Track Topic" [ref=f15e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/earcuff
+                    - link "Earcuff 40 Volume +100% Growth A type of jewelry that wraps around the outer edge of the ear, creating the illusion of multiple piercings without the need for actual piercings. Earcuffs come in various designs, from minimalist and delicate to bold statement pieces, and are often used to complement hairstyles that show off the ears. They are popular among individuals looking to enhance their ear aesthetics without committing to permanent piercings. Track Topic" [ref=f15e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/earcuff
+                      - generic [ref=f15e255]:
+                        - generic [ref=f15e256]:
+                          - generic [ref=f15e258]: Earcuff
+                          - generic [ref=f15e261]:
+                            - generic [ref=f15e262]:
+                              - generic [ref=f15e263]: "40"
+                              - generic [ref=f15e264]: Volume
+                            - generic [ref=f15e265]:
+                              - generic [ref=f15e266]: +100%
+                              - generic [ref=f15e267]: Growth
+                        - generic [ref=f15e271]:
+                          - generic [ref=f15e272]: A type of jewelry that wraps around the outer edge of the ear, creating the illusion of multiple piercings without the need for actual piercings. Earcuffs come in various designs, from minimalist and delicate to bold statement pieces, and are often used to complement hairstyles that show off the ears. They are popular among individuals looking to enhance their ear aesthetics without committing to permanent piercings.
+                          - generic [ref=f15e276]: Track Topic
+                  - link "Esg fashion 40 Volume +1167% Growth ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains. Track Topic" [ref=f15e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/esg-fashion
+                    - link "Esg fashion 40 Volume +1167% Growth ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains. Track Topic" [ref=f15e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/esg-fashion
+                      - generic [ref=f15e280]:
+                        - generic [ref=f15e281]:
+                          - generic [ref=f15e283]: Esg fashion
+                          - generic [ref=f15e286]:
+                            - generic [ref=f15e287]:
+                              - generic [ref=f15e288]: "40"
+                              - generic [ref=f15e289]: Volume
+                            - generic [ref=f15e290]:
+                              - generic [ref=f15e291]: +1167%
+                              - generic [ref=f15e292]: Growth
+                        - generic [ref=f15e296]:
+                          - generic [ref=f15e297]: ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains.
+                          - generic [ref=f15e301]: Track Topic
+                  - link "issell 110 Volume +4% Growth This refers to a non-toxic cancer treatment protocol that aims to stimulate the body's immune system to fight cancer. Developed by Issels, the approach is based on the concept of immunotherapy, a field of medicine that uses the body's immune system to help combat diseases, including cancer. The protocol is designed to be non-toxic, making it a potentially safer alternative to traditional cancer treatments. Track Topic" [ref=f15e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/issell
+                    - link "issell 110 Volume +4% Growth This refers to a non-toxic cancer treatment protocol that aims to stimulate the body's immune system to fight cancer. Developed by Issels, the approach is based on the concept of immunotherapy, a field of medicine that uses the body's immune system to help combat diseases, including cancer. The protocol is designed to be non-toxic, making it a potentially safer alternative to traditional cancer treatments. Track Topic" [ref=f15e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/issell
+                      - generic [ref=f15e305]:
+                        - generic [ref=f15e306]:
+                          - generic [ref=f15e308]: issell
+                          - generic [ref=f15e311]:
+                            - generic [ref=f15e312]:
+                              - generic [ref=f15e313]: "110"
+                              - generic [ref=f15e314]: Volume
+                            - generic [ref=f15e315]:
+                              - generic [ref=f15e316]: +4%
+                              - generic [ref=f15e317]: Growth
+                        - generic [ref=f15e321]:
+                          - generic [ref=f15e322]: This refers to a non-toxic cancer treatment protocol that aims to stimulate the body's immune system to fight cancer. Developed by Issels, the approach is based on the concept of immunotherapy, a field of medicine that uses the body's immune system to help combat diseases, including cancer. The protocol is designed to be non-toxic, making it a potentially safer alternative to traditional cancer treatments.
+                          - generic [ref=f15e326]: Track Topic
+                  - link "Compostable underwear 260 Volume +1600% Growth Underwear made from 100% organic cotton designed to be plastic-free, landfill-free, and compostable at the end of its life. It breaks down naturally and returns to the earth without leaving harmful residues, offering an eco-friendly alternative to traditional underwear. This product is targeted at environmentally conscious consumers seeking sustainable and biodegradable clothing options. Track Topic" [ref=f15e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/compostable-underwear
+                    - link "Compostable underwear 260 Volume +1600% Growth Underwear made from 100% organic cotton designed to be plastic-free, landfill-free, and compostable at the end of its life. It breaks down naturally and returns to the earth without leaving harmful residues, offering an eco-friendly alternative to traditional underwear. This product is targeted at environmentally conscious consumers seeking sustainable and biodegradable clothing options. Track Topic" [ref=f15e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/compostable-underwear
+                      - generic [ref=f15e330]:
+                        - generic [ref=f15e331]:
+                          - generic [ref=f15e333]: Compostable underwear
+                          - generic [ref=f15e336]:
+                            - generic [ref=f15e337]:
+                              - generic [ref=f15e338]: "260"
+                              - generic [ref=f15e339]: Volume
+                            - generic [ref=f15e340]:
+                              - generic [ref=f15e341]: +1600%
+                              - generic [ref=f15e342]: Growth
+                        - generic [ref=f15e346]:
+                          - generic [ref=f15e347]: Underwear made from 100% organic cotton designed to be plastic-free, landfill-free, and compostable at the end of its life. It breaks down naturally and returns to the earth without leaving harmful residues, offering an eco-friendly alternative to traditional underwear. This product is targeted at environmentally conscious consumers seeking sustainable and biodegradable clothing options.
+                          - generic [ref=f15e351]: Track Topic
+                  - link "Virtual styling 320 Volume +400% Growth Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores. Track Topic" [ref=f15e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/virtual-styling
+                    - link "Virtual styling 320 Volume +400% Growth Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores. Track Topic" [ref=f15e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/virtual-styling
+                      - generic [ref=f15e355]:
+                        - generic [ref=f15e356]:
+                          - generic [ref=f15e358]: Virtual styling
+                          - generic [ref=f15e361]:
+                            - generic [ref=f15e362]:
+                              - generic [ref=f15e363]: "320"
+                              - generic [ref=f15e364]: Volume
+                            - generic [ref=f15e365]:
+                              - generic [ref=f15e366]: +400%
+                              - generic [ref=f15e367]: Growth
+                        - generic [ref=f15e371]:
+                          - generic [ref=f15e372]: Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores.
+                          - generic [ref=f15e376]: Track Topic
+                  - link "Black nail theory 390 Volume +1200% Growth The theory suggests that painting nails in deep dark colors, like black, can enhance the wearer's confidence, elegance, and boldness. It contrasts with the red nail theory, which focuses on attraction, by emphasizing personal empowerment and a sophisticated appearance. This concept primarily appeals to individuals seeking to express a strong, confident identity through their personal style choices. Track Topic" [ref=f15e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/black-nail-theory-Sap5eacH
+                    - link "Black nail theory 390 Volume +1200% Growth The theory suggests that painting nails in deep dark colors, like black, can enhance the wearer's confidence, elegance, and boldness. It contrasts with the red nail theory, which focuses on attraction, by emphasizing personal empowerment and a sophisticated appearance. This concept primarily appeals to individuals seeking to express a strong, confident identity through their personal style choices. Track Topic" [ref=f15e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/black-nail-theory-Sap5eacH
+                      - generic [ref=f15e380]:
+                        - generic [ref=f15e381]:
+                          - generic [ref=f15e383]: Black nail theory
+                          - generic [ref=f15e386]:
+                            - generic [ref=f15e387]:
+                              - generic [ref=f15e388]: "390"
+                              - generic [ref=f15e389]: Volume
+                            - generic [ref=f15e390]:
+                              - generic [ref=f15e391]: +1200%
+                              - generic [ref=f15e392]: Growth
+                        - generic [ref=f15e396]:
+                          - generic [ref=f15e397]: The theory suggests that painting nails in deep dark colors, like black, can enhance the wearer's confidence, elegance, and boldness. It contrasts with the red nail theory, which focuses on attraction, by emphasizing personal empowerment and a sophisticated appearance. This concept primarily appeals to individuals seeking to express a strong, confident identity through their personal style choices.
+                          - generic [ref=f15e401]: Track Topic
+                  - link "Cottagecore bag 390 Volume +775% Growth An accessory that aligns with the Cottagecore aesthetic, featuring natural materials, handcrafted elements, floral or nature-inspired designs, and a vintage or rustic look. Cottagecore bags often emphasize sustainability and craftsmanship, differentiating them from mass-produced accessories by offering a unique, artisanal appeal. These bags are particularly popular among individuals who appreciate nostalgic, nature-inspired fashion and value eco-friendly, handmade products. Track Topic" [ref=f15e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cottagecore-bag
+                    - link "Cottagecore bag 390 Volume +775% Growth An accessory that aligns with the Cottagecore aesthetic, featuring natural materials, handcrafted elements, floral or nature-inspired designs, and a vintage or rustic look. Cottagecore bags often emphasize sustainability and craftsmanship, differentiating them from mass-produced accessories by offering a unique, artisanal appeal. These bags are particularly popular among individuals who appreciate nostalgic, nature-inspired fashion and value eco-friendly, handmade products. Track Topic" [ref=f15e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cottagecore-bag
+                      - generic [ref=f15e405]:
+                        - generic [ref=f15e406]:
+                          - generic [ref=f15e408]: Cottagecore bag
+                          - generic [ref=f15e411]:
+                            - generic [ref=f15e412]:
+                              - generic [ref=f15e413]: "390"
+                              - generic [ref=f15e414]: Volume
+                            - generic [ref=f15e415]:
+                              - generic [ref=f15e416]: +775%
+                              - generic [ref=f15e417]: Growth
+                        - generic [ref=f15e421]:
+                          - generic [ref=f15e422]: An accessory that aligns with the Cottagecore aesthetic, featuring natural materials, handcrafted elements, floral or nature-inspired designs, and a vintage or rustic look. Cottagecore bags often emphasize sustainability and craftsmanship, differentiating them from mass-produced accessories by offering a unique, artisanal appeal. These bags are particularly popular among individuals who appreciate nostalgic, nature-inspired fashion and value eco-friendly, handmade products.
+                          - generic [ref=f15e426]: Track Topic
+                  - link "Hijab sleeves 480 Volume +70% Growth Arm coverings worn by Muslim women to ensure modesty by fully covering the arms in accordance with Islamic dress code. These sleeves are typically made from breathable and stretchable materials, providing comfort while maintaining coverage. Hijab sleeves are particularly beneficial for Muslim women seeking to adhere to modesty requirements in various settings, including professional and social environments. Track Topic" [ref=f15e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hijab-sleeves
+                    - link "Hijab sleeves 480 Volume +70% Growth Arm coverings worn by Muslim women to ensure modesty by fully covering the arms in accordance with Islamic dress code. These sleeves are typically made from breathable and stretchable materials, providing comfort while maintaining coverage. Hijab sleeves are particularly beneficial for Muslim women seeking to adhere to modesty requirements in various settings, including professional and social environments. Track Topic" [ref=f15e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hijab-sleeves
+                      - generic [ref=f15e430]:
+                        - generic [ref=f15e431]:
+                          - generic [ref=f15e433]: Hijab sleeves
+                          - generic [ref=f15e436]:
+                            - generic [ref=f15e437]:
+                              - generic [ref=f15e438]: "480"
+                              - generic [ref=f15e439]: Volume
+                            - generic [ref=f15e440]:
+                              - generic [ref=f15e441]: +70%
+                              - generic [ref=f15e442]: Growth
+                        - generic [ref=f15e446]:
+                          - generic [ref=f15e447]: Arm coverings worn by Muslim women to ensure modesty by fully covering the arms in accordance with Islamic dress code. These sleeves are typically made from breathable and stretchable materials, providing comfort while maintaining coverage. Hijab sleeves are particularly beneficial for Muslim women seeking to adhere to modesty requirements in various settings, including professional and social environments.
+                          - generic [ref=f15e451]: Track Topic
+                  - link "Lucky Clover Necklace 480 Volume +2100% Growth A popular jewelry item often marketed as a lucky charm, available in various designs and materials. These necklaces typically feature a four-leaf clover motif, which is traditionally associated with good luck, and are made from materials such as white gold, 18K gold plated stainless steel, and gold. The target demographic includes individuals seeking stylish accessories with a symbolic meaning of good fortune. Track Topic" [ref=f15e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lucky-clover-necklace
+                    - link "Lucky Clover Necklace 480 Volume +2100% Growth A popular jewelry item often marketed as a lucky charm, available in various designs and materials. These necklaces typically feature a four-leaf clover motif, which is traditionally associated with good luck, and are made from materials such as white gold, 18K gold plated stainless steel, and gold. The target demographic includes individuals seeking stylish accessories with a symbolic meaning of good fortune. Track Topic" [ref=f15e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lucky-clover-necklace
+                      - generic [ref=f15e455]:
+                        - generic [ref=f15e456]:
+                          - generic [ref=f15e458]: Lucky Clover Necklace
+                          - generic [ref=f15e461]:
+                            - generic [ref=f15e462]:
+                              - generic [ref=f15e463]: "480"
+                              - generic [ref=f15e464]: Volume
+                            - generic [ref=f15e465]:
+                              - generic [ref=f15e466]: +2100%
+                              - generic [ref=f15e467]: Growth
+                        - generic [ref=f15e471]:
+                          - generic [ref=f15e472]: A popular jewelry item often marketed as a lucky charm, available in various designs and materials. These necklaces typically feature a four-leaf clover motif, which is traditionally associated with good luck, and are made from materials such as white gold, 18K gold plated stainless steel, and gold. The target demographic includes individuals seeking stylish accessories with a symbolic meaning of good fortune.
+                          - generic [ref=f15e476]: Track Topic
+                  - link "Boho tribal braids 590 Volume +5600% Growth Boho tribal braids are a hairstyle that combines elements of bohemian and tribal aesthetics, featuring a mix of different braid styles and often incorporating accessories like beads and shells. This hairstyle is known for its free-spirited and natural appearance, offering a versatile and unique look that can be styled in various ways. Boho tribal braids primarily appeal to individuals seeking a distinctive and culturally inspired hairstyle that emphasizes creativity and individuality. Track Topic" [ref=f15e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boho-tribal-braids
+                    - link "Boho tribal braids 590 Volume +5600% Growth Boho tribal braids are a hairstyle that combines elements of bohemian and tribal aesthetics, featuring a mix of different braid styles and often incorporating accessories like beads and shells. This hairstyle is known for its free-spirited and natural appearance, offering a versatile and unique look that can be styled in various ways. Boho tribal braids primarily appeal to individuals seeking a distinctive and culturally inspired hairstyle that emphasizes creativity and individuality. Track Topic" [ref=f15e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boho-tribal-braids
+                      - generic [ref=f15e480]:
+                        - generic [ref=f15e481]:
+                          - generic [ref=f15e483]: Boho tribal braids
+                          - generic [ref=f15e486]:
+                            - generic [ref=f15e487]:
+                              - generic [ref=f15e488]: "590"
+                              - generic [ref=f15e489]: Volume
+                            - generic [ref=f15e490]:
+                              - generic [ref=f15e491]: +5600%
+                              - generic [ref=f15e492]: Growth
+                        - generic [ref=f15e496]:
+                          - generic [ref=f15e497]: Boho tribal braids are a hairstyle that combines elements of bohemian and tribal aesthetics, featuring a mix of different braid styles and often incorporating accessories like beads and shells. This hairstyle is known for its free-spirited and natural appearance, offering a versatile and unique look that can be styled in various ways. Boho tribal braids primarily appeal to individuals seeking a distinctive and culturally inspired hairstyle that emphasizes creativity and individuality.
+                          - generic [ref=f15e501]: Track Topic
+                  - link "Bubble name necklace 590 Volume +2500% Growth This personalized jewelry piece features a name in a bubble-style font, crafted from materials such as 18k gold over sterling silver and 925 sterling silver. It is distinguished by its unique font style and customizable nature, allowing individuals to express personal identity or gift a meaningful item. The necklace is popular among those seeking personalized accessories or gifts, appealing to a wide range of demographics who appreciate custom jewelry. Track Topic" [ref=f15e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bubble-name-necklace-beoS34CD
+                    - link "Bubble name necklace 590 Volume +2500% Growth This personalized jewelry piece features a name in a bubble-style font, crafted from materials such as 18k gold over sterling silver and 925 sterling silver. It is distinguished by its unique font style and customizable nature, allowing individuals to express personal identity or gift a meaningful item. The necklace is popular among those seeking personalized accessories or gifts, appealing to a wide range of demographics who appreciate custom jewelry. Track Topic" [ref=f15e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bubble-name-necklace-beoS34CD
+                      - generic [ref=f15e505]:
+                        - generic [ref=f15e506]:
+                          - generic [ref=f15e508]: Bubble name necklace
+                          - generic [ref=f15e511]:
+                            - generic [ref=f15e512]:
+                              - generic [ref=f15e513]: "590"
+                              - generic [ref=f15e514]: Volume
+                            - generic [ref=f15e515]:
+                              - generic [ref=f15e516]: +2500%
+                              - generic [ref=f15e517]: Growth
+                        - generic [ref=f15e521]:
+                          - generic [ref=f15e522]: This personalized jewelry piece features a name in a bubble-style font, crafted from materials such as 18k gold over sterling silver and 925 sterling silver. It is distinguished by its unique font style and customizable nature, allowing individuals to express personal identity or gift a meaningful item. The necklace is popular among those seeking personalized accessories or gifts, appealing to a wide range of demographics who appreciate custom jewelry.
+                          - generic [ref=f15e526]: Track Topic
+                  - link "Infinity couple Bracelet 590 Volume +2100% Growth A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other. Track Topic" [ref=f15e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/infinity-couple-bracelet
+                    - link "Infinity couple Bracelet 590 Volume +2100% Growth A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other. Track Topic" [ref=f15e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/infinity-couple-bracelet
+                      - generic [ref=f15e530]:
+                        - generic [ref=f15e531]:
+                          - generic [ref=f15e533]: Infinity couple Bracelet
+                          - generic [ref=f15e536]:
+                            - generic [ref=f15e537]:
+                              - generic [ref=f15e538]: "590"
+                              - generic [ref=f15e539]: Volume
+                            - generic [ref=f15e540]:
+                              - generic [ref=f15e541]: +2100%
+                              - generic [ref=f15e542]: Growth
+                        - generic [ref=f15e546]:
+                          - generic [ref=f15e547]: A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other.
+                          - generic [ref=f15e551]: Track Topic
+                  - link "Light up princess dress 590 Volume +1100% Growth A children's costume that includes integrated lights, often LED, to create a glowing effect. These dresses are popular for events like Halloween, birthday parties, and other celebrations where children enjoy dressing up as their favorite princess characters. The lights are usually battery-operated and can be turned on or off as needed, making them appealing to young children who enjoy imaginative play and dressing up. Track Topic" [ref=f15e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/light-up-princess-dress
+                    - link "Light up princess dress 590 Volume +1100% Growth A children's costume that includes integrated lights, often LED, to create a glowing effect. These dresses are popular for events like Halloween, birthday parties, and other celebrations where children enjoy dressing up as their favorite princess characters. The lights are usually battery-operated and can be turned on or off as needed, making them appealing to young children who enjoy imaginative play and dressing up. Track Topic" [ref=f15e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/light-up-princess-dress
+                      - generic [ref=f15e555]:
+                        - generic [ref=f15e556]:
+                          - generic [ref=f15e558]: Light up princess dress
+                          - generic [ref=f15e561]:
+                            - generic [ref=f15e562]:
+                              - generic [ref=f15e563]: "590"
+                              - generic [ref=f15e564]: Volume
+                            - generic [ref=f15e565]:
+                              - generic [ref=f15e566]: +1100%
+                              - generic [ref=f15e567]: Growth
+                        - generic [ref=f15e571]:
+                          - generic [ref=f15e572]: A children's costume that includes integrated lights, often LED, to create a glowing effect. These dresses are popular for events like Halloween, birthday parties, and other celebrations where children enjoy dressing up as their favorite princess characters. The lights are usually battery-operated and can be turned on or off as needed, making them appealing to young children who enjoy imaginative play and dressing up.
+                          - generic [ref=f15e576]: Track Topic
+                  - link "French glass nails 880 Volume +1800% Growth A nail art style that combines elements of the classic French manicure with a glass-like effect. This style typically involves using clear or translucent nail polish to create a shiny, glass-like appearance, sometimes incorporating small glass pieces or glitter to enhance the design. French glass nails are popular among individuals seeking a sophisticated and modern twist on traditional nail art. Track Topic" [ref=f15e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/french-glass-nails
+                    - link "French glass nails 880 Volume +1800% Growth A nail art style that combines elements of the classic French manicure with a glass-like effect. This style typically involves using clear or translucent nail polish to create a shiny, glass-like appearance, sometimes incorporating small glass pieces or glitter to enhance the design. French glass nails are popular among individuals seeking a sophisticated and modern twist on traditional nail art. Track Topic" [ref=f15e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/french-glass-nails
+                      - generic [ref=f15e580]:
+                        - generic [ref=f15e581]:
+                          - generic [ref=f15e583]: French glass nails
+                          - generic [ref=f15e586]:
+                            - generic [ref=f15e587]:
+                              - generic [ref=f15e588]: "880"
+                              - generic [ref=f15e589]: Volume
+                            - generic [ref=f15e590]:
+                              - generic [ref=f15e591]: +1800%
+                              - generic [ref=f15e592]: Growth
+                        - generic [ref=f15e596]:
+                          - generic [ref=f15e597]: A nail art style that combines elements of the classic French manicure with a glass-like effect. This style typically involves using clear or translucent nail polish to create a shiny, glass-like appearance, sometimes incorporating small glass pieces or glitter to enhance the design. French glass nails are popular among individuals seeking a sophisticated and modern twist on traditional nail art.
+                          - generic [ref=f15e601]: Track Topic
+                  - link "Non tarnish bracelet 880 Volume +4100% Growth Jewelry pieces designed to resist tarnishing, often made from materials like stainless steel, gold-filled, titanium, or coated sterling silver. These bracelets offer benefits such as low maintenance, durability, and hypoallergenic properties, making them a practical choice for everyday wear. Non-tarnish bracelets are particularly appealing to individuals seeking long-lasting, low-maintenance jewelry that retains its appearance over time. Track Topic" [ref=f15e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/non-tarnish-bracelet
+                    - link "Non tarnish bracelet 880 Volume +4100% Growth Jewelry pieces designed to resist tarnishing, often made from materials like stainless steel, gold-filled, titanium, or coated sterling silver. These bracelets offer benefits such as low maintenance, durability, and hypoallergenic properties, making them a practical choice for everyday wear. Non-tarnish bracelets are particularly appealing to individuals seeking long-lasting, low-maintenance jewelry that retains its appearance over time. Track Topic" [ref=f15e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/non-tarnish-bracelet
+                      - generic [ref=f15e605]:
+                        - generic [ref=f15e606]:
+                          - generic [ref=f15e608]: Non tarnish bracelet
+                          - generic [ref=f15e611]:
+                            - generic [ref=f15e612]:
+                              - generic [ref=f15e613]: "880"
+                              - generic [ref=f15e614]: Volume
+                            - generic [ref=f15e615]:
+                              - generic [ref=f15e616]: +4100%
+                              - generic [ref=f15e617]: Growth
+                        - generic [ref=f15e621]:
+                          - generic [ref=f15e622]: Jewelry pieces designed to resist tarnishing, often made from materials like stainless steel, gold-filled, titanium, or coated sterling silver. These bracelets offer benefits such as low maintenance, durability, and hypoallergenic properties, making them a practical choice for everyday wear. Non-tarnish bracelets are particularly appealing to individuals seeking long-lasting, low-maintenance jewelry that retains its appearance over time.
+                          - generic [ref=f15e626]: Track Topic
+                  - link "Rucking shoes 880 Volume +50% Growth Specialized footwear designed for walking or hiking with a weighted backpack, offering enhanced comfort, stability, and support. These shoes are distinguished by their durability and ability to handle long distances and challenging terrains, making them suitable for rigorous physical activities. Rucking shoes are primarily targeted at outdoor enthusiasts and fitness individuals who engage in rucking as a form of exercise or training. Track Topic" [ref=f15e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rucking-shoes-rBp9rosh
+                    - link "Rucking shoes 880 Volume +50% Growth Specialized footwear designed for walking or hiking with a weighted backpack, offering enhanced comfort, stability, and support. These shoes are distinguished by their durability and ability to handle long distances and challenging terrains, making them suitable for rigorous physical activities. Rucking shoes are primarily targeted at outdoor enthusiasts and fitness individuals who engage in rucking as a form of exercise or training. Track Topic" [ref=f15e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rucking-shoes-rBp9rosh
+                      - generic [ref=f15e630]:
+                        - generic [ref=f15e631]:
+                          - generic [ref=f15e633]: Rucking shoes
+                          - generic [ref=f15e636]:
+                            - generic [ref=f15e637]:
+                              - generic [ref=f15e638]: "880"
+                              - generic [ref=f15e639]: Volume
+                            - generic [ref=f15e640]:
+                              - generic [ref=f15e641]: +50%
+                              - generic [ref=f15e642]: Growth
+                        - generic [ref=f15e646]:
+                          - generic [ref=f15e647]: Specialized footwear designed for walking or hiking with a weighted backpack, offering enhanced comfort, stability, and support. These shoes are distinguished by their durability and ability to handle long distances and challenging terrains, making them suitable for rigorous physical activities. Rucking shoes are primarily targeted at outdoor enthusiasts and fitness individuals who engage in rucking as a form of exercise or training.
+                          - generic [ref=f15e651]: Track Topic
+                  - link "Rucking shoes 880 Volume +176% Growth Specialized footwear designed for the activity of rucking, which involves walking or hiking with a weighted backpack. These shoes are crafted to provide support, comfort, and durability to manage the added weight and various terrains, often featuring enhanced cushioning, sturdy soles, and good traction. Rucking shoes are ideal for individuals who engage in rucking activities and require reliable footwear to ensure stability and reduce the risk of injury. Track Topic" [ref=f15e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rucking-shoes-SRSkraMJ
+                    - link "Rucking shoes 880 Volume +176% Growth Specialized footwear designed for the activity of rucking, which involves walking or hiking with a weighted backpack. These shoes are crafted to provide support, comfort, and durability to manage the added weight and various terrains, often featuring enhanced cushioning, sturdy soles, and good traction. Rucking shoes are ideal for individuals who engage in rucking activities and require reliable footwear to ensure stability and reduce the risk of injury. Track Topic" [ref=f15e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rucking-shoes-SRSkraMJ
+                      - generic [ref=f15e655]:
+                        - generic [ref=f15e656]:
+                          - generic [ref=f15e658]: Rucking shoes
+                          - generic [ref=f15e661]:
+                            - generic [ref=f15e662]:
+                              - generic [ref=f15e663]: "880"
+                              - generic [ref=f15e664]: Volume
+                            - generic [ref=f15e665]:
+                              - generic [ref=f15e666]: +176%
+                              - generic [ref=f15e667]: Growth
+                        - generic [ref=f15e671]:
+                          - generic [ref=f15e672]: Specialized footwear designed for the activity of rucking, which involves walking or hiking with a weighted backpack. These shoes are crafted to provide support, comfort, and durability to manage the added weight and various terrains, often featuring enhanced cushioning, sturdy soles, and good traction. Rucking shoes are ideal for individuals who engage in rucking activities and require reliable footwear to ensure stability and reduce the risk of injury.
+                          - generic [ref=f15e676]: Track Topic
+                  - link "Foundation garment 1K Volume +1600% Growth Undergarments designed to temporarily alter the wearer's body shape to achieve a more fashionable figure. These include items such as corsets, girdles, brassieres, and shapewear, which smooth out the body's silhouette, provide support, and enhance certain body features. Foundation garments are primarily used by individuals seeking to enhance their appearance for special occasions or everyday wear. Track Topic" [ref=f15e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/foundation-garment
+                    - link "Foundation garment 1K Volume +1600% Growth Undergarments designed to temporarily alter the wearer's body shape to achieve a more fashionable figure. These include items such as corsets, girdles, brassieres, and shapewear, which smooth out the body's silhouette, provide support, and enhance certain body features. Foundation garments are primarily used by individuals seeking to enhance their appearance for special occasions or everyday wear. Track Topic" [ref=f15e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/foundation-garment
+                      - generic [ref=f15e680]:
+                        - generic [ref=f15e681]:
+                          - generic [ref=f15e683]: Foundation garment
+                          - generic [ref=f15e686]:
+                            - generic [ref=f15e687]:
+                              - generic [ref=f15e688]: 1K
+                              - generic [ref=f15e689]: Volume
+                            - generic [ref=f15e690]:
+                              - generic [ref=f15e691]: +1600%
+                              - generic [ref=f15e692]: Growth
+                        - generic [ref=f15e696]:
+                          - generic [ref=f15e697]: Undergarments designed to temporarily alter the wearer's body shape to achieve a more fashionable figure. These include items such as corsets, girdles, brassieres, and shapewear, which smooth out the body's silhouette, provide support, and enhance certain body features. Foundation garments are primarily used by individuals seeking to enhance their appearance for special occasions or everyday wear.
+                          - generic [ref=f15e701]: Track Topic
+                  - link "Hijab clips 1.6K Volume +73% Growth Accessories used to secure a hijab in place, including magnetic pins and clips. These clips provide a firm hold, ensuring the hijab stays in place all day without sliding or moving, and can be used on various parts of the hijab such as under the chin or on the shoulder. Hijab clips are particularly beneficial for individuals who wear hijabs and seek a reliable and convenient way to keep their headscarf secure without constant adjustment. Track Topic" [ref=f15e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hijab-clips
+                    - link "Hijab clips 1.6K Volume +73% Growth Accessories used to secure a hijab in place, including magnetic pins and clips. These clips provide a firm hold, ensuring the hijab stays in place all day without sliding or moving, and can be used on various parts of the hijab such as under the chin or on the shoulder. Hijab clips are particularly beneficial for individuals who wear hijabs and seek a reliable and convenient way to keep their headscarf secure without constant adjustment. Track Topic" [ref=f15e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hijab-clips
+                      - generic [ref=f15e705]:
+                        - generic [ref=f15e706]:
+                          - generic [ref=f15e708]: Hijab clips
+                          - generic [ref=f15e711]:
+                            - generic [ref=f15e712]:
+                              - generic [ref=f15e713]: 1.6K
+                              - generic [ref=f15e714]: Volume
+                            - generic [ref=f15e715]:
+                              - generic [ref=f15e716]: +73%
+                              - generic [ref=f15e717]: Growth
+                        - generic [ref=f15e721]:
+                          - generic [ref=f15e722]: Accessories used to secure a hijab in place, including magnetic pins and clips. These clips provide a firm hold, ensuring the hijab stays in place all day without sliding or moving, and can be used on various parts of the hijab such as under the chin or on the shoulder. Hijab clips are particularly beneficial for individuals who wear hijabs and seek a reliable and convenient way to keep their headscarf secure without constant adjustment.
+                          - generic [ref=f15e726]: Track Topic
+                  - link "Padel backpack 1.6K Volume +2350% Growth A Padel backpack is a specialized bag designed to carry Padel (Paddle Tennis) equipment, including rackets and other accessories. These backpacks often feature multiple compartments, mesh pockets, and adjustable straps to provide convenience and organization for players. They are primarily targeted at Padel enthusiasts and athletes who need a practical and efficient way to transport their gear to and from the court. Track Topic" [ref=f15e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/padel-backpack
+                    - link "Padel backpack 1.6K Volume +2350% Growth A Padel backpack is a specialized bag designed to carry Padel (Paddle Tennis) equipment, including rackets and other accessories. These backpacks often feature multiple compartments, mesh pockets, and adjustable straps to provide convenience and organization for players. They are primarily targeted at Padel enthusiasts and athletes who need a practical and efficient way to transport their gear to and from the court. Track Topic" [ref=f15e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/padel-backpack
+                      - generic [ref=f15e730]:
+                        - generic [ref=f15e731]:
+                          - generic [ref=f15e733]: Padel backpack
+                          - generic [ref=f15e736]:
+                            - generic [ref=f15e737]:
+                              - generic [ref=f15e738]: 1.6K
+                              - generic [ref=f15e739]: Volume
+                            - generic [ref=f15e740]:
+                              - generic [ref=f15e741]: +2350%
+                              - generic [ref=f15e742]: Growth
+                        - generic [ref=f15e746]:
+                          - generic [ref=f15e747]: A Padel backpack is a specialized bag designed to carry Padel (Paddle Tennis) equipment, including rackets and other accessories. These backpacks often feature multiple compartments, mesh pockets, and adjustable straps to provide convenience and organization for players. They are primarily targeted at Padel enthusiasts and athletes who need a practical and efficient way to transport their gear to and from the court.
+                          - generic [ref=f15e751]: Track Topic
+                  - link "Bubble initial necklace 1.9K Volume +1300% Growth This personalized jewelry piece features a letter pendant with a distinctive 'bubble' or 'puffy' design, often crafted from materials such as gold or gold-plated metals. It stands out as a fashion accessory due to its unique design and customization options, making it a popular choice for personal expression or gifting. The necklace primarily appeals to individuals seeking personalized jewelry that combines style with a personal touch. Track Topic" [ref=f15e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bubble-initial-necklace-c3fnNwnL
+                    - link "Bubble initial necklace 1.9K Volume +1300% Growth This personalized jewelry piece features a letter pendant with a distinctive 'bubble' or 'puffy' design, often crafted from materials such as gold or gold-plated metals. It stands out as a fashion accessory due to its unique design and customization options, making it a popular choice for personal expression or gifting. The necklace primarily appeals to individuals seeking personalized jewelry that combines style with a personal touch. Track Topic" [ref=f15e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bubble-initial-necklace-c3fnNwnL
+                      - generic [ref=f15e755]:
+                        - generic [ref=f15e756]:
+                          - generic [ref=f15e758]: Bubble initial necklace
+                          - generic [ref=f15e761]:
+                            - generic [ref=f15e762]:
+                              - generic [ref=f15e763]: 1.9K
+                              - generic [ref=f15e764]: Volume
+                            - generic [ref=f15e765]:
+                              - generic [ref=f15e766]: +1300%
+                              - generic [ref=f15e767]: Growth
+                        - generic [ref=f15e771]:
+                          - generic [ref=f15e772]: This personalized jewelry piece features a letter pendant with a distinctive 'bubble' or 'puffy' design, often crafted from materials such as gold or gold-plated metals. It stands out as a fashion accessory due to its unique design and customization options, making it a popular choice for personal expression or gifting. The necklace primarily appeals to individuals seeking personalized jewelry that combines style with a personal touch.
+                          - generic [ref=f15e776]: Track Topic
+                  - link "Dumbbell bracelet 1.9K Volume +2000% Growth A piece of jewelry designed to resemble a dumbbell, often used by fitness enthusiasts as a symbol of their commitment to physical fitness and weightlifting. These bracelets can be made from various materials, including metal, leather, or silicone, and may feature additional decorative elements such as engravings or gemstones. Dumbbell bracelets are primarily targeted at individuals who are passionate about fitness and want to showcase their dedication through their accessories. Track Topic" [ref=f15e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dumbbell-bracelet
+                    - link "Dumbbell bracelet 1.9K Volume +2000% Growth A piece of jewelry designed to resemble a dumbbell, often used by fitness enthusiasts as a symbol of their commitment to physical fitness and weightlifting. These bracelets can be made from various materials, including metal, leather, or silicone, and may feature additional decorative elements such as engravings or gemstones. Dumbbell bracelets are primarily targeted at individuals who are passionate about fitness and want to showcase their dedication through their accessories. Track Topic" [ref=f15e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dumbbell-bracelet
+                      - generic [ref=f15e780]:
+                        - generic [ref=f15e781]:
+                          - generic [ref=f15e783]: Dumbbell bracelet
+                          - generic [ref=f15e786]:
+                            - generic [ref=f15e787]:
+                              - generic [ref=f15e788]: 1.9K
+                              - generic [ref=f15e789]: Volume
+                            - generic [ref=f15e790]:
+                              - generic [ref=f15e791]: +2000%
+                              - generic [ref=f15e792]: Growth
+                        - generic [ref=f15e796]:
+                          - generic [ref=f15e797]: A piece of jewelry designed to resemble a dumbbell, often used by fitness enthusiasts as a symbol of their commitment to physical fitness and weightlifting. These bracelets can be made from various materials, including metal, leather, or silicone, and may feature additional decorative elements such as engravings or gemstones. Dumbbell bracelets are primarily targeted at individuals who are passionate about fitness and want to showcase their dedication through their accessories.
+                          - generic [ref=f15e801]: Track Topic
+                  - link "Ethereal makeup 1.9K Volume +1550% Growth A whimsical yet minimalist makeup look characterized by a smooth, dewy complexion, rosy cheeks, pops of color, and all-over shimmery highlights. This makeup style aims to create a romantic and dreamy appearance, often using light and natural tones to enhance the wearer's features subtly. Ethereal makeup is popular among individuals seeking a soft, enchanting look for special occasions or everyday wear. Track Topic" [ref=f15e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ethereal-makeup
+                    - link "Ethereal makeup 1.9K Volume +1550% Growth A whimsical yet minimalist makeup look characterized by a smooth, dewy complexion, rosy cheeks, pops of color, and all-over shimmery highlights. This makeup style aims to create a romantic and dreamy appearance, often using light and natural tones to enhance the wearer's features subtly. Ethereal makeup is popular among individuals seeking a soft, enchanting look for special occasions or everyday wear. Track Topic" [ref=f15e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ethereal-makeup
+                      - generic [ref=f15e805]:
+                        - generic [ref=f15e806]:
+                          - generic [ref=f15e808]: Ethereal makeup
+                          - generic [ref=f15e811]:
+                            - generic [ref=f15e812]:
+                              - generic [ref=f15e813]: 1.9K
+                              - generic [ref=f15e814]: Volume
+                            - generic [ref=f15e815]:
+                              - generic [ref=f15e816]: +1550%
+                              - generic [ref=f15e817]: Growth
+                        - generic [ref=f15e821]:
+                          - generic [ref=f15e822]: A whimsical yet minimalist makeup look characterized by a smooth, dewy complexion, rosy cheeks, pops of color, and all-over shimmery highlights. This makeup style aims to create a romantic and dreamy appearance, often using light and natural tones to enhance the wearer's features subtly. Ethereal makeup is popular among individuals seeking a soft, enchanting look for special occasions or everyday wear.
+                          - generic [ref=f15e826]: Track Topic
+                  - link "Impon 1.9K Volume +82% Growth Leading jewelry manufacturer with extensive experience in the industry, offering a wide range of jewelry products. Impon differentiates itself by providing exceptional customer support and guidance throughout the jewelry buying process, ensuring a personalized and satisfying shopping experience. The company primarily targets individuals seeking high-quality, expertly crafted jewelry and personalized customer service. Track Topic" [ref=f15e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/impon
+                    - link "Impon 1.9K Volume +82% Growth Leading jewelry manufacturer with extensive experience in the industry, offering a wide range of jewelry products. Impon differentiates itself by providing exceptional customer support and guidance throughout the jewelry buying process, ensuring a personalized and satisfying shopping experience. The company primarily targets individuals seeking high-quality, expertly crafted jewelry and personalized customer service. Track Topic" [ref=f15e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/impon
+                      - generic [ref=f15e830]:
+                        - generic [ref=f15e831]:
+                          - generic [ref=f15e833]: Impon
+                          - generic [ref=f15e836]:
+                            - generic [ref=f15e837]:
+                              - generic [ref=f15e838]: 1.9K
+                              - generic [ref=f15e839]: Volume
+                            - generic [ref=f15e840]:
+                              - generic [ref=f15e841]: +82%
+                              - generic [ref=f15e842]: Growth
+                        - generic [ref=f15e846]:
+                          - generic [ref=f15e847]: Leading jewelry manufacturer with extensive experience in the industry, offering a wide range of jewelry products. Impon differentiates itself by providing exceptional customer support and guidance throughout the jewelry buying process, ensuring a personalized and satisfying shopping experience. The company primarily targets individuals seeking high-quality, expertly crafted jewelry and personalized customer service.
+                          - generic [ref=f15e851]: Track Topic
+                  - link "Maximalist jewelry 1.9K Volume +4000% Growth Characterized by bold, extravagant, and oversized pieces, this style of jewelry makes a strong visual statement with vibrant colors, intricate designs, and a mix of materials. It differentiates itself from minimalist styles by embracing complexity and opulence, often incorporating a variety of textures and elements to create a striking appearance. Maximalist jewelry appeals to individuals who enjoy making a fashion statement and are drawn to unique, eye-catching accessories that express their personal style. Track Topic" [ref=f15e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/maximalist-jewelry-Gxx4tmrE
+                    - link "Maximalist jewelry 1.9K Volume +4000% Growth Characterized by bold, extravagant, and oversized pieces, this style of jewelry makes a strong visual statement with vibrant colors, intricate designs, and a mix of materials. It differentiates itself from minimalist styles by embracing complexity and opulence, often incorporating a variety of textures and elements to create a striking appearance. Maximalist jewelry appeals to individuals who enjoy making a fashion statement and are drawn to unique, eye-catching accessories that express their personal style. Track Topic" [ref=f15e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/maximalist-jewelry-Gxx4tmrE
+                      - generic [ref=f15e855]:
+                        - generic [ref=f15e856]:
+                          - generic [ref=f15e858]: Maximalist jewelry
+                          - generic [ref=f15e861]:
+                            - generic [ref=f15e862]:
+                              - generic [ref=f15e863]: 1.9K
+                              - generic [ref=f15e864]: Volume
+                            - generic [ref=f15e865]:
+                              - generic [ref=f15e866]: +4000%
+                              - generic [ref=f15e867]: Growth
+                        - generic [ref=f15e871]:
+                          - generic [ref=f15e872]: Characterized by bold, extravagant, and oversized pieces, this style of jewelry makes a strong visual statement with vibrant colors, intricate designs, and a mix of materials. It differentiates itself from minimalist styles by embracing complexity and opulence, often incorporating a variety of textures and elements to create a striking appearance. Maximalist jewelry appeals to individuals who enjoy making a fashion statement and are drawn to unique, eye-catching accessories that express their personal style.
+                          - generic [ref=f15e876]: Track Topic
+                  - link "Crochet charms 2.4K Volume +920% Growth Small decorative items crafted using crochet techniques, often utilized as keychains or bag charms. These charms are distinguished by their variety of shapes and designs, offering a personalized touch to accessories. They primarily appeal to individuals interested in handmade crafts and personalized fashion accessories. Track Topic" [ref=f15e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crochet-charms-bcAkdJfg
+                    - link "Crochet charms 2.4K Volume +920% Growth Small decorative items crafted using crochet techniques, often utilized as keychains or bag charms. These charms are distinguished by their variety of shapes and designs, offering a personalized touch to accessories. They primarily appeal to individuals interested in handmade crafts and personalized fashion accessories. Track Topic" [ref=f15e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crochet-charms-bcAkdJfg
+                      - generic [ref=f15e880]:
+                        - generic [ref=f15e881]:
+                          - generic [ref=f15e883]: Crochet charms
+                          - generic [ref=f15e886]:
+                            - generic [ref=f15e887]:
+                              - generic [ref=f15e888]: 2.4K
+                              - generic [ref=f15e889]: Volume
+                            - generic [ref=f15e890]:
+                              - generic [ref=f15e891]: +920%
+                              - generic [ref=f15e892]: Growth
+                        - generic [ref=f15e896]:
+                          - generic [ref=f15e897]: Small decorative items crafted using crochet techniques, often utilized as keychains or bag charms. These charms are distinguished by their variety of shapes and designs, offering a personalized touch to accessories. They primarily appeal to individuals interested in handmade crafts and personalized fashion accessories.
+                          - generic [ref=f15e901]: Track Topic
+                  - link "Grounding socks 2.4K Volume +3800% Growth These are specialized footwear designed to connect the wearer with the Earth's electrons, potentially offering benefits such as reduced inflammation, stress relief, and improved sleep. Grounding socks are distinguished by their antimicrobial properties and comfort, making them low-maintenance and easy to wear. They are primarily targeted at individuals seeking natural wellness solutions and those interested in alternative health practices. Track Topic" [ref=f15e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grounding-socks-AcxdWYkc
+                    - link "Grounding socks 2.4K Volume +3800% Growth These are specialized footwear designed to connect the wearer with the Earth's electrons, potentially offering benefits such as reduced inflammation, stress relief, and improved sleep. Grounding socks are distinguished by their antimicrobial properties and comfort, making them low-maintenance and easy to wear. They are primarily targeted at individuals seeking natural wellness solutions and those interested in alternative health practices. Track Topic" [ref=f15e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grounding-socks-AcxdWYkc
+                      - generic [ref=f15e905]:
+                        - generic [ref=f15e906]:
+                          - generic [ref=f15e908]: Grounding socks
+                          - generic [ref=f15e911]:
+                            - generic [ref=f15e912]:
+                              - generic [ref=f15e913]: 2.4K
+                              - generic [ref=f15e914]: Volume
+                            - generic [ref=f15e915]:
+                              - generic [ref=f15e916]: +3800%
+                              - generic [ref=f15e917]: Growth
+                        - generic [ref=f15e921]:
+                          - generic [ref=f15e922]: These are specialized footwear designed to connect the wearer with the Earth's electrons, potentially offering benefits such as reduced inflammation, stress relief, and improved sleep. Grounding socks are distinguished by their antimicrobial properties and comfort, making them low-maintenance and easy to wear. They are primarily targeted at individuals seeking natural wellness solutions and those interested in alternative health practices.
+                          - generic [ref=f15e926]: Track Topic
+                  - link "Pickleball dress 2.4K Volume +3200% Growth Pickleball attire typically consists of comfortable athletic wear designed for ease of movement and moisture-wicking properties. Common choices include shirts, shorts, skirts, or dresses, along with appropriate court shoes to ensure safety and performance on the court. This type of clothing is suitable for both casual players and those participating in club settings, where specific dress codes may sometimes apply. Track Topic" [ref=f15e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pickleball-dress
+                    - link "Pickleball dress 2.4K Volume +3200% Growth Pickleball attire typically consists of comfortable athletic wear designed for ease of movement and moisture-wicking properties. Common choices include shirts, shorts, skirts, or dresses, along with appropriate court shoes to ensure safety and performance on the court. This type of clothing is suitable for both casual players and those participating in club settings, where specific dress codes may sometimes apply. Track Topic" [ref=f15e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pickleball-dress
+                      - generic [ref=f15e930]:
+                        - generic [ref=f15e931]:
+                          - generic [ref=f15e933]: Pickleball dress
+                          - generic [ref=f15e936]:
+                            - generic [ref=f15e937]:
+                              - generic [ref=f15e938]: 2.4K
+                              - generic [ref=f15e939]: Volume
+                            - generic [ref=f15e940]:
+                              - generic [ref=f15e941]: +3200%
+                              - generic [ref=f15e942]: Growth
+                        - generic [ref=f15e946]:
+                          - generic [ref=f15e947]: Pickleball attire typically consists of comfortable athletic wear designed for ease of movement and moisture-wicking properties. Common choices include shirts, shorts, skirts, or dresses, along with appropriate court shoes to ensure safety and performance on the court. This type of clothing is suitable for both casual players and those participating in club settings, where specific dress codes may sometimes apply.
+                          - generic [ref=f15e951]: Track Topic
+                  - link "Moss agate wedding ring 2.9K Volume +4100% Growth A unique and non-traditional wedding ring that often features intricate designs such as leafy vines or kite cuts. Available in various metals like 14K yellow gold and 14K black gold, these rings are priced between approximately $1,299 to $1,499 and are well-received by customers for their distinctiveness and beauty. Moss agate wedding rings are particularly appealing to modern brides seeking a distinctive and beautiful alternative to traditional diamond rings. Track Topic" [ref=f15e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/moss-agate-wedding-ring-jzQD65j8
+                    - link "Moss agate wedding ring 2.9K Volume +4100% Growth A unique and non-traditional wedding ring that often features intricate designs such as leafy vines or kite cuts. Available in various metals like 14K yellow gold and 14K black gold, these rings are priced between approximately $1,299 to $1,499 and are well-received by customers for their distinctiveness and beauty. Moss agate wedding rings are particularly appealing to modern brides seeking a distinctive and beautiful alternative to traditional diamond rings. Track Topic" [ref=f15e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/moss-agate-wedding-ring-jzQD65j8
+                      - generic [ref=f15e955]:
+                        - generic [ref=f15e956]:
+                          - generic [ref=f15e958]: Moss agate wedding ring
+                          - generic [ref=f15e961]:
+                            - generic [ref=f15e962]:
+                              - generic [ref=f15e963]: 2.9K
+                              - generic [ref=f15e964]: Volume
+                            - generic [ref=f15e965]:
+                              - generic [ref=f15e966]: +4100%
+                              - generic [ref=f15e967]: Growth
+                        - generic [ref=f15e971]:
+                          - generic [ref=f15e972]: A unique and non-traditional wedding ring that often features intricate designs such as leafy vines or kite cuts. Available in various metals like 14K yellow gold and 14K black gold, these rings are priced between approximately $1,299 to $1,499 and are well-received by customers for their distinctiveness and beauty. Moss agate wedding rings are particularly appealing to modern brides seeking a distinctive and beautiful alternative to traditional diamond rings.
+                          - generic [ref=f15e976]: Track Topic
+                  - link "Nap earrings 3.6K Volume +1300% Growth Super comfortable earrings designed to be worn 24/7, available in various bestselling styles that can be mixed and matched. These earrings are intentionally crafted to represent dreams, love, and other meaningful concepts, differentiating them from standard earrings by their focus on comfort and symbolic design. Nap earrings are ideal for individuals seeking both comfort and meaningful jewelry that can be worn continuously. Track Topic" [ref=f15e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nap-earrings
+                    - link "Nap earrings 3.6K Volume +1300% Growth Super comfortable earrings designed to be worn 24/7, available in various bestselling styles that can be mixed and matched. These earrings are intentionally crafted to represent dreams, love, and other meaningful concepts, differentiating them from standard earrings by their focus on comfort and symbolic design. Nap earrings are ideal for individuals seeking both comfort and meaningful jewelry that can be worn continuously. Track Topic" [ref=f15e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nap-earrings
+                      - generic [ref=f15e980]:
+                        - generic [ref=f15e981]:
+                          - generic [ref=f15e983]: Nap earrings
+                          - generic [ref=f15e986]:
+                            - generic [ref=f15e987]:
+                              - generic [ref=f15e988]: 3.6K
+                              - generic [ref=f15e989]: Volume
+                            - generic [ref=f15e990]:
+                              - generic [ref=f15e991]: +1300%
+                              - generic [ref=f15e992]: Growth
+                        - generic [ref=f15e996]:
+                          - generic [ref=f15e997]: Super comfortable earrings designed to be worn 24/7, available in various bestselling styles that can be mixed and matched. These earrings are intentionally crafted to represent dreams, love, and other meaningful concepts, differentiating them from standard earrings by their focus on comfort and symbolic design. Nap earrings are ideal for individuals seeking both comfort and meaningful jewelry that can be worn continuously.
+                          - generic [ref=f15e1001]: Track Topic
+                - generic [ref=f15e1003]:
+                  - generic [ref=f15e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f15e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/fashion-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f15e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/fashion-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f15e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/fashion-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f15e1008]
+              - contentinfo [ref=f15e1010]:
+                - paragraph [ref=f15e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f14e39]:
+          - list "유용한 링크" [ref=f14e41]:
+            - listitem [ref=f14e42]:
+              - link "쿠키 설정" [ref=f14e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f14e44]:
+              - link "법률 정보" [ref=f14e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f14e46]:
+              - link "문의하기" [ref=f14e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f14e48] [cursor=pointer]
+        - contentinfo [ref=f14e53]:
+          - generic [ref=f14e54]:
+            - generic [ref=f14e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f14e56]
+              - paragraph [ref=f14e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f14e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f14e59]:
+              - generic [ref=f14e60]:
+                - paragraph [ref=f14e61]: Semrush
+                - list [ref=f14e62]:
+                  - listitem [ref=f14e63]:
+                    - link "Semrush One" [ref=f14e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f14e65]:
+                    - link "기능" [ref=f14e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f14e67]:
+                    - link "가격" [ref=f14e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f14e69]:
+                    - link "Semrush 비교" [ref=f14e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f14e71]:
+                    - link "성공사례" [ref=f14e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f14e73]:
+                    - link "통계 자료 및 수치" [ref=f14e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f14e75]:
+                    - link "제휴 프로그램" [ref=f14e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f14e77]:
+                - paragraph [ref=f14e78]: 추가 도구
+                - list [ref=f14e79]:
+                  - listitem [ref=f14e80]:
+                    - link "엔터프라이즈 SEO" [ref=f14e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e82]:
+                    - link "엔터프라이즈 AIO" [ref=f14e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f14e84]:
+                    - link "엔터프라이즈 SI" [ref=f14e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f14e86]:
+                    - link "Insights24" [ref=f14e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e88]:
+                    - link "Mfour" [ref=f14e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e90]:
+                    - link "App Center" [ref=f14e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e92]:
+                    - link "상위 웹사이트" [ref=f14e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e94]:
+                    - link "무료 도구" [ref=f14e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f14e96]:
+                    - link "Sensor" [ref=f14e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f14e98]:
+                - paragraph [ref=f14e99]: 회사
+                - list [ref=f14e100]:
+                  - listitem [ref=f14e101]:
+                    - link "회사 정보" [ref=f14e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f14e103]:
+                    - link "뉴스" [ref=f14e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f14e105]:
+                    - link "지원 가능 직무" [ref=f14e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f14e107]:
+                    - link "파트너" [ref=f14e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f14e109]:
+                    - link "Semrush Select" [ref=f14e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f14e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f14e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f14e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f14e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f14e115]:
+                    - link "문의하기" [ref=f14e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f14e117]:
+                - generic [ref=f14e118]:
+                  - paragraph [ref=f14e119]: 지원
+                  - list [ref=f14e120]:
+                    - listitem [ref=f14e121]:
+                      - link "지식 베이스" [ref=f14e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f14e123]:
+                      - link "아카데미" [ref=f14e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f14e125]:
+                      - link "Semrush API" [ref=f14e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f14e127]:
+                  - paragraph [ref=f14e128]: 업계 뉴스
+                  - list [ref=f14e129]:
+                    - listitem [ref=f14e130]:
+                      - link "Semrush 블로그" [ref=f14e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f14e132]:
+                      - link "웨비나" [ref=f14e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f14e134]:
+                      - link "앰배서더 프로그램" [ref=f14e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f14e136]:
+              - list [ref=f14e137]:
+                - listitem [ref=f14e138]:
+                  - link "Semrush linkedin" [ref=f14e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f14e140]:
+                  - link "Semrush instagram" [ref=f14e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f14e142]:
+                  - link "Semrush tiktok" [ref=f14e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f14e144]:
+                  - link "Semrush youtube" [ref=f14e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f14e146]:
+                  - link "Semrush facebook" [ref=f14e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f14e148]:
+                  - link "Semrush twitter" [ref=f14e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f14e150]:
+                - link "Adobe" [ref=f14e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f14e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f14e154]:
+              - listitem [ref=f14e155]:
+                - link "개인정보처리방침" [ref=f14e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f14e157]:
+                - link "서비스 약관" [ref=f14e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f14e159]:
+                - link "쿠키 설정" [ref=f14e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f14e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f14e164]:
+    
+  - button "Open Intercom Messenger" [ref=f14e165] [cursor=pointer]:
+    - img [ref=f14e167]
+    - generic:
+      - img

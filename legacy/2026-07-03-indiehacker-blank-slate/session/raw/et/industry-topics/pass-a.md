@@ -1,0 +1,813 @@
+- generic [active] [ref=f55e1]:
+  - generic [ref=f55e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f55e4]
+    - generic [ref=f55e5]:
+      - main [ref=f55e6]:
+        - generic [ref=f55e8]:
+          - generic [ref=f55e10]:
+            - generic [ref=f55e11]:
+              - link "Go to Semrush home" [ref=f55e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f55e13]
+              - navigation [ref=f55e15]:
+                - link "My apps" [ref=f55e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f55e18]: My apps
+                - link "Store" [ref=f55e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f55e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f55e22]:
+              - link "Exploding Topics" [ref=f55e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f55e25]: Exploding Topics
+            - generic [ref=f55e26]:
+              - link "User manual" [ref=f55e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f55e28]:
+                  - img
+                  - generic [ref=f55e29]: User manual
+              - button "Send feedback" [ref=f55e30] [cursor=pointer]:
+                - generic [ref=f55e31]:
+                  - img
+                  - generic [ref=f55e32]: Send feedback
+              - button "Open the app settings menu" [ref=f55e33] [cursor=pointer]:
+                - img [ref=f55e35]
+          - iframe [ref=f55e38]:
+            - generic [ref=f56e81]:
+              - generic [ref=f56e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f56e83]:
+                  - link [ref=f56e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f56e85]
+                  - link "Dashboard" [ref=f56e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f56e105]
+                    - generic [ref=f56e109]: Dashboard
+                  - link "Trend Tracking" [ref=f56e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f56e112]
+                    - generic [ref=f56e120]: Trend Tracking
+                  - link "Trends Database" [ref=f56e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f56e123]
+                    - generic [ref=f56e128]: Trends Database
+                    - img [ref=f56e129]
+                  - link "TikTok Insights BETA" [ref=f56e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f56e133]
+                    - generic [ref=f56e137]: TikTok Insights
+                    - generic [ref=f56e138]: BETA
+                  - link "Trend Analysis" [ref=f56e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f56e141]
+                    - generic [ref=f56e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f56e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f56e148]
+                    - generic [ref=f56e151]: Trending Startups
+                  - link "Trending Products" [ref=f56e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f56e154]
+                    - generic [ref=f56e161]: Trending Products
+                  - link "Meta Trends" [ref=f56e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f56e164]
+                    - generic [ref=f56e168]: Meta Trends
+                  - link "Reports Library" [ref=f56e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f56e171]
+                    - generic [ref=f56e178]: Reports Library
+                  - link "API Access" [ref=f56e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f56e181]
+                    - generic [ref=f56e185]: API Access
+              - generic [ref=f56e186]:
+                - generic [ref=f56e187]:
+                  - link "Database" [ref=f56e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f56e189]: /
+                  - generic [ref=f56e190]: Industry
+                - generic [ref=f56e191]:
+                  - generic [ref=f56e192]: Industry Topics
+                  - button "Export Trend Data to CSV" [ref=f56e194] [cursor=pointer]:
+                    - img [ref=f56e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f56e199]:
+                  - generic [ref=f56e200]:
+                    - generic [ref=f56e201]: Sort By
+                    - generic [ref=f56e206] [cursor=pointer]:
+                      - generic [ref=f56e207]: Highest Volume
+                      - img [ref=f56e208]
+                  - generic [ref=f56e210]:
+                    - generic [ref=f56e211]: Timeframe
+                    - generic [ref=f56e216] [cursor=pointer]:
+                      - generic [ref=f56e217]: 5 years
+                      - img [ref=f56e218]
+                  - generic [ref=f56e220]:
+                    - generic [ref=f56e221]: Growth
+                    - generic [ref=f56e226] [cursor=pointer]:
+                      - generic [ref=f56e227]: exploding
+                      - img [ref=f56e228]
+                  - generic [ref=f56e230]:
+                    - generic [ref=f56e231]: Type
+                    - generic [ref=f56e236] [cursor=pointer]:
+                      - generic [ref=f56e237]: brands
+                      - img [ref=f56e238]
+                  - generic [ref=f56e240]:
+                    - generic [ref=f56e241]: Volatility
+                    - generic [ref=f56e246] [cursor=pointer]:
+                      - generic [ref=f56e247]: Volatile + Stable
+                      - img [ref=f56e248]
+                - generic [ref=f56e251]:
+                  - link "Labcorp 4.09M Volume +17% Growth A leading global life sciences company that provides comprehensive clinical laboratory and end-to-end drug development services. Known for its expertise in gene-based and esoteric testing, Labcorp offers a wide range of frequently requested and specialty testing services, including anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, and parentage testing. Labcorp primarily serves healthcare providers, pharmaceutical companies, and patients seeking advanced diagnostic and drug development solutions. Track Topic" [ref=f56e1154] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/labcorp
+                    - link "Labcorp 4.09M Volume +17% Growth A leading global life sciences company that provides comprehensive clinical laboratory and end-to-end drug development services. Known for its expertise in gene-based and esoteric testing, Labcorp offers a wide range of frequently requested and specialty testing services, including anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, and parentage testing. Labcorp primarily serves healthcare providers, pharmaceutical companies, and patients seeking advanced diagnostic and drug development solutions. Track Topic" [ref=f56e1155]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/labcorp
+                      - generic [ref=f56e1156]:
+                        - generic [ref=f56e1157]:
+                          - generic [ref=f56e1159]: Labcorp
+                          - generic [ref=f56e1162]:
+                            - generic [ref=f56e1163]:
+                              - generic [ref=f56e1164]: 4.09M
+                              - generic [ref=f56e1165]: Volume
+                            - generic [ref=f56e1166]:
+                              - generic [ref=f56e1167]: +17%
+                              - generic [ref=f56e1168]: Growth
+                        - generic [ref=f56e1172]:
+                          - generic [ref=f56e1173]: A leading global life sciences company that provides comprehensive clinical laboratory and end-to-end drug development services. Known for its expertise in gene-based and esoteric testing, Labcorp offers a wide range of frequently requested and specialty testing services, including anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, and parentage testing. Labcorp primarily serves healthcare providers, pharmaceutical companies, and patients seeking advanced diagnostic and drug development solutions.
+                          - generic [ref=f56e1177]: Track Topic
+                  - link "buc-ees 4.09M Volume +194% Growth American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road. Track Topic" [ref=f56e1178] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/buc-ees
+                    - link "buc-ees 4.09M Volume +194% Growth American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road. Track Topic" [ref=f56e1179]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/buc-ees
+                      - generic [ref=f56e1180]:
+                        - generic [ref=f56e1181]:
+                          - generic [ref=f56e1183]: buc-ees
+                          - generic [ref=f56e1186]:
+                            - generic [ref=f56e1187]:
+                              - generic [ref=f56e1188]: 4.09M
+                              - generic [ref=f56e1189]: Volume
+                            - generic [ref=f56e1190]:
+                              - generic [ref=f56e1191]: +194%
+                              - generic [ref=f56e1192]: Growth
+                        - generic [ref=f56e1196]:
+                          - generic [ref=f56e1197]: American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road.
+                          - generic [ref=f56e1201]: Track Topic
+                  - link "in-n-out 1.5M Volume +138% Growth American regional chain of fast food restaurants primarily located in the Southwest and Pacific coast. Known for its simple menu featuring burgers, fries, and shakes, In-N-Out Burger differentiates itself with high-quality ingredients and a 'secret menu' that includes items like 'Animal Style' burgers and fries. The chain appeals to fast food enthusiasts who value fresh ingredients and a straightforward dining experience. Track Topic" [ref=f56e1202] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/in-n-out
+                    - link "in-n-out 1.5M Volume +138% Growth American regional chain of fast food restaurants primarily located in the Southwest and Pacific coast. Known for its simple menu featuring burgers, fries, and shakes, In-N-Out Burger differentiates itself with high-quality ingredients and a 'secret menu' that includes items like 'Animal Style' burgers and fries. The chain appeals to fast food enthusiasts who value fresh ingredients and a straightforward dining experience. Track Topic" [ref=f56e1203]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/in-n-out
+                      - generic [ref=f56e1204]:
+                        - generic [ref=f56e1205]:
+                          - generic [ref=f56e1207]: in-n-out
+                          - generic [ref=f56e1210]:
+                            - generic [ref=f56e1211]:
+                              - generic [ref=f56e1212]: 1.5M
+                              - generic [ref=f56e1213]: Volume
+                            - generic [ref=f56e1214]:
+                              - generic [ref=f56e1215]: +138%
+                              - generic [ref=f56e1216]: Growth
+                        - generic [ref=f56e1220]:
+                          - generic [ref=f56e1221]: American regional chain of fast food restaurants primarily located in the Southwest and Pacific coast. Known for its simple menu featuring burgers, fries, and shakes, In-N-Out Burger differentiates itself with high-quality ingredients and a 'secret menu' that includes items like 'Animal Style' burgers and fries. The chain appeals to fast food enthusiasts who value fresh ingredients and a straightforward dining experience.
+                          - generic [ref=f56e1225]: Track Topic
+                  - link "Sketchfab 1.22M Volume +400% Growth Platform for publishing, sharing, and discovering 3D, VR, and AR content. It allows users to upload 3D models and view them in a web browser, supporting a wide range of 3D formats and providing tools for embedding 3D models on websites and social media. The platform is popular among 3D artists, designers, and developers for showcasing their work and finding inspiration. Track Topic" [ref=f56e1226] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sketchfab
+                    - link "Sketchfab 1.22M Volume +400% Growth Platform for publishing, sharing, and discovering 3D, VR, and AR content. It allows users to upload 3D models and view them in a web browser, supporting a wide range of 3D formats and providing tools for embedding 3D models on websites and social media. The platform is popular among 3D artists, designers, and developers for showcasing their work and finding inspiration. Track Topic" [ref=f56e1227]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sketchfab
+                      - generic [ref=f56e1228]:
+                        - generic [ref=f56e1229]:
+                          - generic [ref=f56e1231]: Sketchfab
+                          - generic [ref=f56e1234]:
+                            - generic [ref=f56e1235]:
+                              - generic [ref=f56e1236]: 1.22M
+                              - generic [ref=f56e1237]: Volume
+                            - generic [ref=f56e1238]:
+                              - generic [ref=f56e1239]: +400%
+                              - generic [ref=f56e1240]: Growth
+                        - generic [ref=f56e1244]:
+                          - generic [ref=f56e1245]: Platform for publishing, sharing, and discovering 3D, VR, and AR content. It allows users to upload 3D models and view them in a web browser, supporting a wide range of 3D formats and providing tools for embedding 3D models on websites and social media. The platform is popular among 3D artists, designers, and developers for showcasing their work and finding inspiration.
+                          - generic [ref=f56e1249]: Track Topic
+                  - link "vevor 1.22M Volume +3900% Growth Supplier of a wide range of equipment and tools, established in 2007 and based in Shanghai, China. Vevor offers products including forestry tools, hydroponic gardening supplies, pots, planters, fishing equipment, and construction equipment, distinguishing itself with a diverse product range available in retail stores. The company's offerings are targeted at both professional and amateur users in various industries such as construction, gardening, and fishing. Track Topic" [ref=f56e1250] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vevor
+                    - link "vevor 1.22M Volume +3900% Growth Supplier of a wide range of equipment and tools, established in 2007 and based in Shanghai, China. Vevor offers products including forestry tools, hydroponic gardening supplies, pots, planters, fishing equipment, and construction equipment, distinguishing itself with a diverse product range available in retail stores. The company's offerings are targeted at both professional and amateur users in various industries such as construction, gardening, and fishing. Track Topic" [ref=f56e1251]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vevor
+                      - generic [ref=f56e1252]:
+                        - generic [ref=f56e1253]:
+                          - generic [ref=f56e1255]: vevor
+                          - generic [ref=f56e1258]:
+                            - generic [ref=f56e1259]:
+                              - generic [ref=f56e1260]: 1.22M
+                              - generic [ref=f56e1261]: Volume
+                            - generic [ref=f56e1262]:
+                              - generic [ref=f56e1263]: +3900%
+                              - generic [ref=f56e1264]: Growth
+                        - generic [ref=f56e1268]:
+                          - generic [ref=f56e1269]: Supplier of a wide range of equipment and tools, established in 2007 and based in Shanghai, China. Vevor offers products including forestry tools, hydroponic gardening supplies, pots, planters, fishing equipment, and construction equipment, distinguishing itself with a diverse product range available in retail stores. The company's offerings are targeted at both professional and amateur users in various industries such as construction, gardening, and fishing.
+                          - generic [ref=f56e1273]: Track Topic
+                  - link "VinFast 1M Volume +224% Growth A multinational automotive company based in Vietnam, founded by Vingroup in 2017. The company is recognized for being the first Vietnamese car brand to enter global markets and focuses on producing electric vehicles, including cars and scooters, with a significant increase in deliveries in 2023. VinFast primarily targets environmentally conscious consumers and markets looking for innovative electric vehicle solutions. Track Topic" [ref=f56e1274] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vinfast
+                    - link "VinFast 1M Volume +224% Growth A multinational automotive company based in Vietnam, founded by Vingroup in 2017. The company is recognized for being the first Vietnamese car brand to enter global markets and focuses on producing electric vehicles, including cars and scooters, with a significant increase in deliveries in 2023. VinFast primarily targets environmentally conscious consumers and markets looking for innovative electric vehicle solutions. Track Topic" [ref=f56e1275]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vinfast
+                      - generic [ref=f56e1276]:
+                        - generic [ref=f56e1277]:
+                          - generic [ref=f56e1279]: VinFast
+                          - generic [ref=f56e1282]:
+                            - generic [ref=f56e1283]:
+                              - generic [ref=f56e1284]: 1M
+                              - generic [ref=f56e1285]: Volume
+                            - generic [ref=f56e1286]:
+                              - generic [ref=f56e1287]: +224%
+                              - generic [ref=f56e1288]: Growth
+                        - generic [ref=f56e1292]:
+                          - generic [ref=f56e1293]: A multinational automotive company based in Vietnam, founded by Vingroup in 2017. The company is recognized for being the first Vietnamese car brand to enter global markets and focuses on producing electric vehicles, including cars and scooters, with a significant increase in deliveries in 2023. VinFast primarily targets environmentally conscious consumers and markets looking for innovative electric vehicle solutions.
+                          - generic [ref=f56e1297]: Track Topic
+                  - link "lepro 1M Volume +269% Growth Brand that manufactures and sells LED lighting products, including smart LED bulbs, smart LED strip lights, and high bay LED lights. Lepro differentiates itself by offering energy-efficient, long-lasting lighting solutions with smart features that can be controlled via mobile apps or voice assistants, enhancing convenience and customization for users. The target demographic for Lepro includes homeowners, businesses, and industrial facilities seeking reliable and advanced lighting solutions. Track Topic" [ref=f56e1298] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lepro
+                    - link "lepro 1M Volume +269% Growth Brand that manufactures and sells LED lighting products, including smart LED bulbs, smart LED strip lights, and high bay LED lights. Lepro differentiates itself by offering energy-efficient, long-lasting lighting solutions with smart features that can be controlled via mobile apps or voice assistants, enhancing convenience and customization for users. The target demographic for Lepro includes homeowners, businesses, and industrial facilities seeking reliable and advanced lighting solutions. Track Topic" [ref=f56e1299]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lepro
+                      - generic [ref=f56e1300]:
+                        - generic [ref=f56e1301]:
+                          - generic [ref=f56e1303]: lepro
+                          - generic [ref=f56e1306]:
+                            - generic [ref=f56e1307]:
+                              - generic [ref=f56e1308]: 1M
+                              - generic [ref=f56e1309]: Volume
+                            - generic [ref=f56e1310]:
+                              - generic [ref=f56e1311]: +269%
+                              - generic [ref=f56e1312]: Growth
+                        - generic [ref=f56e1316]:
+                          - generic [ref=f56e1317]: Brand that manufactures and sells LED lighting products, including smart LED bulbs, smart LED strip lights, and high bay LED lights. Lepro differentiates itself by offering energy-efficient, long-lasting lighting solutions with smart features that can be controlled via mobile apps or voice assistants, enhancing convenience and customization for users. The target demographic for Lepro includes homeowners, businesses, and industrial facilities seeking reliable and advanced lighting solutions.
+                          - generic [ref=f56e1321]: Track Topic
+                  - link "ORCID 823K Volume +320% Growth Non-profit organization that provides unique digital identifiers to researchers to help distinguish them from one another and ensure proper attribution of their work. The ORCID iD is a 16-digit alphanumeric code that can be linked to a researcher's professional activities and outputs, facilitating accurate and efficient management of research information. ORCID primarily benefits researchers, academic institutions, and funding organizations by enhancing the transparency and traceability of scholarly contributions. Track Topic" [ref=f56e1322] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/orcid
+                    - link "ORCID 823K Volume +320% Growth Non-profit organization that provides unique digital identifiers to researchers to help distinguish them from one another and ensure proper attribution of their work. The ORCID iD is a 16-digit alphanumeric code that can be linked to a researcher's professional activities and outputs, facilitating accurate and efficient management of research information. ORCID primarily benefits researchers, academic institutions, and funding organizations by enhancing the transparency and traceability of scholarly contributions. Track Topic" [ref=f56e1323]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/orcid
+                      - generic [ref=f56e1324]:
+                        - generic [ref=f56e1325]:
+                          - generic [ref=f56e1327]: ORCID
+                          - generic [ref=f56e1330]:
+                            - generic [ref=f56e1331]:
+                              - generic [ref=f56e1332]: 823K
+                              - generic [ref=f56e1333]: Volume
+                            - generic [ref=f56e1334]:
+                              - generic [ref=f56e1335]: +320%
+                              - generic [ref=f56e1336]: Growth
+                        - generic [ref=f56e1340]:
+                          - generic [ref=f56e1341]: Non-profit organization that provides unique digital identifiers to researchers to help distinguish them from one another and ensure proper attribution of their work. The ORCID iD is a 16-digit alphanumeric code that can be linked to a researcher's professional activities and outputs, facilitating accurate and efficient management of research information. ORCID primarily benefits researchers, academic institutions, and funding organizations by enhancing the transparency and traceability of scholarly contributions.
+                          - generic [ref=f56e1345]: Track Topic
+                  - link "Ecoflow 673K Volume +1440% Growth Company specializing in the development, manufacturing, and distribution of energy storage batteries. EcoFlow Technology Ltd. offers a range of products including portable home batteries, outdoor batteries, and professional batteries, differentiating itself with innovative energy solutions and high-performance products. The company's target demographic includes homeowners, outdoor enthusiasts, and professionals in need of reliable and portable energy storage solutions. Track Topic" [ref=f56e1346] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ecoflow
+                    - link "Ecoflow 673K Volume +1440% Growth Company specializing in the development, manufacturing, and distribution of energy storage batteries. EcoFlow Technology Ltd. offers a range of products including portable home batteries, outdoor batteries, and professional batteries, differentiating itself with innovative energy solutions and high-performance products. The company's target demographic includes homeowners, outdoor enthusiasts, and professionals in need of reliable and portable energy storage solutions. Track Topic" [ref=f56e1347]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ecoflow
+                      - generic [ref=f56e1348]:
+                        - generic [ref=f56e1349]:
+                          - generic [ref=f56e1351]: Ecoflow
+                          - generic [ref=f56e1354]:
+                            - generic [ref=f56e1355]:
+                              - generic [ref=f56e1356]: 673K
+                              - generic [ref=f56e1357]: Volume
+                            - generic [ref=f56e1358]:
+                              - generic [ref=f56e1359]: +1440%
+                              - generic [ref=f56e1360]: Growth
+                        - generic [ref=f56e1364]:
+                          - generic [ref=f56e1365]: Company specializing in the development, manufacturing, and distribution of energy storage batteries. EcoFlow Technology Ltd. offers a range of products including portable home batteries, outdoor batteries, and professional batteries, differentiating itself with innovative energy solutions and high-performance products. The company's target demographic includes homeowners, outdoor enthusiasts, and professionals in need of reliable and portable energy storage solutions.
+                          - generic [ref=f56e1369]: Track Topic
+                  - link "Kinder's 673K Volume +671% Growth Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings. Track Topic" [ref=f56e1370] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kinders
+                    - link "Kinder's 673K Volume +671% Growth Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings. Track Topic" [ref=f56e1371]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kinders
+                      - generic [ref=f56e1372]:
+                        - generic [ref=f56e1373]:
+                          - generic [ref=f56e1375]: Kinder's
+                          - generic [ref=f56e1378]:
+                            - generic [ref=f56e1379]:
+                              - generic [ref=f56e1380]: 673K
+                              - generic [ref=f56e1381]: Volume
+                            - generic [ref=f56e1382]:
+                              - generic [ref=f56e1383]: +671%
+                              - generic [ref=f56e1384]: Growth
+                        - generic [ref=f56e1388]:
+                          - generic [ref=f56e1389]: Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings.
+                          - generic [ref=f56e1393]: Track Topic
+                  - link "Suitsupply 673K Volume +131% Growth Dutch men's suit and fashion brand founded in 2000 by Fokke de Jong in Amsterdam. The company is vertically integrated, controlling its supply chain from production to retail, and sources fabrics from renowned Italian mills such as Vitale Barberis Canonico and Reda. Suitsupply primarily targets fashion-conscious men seeking high-quality, stylish suits with a strong international presence. Track Topic" [ref=f56e1394] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/suitsupply
+                    - link "Suitsupply 673K Volume +131% Growth Dutch men's suit and fashion brand founded in 2000 by Fokke de Jong in Amsterdam. The company is vertically integrated, controlling its supply chain from production to retail, and sources fabrics from renowned Italian mills such as Vitale Barberis Canonico and Reda. Suitsupply primarily targets fashion-conscious men seeking high-quality, stylish suits with a strong international presence. Track Topic" [ref=f56e1395]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/suitsupply
+                      - generic [ref=f56e1396]:
+                        - generic [ref=f56e1397]:
+                          - generic [ref=f56e1399]: Suitsupply
+                          - generic [ref=f56e1402]:
+                            - generic [ref=f56e1403]:
+                              - generic [ref=f56e1404]: 673K
+                              - generic [ref=f56e1405]: Volume
+                            - generic [ref=f56e1406]:
+                              - generic [ref=f56e1407]: +131%
+                              - generic [ref=f56e1408]: Growth
+                        - generic [ref=f56e1412]:
+                          - generic [ref=f56e1413]: Dutch men's suit and fashion brand founded in 2000 by Fokke de Jong in Amsterdam. The company is vertically integrated, controlling its supply chain from production to retail, and sources fabrics from renowned Italian mills such as Vitale Barberis Canonico and Reda. Suitsupply primarily targets fashion-conscious men seeking high-quality, stylish suits with a strong international presence.
+                          - generic [ref=f56e1417]: Track Topic
+                  - link "asml 673K Volume +248% Growth ASML is a leading supplier for the semiconductor industry, providing essential hardware, software, and services to chip-makers worldwide. The company is renowned for its advanced lithography machines, which are critical for producing integrated circuits and microchips, setting it apart from competitors. ASML's technology primarily benefits semiconductor manufacturers and, by extension, the electronics industry as a whole. Track Topic" [ref=f56e1418] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/asml
+                    - link "asml 673K Volume +248% Growth ASML is a leading supplier for the semiconductor industry, providing essential hardware, software, and services to chip-makers worldwide. The company is renowned for its advanced lithography machines, which are critical for producing integrated circuits and microchips, setting it apart from competitors. ASML's technology primarily benefits semiconductor manufacturers and, by extension, the electronics industry as a whole. Track Topic" [ref=f56e1419]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/asml
+                      - generic [ref=f56e1420]:
+                        - generic [ref=f56e1421]:
+                          - generic [ref=f56e1423]: asml
+                          - generic [ref=f56e1426]:
+                            - generic [ref=f56e1427]:
+                              - generic [ref=f56e1428]: 673K
+                              - generic [ref=f56e1429]: Volume
+                            - generic [ref=f56e1430]:
+                              - generic [ref=f56e1431]: +248%
+                              - generic [ref=f56e1432]: Growth
+                        - generic [ref=f56e1436]:
+                          - generic [ref=f56e1437]: ASML is a leading supplier for the semiconductor industry, providing essential hardware, software, and services to chip-makers worldwide. The company is renowned for its advanced lithography machines, which are critical for producing integrated circuits and microchips, setting it apart from competitors. ASML's technology primarily benefits semiconductor manufacturers and, by extension, the electronics industry as a whole.
+                          - generic [ref=f56e1441]: Track Topic
+                  - link "excalidraw 673K Volume +2200% Growth Web-based, open-source whiteboard tool designed for creating sketches and diagrams. It supports freehand drawing, text annotations, real-time collaboration, and offers export options for saving drawings, making it versatile for various visual communication needs. Excalidraw is particularly useful for educators, designers, and teams requiring a collaborative and intuitive drawing platform. Track Topic" [ref=f56e1442] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/excalidraw
+                    - link "excalidraw 673K Volume +2200% Growth Web-based, open-source whiteboard tool designed for creating sketches and diagrams. It supports freehand drawing, text annotations, real-time collaboration, and offers export options for saving drawings, making it versatile for various visual communication needs. Excalidraw is particularly useful for educators, designers, and teams requiring a collaborative and intuitive drawing platform. Track Topic" [ref=f56e1443]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/excalidraw
+                      - generic [ref=f56e1444]:
+                        - generic [ref=f56e1445]:
+                          - generic [ref=f56e1447]: excalidraw
+                          - generic [ref=f56e1450]:
+                            - generic [ref=f56e1451]:
+                              - generic [ref=f56e1452]: 673K
+                              - generic [ref=f56e1453]: Volume
+                            - generic [ref=f56e1454]:
+                              - generic [ref=f56e1455]: +2200%
+                              - generic [ref=f56e1456]: Growth
+                        - generic [ref=f56e1460]:
+                          - generic [ref=f56e1461]: Web-based, open-source whiteboard tool designed for creating sketches and diagrams. It supports freehand drawing, text annotations, real-time collaboration, and offers export options for saving drawings, making it versatile for various visual communication needs. Excalidraw is particularly useful for educators, designers, and teams requiring a collaborative and intuitive drawing platform.
+                          - generic [ref=f56e1465]: Track Topic
+                  - link "Royal Canin 550K Volume +16% Growth Global company specializing in pet food, particularly for cats and dogs. Founded in 1968 by French veterinarian Jean Cathary, it is known for scientifically formulated diets tailored to the specific needs of different breeds, sizes, ages, and health conditions of pets. The target demographic includes pet owners seeking specialized nutrition for their pets' unique dietary requirements. Track Topic" [ref=f56e1466] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/royal-canin
+                    - link "Royal Canin 550K Volume +16% Growth Global company specializing in pet food, particularly for cats and dogs. Founded in 1968 by French veterinarian Jean Cathary, it is known for scientifically formulated diets tailored to the specific needs of different breeds, sizes, ages, and health conditions of pets. The target demographic includes pet owners seeking specialized nutrition for their pets' unique dietary requirements. Track Topic" [ref=f56e1467]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/royal-canin
+                      - generic [ref=f56e1468]:
+                        - generic [ref=f56e1469]:
+                          - generic [ref=f56e1471]: Royal Canin
+                          - generic [ref=f56e1474]:
+                            - generic [ref=f56e1475]:
+                              - generic [ref=f56e1476]: 550K
+                              - generic [ref=f56e1477]: Volume
+                            - generic [ref=f56e1478]:
+                              - generic [ref=f56e1479]: +16%
+                              - generic [ref=f56e1480]: Growth
+                        - generic [ref=f56e1484]:
+                          - generic [ref=f56e1485]: Global company specializing in pet food, particularly for cats and dogs. Founded in 1968 by French veterinarian Jean Cathary, it is known for scientifically formulated diets tailored to the specific needs of different breeds, sizes, ages, and health conditions of pets. The target demographic includes pet owners seeking specialized nutrition for their pets' unique dietary requirements.
+                          - generic [ref=f56e1489]: Track Topic
+                  - link "Bring 450K Volume +76% Growth Shopping list application that enables users to create, organize, and share shopping lists with friends and family. Bring offers features such as voice commands, integrated recipes, and organized loyalty cards, making it convenient for users to manage their shopping needs efficiently. The app is particularly useful for individuals and families looking to streamline their grocery shopping experience and collaborate on shared lists. Track Topic" [ref=f56e1490] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bring
+                    - link "Bring 450K Volume +76% Growth Shopping list application that enables users to create, organize, and share shopping lists with friends and family. Bring offers features such as voice commands, integrated recipes, and organized loyalty cards, making it convenient for users to manage their shopping needs efficiently. The app is particularly useful for individuals and families looking to streamline their grocery shopping experience and collaborate on shared lists. Track Topic" [ref=f56e1491]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bring
+                      - generic [ref=f56e1492]:
+                        - generic [ref=f56e1493]:
+                          - generic [ref=f56e1495]: Bring
+                          - generic [ref=f56e1498]:
+                            - generic [ref=f56e1499]:
+                              - generic [ref=f56e1500]: 450K
+                              - generic [ref=f56e1501]: Volume
+                            - generic [ref=f56e1502]:
+                              - generic [ref=f56e1503]: +76%
+                              - generic [ref=f56e1504]: Growth
+                        - generic [ref=f56e1508]:
+                          - generic [ref=f56e1509]: Shopping list application that enables users to create, organize, and share shopping lists with friends and family. Bring offers features such as voice commands, integrated recipes, and organized loyalty cards, making it convenient for users to manage their shopping needs efficiently. The app is particularly useful for individuals and families looking to streamline their grocery shopping experience and collaborate on shared lists.
+                          - generic [ref=f56e1513]: Track Topic
+                  - link "Loop earplugs 450K Volume +1900% Growth Loop earplugs are designed to protect ears from harmful noise levels while still allowing important sounds to be heard. They offer different models tailored for specific needs, such as Loop Quiet for maximum noise reduction, Loop Experience for maintaining sound quality in loud environments, and Loop Engage for reducing background noise in social situations. These earplugs are comfortable, reusable, and come in various sizes to ensure a perfect fit, making them suitable for individuals seeking effective and stylish hearing protection. Track Topic" [ref=f56e1514] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/loop-earplugs
+                    - link "Loop earplugs 450K Volume +1900% Growth Loop earplugs are designed to protect ears from harmful noise levels while still allowing important sounds to be heard. They offer different models tailored for specific needs, such as Loop Quiet for maximum noise reduction, Loop Experience for maintaining sound quality in loud environments, and Loop Engage for reducing background noise in social situations. These earplugs are comfortable, reusable, and come in various sizes to ensure a perfect fit, making them suitable for individuals seeking effective and stylish hearing protection. Track Topic" [ref=f56e1515]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/loop-earplugs
+                      - generic [ref=f56e1516]:
+                        - generic [ref=f56e1517]:
+                          - generic [ref=f56e1519]: Loop earplugs
+                          - generic [ref=f56e1522]:
+                            - generic [ref=f56e1523]:
+                              - generic [ref=f56e1524]: 450K
+                              - generic [ref=f56e1525]: Volume
+                            - generic [ref=f56e1526]:
+                              - generic [ref=f56e1527]: +1900%
+                              - generic [ref=f56e1528]: Growth
+                        - generic [ref=f56e1532]:
+                          - generic [ref=f56e1533]: Loop earplugs are designed to protect ears from harmful noise levels while still allowing important sounds to be heard. They offer different models tailored for specific needs, such as Loop Quiet for maximum noise reduction, Loop Experience for maintaining sound quality in loud environments, and Loop Engage for reducing background noise in social situations. These earplugs are comfortable, reusable, and come in various sizes to ensure a perfect fit, making them suitable for individuals seeking effective and stylish hearing protection.
+                          - generic [ref=f56e1537]: Track Topic
+                  - link "Spinny 450K Volume +203% Growth Spinny is a company that specializes in the buying and selling of used cars, founded in 2015 by Ramanshu Mahaur, Niraj Singh, Ganesh Pawar, and Mohit Gupta. The company differentiates itself by offering a seamless and transparent car buying experience, including services like used car loans through its finance partners with competitive interest rates based on creditworthiness. Spinny primarily targets individuals looking to purchase reliable used cars with a hassle-free and trustworthy process. Track Topic" [ref=f56e1538] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spinny
+                    - link "Spinny 450K Volume +203% Growth Spinny is a company that specializes in the buying and selling of used cars, founded in 2015 by Ramanshu Mahaur, Niraj Singh, Ganesh Pawar, and Mohit Gupta. The company differentiates itself by offering a seamless and transparent car buying experience, including services like used car loans through its finance partners with competitive interest rates based on creditworthiness. Spinny primarily targets individuals looking to purchase reliable used cars with a hassle-free and trustworthy process. Track Topic" [ref=f56e1539]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spinny
+                      - generic [ref=f56e1540]:
+                        - generic [ref=f56e1541]:
+                          - generic [ref=f56e1543]: Spinny
+                          - generic [ref=f56e1546]:
+                            - generic [ref=f56e1547]:
+                              - generic [ref=f56e1548]: 450K
+                              - generic [ref=f56e1549]: Volume
+                            - generic [ref=f56e1550]:
+                              - generic [ref=f56e1551]: +203%
+                              - generic [ref=f56e1552]: Growth
+                        - generic [ref=f56e1556]:
+                          - generic [ref=f56e1557]: Spinny is a company that specializes in the buying and selling of used cars, founded in 2015 by Ramanshu Mahaur, Niraj Singh, Ganesh Pawar, and Mohit Gupta. The company differentiates itself by offering a seamless and transparent car buying experience, including services like used car loans through its finance partners with competitive interest rates based on creditworthiness. Spinny primarily targets individuals looking to purchase reliable used cars with a hassle-free and trustworthy process.
+                          - generic [ref=f56e1561]: Track Topic
+                  - link "Vivobarefoot 450K Volume +115% Growth Footwear company that designs shoes to mimic the experience of being barefoot, promoting a natural walking and running style. Vivobarefoot differentiates itself by combining ancient indigenous wisdom with modern innovation, using natural, biosynthetic, and recycled materials to create minimalist designs that connect wearers to the earth. The target demographic includes individuals seeking a more natural and sustainable approach to footwear, often appealing to those interested in health, wellness, and eco-friendly products. Track Topic" [ref=f56e1562] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vivobarefoot
+                    - link "Vivobarefoot 450K Volume +115% Growth Footwear company that designs shoes to mimic the experience of being barefoot, promoting a natural walking and running style. Vivobarefoot differentiates itself by combining ancient indigenous wisdom with modern innovation, using natural, biosynthetic, and recycled materials to create minimalist designs that connect wearers to the earth. The target demographic includes individuals seeking a more natural and sustainable approach to footwear, often appealing to those interested in health, wellness, and eco-friendly products. Track Topic" [ref=f56e1563]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vivobarefoot
+                      - generic [ref=f56e1564]:
+                        - generic [ref=f56e1565]:
+                          - generic [ref=f56e1567]: Vivobarefoot
+                          - generic [ref=f56e1570]:
+                            - generic [ref=f56e1571]:
+                              - generic [ref=f56e1572]: 450K
+                              - generic [ref=f56e1573]: Volume
+                            - generic [ref=f56e1574]:
+                              - generic [ref=f56e1575]: +115%
+                              - generic [ref=f56e1576]: Growth
+                        - generic [ref=f56e1580]:
+                          - generic [ref=f56e1581]: Footwear company that designs shoes to mimic the experience of being barefoot, promoting a natural walking and running style. Vivobarefoot differentiates itself by combining ancient indigenous wisdom with modern innovation, using natural, biosynthetic, and recycled materials to create minimalist designs that connect wearers to the earth. The target demographic includes individuals seeking a more natural and sustainable approach to footwear, often appealing to those interested in health, wellness, and eco-friendly products.
+                          - generic [ref=f56e1585]: Track Topic
+                  - link "midea 450K Volume +217% Growth Chinese multinational corporation specializing in the production of electrical appliances, including air conditioners, refrigerators, washing machines, and small kitchen appliances. Founded in 1968, it is one of the largest manufacturers of consumer appliances globally, with operations in over 200 countries and a strong focus on innovation and energy-efficient technologies. Midea Group primarily targets consumers seeking reliable and energy-efficient home appliances. Track Topic" [ref=f56e1586] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/midea
+                    - link "midea 450K Volume +217% Growth Chinese multinational corporation specializing in the production of electrical appliances, including air conditioners, refrigerators, washing machines, and small kitchen appliances. Founded in 1968, it is one of the largest manufacturers of consumer appliances globally, with operations in over 200 countries and a strong focus on innovation and energy-efficient technologies. Midea Group primarily targets consumers seeking reliable and energy-efficient home appliances. Track Topic" [ref=f56e1587]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/midea
+                      - generic [ref=f56e1588]:
+                        - generic [ref=f56e1589]:
+                          - generic [ref=f56e1591]: midea
+                          - generic [ref=f56e1594]:
+                            - generic [ref=f56e1595]:
+                              - generic [ref=f56e1596]: 450K
+                              - generic [ref=f56e1597]: Volume
+                            - generic [ref=f56e1598]:
+                              - generic [ref=f56e1599]: +217%
+                              - generic [ref=f56e1600]: Growth
+                        - generic [ref=f56e1604]:
+                          - generic [ref=f56e1605]: Chinese multinational corporation specializing in the production of electrical appliances, including air conditioners, refrigerators, washing machines, and small kitchen appliances. Founded in 1968, it is one of the largest manufacturers of consumer appliances globally, with operations in over 200 countries and a strong focus on innovation and energy-efficient technologies. Midea Group primarily targets consumers seeking reliable and energy-efficient home appliances.
+                          - generic [ref=f56e1609]: Track Topic
+                  - link "Grounding 368K Volume +236% Growth Grounding can refer to several concepts depending on the context, such as electrical grounding, psychological grounding techniques, or grounding in linguistics and philosophy. Electrical grounding is a safety measure used in electrical systems to prevent electric shock by connecting circuits to the ground. Psychological grounding techniques help individuals stay present and manage anxiety, while linguistic and philosophical grounding deals with establishing relevance and context in language or the relationship between fundamental aspects of reality. Track Topic" [ref=f56e1610] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grounding
+                    - link "Grounding 368K Volume +236% Growth Grounding can refer to several concepts depending on the context, such as electrical grounding, psychological grounding techniques, or grounding in linguistics and philosophy. Electrical grounding is a safety measure used in electrical systems to prevent electric shock by connecting circuits to the ground. Psychological grounding techniques help individuals stay present and manage anxiety, while linguistic and philosophical grounding deals with establishing relevance and context in language or the relationship between fundamental aspects of reality. Track Topic" [ref=f56e1611]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grounding
+                      - generic [ref=f56e1612]:
+                        - generic [ref=f56e1613]:
+                          - generic [ref=f56e1615]: Grounding
+                          - generic [ref=f56e1618]:
+                            - generic [ref=f56e1619]:
+                              - generic [ref=f56e1620]: 368K
+                              - generic [ref=f56e1621]: Volume
+                            - generic [ref=f56e1622]:
+                              - generic [ref=f56e1623]: +236%
+                              - generic [ref=f56e1624]: Growth
+                        - generic [ref=f56e1628]:
+                          - generic [ref=f56e1629]: Grounding can refer to several concepts depending on the context, such as electrical grounding, psychological grounding techniques, or grounding in linguistics and philosophy. Electrical grounding is a safety measure used in electrical systems to prevent electric shock by connecting circuits to the ground. Psychological grounding techniques help individuals stay present and manage anxiety, while linguistic and philosophical grounding deals with establishing relevance and context in language or the relationship between fundamental aspects of reality.
+                          - generic [ref=f56e1633]: Track Topic
+                  - link "Neoenergia 368K Volume +527% Growth A leading energy company in Brazil, committed to sustainable development and the energy transition. The company focuses on clean and renewable energy sources, including wind, solar, and hydroelectric power, which make up approximately 90% of its total energy matrix. Neoenergia primarily serves environmentally conscious consumers and businesses seeking sustainable energy solutions. Track Topic" [ref=f56e1634] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/neoenergia
+                    - link "Neoenergia 368K Volume +527% Growth A leading energy company in Brazil, committed to sustainable development and the energy transition. The company focuses on clean and renewable energy sources, including wind, solar, and hydroelectric power, which make up approximately 90% of its total energy matrix. Neoenergia primarily serves environmentally conscious consumers and businesses seeking sustainable energy solutions. Track Topic" [ref=f56e1635]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/neoenergia
+                      - generic [ref=f56e1636]:
+                        - generic [ref=f56e1637]:
+                          - generic [ref=f56e1639]: Neoenergia
+                          - generic [ref=f56e1642]:
+                            - generic [ref=f56e1643]:
+                              - generic [ref=f56e1644]: 368K
+                              - generic [ref=f56e1645]: Volume
+                            - generic [ref=f56e1646]:
+                              - generic [ref=f56e1647]: +527%
+                              - generic [ref=f56e1648]: Growth
+                        - generic [ref=f56e1652]:
+                          - generic [ref=f56e1653]: A leading energy company in Brazil, committed to sustainable development and the energy transition. The company focuses on clean and renewable energy sources, including wind, solar, and hydroelectric power, which make up approximately 90% of its total energy matrix. Neoenergia primarily serves environmentally conscious consumers and businesses seeking sustainable energy solutions.
+                          - generic [ref=f56e1657]: Track Topic
+                  - link "Reolink 368K Volume +315% Growth A company that specializes in security camera systems and related products. They offer a range of products including indoor and outdoor cameras, battery-powered cameras, and smart home security solutions, known for high-quality video surveillance equipment with features like night vision, motion detection, and remote access via mobile apps. Reolink primarily targets homeowners and small businesses seeking reliable and user-friendly security solutions. Track Topic" [ref=f56e1658] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reolink
+                    - link "Reolink 368K Volume +315% Growth A company that specializes in security camera systems and related products. They offer a range of products including indoor and outdoor cameras, battery-powered cameras, and smart home security solutions, known for high-quality video surveillance equipment with features like night vision, motion detection, and remote access via mobile apps. Reolink primarily targets homeowners and small businesses seeking reliable and user-friendly security solutions. Track Topic" [ref=f56e1659]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reolink
+                      - generic [ref=f56e1660]:
+                        - generic [ref=f56e1661]:
+                          - generic [ref=f56e1663]: Reolink
+                          - generic [ref=f56e1666]:
+                            - generic [ref=f56e1667]:
+                              - generic [ref=f56e1668]: 368K
+                              - generic [ref=f56e1669]: Volume
+                            - generic [ref=f56e1670]:
+                              - generic [ref=f56e1671]: +315%
+                              - generic [ref=f56e1672]: Growth
+                        - generic [ref=f56e1676]:
+                          - generic [ref=f56e1677]: A company that specializes in security camera systems and related products. They offer a range of products including indoor and outdoor cameras, battery-powered cameras, and smart home security solutions, known for high-quality video surveillance equipment with features like night vision, motion detection, and remote access via mobile apps. Reolink primarily targets homeowners and small businesses seeking reliable and user-friendly security solutions.
+                          - generic [ref=f56e1681]: Track Topic
+                  - link "Tenga 368K Volume +117% Growth A well-known brand specializing in the design and manufacture of adult toys, particularly male masturbators. Based in Japan, the company has gained international recognition for its innovative and discreet products, including the Tenga Egg, Tenga Cup, and Tenga Flip Hole. These products are designed to provide a pleasurable experience while maintaining a high level of hygiene and ease of use, primarily targeting adult males seeking high-quality personal pleasure devices. Track Topic" [ref=f56e1682] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tenga
+                    - link "Tenga 368K Volume +117% Growth A well-known brand specializing in the design and manufacture of adult toys, particularly male masturbators. Based in Japan, the company has gained international recognition for its innovative and discreet products, including the Tenga Egg, Tenga Cup, and Tenga Flip Hole. These products are designed to provide a pleasurable experience while maintaining a high level of hygiene and ease of use, primarily targeting adult males seeking high-quality personal pleasure devices. Track Topic" [ref=f56e1683]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tenga
+                      - generic [ref=f56e1684]:
+                        - generic [ref=f56e1685]:
+                          - generic [ref=f56e1687]: Tenga
+                          - generic [ref=f56e1690]:
+                            - generic [ref=f56e1691]:
+                              - generic [ref=f56e1692]: 368K
+                              - generic [ref=f56e1693]: Volume
+                            - generic [ref=f56e1694]:
+                              - generic [ref=f56e1695]: +117%
+                              - generic [ref=f56e1696]: Growth
+                        - generic [ref=f56e1700]:
+                          - generic [ref=f56e1701]: A well-known brand specializing in the design and manufacture of adult toys, particularly male masturbators. Based in Japan, the company has gained international recognition for its innovative and discreet products, including the Tenga Egg, Tenga Cup, and Tenga Flip Hole. These products are designed to provide a pleasurable experience while maintaining a high level of hygiene and ease of use, primarily targeting adult males seeking high-quality personal pleasure devices.
+                          - generic [ref=f56e1705]: Track Topic
+                  - link "infinityfree 368K Volume +488% Growth Web hosting service that offers free hosting solutions with support for PHP and MySQL, suitable for hosting WordPress sites. It provides users with a free subdomain or the option to bring their own domain, featuring large storage and bandwidth but limited CPU resources. InfinityFree primarily targets individuals and small businesses looking for an affordable web hosting solution. Track Topic" [ref=f56e1706] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/infinityfree
+                    - link "infinityfree 368K Volume +488% Growth Web hosting service that offers free hosting solutions with support for PHP and MySQL, suitable for hosting WordPress sites. It provides users with a free subdomain or the option to bring their own domain, featuring large storage and bandwidth but limited CPU resources. InfinityFree primarily targets individuals and small businesses looking for an affordable web hosting solution. Track Topic" [ref=f56e1707]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/infinityfree
+                      - generic [ref=f56e1708]:
+                        - generic [ref=f56e1709]:
+                          - generic [ref=f56e1711]: infinityfree
+                          - generic [ref=f56e1714]:
+                            - generic [ref=f56e1715]:
+                              - generic [ref=f56e1716]: 368K
+                              - generic [ref=f56e1717]: Volume
+                            - generic [ref=f56e1718]:
+                              - generic [ref=f56e1719]: +488%
+                              - generic [ref=f56e1720]: Growth
+                        - generic [ref=f56e1724]:
+                          - generic [ref=f56e1725]: Web hosting service that offers free hosting solutions with support for PHP and MySQL, suitable for hosting WordPress sites. It provides users with a free subdomain or the option to bring their own domain, featuring large storage and bandwidth but limited CPU resources. InfinityFree primarily targets individuals and small businesses looking for an affordable web hosting solution.
+                          - generic [ref=f56e1729]: Track Topic
+                  - link "Anduril 301K Volume +1625% Growth Anduril Industries is an American defense technology company specializing in autonomous systems and artificial intelligence to enhance military capabilities. Founded in 2017 by Palmer Luckey and others, the company develops products such as unmanned aerial vehicles, underwater vehicles, and advanced surveillance systems, all integrated through its Lattice AI platform. Anduril primarily serves the U.S. Department of Defense and allied nations, providing innovative solutions for modern warfare and national security. Track Topic" [ref=f56e1730] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/anduril
+                    - link "Anduril 301K Volume +1625% Growth Anduril Industries is an American defense technology company specializing in autonomous systems and artificial intelligence to enhance military capabilities. Founded in 2017 by Palmer Luckey and others, the company develops products such as unmanned aerial vehicles, underwater vehicles, and advanced surveillance systems, all integrated through its Lattice AI platform. Anduril primarily serves the U.S. Department of Defense and allied nations, providing innovative solutions for modern warfare and national security. Track Topic" [ref=f56e1731]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/anduril
+                      - generic [ref=f56e1732]:
+                        - generic [ref=f56e1733]:
+                          - generic [ref=f56e1735]: Anduril
+                          - generic [ref=f56e1738]:
+                            - generic [ref=f56e1739]:
+                              - generic [ref=f56e1740]: 301K
+                              - generic [ref=f56e1741]: Volume
+                            - generic [ref=f56e1742]:
+                              - generic [ref=f56e1743]: +1625%
+                              - generic [ref=f56e1744]: Growth
+                        - generic [ref=f56e1748]:
+                          - generic [ref=f56e1749]: Anduril Industries is an American defense technology company specializing in autonomous systems and artificial intelligence to enhance military capabilities. Founded in 2017 by Palmer Luckey and others, the company develops products such as unmanned aerial vehicles, underwater vehicles, and advanced surveillance systems, all integrated through its Lattice AI platform. Anduril primarily serves the U.S. Department of Defense and allied nations, providing innovative solutions for modern warfare and national security.
+                          - generic [ref=f56e1753]: Track Topic
+                  - link "Bluetti 301K Volume +871% Growth A company specializing in advanced solar power solutions, established in 2013. Bluetti focuses on creating all-in-one solar power systems that are accessible for both home use and off-grid applications, differentiating itself with innovative and user-friendly designs. The primary target demographic includes homeowners seeking sustainable energy solutions and individuals requiring reliable power sources for off-grid living. Track Topic" [ref=f56e1754] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bluetti
+                    - link "Bluetti 301K Volume +871% Growth A company specializing in advanced solar power solutions, established in 2013. Bluetti focuses on creating all-in-one solar power systems that are accessible for both home use and off-grid applications, differentiating itself with innovative and user-friendly designs. The primary target demographic includes homeowners seeking sustainable energy solutions and individuals requiring reliable power sources for off-grid living. Track Topic" [ref=f56e1755]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bluetti
+                      - generic [ref=f56e1756]:
+                        - generic [ref=f56e1757]:
+                          - generic [ref=f56e1759]: Bluetti
+                          - generic [ref=f56e1762]:
+                            - generic [ref=f56e1763]:
+                              - generic [ref=f56e1764]: 301K
+                              - generic [ref=f56e1765]: Volume
+                            - generic [ref=f56e1766]:
+                              - generic [ref=f56e1767]: +871%
+                              - generic [ref=f56e1768]: Growth
+                        - generic [ref=f56e1772]:
+                          - generic [ref=f56e1773]: A company specializing in advanced solar power solutions, established in 2013. Bluetti focuses on creating all-in-one solar power systems that are accessible for both home use and off-grid applications, differentiating itself with innovative and user-friendly designs. The primary target demographic includes homeowners seeking sustainable energy solutions and individuals requiring reliable power sources for off-grid living.
+                          - generic [ref=f56e1777]: Track Topic
+                  - link "Mansory 301K Volume +150% Growth Luxury car modification firm based in Brand, Germany, founded in 1989 by Iranian tuner Kourosh Mansory. The company specializes in modifying luxury cars, supercars, luxury SUVs, and custom bikes, offering bespoke designs and high-performance enhancements that set them apart from competitors. Mansory primarily caters to affluent car enthusiasts and collectors seeking unique, high-end automotive customizations. Track Topic" [ref=f56e1778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mansory
+                    - link "Mansory 301K Volume +150% Growth Luxury car modification firm based in Brand, Germany, founded in 1989 by Iranian tuner Kourosh Mansory. The company specializes in modifying luxury cars, supercars, luxury SUVs, and custom bikes, offering bespoke designs and high-performance enhancements that set them apart from competitors. Mansory primarily caters to affluent car enthusiasts and collectors seeking unique, high-end automotive customizations. Track Topic" [ref=f56e1779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mansory
+                      - generic [ref=f56e1780]:
+                        - generic [ref=f56e1781]:
+                          - generic [ref=f56e1783]: Mansory
+                          - generic [ref=f56e1786]:
+                            - generic [ref=f56e1787]:
+                              - generic [ref=f56e1788]: 301K
+                              - generic [ref=f56e1789]: Volume
+                            - generic [ref=f56e1790]:
+                              - generic [ref=f56e1791]: +150%
+                              - generic [ref=f56e1792]: Growth
+                        - generic [ref=f56e1796]:
+                          - generic [ref=f56e1797]: Luxury car modification firm based in Brand, Germany, founded in 1989 by Iranian tuner Kourosh Mansory. The company specializes in modifying luxury cars, supercars, luxury SUVs, and custom bikes, offering bespoke designs and high-performance enhancements that set them apart from competitors. Mansory primarily caters to affluent car enthusiasts and collectors seeking unique, high-end automotive customizations.
+                          - generic [ref=f56e1801]: Track Topic
+                  - link "Milwaukee Tool 301K Volume +155% Growth Milwaukee Electric Tool Corporation, founded in 1924, is a leading manufacturer of high-quality, heavy-duty power tools, hand tools, instruments, and accessories. The company is distinguished by its commitment to innovation and providing solutions that address the specific needs and challenges of professional users. Milwaukee Tool primarily serves professionals in various trades, including construction, electrical, plumbing, and maintenance. Track Topic" [ref=f56e1802] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/milwaukee-tool
+                    - link "Milwaukee Tool 301K Volume +155% Growth Milwaukee Electric Tool Corporation, founded in 1924, is a leading manufacturer of high-quality, heavy-duty power tools, hand tools, instruments, and accessories. The company is distinguished by its commitment to innovation and providing solutions that address the specific needs and challenges of professional users. Milwaukee Tool primarily serves professionals in various trades, including construction, electrical, plumbing, and maintenance. Track Topic" [ref=f56e1803]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/milwaukee-tool
+                      - generic [ref=f56e1804]:
+                        - generic [ref=f56e1805]:
+                          - generic [ref=f56e1807]: Milwaukee Tool
+                          - generic [ref=f56e1810]:
+                            - generic [ref=f56e1811]:
+                              - generic [ref=f56e1812]: 301K
+                              - generic [ref=f56e1813]: Volume
+                            - generic [ref=f56e1814]:
+                              - generic [ref=f56e1815]: +155%
+                              - generic [ref=f56e1816]: Growth
+                        - generic [ref=f56e1820]:
+                          - generic [ref=f56e1821]: Milwaukee Electric Tool Corporation, founded in 1924, is a leading manufacturer of high-quality, heavy-duty power tools, hand tools, instruments, and accessories. The company is distinguished by its commitment to innovation and providing solutions that address the specific needs and challenges of professional users. Milwaukee Tool primarily serves professionals in various trades, including construction, electrical, plumbing, and maintenance.
+                          - generic [ref=f56e1825]: Track Topic
+                  - link "Xtool 301K Volume +2600% Growth Brand offering a range of laser engravers and cutters, including models like the xTool F1, xTool S1, and xTool F1 Ultra. These products are known for their precision, versatility, and varying price points, catering to different user needs and budgets. The target demographic includes hobbyists, small business owners, and professionals in need of reliable laser cutting and engraving solutions. Track Topic" [ref=f56e1826] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/xtool
+                    - link "Xtool 301K Volume +2600% Growth Brand offering a range of laser engravers and cutters, including models like the xTool F1, xTool S1, and xTool F1 Ultra. These products are known for their precision, versatility, and varying price points, catering to different user needs and budgets. The target demographic includes hobbyists, small business owners, and professionals in need of reliable laser cutting and engraving solutions. Track Topic" [ref=f56e1827]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/xtool
+                      - generic [ref=f56e1828]:
+                        - generic [ref=f56e1829]:
+                          - generic [ref=f56e1831]: Xtool
+                          - generic [ref=f56e1834]:
+                            - generic [ref=f56e1835]:
+                              - generic [ref=f56e1836]: 301K
+                              - generic [ref=f56e1837]: Volume
+                            - generic [ref=f56e1838]:
+                              - generic [ref=f56e1839]: +2600%
+                              - generic [ref=f56e1840]: Growth
+                        - generic [ref=f56e1844]:
+                          - generic [ref=f56e1845]: Brand offering a range of laser engravers and cutters, including models like the xTool F1, xTool S1, and xTool F1 Ultra. These products are known for their precision, versatility, and varying price points, catering to different user needs and budgets. The target demographic includes hobbyists, small business owners, and professionals in need of reliable laser cutting and engraving solutions.
+                          - generic [ref=f56e1849]: Track Topic
+                  - link "Bandai 246K Volume +170% Growth Japanese toy manufacturer and producer of plastic model kits and video games. Known for a wide range of products including action figures, model kits, and virtual pets, Bandai differentiates itself with popular lines such as Gundam models, Power Rangers toys, and Tamagotchi. The company primarily targets children, collectors, and hobbyists interested in high-quality, innovative toys and models. Track Topic" [ref=f56e1850] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bandai
+                    - link "Bandai 246K Volume +170% Growth Japanese toy manufacturer and producer of plastic model kits and video games. Known for a wide range of products including action figures, model kits, and virtual pets, Bandai differentiates itself with popular lines such as Gundam models, Power Rangers toys, and Tamagotchi. The company primarily targets children, collectors, and hobbyists interested in high-quality, innovative toys and models. Track Topic" [ref=f56e1851]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bandai
+                      - generic [ref=f56e1852]:
+                        - generic [ref=f56e1853]:
+                          - generic [ref=f56e1855]: Bandai
+                          - generic [ref=f56e1858]:
+                            - generic [ref=f56e1859]:
+                              - generic [ref=f56e1860]: 246K
+                              - generic [ref=f56e1861]: Volume
+                            - generic [ref=f56e1862]:
+                              - generic [ref=f56e1863]: +170%
+                              - generic [ref=f56e1864]: Growth
+                        - generic [ref=f56e1868]:
+                          - generic [ref=f56e1869]: Japanese toy manufacturer and producer of plastic model kits and video games. Known for a wide range of products including action figures, model kits, and virtual pets, Bandai differentiates itself with popular lines such as Gundam models, Power Rangers toys, and Tamagotchi. The company primarily targets children, collectors, and hobbyists interested in high-quality, innovative toys and models.
+                          - generic [ref=f56e1873]: Track Topic
+                - generic [ref=f56e1875]:
+                  - generic [ref=f56e1876] [cursor=pointer]: "1"
+                  - link "2" [ref=f56e1877] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/industry-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f56e1878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/industry-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f56e1879] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/industry-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f56e1880]
+              - contentinfo [ref=f56e1152]:
+                - paragraph [ref=f56e1153]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f55e39]:
+          - list "유용한 링크" [ref=f55e41]:
+            - listitem [ref=f55e42]:
+              - link "쿠키 설정" [ref=f55e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f55e44]:
+              - link "법률 정보" [ref=f55e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f55e46]:
+              - link "문의하기" [ref=f55e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f55e48] [cursor=pointer]
+        - contentinfo [ref=f55e53]:
+          - generic [ref=f55e54]:
+            - generic [ref=f55e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f55e56]
+              - paragraph [ref=f55e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f55e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f55e59]:
+              - generic [ref=f55e60]:
+                - paragraph [ref=f55e61]: Semrush
+                - list [ref=f55e62]:
+                  - listitem [ref=f55e63]:
+                    - link "Semrush One" [ref=f55e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f55e65]:
+                    - link "기능" [ref=f55e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f55e67]:
+                    - link "가격" [ref=f55e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f55e69]:
+                    - link "Semrush 비교" [ref=f55e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f55e71]:
+                    - link "성공사례" [ref=f55e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f55e73]:
+                    - link "통계 자료 및 수치" [ref=f55e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f55e75]:
+                    - link "제휴 프로그램" [ref=f55e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f55e77]:
+                - paragraph [ref=f55e78]: 추가 도구
+                - list [ref=f55e79]:
+                  - listitem [ref=f55e80]:
+                    - link "엔터프라이즈 SEO" [ref=f55e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e82]:
+                    - link "엔터프라이즈 AIO" [ref=f55e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f55e84]:
+                    - link "엔터프라이즈 SI" [ref=f55e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f55e86]:
+                    - link "Insights24" [ref=f55e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e88]:
+                    - link "Mfour" [ref=f55e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e90]:
+                    - link "App Center" [ref=f55e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e92]:
+                    - link "상위 웹사이트" [ref=f55e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e94]:
+                    - link "무료 도구" [ref=f55e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e96]:
+                    - link "Sensor" [ref=f55e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f55e98]:
+                - paragraph [ref=f55e99]: 회사
+                - list [ref=f55e100]:
+                  - listitem [ref=f55e101]:
+                    - link "회사 정보" [ref=f55e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f55e103]:
+                    - link "뉴스" [ref=f55e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f55e105]:
+                    - link "지원 가능 직무" [ref=f55e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f55e107]:
+                    - link "파트너" [ref=f55e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f55e109]:
+                    - link "Semrush Select" [ref=f55e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f55e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f55e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f55e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f55e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f55e115]:
+                    - link "문의하기" [ref=f55e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f55e117]:
+                - generic [ref=f55e118]:
+                  - paragraph [ref=f55e119]: 지원
+                  - list [ref=f55e120]:
+                    - listitem [ref=f55e121]:
+                      - link "지식 베이스" [ref=f55e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f55e123]:
+                      - link "아카데미" [ref=f55e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f55e125]:
+                      - link "Semrush API" [ref=f55e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f55e127]:
+                  - paragraph [ref=f55e128]: 업계 뉴스
+                  - list [ref=f55e129]:
+                    - listitem [ref=f55e130]:
+                      - link "Semrush 블로그" [ref=f55e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f55e132]:
+                      - link "웨비나" [ref=f55e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f55e134]:
+                      - link "앰배서더 프로그램" [ref=f55e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f55e136]:
+              - list [ref=f55e137]:
+                - listitem [ref=f55e138]:
+                  - link "Semrush linkedin" [ref=f55e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f55e140]:
+                  - link "Semrush instagram" [ref=f55e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f55e142]:
+                  - link "Semrush tiktok" [ref=f55e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f55e144]:
+                  - link "Semrush youtube" [ref=f55e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f55e146]:
+                  - link "Semrush facebook" [ref=f55e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f55e148]:
+                  - link "Semrush twitter" [ref=f55e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f55e150]:
+                - link "Adobe" [ref=f55e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f55e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f55e154]:
+              - listitem [ref=f55e155]:
+                - link "개인정보처리방침" [ref=f55e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f55e157]:
+                - link "서비스 약관" [ref=f55e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f55e159]:
+                - link "쿠키 설정" [ref=f55e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f55e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f55e164]:
+    
+  - button "Open Intercom Messenger" [ref=f55e165] [cursor=pointer]:
+    - img [ref=f55e167]
+    - generic:
+      - img

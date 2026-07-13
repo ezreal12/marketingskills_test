@@ -1,0 +1,971 @@
+- generic [active] [ref=f492e1]:
+  - banner [ref=f492e2]:
+    - 'link "TrustRadius: an HG Insights company" [ref=f492e4] [cursor=pointer]':
+      - /url: /
+      - 'img "TrustRadius: an HG Insights company" [ref=f492e6]'
+    - search [ref=f492e9]:
+      - generic [ref=f492e10]: Search
+      - combobox "Search" [ref=f492e11]
+      - button "Search" [ref=f492e12] [cursor=pointer]:
+        - img [ref=f492e13]
+    - navigation "Main" [ref=f492e17]:
+      - list [ref=f492e19]:
+        - listitem [ref=f492e20]:
+          - button "Categories" [ref=f492e21]:
+            - text: Categories
+            - img [ref=f492e22]
+        - listitem [ref=f492e24]:
+          - button "Vendor solutions" [ref=f492e25]:
+            - text: Vendor solutions
+            - img [ref=f492e26]
+        - listitem [ref=f492e28]:
+          - link "Write a review" [ref=f492e29] [cursor=pointer]:
+            - /url: /reviews/new?product=fireflies-ai
+            - img [ref=f492e30]
+            - generic [ref=f492e32]: Write a review
+        - listitem [ref=f492e33]:
+          - link "Research Boards" [ref=f492e34] [cursor=pointer]:
+            - /url: /researchboards
+            - img [ref=f492e35]
+            - generic [ref=f492e37]: Research Boards
+        - listitem [ref=f492e38]:
+          - list [ref=f492e39]:
+            - listitem [ref=f492e40]:
+              - link "Log in" [ref=f492e41] [cursor=pointer]:
+                - /url: /api/auth/login?nexturl=%2Fproducts%2Ffireflies-ai%2Freviews
+            - listitem [ref=f492e42]:
+              - link "Sign up" [ref=f492e43] [cursor=pointer]:
+                - /url: /api/auth/signup?nexturl=%2Fproducts%2Ffireflies-ai%2Freviews
+  - main [ref=f492e44]:
+    - generic [ref=f492e45]:
+      - navigation "Breadcrumb" [ref=f492e47]:
+        - list [ref=f492e48]:
+          - listitem [ref=f492e49]:
+            - link "Home" [ref=f492e50] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f492e51]:
+            - img [ref=f492e52]
+            - link "AI Meeting Assistants" [ref=f492e54] [cursor=pointer]:
+              - /url: /categories/ai-meeting-assistants
+          - listitem [ref=f492e55]:
+            - img [ref=f492e56]
+            - generic [ref=f492e58]: Fireflies.ai
+      - generic [ref=f492e60]:
+        - generic [ref=f492e61]:
+          - generic [ref=f492e63]:
+            - img "Fireflies.ai logo" [ref=f492e65]
+            - generic [ref=f492e66]:
+              - heading "Fireflies.ai" [level=1] [ref=f492e67]
+              - generic [ref=f492e68]:
+                - img "4.7 out of 5 stars" [ref=f492e69]
+                - generic [ref=f492e75]:
+                  - img [ref=f492e76]
+                  - generic [ref=f492e78]: Score
+                  - generic [ref=f492e79]: 9.4 out of 10
+              - paragraph [ref=f492e80]: 32 Reviews and Ratings
+          - link "Get a Demo" [ref=f492e82] [cursor=pointer]:
+            - /url: https://fireflies.ai/?utm_campaign=TrustRadius%20Review&utm_source=trustradius.com&utm_medium=click
+            - generic [ref=f492e83]: Get a Demo
+            - img [ref=f492e85]
+        - generic [ref=f492e89]:
+          - navigation "Product pages" [ref=f492e90]:
+            - link "Overview" [ref=f492e91] [cursor=pointer]:
+              - /url: /products/fireflies-ai/reviews
+            - link "Reviews" [ref=f492e92] [cursor=pointer]:
+              - /url: /products/fireflies-ai/reviews/all
+            - link "Pricing" [ref=f492e93] [cursor=pointer]:
+              - /url: /products/fireflies-ai/pricing
+            - link "Features" [ref=f492e94] [cursor=pointer]:
+              - /url: /products/fireflies-ai/features
+            - link "Details" [ref=f492e95] [cursor=pointer]:
+              - /url: /products/fireflies-ai/details
+            - link "Alternatives" [ref=f492e96] [cursor=pointer]:
+              - /url: /products/fireflies-ai/competitors
+          - button "On this page" [ref=f492e100] [cursor=pointer]:
+            - img [ref=f492e102]
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+            - generic: Fireflies.ai
+          - generic:
+            - img
+          - generic:
+            - button:
+              - generic: Overview
+              - generic:
+                - img
+          - generic:
+            - generic:
+              - generic:
+                - button:
+                  - generic:
+                    - img
+            - generic:
+              - link:
+                - /url: https://fireflies.ai/?utm_campaign=TrustRadius%20Review&utm_source=trustradius.com&utm_medium=click
+                - generic: Get a Demo
+                - generic:
+                  - img
+      - generic [ref=f492e103]:
+        - generic [ref=f492e107]:
+          - generic [ref=f492e109]:
+            - generic [ref=f492e110]:
+              - heading "What is Fireflies.ai?" [level=2] [ref=f492e111]
+              - generic [ref=f492e112]: Fireflies, from Fireflies.AI headquartered in Pleasanton, California, aims to make it easy to record, transcribe, and organize all teams' meetings in one place. Whether it’s important sales calls, recruiting interviews, or team meetings, Fireflies can provide capture of voice conversations.
+              - paragraph [ref=f492e113]:
+                - link "Read more details" [ref=f492e114] [cursor=pointer]:
+                  - /url: /products/fireflies-ai/details
+                - text: .
+            - generic [ref=f492e115]:
+              - heading "Categories & Use Cases" [level=3] [ref=f492e116]
+              - list "Categories and use cases" [ref=f492e117]:
+                - listitem [ref=f492e118]:
+                  - link "AI Meeting Assistants" [ref=f492e119] [cursor=pointer]:
+                    - /url: /categories/ai-meeting-assistants
+                - listitem [ref=f492e120]:
+                  - link "Conversation Intelligence" [ref=f492e121] [cursor=pointer]:
+                    - /url: /categories/conversation-intelligence
+                - listitem [ref=f492e122]:
+                  - link "Note-taking" [ref=f492e123] [cursor=pointer]:
+                    - /url: /categories/note-taking
+                - listitem [ref=f492e124]:
+                  - link "Transcription" [ref=f492e125] [cursor=pointer]:
+                    - /url: /categories/transcription
+                - listitem [ref=f492e126]:
+                  - link "Voice Recognition" [ref=f492e127] [cursor=pointer]:
+                    - /url: /categories/voice-recognition
+            - generic [ref=f492e128]:
+              - heading "Media" [level=3] [ref=f492e129]
+              - region "Fireflies.ai screenshots" [ref=f492e130]:
+                - generic [ref=f492e132]:
+                  - generic [ref=f492e135]:
+                    - button "View Fireflies.ai in fullscreen" [ref=f492e136]:
+                      - img "Fireflies.ai" [ref=f492e137]
+                    - img "Fireflies.ai" [ref=f492e139]
+                    - img "Fireflies.ai" [ref=f492e141]
+                  - button "Previous image" [ref=f492e142] [cursor=pointer]:
+                    - img [ref=f492e143]
+                  - button "Next image" [ref=f492e145] [cursor=pointer]:
+                    - img [ref=f492e146]
+                  - list "Images" [ref=f492e148]:
+                    - listitem [ref=f492e149]:
+                      - 'button "Image 1 of 3: Fireflies.ai" [pressed] [ref=f492e150] [cursor=pointer]':
+                        - img [ref=f492e151]
+                    - listitem [ref=f492e152]:
+                      - 'button "Image 2 of 3: Fireflies.ai" [ref=f492e153] [cursor=pointer]':
+                        - img [ref=f492e154]
+                    - listitem [ref=f492e155]:
+                      - 'button "Image 3 of 3: Fireflies.ai" [ref=f492e156] [cursor=pointer]':
+                        - img [ref=f492e157]
+                  - paragraph [ref=f492e158]: 1 / 3
+          - complementary [ref=f492e159]:
+            - complementary [ref=f492e161]:
+              - region "Product highlights" [ref=f492e162]:
+                - generic [ref=f492e164]:
+                  - generic [ref=f492e165]:
+                    - generic [ref=f492e166]: Starting at
+                    - link "View pricing page" [ref=f492e167] [cursor=pointer]:
+                      - /url: https://fireflies.ai/pricing
+                      - img [ref=f492e168]
+                  - generic [ref=f492e172]:
+                    - generic [ref=f492e173]: $10
+                    - generic [ref=f492e174]: per user per month
+                  - link "More pricing information" [ref=f492e176] [cursor=pointer]:
+                    - /url: /products/fireflies-ai/pricing
+                    - text: More pricing information
+                    - img [ref=f492e178]
+                - generic [ref=f492e181]:
+                  - generic [ref=f492e182]: Integrations
+                  - list [ref=f492e183]:
+                    - listitem [ref=f492e184]:
+                      - link "Salesforce Agentforce Sales" [ref=f492e185] [cursor=pointer]:
+                        - /url: /products/salesforce-agentforce-sales/reviews
+                        - img [ref=f492e188]
+                        - generic [ref=f492e189]: Salesforce Agentforce Sales
+                    - listitem [ref=f492e190]:
+                      - link "Zoho CRM" [ref=f492e191] [cursor=pointer]:
+                        - /url: /products/zoho-crm/reviews
+                        - img [ref=f492e194]
+                        - generic [ref=f492e195]: Zoho CRM
+                    - listitem [ref=f492e196]:
+                      - link "Dropbox" [ref=f492e197] [cursor=pointer]:
+                        - /url: /products/dropbox/reviews
+                        - img [ref=f492e200]
+                        - generic [ref=f492e201]: Dropbox
+                    - listitem [ref=f492e202]:
+                      - link "Box" [ref=f492e203] [cursor=pointer]:
+                        - /url: /products/box/reviews
+                        - img [ref=f492e206]
+                        - generic [ref=f492e207]: Box
+                    - listitem [ref=f492e208]:
+                      - link "Salesloft" [ref=f492e209] [cursor=pointer]:
+                        - /url: /products/salesloft/reviews
+                        - img [ref=f492e212]
+                        - generic [ref=f492e213]: Salesloft
+                    - listitem [ref=f492e214]:
+                      - link "GoTo Meeting" [ref=f492e215] [cursor=pointer]:
+                        - /url: /products/gotomeeting/reviews
+                        - img [ref=f492e218]
+                        - generic [ref=f492e219]: GoTo Meeting
+                    - listitem [ref=f492e220]:
+                      - link "Zoom Workplace" [ref=f492e221] [cursor=pointer]:
+                        - /url: /products/zoom-workplace/reviews
+                        - img [ref=f492e224]
+                        - generic [ref=f492e225]: Zoom Workplace
+                    - listitem [ref=f492e226]:
+                      - link "Asana" [ref=f492e227] [cursor=pointer]:
+                        - /url: /products/asana/reviews
+                        - img [ref=f492e230]
+                        - generic [ref=f492e231]: Asana
+                    - listitem [ref=f492e232]:
+                      - link "Pipedrive" [ref=f492e233] [cursor=pointer]:
+                        - /url: /products/pipedrive/reviews
+                        - img [ref=f492e236]
+                        - generic [ref=f492e237]: Pipedrive
+                    - listitem [ref=f492e238]:
+                      - link "Zendesk Sell" [ref=f492e239] [cursor=pointer]:
+                        - /url: /products/zendesk-sell/reviews
+                        - img [ref=f492e242]
+                        - generic [ref=f492e243]: Zendesk Sell
+                    - listitem [ref=f492e244]:
+                      - link "HubSpot CRM" [ref=f492e245] [cursor=pointer]:
+                        - /url: /products/hubspot-crm/reviews
+                        - img [ref=f492e248]
+                        - generic [ref=f492e249]: HubSpot CRM
+                    - listitem [ref=f492e250]:
+                      - link "Trello" [ref=f492e251] [cursor=pointer]:
+                        - /url: /products/trello/reviews
+                        - img [ref=f492e254]
+                        - generic [ref=f492e255]: Trello
+                    - listitem [ref=f492e256]:
+                      - link "OneDrive" [ref=f492e257] [cursor=pointer]:
+                        - /url: /products/onedrive/reviews
+                        - img [ref=f492e260]
+                        - generic [ref=f492e261]: OneDrive
+                    - listitem [ref=f492e262]:
+                      - link "Slack" [ref=f492e263] [cursor=pointer]:
+                        - /url: /products/slack/reviews
+                        - img [ref=f492e266]
+                        - generic [ref=f492e267]: Slack
+                    - listitem [ref=f492e268]:
+                      - link "Skype (discontinued)" [ref=f492e269] [cursor=pointer]:
+                        - /url: /products/skype/reviews
+                        - img [ref=f492e272]
+                        - generic [ref=f492e273]: Skype (discontinued)
+                    - listitem [ref=f492e274]:
+                      - link "Outreach" [ref=f492e275] [cursor=pointer]:
+                        - /url: /products/outreach/reviews
+                        - img [ref=f492e278]
+                        - generic [ref=f492e279]: Outreach
+                    - listitem [ref=f492e280]:
+                      - link "BlueJeans Meetings (discontinued)" [ref=f492e281] [cursor=pointer]:
+                        - /url: /products/bluejeans-meetings/reviews
+                        - img [ref=f492e284]
+                        - generic [ref=f492e285]: BlueJeans Meetings (discontinued)
+                    - listitem [ref=f492e286]:
+                      - link "Highfive (discontinued)" [ref=f492e287] [cursor=pointer]:
+                        - /url: /products/highfive/reviews
+                        - img [ref=f492e290]
+                        - generic [ref=f492e291]: Highfive (discontinued)
+                    - listitem [ref=f492e292]:
+                      - link "Close CRM" [ref=f492e293] [cursor=pointer]:
+                        - /url: /products/close-crm/reviews
+                        - img [ref=f492e296]
+                        - generic [ref=f492e297]: Close CRM
+                    - listitem [ref=f492e298]:
+                      - link "Copper CRM" [ref=f492e299] [cursor=pointer]:
+                        - /url: /products/copper/reviews
+                        - img [ref=f492e302]
+                        - generic [ref=f492e303]: Copper CRM
+                    - listitem [ref=f492e304]:
+                      - link "Calendly" [ref=f492e305] [cursor=pointer]:
+                        - /url: /products/calendly/reviews
+                        - img [ref=f492e308]
+                        - generic [ref=f492e309]: Calendly
+                    - listitem [ref=f492e310]:
+                      - link "Freshsales" [ref=f492e311] [cursor=pointer]:
+                        - /url: /products/freshsales/reviews
+                        - img [ref=f492e314]
+                        - generic [ref=f492e315]: Freshsales
+                    - listitem [ref=f492e316]:
+                      - link "Zapier" [ref=f492e317] [cursor=pointer]:
+                        - /url: /products/zapier/reviews
+                        - img [ref=f492e320]
+                        - generic [ref=f492e321]: Zapier
+                    - listitem [ref=f492e322]:
+                      - link "Webex App" [ref=f492e323] [cursor=pointer]:
+                        - /url: /products/webex-app/reviews
+                        - img [ref=f492e326]
+                        - generic [ref=f492e327]: Webex App
+                    - listitem [ref=f492e328]:
+                      - link "RingCentral Contact Center" [ref=f492e329] [cursor=pointer]:
+                        - /url: /products/ringcentral-contact-center/reviews
+                        - img [ref=f492e332]
+                        - generic [ref=f492e333]: RingCentral Contact Center
+                    - listitem [ref=f492e334]:
+                      - link "Microsoft Teams" [ref=f492e335] [cursor=pointer]:
+                        - /url: /products/microsoft-teams/reviews
+                        - img [ref=f492e338]
+                        - generic [ref=f492e339]: Microsoft Teams
+                    - listitem [ref=f492e340]:
+                      - link "Salesflare" [ref=f492e341] [cursor=pointer]:
+                        - /url: /products/salesflare/reviews
+                        - img [ref=f492e344]
+                        - generic [ref=f492e345]: Salesflare
+                    - listitem [ref=f492e346]:
+                      - link "Aircall" [ref=f492e347] [cursor=pointer]:
+                        - /url: /products/aircall/reviews
+                        - img [ref=f492e350]
+                        - generic [ref=f492e351]: Aircall
+                    - listitem [ref=f492e352]:
+                      - link "Google Meet" [ref=f492e353] [cursor=pointer]:
+                        - /url: /products/google-meet/reviews
+                        - img [ref=f492e356]
+                        - generic [ref=f492e357]: Google Meet
+                    - listitem [ref=f492e358]:
+                      - link "Google Calendar" [ref=f492e359] [cursor=pointer]:
+                        - /url: /products/google-calendar/reviews
+                        - img [ref=f492e362]
+                        - generic [ref=f492e363]: Google Calendar
+                - generic [ref=f492e365]:
+                  - generic [ref=f492e366]: Find more
+                  - list [ref=f492e367]:
+                    - listitem [ref=f492e368]:
+                      - link "Key features" [ref=f492e369] [cursor=pointer]:
+                        - /url: "#key-features"
+                        - img [ref=f492e370]
+                        - text: Key features
+                    - listitem [ref=f492e372]:
+                      - link "Reviews" [ref=f492e373] [cursor=pointer]:
+                        - /url: "#reviews"
+                        - img [ref=f492e374]
+                        - text: Reviews
+                    - listitem [ref=f492e376]:
+                      - link "People also look at" [ref=f492e377] [cursor=pointer]:
+                        - /url: "#related-products"
+                        - img [ref=f492e378]
+                        - text: People also look at
+                - generic [ref=f492e381]:
+                  - heading "Do you work for this company?" [level=3] [ref=f492e383]
+                  - paragraph [ref=f492e384]: In-market buyers come here to decide to buy your product, or not. Want to be part of the conversation?
+                  - link "Claim your company profile on TrustRadius" [ref=f492e386] [cursor=pointer]:
+                    - /url: https://www.trustradius.com/vendor/why-claim-your-profile
+                    - text: Start now for free
+        - region "Fireflies.ai Key Features" [ref=f492e388]:
+          - generic [ref=f492e389]:
+            - generic [ref=f492e390]:
+              - generic [ref=f492e391]:
+                - heading "Fireflies.ai Key Features" [level=2] [ref=f492e392]
+                - generic [ref=f492e393]: Learn about the best (and worst!) features Fireflies.ai has to offer, as determined by TrustRadius' reviewers.
+                - generic [ref=f492e394]: Based on 32 ratings of Fireflies.ai's features
+              - link "View all Fireflies.ai features" [ref=f492e396] [cursor=pointer]:
+                - /url: /products/fireflies-ai/features
+                - generic [ref=f492e397]: View all Fireflies.ai features
+                - img [ref=f492e399]
+            - generic [ref=f492e402]:
+              - generic [ref=f492e403]:
+                - heading "Top Performing Features" [level=3] [ref=f492e405]
+                - list [ref=f492e407]:
+                  - listitem [ref=f492e408]:
+                    - generic [ref=f492e409]:
+                      - 'generic "Score: 9.8, 5% above category average" [ref=f492e410]':
+                        - generic [ref=f492e411]: "9.8"
+                        - generic [ref=f492e412]: +5%
+                      - generic [ref=f492e413]:
+                        - heading "Recording" [level=4] [ref=f492e414]
+                        - paragraph [ref=f492e415]: Records and stores meeting video and/or audio
+                        - paragraph [ref=f492e416]: "Category average: 9.3"
+              - heading "Areas for Improvement" [level=3] [ref=f492e419]
+        - region "Who Buys & Uses Fireflies.ai" [ref=f492e421]:
+          - generic [ref=f492e422]:
+            - heading "Who Buys & Uses Fireflies.ai" [level=2] [ref=f492e424]
+            - generic [ref=f492e426]:
+              - navigation "Audience dimensions" [ref=f492e427]:
+                - list [ref=f492e428]:
+                  - listitem [ref=f492e429]:
+                    - button "Industry" [ref=f492e430] [cursor=pointer]
+                  - listitem [ref=f492e431]:
+                    - button "Company Size" [ref=f492e432] [cursor=pointer]
+                  - listitem [ref=f492e433]:
+                    - button "Geography" [ref=f492e434] [cursor=pointer]
+                  - listitem [ref=f492e435]:
+                    - button "Department" [ref=f492e436] [cursor=pointer]
+              - generic [ref=f492e438]:
+                - generic [ref=f492e439]:
+                  - heading "Most Frequent Users" [level=3] [ref=f492e440]
+                  - paragraph [ref=f492e441]: Top 3 industries using Fireflies.ai.
+                  - generic [ref=f492e442]:
+                    - generic [ref=f492e443]: Based on HG Insights installation data
+                    - generic [ref=f492e444]:
+                      - generic [ref=f492e445]: Powered by
+                      - img "HG Insights" [ref=f492e446]
+                  - link "View all Reviews" [ref=f492e482] [cursor=pointer]:
+                    - /url: /products/fireflies-ai/reviews/all
+                    - generic [ref=f492e483]: View all Reviews
+                    - img [ref=f492e485]
+                - generic [ref=f492e487]:
+                  - link "View Information reviews of fireflies-ai" [ref=f492e488] [cursor=pointer]:
+                    - /url: /products/fireflies-ai/reviews/all?industry=information
+                    - generic [ref=f492e489]:
+                      - generic [ref=f492e491]: "#1 most frequent"
+                      - heading "Information" [level=3] [ref=f492e492]
+                      - generic "28.6% of installations are in Information" [ref=f492e493]: 28.6%
+                      - paragraph [ref=f492e494]:
+                        - strong [ref=f492e495]: "24"
+                        - generic [ref=f492e496]: installations of 84
+                  - link "View Professional, Scientific, and Technical Services reviews of fireflies-ai" [ref=f492e497] [cursor=pointer]:
+                    - /url: /products/fireflies-ai/reviews/all?industry=professional-services
+                    - generic [ref=f492e498]:
+                      - generic [ref=f492e500]: "#2 most frequent"
+                      - heading "Professional, Scientific, and Technical Services" [level=3] [ref=f492e501]
+                      - generic "28.6% of installations are in Professional, Scientific, and Technical Services" [ref=f492e502]: 28.6%
+                      - paragraph [ref=f492e503]:
+                        - strong [ref=f492e504]: "24"
+                        - generic [ref=f492e505]: installations of 84
+                  - link "View Manufacturing reviews of fireflies-ai" [ref=f492e506] [cursor=pointer]:
+                    - /url: /products/fireflies-ai/reviews/all?industry=manufacturing
+                    - generic [ref=f492e507]:
+                      - generic [ref=f492e509]: "#3 most frequent"
+                      - heading "Manufacturing" [level=3] [ref=f492e510]
+                      - generic "6% of installations are in Manufacturing" [ref=f492e511]: 6.0%
+                      - paragraph [ref=f492e512]:
+                        - strong [ref=f492e513]: "5"
+                        - generic [ref=f492e514]: installations of 84
+        - region "Fireflies.ai Reviews" [ref=f492e516]:
+          - generic [ref=f492e517]:
+            - generic [ref=f492e518]:
+              - generic [ref=f492e519]:
+                - heading "Fireflies.ai Reviews" [level=2] [ref=f492e520]
+                - generic [ref=f492e521]: What users are saying about Fireflies.ai.
+              - link "View all Fireflies.ai reviews" [ref=f492e523] [cursor=pointer]:
+                - /url: /products/fireflies-ai/reviews/all
+                - generic [ref=f492e524]: View all Fireflies.ai reviews
+                - img [ref=f492e526]
+            - generic [ref=f492e528]:
+              - generic [ref=f492e529]:
+                - generic [ref=f492e530]:
+                  - heading "Pros" [level=3] [ref=f492e531]
+                  - list [ref=f492e532]:
+                    - listitem [ref=f492e533]:
+                      - img [ref=f492e534]
+                      - generic [ref=f492e537]: Generates concise meeting summaries
+                    - listitem [ref=f492e538]:
+                      - img [ref=f492e539]
+                      - generic [ref=f492e542]: Identifies and tracks action items effectively
+                    - listitem [ref=f492e543]:
+                      - img [ref=f492e544]
+                      - generic [ref=f492e547]: Provides accurate transcription and notetaking during calls
+                - generic [ref=f492e548]:
+                  - heading "Cons" [level=3] [ref=f492e549]
+                  - list [ref=f492e550]:
+                    - listitem [ref=f492e551]:
+                      - img [ref=f492e552]
+                      - generic [ref=f492e554]: AI assistant inconsistently joins scheduled meetings
+                    - listitem [ref=f492e555]:
+                      - img [ref=f492e556]
+                      - generic [ref=f492e558]: Occasional failure to attend meetings despite correct settings
+                    - listitem [ref=f492e559]:
+                      - img [ref=f492e560]
+                      - generic [ref=f492e562]: Disruptions to workflows due to missed meeting documentation
+              - article [ref=f492e563]:
+                - generic [ref=f492e564]:
+                  - heading "Fireflies is worth it Excellent for any video meeting or phone call." [level=3] [ref=f492e565]:
+                    - link "Fireflies is worth it Excellent for any video meeting or phone call." [ref=f492e566] [cursor=pointer]:
+                      - /url: /reviews/fireflies-ai-2025-12-26-18-09-21
+                  - generic [ref=f492e567]:
+                    - img "5 out of 5 stars" [ref=f492e568]
+                    - time [ref=f492e575]: January 7, 2026
+                - generic [ref=f492e577]:
+                  - img "Javier Casillas's avatar" [ref=f492e580]:
+                    - img [ref=f492e582]
+                    - img [ref=f492e585]
+                  - generic [ref=f492e586]:
+                    - generic [ref=f492e587]:
+                      - link "Javier Casillas" [ref=f492e588] [cursor=pointer]:
+                        - /url: /users/694f23ad12abb655006fa1a2
+                      - link "View profile" [ref=f492e589] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/javiercasillas
+                        - img [ref=f492e590]
+                        - generic [ref=f492e592]: View profile
+                    - generic [ref=f492e593]: Founder/CEO in Marketing at Be You, But Louder Small Business Success Guide (1-10 employees employees)
+                - generic [ref=f492e595]:
+                  - generic [ref=f492e596]:
+                    - heading "Use Cases and Deployment Scope" [level=4] [ref=f492e598]
+                    - generic [ref=f492e599]: I use it for note-taking during coaching calls with my clients. The action plan feature is such a great shortcut for ensuring phone calls are effective. For my clients, the notetaking feature lets them have the shortcuts we discussed during the call, plus allows them to listen and participate in the phone call instead of missing out on notes. I chose Fireflies over other note-taking software due to customer service. I liked how quickly they responded to an email I sent during the selection process.
+                  - generic [ref=f492e600]:
+                    - heading "Pros" [level=4] [ref=f492e602]
+                    - list [ref=f492e603]:
+                      - listitem [ref=f492e604]:
+                        - img [ref=f492e605]
+                        - text: Action Plan notes.
+                      - listitem [ref=f492e608]:
+                        - img [ref=f492e609]
+                        - text: Notetaking during calls.
+                      - listitem [ref=f492e612]:
+                        - img [ref=f492e613]
+                        - text: Sorting and managing past calls in a catalog.
+                      - listitem [ref=f492e616]:
+                        - img [ref=f492e617]
+                        - text: Excellent for recorded regular phone calls.
+                  - generic [ref=f492e620]:
+                    - heading "Cons" [level=4] [ref=f492e622]
+                    - list [ref=f492e623]:
+                      - listitem [ref=f492e624]:
+                        - img [ref=f492e625]
+                        - text: I would like easier integration into a CRM.
+                      - listitem [ref=f492e629]:
+                        - img [ref=f492e630]
+                        - text: Nothing more to add.
+                  - generic [ref=f492e634]:
+                    - heading "Return on Investment" [level=4] [ref=f492e636]
+                    - list [ref=f492e637]:
+                      - listitem [ref=f492e638]: • The cost is very affordable and getting ROI for it happens within the first meeting.
+                      - listitem [ref=f492e639]: • My clients appreciate the quick turn on having an action plan in place for them.
+                      - listitem [ref=f492e640]: • I like having a catalog of meetings I can reference to see the client improvements.
+                  - generic [ref=f492e642]:
+                    - heading "Usability" [level=4] [ref=f492e643]
+                    - button "10" [ref=f492e644] [cursor=pointer]
+                  - generic [ref=f492e645]:
+                    - heading "Alternatives Considered" [level=4] [ref=f492e647]
+                    - generic [ref=f492e648]: Otter.ai
+                  - generic [ref=f492e649]:
+                    - heading "Other Software Used" [level=4] [ref=f492e651]
+                    - generic [ref=f492e652]: Google Gemini, Keap, Intuit Mailchimp
+                - link "Read full review" [ref=f492e654] [cursor=pointer]:
+                  - /url: /reviews/fireflies-ai-2025-12-26-18-09-21
+                  - text: Read full review
+                  - img [ref=f492e656]
+              - article [ref=f492e658]:
+                - generic [ref=f492e659]:
+                  - heading "Must have tool for sales team" [level=3] [ref=f492e660]:
+                    - link "Must have tool for sales team" [ref=f492e661] [cursor=pointer]:
+                      - /url: /reviews/fireflies-ai-2025-12-16-13-31-29
+                  - generic [ref=f492e662]:
+                    - img "4.5 out of 5 stars" [ref=f492e663]
+                    - generic [ref=f492e669]:
+                      - time [ref=f492e670]: January 2, 2026
+                      - link "Incentivized" [ref=f492e672] [cursor=pointer]:
+                        - /url: /static/about-trustradius-reviews
+                        - img [ref=f492e673]
+                        - text: Incentivized
+                - generic [ref=f492e676]:
+                  - img "Kapil Amarnani's avatar" [ref=f492e679]:
+                    - img [ref=f492e681]
+                    - img [ref=f492e684]
+                  - generic [ref=f492e685]:
+                    - generic [ref=f492e686]:
+                      - link "Kapil Amarnani" [ref=f492e687] [cursor=pointer]:
+                        - /url: /users/6941b38d045c246445404bae
+                      - link "View profile" [ref=f492e688] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/kapil-amarnani
+                        - img [ref=f492e689]
+                        - generic [ref=f492e691]: View profile
+                    - generic [ref=f492e692]: Business Development Manager in Sales at SoftwareSuggest (11-50 employees employees)
+                - generic [ref=f492e694]:
+                  - generic [ref=f492e695]:
+                    - heading "Use Cases and Deployment Scope" [level=4] [ref=f492e697]
+                    - generic [ref=f492e698]: We use Fireflies.ai in our company for recording our sales meetings, mainly for the transcription and the analytics it provides after the call. It's been more than 12 months of using this tool and we find it very necessary part of our decision making. We prepare reports of the sales agents based on that and it help us improve our overall sales pitch. It integrates well with Google meet and the dashboard provides all information easily.
+                  - generic [ref=f492e699]:
+                    - heading "Pros" [level=4] [ref=f492e701]
+                    - list [ref=f492e702]:
+                      - listitem [ref=f492e703]:
+                        - img [ref=f492e704]
+                        - text: It helps in capturing audio/video of the meetings.
+                      - listitem [ref=f492e707]:
+                        - img [ref=f492e708]
+                        - text: It helps in providing transcription
+                      - listitem [ref=f492e711]:
+                        - img [ref=f492e712]
+                        - text: It helps with smart analytics of the call
+                      - listitem [ref=f492e715]:
+                        - img [ref=f492e716]
+                        - text: It helps with the to do list and summary of the call with key pointers.
+                  - generic [ref=f492e719]:
+                    - heading "Cons" [level=4] [ref=f492e721]
+                    - list [ref=f492e722]:
+                      - listitem [ref=f492e723]:
+                        - img [ref=f492e724]
+                        - text: Tool doesn't recognizes all languages, eg - Hindi
+                      - listitem [ref=f492e728]:
+                        - img [ref=f492e729]
+                        - text: Occasional delays in joining the meetings
+                      - listitem [ref=f492e733]:
+                        - img [ref=f492e734]
+                        - text: If there is background noise or multiple people speaking at once, errors may arise.
+                  - generic [ref=f492e738]:
+                    - heading "Return on Investment" [level=4] [ref=f492e740]
+                    - list [ref=f492e741]:
+                      - listitem [ref=f492e742]: • Time & cost savings - saves approx 2-3hr per week per agent
+                      - listitem [ref=f492e743]: • Revenue & conversion impact - improved sales follow-ups and deal velocity, contributing to higher win rates and faster deal closures.
+                      - listitem [ref=f492e744]: • Proof of the calls for the clients as well the company helps in total transparency and accountability
+                  - generic [ref=f492e746]:
+                    - heading "Usability" [level=4] [ref=f492e747]
+                    - button "9" [ref=f492e748] [cursor=pointer]
+                  - generic [ref=f492e749]:
+                    - heading "Alternatives Considered" [level=4] [ref=f492e751]
+                    - generic [ref=f492e752]: Read AI
+                  - generic [ref=f492e753]:
+                    - heading "Other Software Used" [level=4] [ref=f492e755]
+                    - generic [ref=f492e756]: Slack, HubSpot CRM, Google Meet, Zoho People, Apollo.io, CallHippo
+                - link "Read full review" [ref=f492e758] [cursor=pointer]:
+                  - /url: /reviews/fireflies-ai-2025-12-16-13-31-29
+                  - text: Read full review
+                  - img [ref=f492e760]
+              - article [ref=f492e762]:
+                - generic [ref=f492e763]:
+                  - heading "Fireflies. aI is a game changer" [level=3] [ref=f492e764]:
+                    - link "Fireflies. aI is a game changer" [ref=f492e765] [cursor=pointer]:
+                      - /url: /reviews/fireflies-ai-2025-12-16-12-29-43
+                  - generic [ref=f492e766]:
+                    - img "5 out of 5 stars" [ref=f492e767]
+                    - generic [ref=f492e773]:
+                      - time [ref=f492e774]: January 1, 2026
+                      - link "Incentivized" [ref=f492e776] [cursor=pointer]:
+                        - /url: /static/about-trustradius-reviews
+                        - img [ref=f492e777]
+                        - text: Incentivized
+                - generic [ref=f492e780]:
+                  - img "Stephanie Puryear Helling's avatar" [ref=f492e783]:
+                    - img [ref=f492e785]
+                    - img [ref=f492e788]
+                  - generic [ref=f492e789]:
+                    - generic [ref=f492e790]:
+                      - link "Stephanie Puryear Helling" [ref=f492e791] [cursor=pointer]:
+                        - /url: /users/6941a515ca01bae927f32ddb
+                      - link "View profile" [ref=f492e792] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/spuryearhelling
+                        - img [ref=f492e793]
+                        - generic [ref=f492e795]: View profile
+                    - generic [ref=f492e796]: Consultant, Speaker, Executive Coach at Founder, SPH Services - Leading People and Teams To Success (1-10 employees employees)
+                - generic [ref=f492e798]:
+                  - generic [ref=f492e799]:
+                    - heading "Use Cases and Deployment Scope" [level=4] [ref=f492e801]
+                    - generic [ref=f492e802]: Fireflies.ai has been a game changer for capturing meeting minutes, summarizing key ideas and action items from the many zoom calls I conduct daily.
+                  - generic [ref=f492e803]:
+                    - heading "Pros" [level=4] [ref=f492e805]
+                    - list [ref=f492e806]:
+                      - listitem [ref=f492e807]:
+                        - img [ref=f492e808]
+                        - text: Excellent job on summaries
+                      - listitem [ref=f492e811]:
+                        - img [ref=f492e812]
+                        - text: Excellent job on action items
+                      - listitem [ref=f492e815]:
+                        - img [ref=f492e816]
+                        - text: Excellent job on email updates when notes are complete
+                  - generic [ref=f492e819]:
+                    - heading "Cons" [level=4] [ref=f492e821]
+                    - list [ref=f492e822]:
+                      - listitem [ref=f492e823]:
+                        - img [ref=f492e824]
+                        - text: Would love to see the formatting of the summary when I download it look better. The headers are usually far too large and I end up reformatting each summary into my preferred format, layout font, etc. If there’s a way for me to preload, what my preferences are, that would be fantastic so I get a fully complete document without having to do much manipulation after the fact.
+                      - listitem [ref=f492e828]:
+                        - img [ref=f492e829]
+                        - text: I have my settings, correct but Fireflies.ai doesn’t always attend every Zoom meeting or every teams meeting. It does about 90% of the time, but there is a 10% failure rate which causes us a huge problem for me.
+                  - generic [ref=f492e833]:
+                    - heading "Return on Investment" [level=4] [ref=f492e835]
+                    - list [ref=f492e836]:
+                      - listitem [ref=f492e837]: • It’s been a huge time saver to have the confidence that notes are going to be captured so rather than me taking notation while I’m having a meaningful either strategic or detailed discussion and meeting. I no longer have to worry that I’ve captured it all on Peng paper or with my laptop notes I can be fully present with my strategic thinking hat on and not have to worry about the administrative portion of this.
+                  - generic [ref=f492e839]:
+                    - heading "Usability" [level=4] [ref=f492e840]
+                    - button "9" [ref=f492e841] [cursor=pointer]
+                  - generic [ref=f492e842]:
+                    - heading "Alternatives Considered" [level=4] [ref=f492e844]
+                    - generic [ref=f492e845]: Zoom AI Companion
+                  - generic [ref=f492e846]:
+                    - heading "Other Software Used" [level=4] [ref=f492e848]
+                    - generic [ref=f492e849]: Canva
+                - link "Read full review" [ref=f492e851] [cursor=pointer]:
+                  - /url: /reviews/fireflies-ai-2025-12-16-12-29-43
+                  - text: Read full review
+                  - img [ref=f492e853]
+              - article [ref=f492e855]:
+                - generic [ref=f492e856]:
+                  - heading "Automated Note-Taking Made Easy Efficient" [level=3] [ref=f492e857]:
+                    - link "Automated Note-Taking Made Easy Efficient" [ref=f492e858] [cursor=pointer]:
+                      - /url: /reviews/fireflies-ai-2025-12-16-12-57-58
+                  - generic [ref=f492e859]:
+                    - img "4.5 out of 5 stars" [ref=f492e860]
+                    - generic [ref=f492e866]:
+                      - time [ref=f492e867]: January 2, 2026
+                      - link "Incentivized" [ref=f492e869] [cursor=pointer]:
+                        - /url: /static/about-trustradius-reviews
+                        - img [ref=f492e870]
+                        - text: Incentivized
+                - generic [ref=f492e873]:
+                  - img "Zahra Miller (She/Her)'s avatar" [ref=f492e876]:
+                    - img [ref=f492e878]
+                    - img [ref=f492e881]
+                  - generic [ref=f492e882]:
+                    - generic [ref=f492e883]:
+                      - link "Zahra Miller (She/Her)" [ref=f492e884] [cursor=pointer]:
+                        - /url: /users/6941abb31eb0abe3f97af39a
+                      - link "View profile" [ref=f492e885] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/zahramiller
+                        - img [ref=f492e886]
+                        - generic [ref=f492e888]: View profile
+                    - generic [ref=f492e889]: Managing Partner in Professional Services at EvaluCore Consulting (1-10 employees employees)
+                - generic [ref=f492e891]:
+                  - generic [ref=f492e892]:
+                    - heading "Use Cases and Deployment Scope" [level=4] [ref=f492e894]
+                    - generic [ref=f492e895]: We use Fireflies.ai to automate notes for virtual meetings, from internal team check-ins, and meetings with clients and build transcripts for data collection. We use it weekly and the meetings range from a few minutes to a few hours. It saves time, and there is the option to automate the sharing of meeting notes with a summary and action points with other attendees for timely follow-up.
+                  - generic [ref=f492e896]:
+                    - heading "Pros" [level=4] [ref=f492e898]
+                    - list [ref=f492e899]:
+                      - listitem [ref=f492e900]:
+                        - img [ref=f492e901]
+                        - text: Automation of pre-meeting notification to attendees and post-meeting dissemination of notes
+                      - listitem [ref=f492e904]:
+                        - img [ref=f492e905]
+                        - text: Summary of meeting
+                      - listitem [ref=f492e908]:
+                        - img [ref=f492e909]
+                        - text: Pulls out action points for respective attendees
+                  - generic [ref=f492e912]:
+                    - heading "Cons" [level=4] [ref=f492e914]
+                    - list [ref=f492e915]:
+                      - listitem [ref=f492e916]:
+                        - img [ref=f492e917]
+                        - text: Maintain consistent note-taking with occasional connection interruptions or if you have to switch devices in the same meeting
+                  - generic [ref=f492e921]:
+                    - heading "Return on Investment" [level=4] [ref=f492e923]
+                    - list [ref=f492e924]:
+                      - listitem [ref=f492e925]: • Saved thousands of minutes in note-taking across 156 meetings in 2025
+                  - generic [ref=f492e927]:
+                    - heading "Usability" [level=4] [ref=f492e928]
+                    - button "9" [ref=f492e929] [cursor=pointer]
+                  - generic [ref=f492e930]:
+                    - heading "Alternatives Considered" [level=4] [ref=f492e932]
+                    - generic [ref=f492e933]: Gemini, Read AI and Otter.ai
+                  - generic [ref=f492e934]:
+                    - heading "Other Software Used" [level=4] [ref=f492e936]
+                    - generic [ref=f492e937]: Grammarly, Asana
+                - link "Read full review" [ref=f492e939] [cursor=pointer]:
+                  - /url: /reviews/fireflies-ai-2025-12-16-12-57-58
+                  - text: Read full review
+                  - img [ref=f492e941]
+              - article [ref=f492e943]:
+                - generic [ref=f492e944]:
+                  - heading "Good copilot for your meetings" [level=3] [ref=f492e945]:
+                    - link "Good copilot for your meetings" [ref=f492e946] [cursor=pointer]:
+                      - /url: /reviews/fireflies-ai-2025-07-24-08-12-39
+                  - generic [ref=f492e947]:
+                    - img "4.5 out of 5 stars" [ref=f492e948]
+                    - generic [ref=f492e954]:
+                      - time [ref=f492e955]: July 31, 2025
+                      - link "Incentivized" [ref=f492e957] [cursor=pointer]:
+                        - /url: /static/about-trustradius-reviews
+                        - img [ref=f492e958]
+                        - text: Incentivized
+                - generic [ref=f492e961]:
+                  - img "Maria Sergeeva's avatar" [ref=f492e964]:
+                    - img [ref=f492e966]
+                    - img [ref=f492e969]
+                  - generic [ref=f492e970]:
+                    - generic [ref=f492e971]:
+                      - link "Maria Sergeeva" [ref=f492e972] [cursor=pointer]:
+                        - /url: /users/67d2fa4357e32a0707778450
+                      - link "View profile" [ref=f492e973] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/in/digfox
+                        - img [ref=f492e974]
+                        - generic [ref=f492e976]: View profile
+                    - generic [ref=f492e977]: UX and Content Designer in Marketing at Career Pathway Institute (51-200 employees employees)
+                - generic [ref=f492e979]:
+                  - generic [ref=f492e980]:
+                    - heading "Use Cases and Deployment Scope" [level=4] [ref=f492e982]
+                    - generic [ref=f492e983]: In my organization, we use Fireflies.ai as a notetaker for our meetings. Since nobody liked to volunteer as a notetaker, especially during long meetings, when everybody can lose concentration and some don't pay attention at all. Fireflies helps do not miss important stuff and even sends follow-ups to all team members.
+                  - generic [ref=f492e984]:
+                    - heading "Pros" [level=4] [ref=f492e986]
+                    - list [ref=f492e987]:
+                      - listitem [ref=f492e988]:
+                        - img [ref=f492e989]
+                        - text: Takes notes
+                      - listitem [ref=f492e992]:
+                        - img [ref=f492e993]
+                        - text: Makes summary of the meeting
+                      - listitem [ref=f492e996]:
+                        - img [ref=f492e997]
+                        - text: Sends follow-ups
+                  - generic [ref=f492e1000]:
+                    - heading "Cons" [level=4] [ref=f492e1002]
+                    - list [ref=f492e1003]:
+                      - listitem [ref=f492e1004]:
+                        - img [ref=f492e1005]
+                        - text: Sometimes bot is too slow in the beginning of the meeting, it misses parts of the meeting
+                      - listitem [ref=f492e1009]:
+                        - img [ref=f492e1010]
+                        - text: You can not send the recap to people who doesn't have an account
+                      - listitem [ref=f492e1014]:
+                        - img [ref=f492e1015]
+                        - text: No built in analytic tools
+                  - generic [ref=f492e1019]:
+                    - heading "Return on Investment" [level=4] [ref=f492e1021]
+                    - list [ref=f492e1022]:
+                      - listitem [ref=f492e1023]: • It saves efforts of the team since we concentrate on meeting, not on note taking.
+                      - listitem [ref=f492e1024]: • Increases meeting productivity - everybody knows that everything said will be in the notes!
+                      - listitem [ref=f492e1025]: • Minimize wrong information distribution, summary is the same for everybody.
+                  - generic [ref=f492e1027]:
+                    - heading "Usability" [level=4] [ref=f492e1028]
+                    - button "10" [ref=f492e1029] [cursor=pointer]
+                  - generic [ref=f492e1030]:
+                    - heading "Alternatives Considered" [level=4] [ref=f492e1032]
+                    - generic [ref=f492e1033]: Google Cloud Speech-to-Text and Descript
+                  - generic [ref=f492e1034]:
+                    - heading "Other Software Used" [level=4] [ref=f492e1036]
+                    - generic [ref=f492e1037]: Bitrix Site Manager, WordPress, InVision
+                - link "Read full review" [ref=f492e1039] [cursor=pointer]:
+                  - /url: /reviews/fireflies-ai-2025-07-24-08-12-39
+                  - text: Read full review
+                  - img [ref=f492e1041]
+        - region "Fireflies.ai Alternatives" [ref=f492e1044]:
+          - generic [ref=f492e1045]:
+            - generic [ref=f492e1046]:
+              - generic [ref=f492e1047]:
+                - heading "Fireflies.ai Alternatives" [level=2] [ref=f492e1048]
+                - generic [ref=f492e1049]: Products similar to Fireflies.ai that may also meet your needs.
+              - link "View all Fireflies.ai alternatives" [ref=f492e1051] [cursor=pointer]:
+                - /url: /products/fireflies-ai/competitors
+                - generic [ref=f492e1052]: View all Fireflies.ai alternatives
+                - img [ref=f492e1054]
+            - region "Carousel" [ref=f492e1057]:
+              - generic [ref=f492e1060]:
+                - generic [ref=f492e1062]:
+                  - generic [ref=f492e1063]:
+                    - link "Gong logo Gong" [ref=f492e1064] [cursor=pointer]:
+                      - /url: /products/gong-io/reviews
+                      - img "Gong logo" [ref=f492e1066]
+                      - generic [ref=f492e1067]: Gong
+                    - img "4.55 out of 5 stars" [ref=f492e1068]
+                  - generic [ref=f492e1074]:
+                    - link "Compare" [ref=f492e1075] [cursor=pointer]:
+                      - /url: /compare-products/fireflies-ai-vs-gong-io
+                      - text: Compare
+                      - img [ref=f492e1077]
+                    - link "Learn more" [ref=f492e1079] [cursor=pointer]:
+                      - /url: /products/gong-io/reviews
+                      - text: Learn more
+                      - img [ref=f492e1081]
+                - generic [ref=f492e1084]:
+                  - generic [ref=f492e1085]:
+                    - link "Chorus by ZoomInfo logo Chorus by ZoomInfo" [ref=f492e1086] [cursor=pointer]:
+                      - /url: /products/chorus-ai/reviews
+                      - img "Chorus by ZoomInfo logo" [ref=f492e1088]
+                      - generic [ref=f492e1089]: Chorus by ZoomInfo
+                    - img "4.15 out of 5 stars" [ref=f492e1090]
+                  - generic [ref=f492e1096]:
+                    - link "Compare" [ref=f492e1097] [cursor=pointer]:
+                      - /url: /compare-products/fireflies-ai-vs-chorus-ai
+                      - text: Compare
+                      - img [ref=f492e1099]
+                    - link "Learn more" [ref=f492e1101] [cursor=pointer]:
+                      - /url: /products/chorus-ai/reviews
+                      - text: Learn more
+                      - img [ref=f492e1103]
+                - generic [ref=f492e1106]:
+                  - generic [ref=f492e1107]:
+                    - link "Otter.ai logo Otter.ai" [ref=f492e1108] [cursor=pointer]:
+                      - /url: /products/otter-ai/reviews
+                      - img "Otter.ai logo" [ref=f492e1110]
+                      - generic [ref=f492e1111]: Otter.ai
+                    - img "4.1 out of 5 stars" [ref=f492e1112]
+                  - generic [ref=f492e1118]:
+                    - link "Compare" [ref=f492e1119] [cursor=pointer]:
+                      - /url: /compare-products/fireflies-ai-vs-otter-ai
+                      - text: Compare
+                      - img [ref=f492e1121]
+                    - link "Learn more" [ref=f492e1123] [cursor=pointer]:
+                      - /url: /products/otter-ai/reviews
+                      - text: Learn more
+                      - img [ref=f492e1125]
+  - contentinfo [ref=f492e1127]:
+    - generic [ref=f492e1128]:
+      - 'link "TrustRadius: an HG Insights Company" [ref=f492e1129] [cursor=pointer]':
+        - /url: /
+        - 'img "TrustRadius: an HG Insights Company" [ref=f492e1130]'
+      - navigation [ref=f492e1131]:
+        - generic [ref=f492e1132]:
+          - paragraph [ref=f492e1133]: TrustRadius
+          - list "TrustRadius" [ref=f492e1134]:
+            - listitem [ref=f492e1135]:
+              - link "About Us" [ref=f492e1136] [cursor=pointer]:
+                - /url: https://about.trustradius.com/
+            - listitem [ref=f492e1137]:
+              - link "Team" [ref=f492e1138] [cursor=pointer]:
+                - /url: https://about.trustradius.com/team
+            - listitem [ref=f492e1139]:
+              - link "Careers" [ref=f492e1140] [cursor=pointer]:
+                - /url: https://about.trustradius.com/careers
+            - listitem [ref=f492e1141]:
+              - link "News" [ref=f492e1142] [cursor=pointer]:
+                - /url: https://solutions.trustradius.com/resources-overview/?category=news%2C&parent-category=topic
+            - listitem [ref=f492e1143]:
+              - link "Contact Us" [ref=f492e1144] [cursor=pointer]:
+                - /url: https://about.trustradius.com/contact-us
+        - generic [ref=f492e1145]:
+          - paragraph [ref=f492e1146]: For Buyers
+          - list "For Buyers" [ref=f492e1147]:
+            - listitem [ref=f492e1148]:
+              - link "Categories" [ref=f492e1149] [cursor=pointer]:
+                - /url: /categories
+            - listitem [ref=f492e1150]:
+              - link "Buyer Blog" [ref=f492e1151] [cursor=pointer]:
+                - /url: https://solutions.trustradius.com/buyer-blog/
+        - generic [ref=f492e1152]:
+          - paragraph [ref=f492e1153]: For Vendors
+          - list "For Vendors" [ref=f492e1154]:
+            - listitem [ref=f492e1155]:
+              - link "Vendor Solutions" [ref=f492e1156] [cursor=pointer]:
+                - /url: https://solutions.trustradius.com/
+            - listitem [ref=f492e1157]:
+              - link "Claim Your Profile" [ref=f492e1158] [cursor=pointer]:
+                - /url: https://solutions.trustradius.com/claim-your-profile/
+            - listitem [ref=f492e1159]:
+              - link "Vendor Blog and Resources" [ref=f492e1160] [cursor=pointer]:
+                - /url: https://solutions.trustradius.com/resources-overview/
+    - generic [ref=f492e1161]:
+      - generic [ref=f492e1162]:
+        - list [ref=f492e1163]:
+          - listitem [ref=f492e1164]:
+            - link "YouTube" [ref=f492e1165] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCNH6ZvATJ901dJ95kOQzVTw
+              - img [ref=f492e1166]
+          - listitem [ref=f492e1167]:
+            - link "Facebook" [ref=f492e1168] [cursor=pointer]:
+              - /url: https://www.facebook.com/TrustRadius/
+              - img [ref=f492e1169]
+          - listitem [ref=f492e1170]:
+            - link "Twitter" [ref=f492e1171] [cursor=pointer]:
+              - /url: https://twitter.com/trustradius
+              - img [ref=f492e1172]
+          - listitem [ref=f492e1173]:
+            - link "LinkedIn" [ref=f492e1174] [cursor=pointer]:
+              - /url: https://linkedin.com/company/trustradius
+              - img [ref=f492e1175]
+        - list [ref=f492e1176]:
+          - listitem [ref=f492e1177]:
+            - link "Terms of Use" [ref=f492e1178] [cursor=pointer]:
+              - /url: /static/terms-of-use
+            - text: /
+          - listitem [ref=f492e1179]:
+            - link "Security" [ref=f492e1180] [cursor=pointer]:
+              - /url: /static/security
+            - text: /
+          - listitem [ref=f492e1181]:
+            - link "Privacy Policy" [ref=f492e1182] [cursor=pointer]:
+              - /url: /static/privacy-policy
+            - text: /
+          - listitem [ref=f492e1183]:
+            - link "Cal. Notice at Collection" [ref=f492e1184] [cursor=pointer]:
+              - /url: /static/california-notice
+            - text: /
+          - listitem [ref=f492e1185]:
+            - link "Your Privacy Choices" [ref=f492e1186] [cursor=pointer]:
+              - /url: https://privacyportal.onetrust.com/webform/13e72c91-9e4f-44ae-86e4-b6bd77ebefbc/552da02c-cbbc-4aef-8e65-38efc63142d7
+            - text: /
+          - listitem [ref=f492e1187]:
+            - button "Cookie Settings" [ref=f492e1188] [cursor=pointer]
+      - generic [ref=f492e1189]: © Copyright 2013–2026 TrustRadius
+  - alert [ref=f492e1190]
+  - generic: ...

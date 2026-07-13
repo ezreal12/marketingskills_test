@@ -1,0 +1,813 @@
+- generic [active] [ref=f264e1]:
+  - generic [ref=f264e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f264e4]
+    - generic [ref=f264e5]:
+      - main [ref=f264e6]:
+        - generic [ref=f264e8]:
+          - generic [ref=f264e10]:
+            - generic [ref=f264e11]:
+              - link "Go to Semrush home" [ref=f264e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f264e13]
+              - navigation [ref=f264e15]:
+                - link "My apps" [ref=f264e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f264e18]: My apps
+                - link "Store" [ref=f264e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f264e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f264e22]:
+              - link "Exploding Topics" [ref=f264e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f264e25]: Exploding Topics
+            - generic [ref=f264e26]:
+              - link "User manual" [ref=f264e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f264e28]:
+                  - img
+                  - generic [ref=f264e29]: User manual
+              - button "Send feedback" [ref=f264e30] [cursor=pointer]:
+                - generic [ref=f264e31]:
+                  - img
+                  - generic [ref=f264e32]: Send feedback
+              - button "Open the app settings menu" [ref=f264e33] [cursor=pointer]:
+                - img [ref=f264e35]
+          - iframe [ref=f264e38]:
+            - generic [ref=f265e81]:
+              - generic [ref=f265e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f265e83]:
+                  - link [ref=f265e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f265e85]
+                  - link "Dashboard" [ref=f265e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f265e105]
+                    - generic [ref=f265e109]: Dashboard
+                  - link "Trend Tracking" [ref=f265e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f265e112]
+                    - generic [ref=f265e120]: Trend Tracking
+                  - link "Trends Database" [ref=f265e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f265e123]
+                    - generic [ref=f265e128]: Trends Database
+                    - img [ref=f265e129]
+                  - link "TikTok Insights BETA" [ref=f265e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f265e133]
+                    - generic [ref=f265e137]: TikTok Insights
+                    - generic [ref=f265e138]: BETA
+                  - link "Trend Analysis" [ref=f265e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f265e141]
+                    - generic [ref=f265e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f265e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f265e148]
+                    - generic [ref=f265e151]: Trending Startups
+                  - link "Trending Products" [ref=f265e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f265e154]
+                    - generic [ref=f265e161]: Trending Products
+                  - link "Meta Trends" [ref=f265e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f265e164]
+                    - generic [ref=f265e168]: Meta Trends
+                  - link "Reports Library" [ref=f265e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f265e171]
+                    - generic [ref=f265e178]: Reports Library
+                  - link "API Access" [ref=f265e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f265e181]
+                    - generic [ref=f265e185]: API Access
+              - generic [ref=f265e186]:
+                - generic [ref=f265e187]:
+                  - link "Database" [ref=f265e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f265e189]: /
+                  - generic [ref=f265e190]: Finance
+                - generic [ref=f265e191]:
+                  - generic [ref=f265e192]: Finance Topics
+                  - button "Export Trend Data to CSV" [ref=f265e194] [cursor=pointer]:
+                    - img [ref=f265e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f265e199]:
+                  - generic [ref=f265e200]:
+                    - generic [ref=f265e201]: Sort By
+                    - generic [ref=f265e206] [cursor=pointer]:
+                      - generic [ref=f265e207]: Lowest Volume
+                      - img [ref=f265e208]
+                  - generic [ref=f265e210]:
+                    - generic [ref=f265e211]: Timeframe
+                    - generic [ref=f265e216] [cursor=pointer]:
+                      - generic [ref=f265e217]: 5 years
+                      - img [ref=f265e218]
+                  - generic [ref=f265e220]:
+                    - generic [ref=f265e221]: Growth
+                    - generic [ref=f265e226] [cursor=pointer]:
+                      - generic [ref=f265e227]: regular
+                      - img [ref=f265e228]
+                  - generic [ref=f265e230]:
+                    - generic [ref=f265e231]: Type
+                    - generic [ref=f265e236] [cursor=pointer]:
+                      - generic [ref=f265e237]: non-brands
+                      - img [ref=f265e238]
+                  - generic [ref=f265e240]:
+                    - generic [ref=f265e241]: Volatility
+                    - generic [ref=f265e246] [cursor=pointer]:
+                      - generic [ref=f265e247]: Volatile + Stable
+                      - img [ref=f265e248]
+                - generic [ref=f265e251]:
+                  - link "Embedded investment 10 Volume +4900% Growth Embedded investment refers to the integration of investment opportunities within non-investment products or services. This allows customers to invest in assets without going through a separate investment process, enhancing convenience and accessibility. The primary beneficiaries of embedded investment are consumers who seek seamless and automated ways to grow their wealth through everyday financial activities. Track Topic" [ref=f265e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/embedded-investment
+                    - link "Embedded investment 10 Volume +4900% Growth Embedded investment refers to the integration of investment opportunities within non-investment products or services. This allows customers to invest in assets without going through a separate investment process, enhancing convenience and accessibility. The primary beneficiaries of embedded investment are consumers who seek seamless and automated ways to grow their wealth through everyday financial activities. Track Topic" [ref=f265e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/embedded-investment
+                      - generic [ref=f265e255]:
+                        - generic [ref=f265e256]:
+                          - generic [ref=f265e258]: Embedded investment
+                          - generic [ref=f265e261]:
+                            - generic [ref=f265e262]:
+                              - generic [ref=f265e263]: "10"
+                              - generic [ref=f265e264]: Volume
+                            - generic [ref=f265e265]:
+                              - generic [ref=f265e266]: +4900%
+                              - generic [ref=f265e267]: Growth
+                        - generic [ref=f265e271]:
+                          - generic [ref=f265e272]: Embedded investment refers to the integration of investment opportunities within non-investment products or services. This allows customers to invest in assets without going through a separate investment process, enhancing convenience and accessibility. The primary beneficiaries of embedded investment are consumers who seek seamless and automated ways to grow their wealth through everyday financial activities.
+                          - generic [ref=f265e276]: Track Topic
+                  - link "Quantum app development 10 Volume +179% Growth Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances. Track Topic" [ref=f265e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/quantum-app-development
+                    - link "Quantum app development 10 Volume +179% Growth Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances. Track Topic" [ref=f265e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/quantum-app-development
+                      - generic [ref=f265e280]:
+                        - generic [ref=f265e281]:
+                          - generic [ref=f265e283]: Quantum app development
+                          - generic [ref=f265e286]:
+                            - generic [ref=f265e287]:
+                              - generic [ref=f265e288]: "10"
+                              - generic [ref=f265e289]: Volume
+                            - generic [ref=f265e290]:
+                              - generic [ref=f265e291]: +179%
+                              - generic [ref=f265e292]: Growth
+                        - generic [ref=f265e296]:
+                          - generic [ref=f265e297]: Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances.
+                          - generic [ref=f265e301]: Track Topic
+                  - link "Enterprise Forensics 20 Volume +3600% Growth Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively. Track Topic" [ref=f265e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-forensics
+                    - link "Enterprise Forensics 20 Volume +3600% Growth Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively. Track Topic" [ref=f265e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-forensics
+                      - generic [ref=f265e305]:
+                        - generic [ref=f265e306]:
+                          - generic [ref=f265e308]: Enterprise Forensics
+                          - generic [ref=f265e311]:
+                            - generic [ref=f265e312]:
+                              - generic [ref=f265e313]: "20"
+                              - generic [ref=f265e314]: Volume
+                            - generic [ref=f265e315]:
+                              - generic [ref=f265e316]: +3600%
+                              - generic [ref=f265e317]: Growth
+                        - generic [ref=f265e321]:
+                          - generic [ref=f265e322]: Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively.
+                          - generic [ref=f265e326]: Track Topic
+                  - link "Green crypto mining 20 Volume +227% Growth The practice of using renewable energy sources such as solar power, hydroelectric power, and nuclear energy to power cryptocurrency mining operations. This approach aims to reduce the carbon footprint and environmental impact associated with traditional crypto mining, which often relies on fossil fuels. Green crypto mining primarily benefits environmentally conscious investors and companies looking to minimize their ecological impact while engaging in cryptocurrency mining. Track Topic" [ref=f265e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/green-crypto-mining
+                    - link "Green crypto mining 20 Volume +227% Growth The practice of using renewable energy sources such as solar power, hydroelectric power, and nuclear energy to power cryptocurrency mining operations. This approach aims to reduce the carbon footprint and environmental impact associated with traditional crypto mining, which often relies on fossil fuels. Green crypto mining primarily benefits environmentally conscious investors and companies looking to minimize their ecological impact while engaging in cryptocurrency mining. Track Topic" [ref=f265e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/green-crypto-mining
+                      - generic [ref=f265e330]:
+                        - generic [ref=f265e331]:
+                          - generic [ref=f265e333]: Green crypto mining
+                          - generic [ref=f265e336]:
+                            - generic [ref=f265e337]:
+                              - generic [ref=f265e338]: "20"
+                              - generic [ref=f265e339]: Volume
+                            - generic [ref=f265e340]:
+                              - generic [ref=f265e341]: +227%
+                              - generic [ref=f265e342]: Growth
+                        - generic [ref=f265e346]:
+                          - generic [ref=f265e347]: The practice of using renewable energy sources such as solar power, hydroelectric power, and nuclear energy to power cryptocurrency mining operations. This approach aims to reduce the carbon footprint and environmental impact associated with traditional crypto mining, which often relies on fossil fuels. Green crypto mining primarily benefits environmentally conscious investors and companies looking to minimize their ecological impact while engaging in cryptocurrency mining.
+                          - generic [ref=f265e351]: Track Topic
+                  - link "Metaverse payments 20 Volume +1500% Growth Metaverse payments refer to digital transactions conducted within virtual environments, such as the Metaverse. These payments are designed to be fast and convenient, enabling users to make transactions without concerns about varying currencies, time zones, or physical forms of money. Metaverse payments primarily benefit users engaged in virtual worlds, online gaming, and digital commerce, providing a seamless and efficient transaction experience. Track Topic" [ref=f265e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/metaverse-payments
+                    - link "Metaverse payments 20 Volume +1500% Growth Metaverse payments refer to digital transactions conducted within virtual environments, such as the Metaverse. These payments are designed to be fast and convenient, enabling users to make transactions without concerns about varying currencies, time zones, or physical forms of money. Metaverse payments primarily benefit users engaged in virtual worlds, online gaming, and digital commerce, providing a seamless and efficient transaction experience. Track Topic" [ref=f265e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/metaverse-payments
+                      - generic [ref=f265e355]:
+                        - generic [ref=f265e356]:
+                          - generic [ref=f265e358]: Metaverse payments
+                          - generic [ref=f265e361]:
+                            - generic [ref=f265e362]:
+                              - generic [ref=f265e363]: "20"
+                              - generic [ref=f265e364]: Volume
+                            - generic [ref=f265e365]:
+                              - generic [ref=f265e366]: +1500%
+                              - generic [ref=f265e367]: Growth
+                        - generic [ref=f265e371]:
+                          - generic [ref=f265e372]: Metaverse payments refer to digital transactions conducted within virtual environments, such as the Metaverse. These payments are designed to be fast and convenient, enabling users to make transactions without concerns about varying currencies, time zones, or physical forms of money. Metaverse payments primarily benefit users engaged in virtual worlds, online gaming, and digital commerce, providing a seamless and efficient transaction experience.
+                          - generic [ref=f265e376]: Track Topic
+                  - link "Nft tax software 20 Volume +1200% Growth Software designed to help users manage and report taxes on transactions involving non-fungible tokens (NFTs). These tools provide features such as transaction tracking, tax calculation, and integration with various cryptocurrency exchanges and wallets, ensuring accurate and compliant tax reporting. NFT tax software is particularly beneficial for NFT traders, investors, and collectors who need to navigate the complexities of tax regulations related to digital assets. Track Topic" [ref=f265e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nft-tax-software
+                    - link "Nft tax software 20 Volume +1200% Growth Software designed to help users manage and report taxes on transactions involving non-fungible tokens (NFTs). These tools provide features such as transaction tracking, tax calculation, and integration with various cryptocurrency exchanges and wallets, ensuring accurate and compliant tax reporting. NFT tax software is particularly beneficial for NFT traders, investors, and collectors who need to navigate the complexities of tax regulations related to digital assets. Track Topic" [ref=f265e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nft-tax-software
+                      - generic [ref=f265e380]:
+                        - generic [ref=f265e381]:
+                          - generic [ref=f265e383]: Nft tax software
+                          - generic [ref=f265e386]:
+                            - generic [ref=f265e387]:
+                              - generic [ref=f265e388]: "20"
+                              - generic [ref=f265e389]: Volume
+                            - generic [ref=f265e390]:
+                              - generic [ref=f265e391]: +1200%
+                              - generic [ref=f265e392]: Growth
+                        - generic [ref=f265e396]:
+                          - generic [ref=f265e397]: Software designed to help users manage and report taxes on transactions involving non-fungible tokens (NFTs). These tools provide features such as transaction tracking, tax calculation, and integration with various cryptocurrency exchanges and wallets, ensuring accurate and compliant tax reporting. NFT tax software is particularly beneficial for NFT traders, investors, and collectors who need to navigate the complexities of tax regulations related to digital assets.
+                          - generic [ref=f265e401]: Track Topic
+                  - link "Composable data 30 Volume +4200% Growth Framework that allows users to create their own analytics experiences by leveraging existing assets. Utilizing a microservices-based architecture, it is built from individual components, providing flexibility and modularity for customized data and analytics solutions. This approach is particularly beneficial for organizations seeking tailored analytics capabilities to meet specific business needs. Track Topic" [ref=f265e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/composable-data
+                    - link "Composable data 30 Volume +4200% Growth Framework that allows users to create their own analytics experiences by leveraging existing assets. Utilizing a microservices-based architecture, it is built from individual components, providing flexibility and modularity for customized data and analytics solutions. This approach is particularly beneficial for organizations seeking tailored analytics capabilities to meet specific business needs. Track Topic" [ref=f265e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/composable-data
+                      - generic [ref=f265e405]:
+                        - generic [ref=f265e406]:
+                          - generic [ref=f265e408]: Composable data
+                          - generic [ref=f265e411]:
+                            - generic [ref=f265e412]:
+                              - generic [ref=f265e413]: "30"
+                              - generic [ref=f265e414]: Volume
+                            - generic [ref=f265e415]:
+                              - generic [ref=f265e416]: +4200%
+                              - generic [ref=f265e417]: Growth
+                        - generic [ref=f265e421]:
+                          - generic [ref=f265e422]: Framework that allows users to create their own analytics experiences by leveraging existing assets. Utilizing a microservices-based architecture, it is built from individual components, providing flexibility and modularity for customized data and analytics solutions. This approach is particularly beneficial for organizations seeking tailored analytics capabilities to meet specific business needs.
+                          - generic [ref=f265e426]: Track Topic
+                  - link "Esg advertising 40 Volume +4400% Growth Marketing strategies that highlight a company's commitment to Environmental, Social, and Governance (ESG) principles. These strategies aim to build a positive brand image and connect with stakeholders who value sustainability and ethical business practices. Companies can attract customers, investors, and partners who prioritize these values by showcasing their efforts in areas such as environmental sustainability, social responsibility, and good governance. Track Topic" [ref=f265e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/esg-advertising
+                    - link "Esg advertising 40 Volume +4400% Growth Marketing strategies that highlight a company's commitment to Environmental, Social, and Governance (ESG) principles. These strategies aim to build a positive brand image and connect with stakeholders who value sustainability and ethical business practices. Companies can attract customers, investors, and partners who prioritize these values by showcasing their efforts in areas such as environmental sustainability, social responsibility, and good governance. Track Topic" [ref=f265e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/esg-advertising
+                      - generic [ref=f265e430]:
+                        - generic [ref=f265e431]:
+                          - generic [ref=f265e433]: Esg advertising
+                          - generic [ref=f265e436]:
+                            - generic [ref=f265e437]:
+                              - generic [ref=f265e438]: "40"
+                              - generic [ref=f265e439]: Volume
+                            - generic [ref=f265e440]:
+                              - generic [ref=f265e441]: +4400%
+                              - generic [ref=f265e442]: Growth
+                        - generic [ref=f265e446]:
+                          - generic [ref=f265e447]: Marketing strategies that highlight a company's commitment to Environmental, Social, and Governance (ESG) principles. These strategies aim to build a positive brand image and connect with stakeholders who value sustainability and ethical business practices. Companies can attract customers, investors, and partners who prioritize these values by showcasing their efforts in areas such as environmental sustainability, social responsibility, and good governance.
+                          - generic [ref=f265e451]: Track Topic
+                  - link "Nft lending 40 Volume +1400% Growth NFT lending is a concept within decentralized finance (DeFi) that allows non-fungible token (NFT) owners to use their NFTs as collateral to secure loans. This mechanism enables NFT owners to unlock liquidity without selling their digital assets, while lenders can earn interest on the loans provided. The primary users of NFT lending are NFT owners seeking liquidity and investors looking to earn returns through interest on loans. Track Topic" [ref=f265e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nft-lending
+                    - link "Nft lending 40 Volume +1400% Growth NFT lending is a concept within decentralized finance (DeFi) that allows non-fungible token (NFT) owners to use their NFTs as collateral to secure loans. This mechanism enables NFT owners to unlock liquidity without selling their digital assets, while lenders can earn interest on the loans provided. The primary users of NFT lending are NFT owners seeking liquidity and investors looking to earn returns through interest on loans. Track Topic" [ref=f265e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nft-lending
+                      - generic [ref=f265e455]:
+                        - generic [ref=f265e456]:
+                          - generic [ref=f265e458]: Nft lending
+                          - generic [ref=f265e461]:
+                            - generic [ref=f265e462]:
+                              - generic [ref=f265e463]: "40"
+                              - generic [ref=f265e464]: Volume
+                            - generic [ref=f265e465]:
+                              - generic [ref=f265e466]: +1400%
+                              - generic [ref=f265e467]: Growth
+                        - generic [ref=f265e471]:
+                          - generic [ref=f265e472]: NFT lending is a concept within decentralized finance (DeFi) that allows non-fungible token (NFT) owners to use their NFTs as collateral to secure loans. This mechanism enables NFT owners to unlock liquidity without selling their digital assets, while lenders can earn interest on the loans provided. The primary users of NFT lending are NFT owners seeking liquidity and investors looking to earn returns through interest on loans.
+                          - generic [ref=f265e476]: Track Topic
+                  - link "Issuer processing 50 Volume +1050% Growth Issuer processing involves the services and operations that support the issuance and management of payment cards by financial institutions. This includes activities such as card issuance, transaction authorization, fraud detection, customer service, and regulatory compliance, ensuring secure and efficient card transactions. The primary beneficiaries of issuer processing are banks and financial institutions, as well as their cardholding customers. Track Topic" [ref=f265e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/issuer-processing
+                    - link "Issuer processing 50 Volume +1050% Growth Issuer processing involves the services and operations that support the issuance and management of payment cards by financial institutions. This includes activities such as card issuance, transaction authorization, fraud detection, customer service, and regulatory compliance, ensuring secure and efficient card transactions. The primary beneficiaries of issuer processing are banks and financial institutions, as well as their cardholding customers. Track Topic" [ref=f265e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/issuer-processing
+                      - generic [ref=f265e480]:
+                        - generic [ref=f265e481]:
+                          - generic [ref=f265e483]: Issuer processing
+                          - generic [ref=f265e486]:
+                            - generic [ref=f265e487]:
+                              - generic [ref=f265e488]: "50"
+                              - generic [ref=f265e489]: Volume
+                            - generic [ref=f265e490]:
+                              - generic [ref=f265e491]: +1050%
+                              - generic [ref=f265e492]: Growth
+                        - generic [ref=f265e496]:
+                          - generic [ref=f265e497]: Issuer processing involves the services and operations that support the issuance and management of payment cards by financial institutions. This includes activities such as card issuance, transaction authorization, fraud detection, customer service, and regulatory compliance, ensuring secure and efficient card transactions. The primary beneficiaries of issuer processing are banks and financial institutions, as well as their cardholding customers.
+                          - generic [ref=f265e501]: Track Topic
+                  - link "Nft analytics 50 Volume +457% Growth Tools and platforms used to gather and analyze data related to non-fungible tokens (NFTs). These tools provide insights into market trends, user behavior, price fluctuations, trading volumes, and other relevant metrics, helping users make informed decisions. NFT analytics is particularly valuable for creators, investors, and users involved in the NFT market. Track Topic" [ref=f265e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nft-analytics
+                    - link "Nft analytics 50 Volume +457% Growth Tools and platforms used to gather and analyze data related to non-fungible tokens (NFTs). These tools provide insights into market trends, user behavior, price fluctuations, trading volumes, and other relevant metrics, helping users make informed decisions. NFT analytics is particularly valuable for creators, investors, and users involved in the NFT market. Track Topic" [ref=f265e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nft-analytics
+                      - generic [ref=f265e505]:
+                        - generic [ref=f265e506]:
+                          - generic [ref=f265e508]: Nft analytics
+                          - generic [ref=f265e511]:
+                            - generic [ref=f265e512]:
+                              - generic [ref=f265e513]: "50"
+                              - generic [ref=f265e514]: Volume
+                            - generic [ref=f265e515]:
+                              - generic [ref=f265e516]: +457%
+                              - generic [ref=f265e517]: Growth
+                        - generic [ref=f265e521]:
+                          - generic [ref=f265e522]: Tools and platforms used to gather and analyze data related to non-fungible tokens (NFTs). These tools provide insights into market trends, user behavior, price fluctuations, trading volumes, and other relevant metrics, helping users make informed decisions. NFT analytics is particularly valuable for creators, investors, and users involved in the NFT market.
+                          - generic [ref=f265e526]: Track Topic
+                  - link "Web3 funding 50 Volume +3700% Growth Financial investments made into projects and technologies associated with Web3, the third generation of the World Wide Web characterized by decentralization and openness. Web3 funding has seen a significant rise since 2021, with investors contributing around USD 94 billion globally, driven by the growing interest in decentralized technologies and blockchain. This funding primarily benefits startups and companies developing decentralized applications, blockchain solutions, and other Web3-related innovations. Track Topic" [ref=f265e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/web3-funding
+                    - link "Web3 funding 50 Volume +3700% Growth Financial investments made into projects and technologies associated with Web3, the third generation of the World Wide Web characterized by decentralization and openness. Web3 funding has seen a significant rise since 2021, with investors contributing around USD 94 billion globally, driven by the growing interest in decentralized technologies and blockchain. This funding primarily benefits startups and companies developing decentralized applications, blockchain solutions, and other Web3-related innovations. Track Topic" [ref=f265e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/web3-funding
+                      - generic [ref=f265e530]:
+                        - generic [ref=f265e531]:
+                          - generic [ref=f265e533]: Web3 funding
+                          - generic [ref=f265e536]:
+                            - generic [ref=f265e537]:
+                              - generic [ref=f265e538]: "50"
+                              - generic [ref=f265e539]: Volume
+                            - generic [ref=f265e540]:
+                              - generic [ref=f265e541]: +3700%
+                              - generic [ref=f265e542]: Growth
+                        - generic [ref=f265e546]:
+                          - generic [ref=f265e547]: Financial investments made into projects and technologies associated with Web3, the third generation of the World Wide Web characterized by decentralization and openness. Web3 funding has seen a significant rise since 2021, with investors contributing around USD 94 billion globally, driven by the growing interest in decentralized technologies and blockchain. This funding primarily benefits startups and companies developing decentralized applications, blockchain solutions, and other Web3-related innovations.
+                          - generic [ref=f265e551]: Track Topic
+                  - link "Crypto borrowing 90 Volume +3700% Growth Crypto borrowing involves taking out a loan from a crypto lending platform, where cryptocurrency is used as collateral. This type of loan is similar to traditional loans, requiring repayment with interest over a specified period, with the collateralized cryptocurrency providing security for the lender. Crypto borrowing primarily benefits cryptocurrency holders who need liquidity without selling their assets. Track Topic" [ref=f265e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crypto-borrowing
+                    - link "Crypto borrowing 90 Volume +3700% Growth Crypto borrowing involves taking out a loan from a crypto lending platform, where cryptocurrency is used as collateral. This type of loan is similar to traditional loans, requiring repayment with interest over a specified period, with the collateralized cryptocurrency providing security for the lender. Crypto borrowing primarily benefits cryptocurrency holders who need liquidity without selling their assets. Track Topic" [ref=f265e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crypto-borrowing
+                      - generic [ref=f265e555]:
+                        - generic [ref=f265e556]:
+                          - generic [ref=f265e558]: Crypto borrowing
+                          - generic [ref=f265e561]:
+                            - generic [ref=f265e562]:
+                              - generic [ref=f265e563]: "90"
+                              - generic [ref=f265e564]: Volume
+                            - generic [ref=f265e565]:
+                              - generic [ref=f265e566]: +3700%
+                              - generic [ref=f265e567]: Growth
+                        - generic [ref=f265e571]:
+                          - generic [ref=f265e572]: Crypto borrowing involves taking out a loan from a crypto lending platform, where cryptocurrency is used as collateral. This type of loan is similar to traditional loans, requiring repayment with interest over a specified period, with the collateralized cryptocurrency providing security for the lender. Crypto borrowing primarily benefits cryptocurrency holders who need liquidity without selling their assets.
+                          - generic [ref=f265e576]: Track Topic
+                  - link "Stasis euro 90 Volume +6100% Growth A stablecoin that serves as a digital representation of the Euro, operating on the Ethereum blockchain. It ensures transparent transactions and is backed by a pool of assets, including bank deposits and short-term government securities in Euros, providing stability and security. The Stasis Euro is primarily targeted at individuals and businesses seeking a reliable and transparent digital currency tied to the Euro. Track Topic" [ref=f265e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stasis-euro
+                    - link "Stasis euro 90 Volume +6100% Growth A stablecoin that serves as a digital representation of the Euro, operating on the Ethereum blockchain. It ensures transparent transactions and is backed by a pool of assets, including bank deposits and short-term government securities in Euros, providing stability and security. The Stasis Euro is primarily targeted at individuals and businesses seeking a reliable and transparent digital currency tied to the Euro. Track Topic" [ref=f265e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stasis-euro
+                      - generic [ref=f265e580]:
+                        - generic [ref=f265e581]:
+                          - generic [ref=f265e583]: Stasis euro
+                          - generic [ref=f265e586]:
+                            - generic [ref=f265e587]:
+                              - generic [ref=f265e588]: "90"
+                              - generic [ref=f265e589]: Volume
+                            - generic [ref=f265e590]:
+                              - generic [ref=f265e591]: +6100%
+                              - generic [ref=f265e592]: Growth
+                        - generic [ref=f265e596]:
+                          - generic [ref=f265e597]: A stablecoin that serves as a digital representation of the Euro, operating on the Ethereum blockchain. It ensures transparent transactions and is backed by a pool of assets, including bank deposits and short-term government securities in Euros, providing stability and security. The Stasis Euro is primarily targeted at individuals and businesses seeking a reliable and transparent digital currency tied to the Euro.
+                          - generic [ref=f265e601]: Track Topic
+                  - link "Income inequity 110 Volume +1200% Growth Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development. Track Topic" [ref=f265e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/income-inequity
+                    - link "Income inequity 110 Volume +1200% Growth Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development. Track Topic" [ref=f265e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/income-inequity
+                      - generic [ref=f265e605]:
+                        - generic [ref=f265e606]:
+                          - generic [ref=f265e608]: Income inequity
+                          - generic [ref=f265e611]:
+                            - generic [ref=f265e612]:
+                              - generic [ref=f265e613]: "110"
+                              - generic [ref=f265e614]: Volume
+                            - generic [ref=f265e615]:
+                              - generic [ref=f265e616]: +1200%
+                              - generic [ref=f265e617]: Growth
+                        - generic [ref=f265e621]:
+                          - generic [ref=f265e622]: Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development.
+                          - generic [ref=f265e626]: Track Topic
+                  - link "Crypto collectibles 140 Volume +2900% Growth Unique digital assets verified using blockchain technology, also known as non-fungible tokens (NFTs). Unlike cryptocurrencies, NFTs are unique and cannot be exchanged on a one-to-one basis, often representing ownership of digital or physical items such as art, music, and in-game items. They appeal to collectors, artists, and investors interested in digital ownership and blockchain technology. Track Topic" [ref=f265e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crypto-collectibles
+                    - link "Crypto collectibles 140 Volume +2900% Growth Unique digital assets verified using blockchain technology, also known as non-fungible tokens (NFTs). Unlike cryptocurrencies, NFTs are unique and cannot be exchanged on a one-to-one basis, often representing ownership of digital or physical items such as art, music, and in-game items. They appeal to collectors, artists, and investors interested in digital ownership and blockchain technology. Track Topic" [ref=f265e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crypto-collectibles
+                      - generic [ref=f265e630]:
+                        - generic [ref=f265e631]:
+                          - generic [ref=f265e633]: Crypto collectibles
+                          - generic [ref=f265e636]:
+                            - generic [ref=f265e637]:
+                              - generic [ref=f265e638]: "140"
+                              - generic [ref=f265e639]: Volume
+                            - generic [ref=f265e640]:
+                              - generic [ref=f265e641]: +2900%
+                              - generic [ref=f265e642]: Growth
+                        - generic [ref=f265e646]:
+                          - generic [ref=f265e647]: Unique digital assets verified using blockchain technology, also known as non-fungible tokens (NFTs). Unlike cryptocurrencies, NFTs are unique and cannot be exchanged on a one-to-one basis, often representing ownership of digital or physical items such as art, music, and in-game items. They appeal to collectors, artists, and investors interested in digital ownership and blockchain technology.
+                          - generic [ref=f265e651]: Track Topic
+                  - link "Crypto operating system 140 Volume +1500% Growth A blockchain-based operating system utilizes blockchain ledger technology to manage computer systems or networks, either partially or entirely. This type of operating system enhances security, transparency, and decentralization by using blockchain as a foundational support system, enabling the execution of smart contracts and decentralized applications (dApps) while ensuring data integrity through cryptographic methods. It is particularly beneficial for developers and organizations seeking to leverage blockchain technology for secure and transparent operations. Track Topic" [ref=f265e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crypto-operating-system
+                    - link "Crypto operating system 140 Volume +1500% Growth A blockchain-based operating system utilizes blockchain ledger technology to manage computer systems or networks, either partially or entirely. This type of operating system enhances security, transparency, and decentralization by using blockchain as a foundational support system, enabling the execution of smart contracts and decentralized applications (dApps) while ensuring data integrity through cryptographic methods. It is particularly beneficial for developers and organizations seeking to leverage blockchain technology for secure and transparent operations. Track Topic" [ref=f265e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crypto-operating-system
+                      - generic [ref=f265e655]:
+                        - generic [ref=f265e656]:
+                          - generic [ref=f265e658]: Crypto operating system
+                          - generic [ref=f265e661]:
+                            - generic [ref=f265e662]:
+                              - generic [ref=f265e663]: "140"
+                              - generic [ref=f265e664]: Volume
+                            - generic [ref=f265e665]:
+                              - generic [ref=f265e666]: +1500%
+                              - generic [ref=f265e667]: Growth
+                        - generic [ref=f265e671]:
+                          - generic [ref=f265e672]: A blockchain-based operating system utilizes blockchain ledger technology to manage computer systems or networks, either partially or entirely. This type of operating system enhances security, transparency, and decentralization by using blockchain as a foundational support system, enabling the execution of smart contracts and decentralized applications (dApps) while ensuring data integrity through cryptographic methods. It is particularly beneficial for developers and organizations seeking to leverage blockchain technology for secure and transparent operations.
+                          - generic [ref=f265e676]: Track Topic
+                  - link "Fintech as a service 140 Volume +950% Growth Fintech as a Service (FaaS) involves third-party companies providing financial technology solutions to other businesses, allowing them to integrate financial services into their own offerings. These services can include payment processing, lending, insurance, and wealth management, providing businesses with the tools to enhance their financial capabilities without developing the technology in-house. FaaS primarily benefits businesses looking to offer advanced financial services to their customers without the need for significant investment in technology development. Track Topic" [ref=f265e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fintech-as-a-service
+                    - link "Fintech as a service 140 Volume +950% Growth Fintech as a Service (FaaS) involves third-party companies providing financial technology solutions to other businesses, allowing them to integrate financial services into their own offerings. These services can include payment processing, lending, insurance, and wealth management, providing businesses with the tools to enhance their financial capabilities without developing the technology in-house. FaaS primarily benefits businesses looking to offer advanced financial services to their customers without the need for significant investment in technology development. Track Topic" [ref=f265e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fintech-as-a-service
+                      - generic [ref=f265e680]:
+                        - generic [ref=f265e681]:
+                          - generic [ref=f265e683]: Fintech as a service
+                          - generic [ref=f265e686]:
+                            - generic [ref=f265e687]:
+                              - generic [ref=f265e688]: "140"
+                              - generic [ref=f265e689]: Volume
+                            - generic [ref=f265e690]:
+                              - generic [ref=f265e691]: +950%
+                              - generic [ref=f265e692]: Growth
+                        - generic [ref=f265e696]:
+                          - generic [ref=f265e697]: Fintech as a Service (FaaS) involves third-party companies providing financial technology solutions to other businesses, allowing them to integrate financial services into their own offerings. These services can include payment processing, lending, insurance, and wealth management, providing businesses with the tools to enhance their financial capabilities without developing the technology in-house. FaaS primarily benefits businesses looking to offer advanced financial services to their customers without the need for significant investment in technology development.
+                          - generic [ref=f265e701]: Track Topic
+                  - link "Token gating 140 Volume +4700% Growth Concept often used in blockchain and decentralized applications (dApps) to restrict access to certain content, features, or services based on the ownership of specific tokens. This practice can involve cryptocurrencies, non-fungible tokens (NFTs), or other digital assets, and is typically implemented through smart contracts that automatically verify token ownership. Token gating is particularly valuable for providing exclusive content, membership, event access, and special offers to token holders. Track Topic" [ref=f265e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/token-gating
+                    - link "Token gating 140 Volume +4700% Growth Concept often used in blockchain and decentralized applications (dApps) to restrict access to certain content, features, or services based on the ownership of specific tokens. This practice can involve cryptocurrencies, non-fungible tokens (NFTs), or other digital assets, and is typically implemented through smart contracts that automatically verify token ownership. Token gating is particularly valuable for providing exclusive content, membership, event access, and special offers to token holders. Track Topic" [ref=f265e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/token-gating
+                      - generic [ref=f265e705]:
+                        - generic [ref=f265e706]:
+                          - generic [ref=f265e708]: Token gating
+                          - generic [ref=f265e711]:
+                            - generic [ref=f265e712]:
+                              - generic [ref=f265e713]: "140"
+                              - generic [ref=f265e714]: Volume
+                            - generic [ref=f265e715]:
+                              - generic [ref=f265e716]: +4700%
+                              - generic [ref=f265e717]: Growth
+                        - generic [ref=f265e721]:
+                          - generic [ref=f265e722]: Concept often used in blockchain and decentralized applications (dApps) to restrict access to certain content, features, or services based on the ownership of specific tokens. This practice can involve cryptocurrencies, non-fungible tokens (NFTs), or other digital assets, and is typically implemented through smart contracts that automatically verify token ownership. Token gating is particularly valuable for providing exclusive content, membership, event access, and special offers to token holders.
+                          - generic [ref=f265e726]: Track Topic
+                  - link "Grayscale Bitcoin Trust (Btc) 150 Volume +182% Growth An investment vehicle designed to reflect the value of Bitcoin held by the Trust, minus expenses and liabilities. It provides investors with a way to gain exposure to Bitcoin without the need to directly purchase or store the cryptocurrency, differentiating itself by offering a regulated and secure investment option. The Grayscale Bitcoin Trust primarily targets institutional investors and individuals seeking to invest in Bitcoin through traditional financial markets. Track Topic" [ref=f265e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grayscale-bitcoin-trust-btc
+                    - link "Grayscale Bitcoin Trust (Btc) 150 Volume +182% Growth An investment vehicle designed to reflect the value of Bitcoin held by the Trust, minus expenses and liabilities. It provides investors with a way to gain exposure to Bitcoin without the need to directly purchase or store the cryptocurrency, differentiating itself by offering a regulated and secure investment option. The Grayscale Bitcoin Trust primarily targets institutional investors and individuals seeking to invest in Bitcoin through traditional financial markets. Track Topic" [ref=f265e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grayscale-bitcoin-trust-btc
+                      - generic [ref=f265e730]:
+                        - generic [ref=f265e731]:
+                          - generic [ref=f265e733]: Grayscale Bitcoin Trust (Btc)
+                          - generic [ref=f265e736]:
+                            - generic [ref=f265e737]:
+                              - generic [ref=f265e738]: "150"
+                              - generic [ref=f265e739]: Volume
+                            - generic [ref=f265e740]:
+                              - generic [ref=f265e741]: +182%
+                              - generic [ref=f265e742]: Growth
+                        - generic [ref=f265e746]:
+                          - generic [ref=f265e747]: An investment vehicle designed to reflect the value of Bitcoin held by the Trust, minus expenses and liabilities. It provides investors with a way to gain exposure to Bitcoin without the need to directly purchase or store the cryptocurrency, differentiating itself by offering a regulated and secure investment option. The Grayscale Bitcoin Trust primarily targets institutional investors and individuals seeking to invest in Bitcoin through traditional financial markets.
+                          - generic [ref=f265e751]: Track Topic
+                  - link "Options trading theta 150 Volume +232% Growth Theta in options trading measures the rate at which the value of an option decreases as time passes, reflecting time decay. It is usually negative for long positions and positive for short positions, with its magnitude being higher for at-the-money options and increasing as the expiration date approaches. Theta is an important factor for traders to consider when managing their options positions. Track Topic" [ref=f265e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/options-trading-theta
+                    - link "Options trading theta 150 Volume +232% Growth Theta in options trading measures the rate at which the value of an option decreases as time passes, reflecting time decay. It is usually negative for long positions and positive for short positions, with its magnitude being higher for at-the-money options and increasing as the expiration date approaches. Theta is an important factor for traders to consider when managing their options positions. Track Topic" [ref=f265e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/options-trading-theta
+                      - generic [ref=f265e755]:
+                        - generic [ref=f265e756]:
+                          - generic [ref=f265e758]: Options trading theta
+                          - generic [ref=f265e761]:
+                            - generic [ref=f265e762]:
+                              - generic [ref=f265e763]: "150"
+                              - generic [ref=f265e764]: Volume
+                            - generic [ref=f265e765]:
+                              - generic [ref=f265e766]: +232%
+                              - generic [ref=f265e767]: Growth
+                        - generic [ref=f265e771]:
+                          - generic [ref=f265e772]: Theta in options trading measures the rate at which the value of an option decreases as time passes, reflecting time decay. It is usually negative for long positions and positive for short positions, with its magnitude being higher for at-the-money options and increasing as the expiration date approaches. Theta is an important factor for traders to consider when managing their options positions.
+                          - generic [ref=f265e776]: Track Topic
+                  - link "DeFi tracking 170 Volume +192% Growth DeFi tracking involves monitoring and analyzing decentralized financial activities on blockchain networks using specialized tools. These tools help track metrics such as total value locked, transaction volumes, interest rates, and asset prices, providing valuable insights into the performance and trends within the DeFi ecosystem. DeFi tracking is particularly useful for investors, traders, and analysts who seek to make informed decisions based on real-time data and trends in decentralized finance. Track Topic" [ref=f265e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/defi-tracking
+                    - link "DeFi tracking 170 Volume +192% Growth DeFi tracking involves monitoring and analyzing decentralized financial activities on blockchain networks using specialized tools. These tools help track metrics such as total value locked, transaction volumes, interest rates, and asset prices, providing valuable insights into the performance and trends within the DeFi ecosystem. DeFi tracking is particularly useful for investors, traders, and analysts who seek to make informed decisions based on real-time data and trends in decentralized finance. Track Topic" [ref=f265e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/defi-tracking
+                      - generic [ref=f265e780]:
+                        - generic [ref=f265e781]:
+                          - generic [ref=f265e783]: DeFi tracking
+                          - generic [ref=f265e786]:
+                            - generic [ref=f265e787]:
+                              - generic [ref=f265e788]: "170"
+                              - generic [ref=f265e789]: Volume
+                            - generic [ref=f265e790]:
+                              - generic [ref=f265e791]: +192%
+                              - generic [ref=f265e792]: Growth
+                        - generic [ref=f265e796]:
+                          - generic [ref=f265e797]: DeFi tracking involves monitoring and analyzing decentralized financial activities on blockchain networks using specialized tools. These tools help track metrics such as total value locked, transaction volumes, interest rates, and asset prices, providing valuable insights into the performance and trends within the DeFi ecosystem. DeFi tracking is particularly useful for investors, traders, and analysts who seek to make informed decisions based on real-time data and trends in decentralized finance.
+                          - generic [ref=f265e801]: Track Topic
+                  - link "Overledger 170 Volume +160% Growth Blockchain operating system developed by Quant Network to connect different blockchain networks and enable interoperability. Overledger allows developers to build decentralized applications (dApps) that can operate across multiple blockchains, providing a unified interface and simplifying the integration process. It is suitable for enterprise-level blockchain projects seeking secure, scalable, and adaptable solutions. Track Topic" [ref=f265e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/overledger
+                    - link "Overledger 170 Volume +160% Growth Blockchain operating system developed by Quant Network to connect different blockchain networks and enable interoperability. Overledger allows developers to build decentralized applications (dApps) that can operate across multiple blockchains, providing a unified interface and simplifying the integration process. It is suitable for enterprise-level blockchain projects seeking secure, scalable, and adaptable solutions. Track Topic" [ref=f265e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/overledger
+                      - generic [ref=f265e805]:
+                        - generic [ref=f265e806]:
+                          - generic [ref=f265e808]: Overledger
+                          - generic [ref=f265e811]:
+                            - generic [ref=f265e812]:
+                              - generic [ref=f265e813]: "170"
+                              - generic [ref=f265e814]: Volume
+                            - generic [ref=f265e815]:
+                              - generic [ref=f265e816]: +160%
+                              - generic [ref=f265e817]: Growth
+                        - generic [ref=f265e821]:
+                          - generic [ref=f265e822]: Blockchain operating system developed by Quant Network to connect different blockchain networks and enable interoperability. Overledger allows developers to build decentralized applications (dApps) that can operate across multiple blockchains, providing a unified interface and simplifying the integration process. It is suitable for enterprise-level blockchain projects seeking secure, scalable, and adaptable solutions.
+                          - generic [ref=f265e826]: Track Topic
+                  - link "Algorithmic stablecoins 210 Volume +42% Growth Algorithmic stablecoins are a type of cryptocurrency designed to maintain a stable value, typically pegged to a fiat currency like the US dollar, through the use of algorithms and smart contracts. Unlike traditional stablecoins, which are backed by reserves of fiat currency or other assets, algorithmic stablecoins rely on automated mechanisms to control the supply of the token in response to changes in demand. These stablecoins are primarily targeted at cryptocurrency users and investors seeking a decentralized and scalable alternative to traditional stablecoins. Track Topic" [ref=f265e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/algorithmic-stablecoins
+                    - link "Algorithmic stablecoins 210 Volume +42% Growth Algorithmic stablecoins are a type of cryptocurrency designed to maintain a stable value, typically pegged to a fiat currency like the US dollar, through the use of algorithms and smart contracts. Unlike traditional stablecoins, which are backed by reserves of fiat currency or other assets, algorithmic stablecoins rely on automated mechanisms to control the supply of the token in response to changes in demand. These stablecoins are primarily targeted at cryptocurrency users and investors seeking a decentralized and scalable alternative to traditional stablecoins. Track Topic" [ref=f265e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/algorithmic-stablecoins
+                      - generic [ref=f265e830]:
+                        - generic [ref=f265e831]:
+                          - generic [ref=f265e833]: Algorithmic stablecoins
+                          - generic [ref=f265e836]:
+                            - generic [ref=f265e837]:
+                              - generic [ref=f265e838]: "210"
+                              - generic [ref=f265e839]: Volume
+                            - generic [ref=f265e840]:
+                              - generic [ref=f265e841]: +42%
+                              - generic [ref=f265e842]: Growth
+                        - generic [ref=f265e846]:
+                          - generic [ref=f265e847]: Algorithmic stablecoins are a type of cryptocurrency designed to maintain a stable value, typically pegged to a fiat currency like the US dollar, through the use of algorithms and smart contracts. Unlike traditional stablecoins, which are backed by reserves of fiat currency or other assets, algorithmic stablecoins rely on automated mechanisms to control the supply of the token in response to changes in demand. These stablecoins are primarily targeted at cryptocurrency users and investors seeking a decentralized and scalable alternative to traditional stablecoins.
+                          - generic [ref=f265e851]: Track Topic
+                  - link "Rally crypto 210 Volume +600% Growth Protocol that enables application developers to mint and integrate social tokens with liquidity into consumer products. This allows creators and communities to build their own economies and engage with their audiences in new ways, differentiating itself by providing a decentralized platform for social token creation and management. Rally crypto primarily targets content creators, influencers, and communities looking to leverage blockchain technology to enhance audience engagement and build sustainable digital economies. Track Topic" [ref=f265e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rally-crypto
+                    - link "Rally crypto 210 Volume +600% Growth Protocol that enables application developers to mint and integrate social tokens with liquidity into consumer products. This allows creators and communities to build their own economies and engage with their audiences in new ways, differentiating itself by providing a decentralized platform for social token creation and management. Rally crypto primarily targets content creators, influencers, and communities looking to leverage blockchain technology to enhance audience engagement and build sustainable digital economies. Track Topic" [ref=f265e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rally-crypto
+                      - generic [ref=f265e855]:
+                        - generic [ref=f265e856]:
+                          - generic [ref=f265e858]: Rally crypto
+                          - generic [ref=f265e861]:
+                            - generic [ref=f265e862]:
+                              - generic [ref=f265e863]: "210"
+                              - generic [ref=f265e864]: Volume
+                            - generic [ref=f265e865]:
+                              - generic [ref=f265e866]: +600%
+                              - generic [ref=f265e867]: Growth
+                        - generic [ref=f265e871]:
+                          - generic [ref=f265e872]: Protocol that enables application developers to mint and integrate social tokens with liquidity into consumer products. This allows creators and communities to build their own economies and engage with their audiences in new ways, differentiating itself by providing a decentralized platform for social token creation and management. Rally crypto primarily targets content creators, influencers, and communities looking to leverage blockchain technology to enhance audience engagement and build sustainable digital economies.
+                          - generic [ref=f265e876]: Track Topic
+                  - link "B2B BNPL 320 Volume +3600% Growth Business-to-Business Buy Now, Pay Later (B2B BNPL) is a financial solution that allows businesses to purchase goods or services and defer payment to a later date. This model helps businesses manage cash flow by avoiding immediate financial strain and often involves larger transaction amounts, longer payment terms, and more complex agreements compared to consumer BNPL. Suppliers benefit from this model by closing sales more efficiently and maintaining predictable cash flow. Track Topic" [ref=f265e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/b2b-bnpl
+                    - link "B2B BNPL 320 Volume +3600% Growth Business-to-Business Buy Now, Pay Later (B2B BNPL) is a financial solution that allows businesses to purchase goods or services and defer payment to a later date. This model helps businesses manage cash flow by avoiding immediate financial strain and often involves larger transaction amounts, longer payment terms, and more complex agreements compared to consumer BNPL. Suppliers benefit from this model by closing sales more efficiently and maintaining predictable cash flow. Track Topic" [ref=f265e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/b2b-bnpl
+                      - generic [ref=f265e880]:
+                        - generic [ref=f265e881]:
+                          - generic [ref=f265e883]: B2B BNPL
+                          - generic [ref=f265e886]:
+                            - generic [ref=f265e887]:
+                              - generic [ref=f265e888]: "320"
+                              - generic [ref=f265e889]: Volume
+                            - generic [ref=f265e890]:
+                              - generic [ref=f265e891]: +3600%
+                              - generic [ref=f265e892]: Growth
+                        - generic [ref=f265e896]:
+                          - generic [ref=f265e897]: Business-to-Business Buy Now, Pay Later (B2B BNPL) is a financial solution that allows businesses to purchase goods or services and defer payment to a later date. This model helps businesses manage cash flow by avoiding immediate financial strain and often involves larger transaction amounts, longer payment terms, and more complex agreements compared to consumer BNPL. Suppliers benefit from this model by closing sales more efficiently and maintaining predictable cash flow.
+                          - generic [ref=f265e901]: Track Topic
+                  - link "Blockchain certificates 320 Volume +514% Growth Digital certificates stored on a blockchain, leveraging its decentralized and immutable nature to provide a secure and verifiable way to issue, store, and share certificates. These certificates ensure integrity, transparency, and security, making them suitable for academic credentials, professional certifications, and other verifiable documents. Blockchain certificates are particularly beneficial for institutions and individuals seeking a reliable and tamper-proof method of credential verification. Track Topic" [ref=f265e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blockchain-certificates
+                    - link "Blockchain certificates 320 Volume +514% Growth Digital certificates stored on a blockchain, leveraging its decentralized and immutable nature to provide a secure and verifiable way to issue, store, and share certificates. These certificates ensure integrity, transparency, and security, making them suitable for academic credentials, professional certifications, and other verifiable documents. Blockchain certificates are particularly beneficial for institutions and individuals seeking a reliable and tamper-proof method of credential verification. Track Topic" [ref=f265e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blockchain-certificates
+                      - generic [ref=f265e905]:
+                        - generic [ref=f265e906]:
+                          - generic [ref=f265e908]: Blockchain certificates
+                          - generic [ref=f265e911]:
+                            - generic [ref=f265e912]:
+                              - generic [ref=f265e913]: "320"
+                              - generic [ref=f265e914]: Volume
+                            - generic [ref=f265e915]:
+                              - generic [ref=f265e916]: +514%
+                              - generic [ref=f265e917]: Growth
+                        - generic [ref=f265e921]:
+                          - generic [ref=f265e922]: Digital certificates stored on a blockchain, leveraging its decentralized and immutable nature to provide a secure and verifiable way to issue, store, and share certificates. These certificates ensure integrity, transparency, and security, making them suitable for academic credentials, professional certifications, and other verifiable documents. Blockchain certificates are particularly beneficial for institutions and individuals seeking a reliable and tamper-proof method of credential verification.
+                          - generic [ref=f265e926]: Track Topic
+                  - link "Rainbow token 320 Volume +900% Growth Hyper-deflationary, ethical DeFi token operating on the Binance Smart Chain. Rainbow Token integrates seven distinct features aimed at enhancing its value and utility within the cryptocurrency ecosystem, including mechanisms for automatic liquidity generation, token burns, and rewards distribution. It primarily targets cryptocurrency investors and enthusiasts looking for innovative and ethical investment opportunities. Track Topic" [ref=f265e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rainbow-token
+                    - link "Rainbow token 320 Volume +900% Growth Hyper-deflationary, ethical DeFi token operating on the Binance Smart Chain. Rainbow Token integrates seven distinct features aimed at enhancing its value and utility within the cryptocurrency ecosystem, including mechanisms for automatic liquidity generation, token burns, and rewards distribution. It primarily targets cryptocurrency investors and enthusiasts looking for innovative and ethical investment opportunities. Track Topic" [ref=f265e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rainbow-token
+                      - generic [ref=f265e930]:
+                        - generic [ref=f265e931]:
+                          - generic [ref=f265e933]: Rainbow token
+                          - generic [ref=f265e936]:
+                            - generic [ref=f265e937]:
+                              - generic [ref=f265e938]: "320"
+                              - generic [ref=f265e939]: Volume
+                            - generic [ref=f265e940]:
+                              - generic [ref=f265e941]: +900%
+                              - generic [ref=f265e942]: Growth
+                        - generic [ref=f265e946]:
+                          - generic [ref=f265e947]: Hyper-deflationary, ethical DeFi token operating on the Binance Smart Chain. Rainbow Token integrates seven distinct features aimed at enhancing its value and utility within the cryptocurrency ecosystem, including mechanisms for automatic liquidity generation, token burns, and rewards distribution. It primarily targets cryptocurrency investors and enthusiasts looking for innovative and ethical investment opportunities.
+                          - generic [ref=f265e951]: Track Topic
+                  - link "Finance super app 390 Volume +5700% Growth An all-in-one platform that integrates various financial services such as investing, borrowing, spending, and saving. It aims to provide a seamless and efficient user experience by consolidating these activities into a single, cohesive ecosystem, tailored to meet the diverse needs of its users. The finance super app is particularly beneficial for individuals seeking a comprehensive and convenient solution for managing their financial activities in one place. Track Topic" [ref=f265e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/finance-super-app
+                    - link "Finance super app 390 Volume +5700% Growth An all-in-one platform that integrates various financial services such as investing, borrowing, spending, and saving. It aims to provide a seamless and efficient user experience by consolidating these activities into a single, cohesive ecosystem, tailored to meet the diverse needs of its users. The finance super app is particularly beneficial for individuals seeking a comprehensive and convenient solution for managing their financial activities in one place. Track Topic" [ref=f265e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/finance-super-app
+                      - generic [ref=f265e955]:
+                        - generic [ref=f265e956]:
+                          - generic [ref=f265e958]: Finance super app
+                          - generic [ref=f265e961]:
+                            - generic [ref=f265e962]:
+                              - generic [ref=f265e963]: "390"
+                              - generic [ref=f265e964]: Volume
+                            - generic [ref=f265e965]:
+                              - generic [ref=f265e966]: +5700%
+                              - generic [ref=f265e967]: Growth
+                        - generic [ref=f265e971]:
+                          - generic [ref=f265e972]: An all-in-one platform that integrates various financial services such as investing, borrowing, spending, and saving. It aims to provide a seamless and efficient user experience by consolidating these activities into a single, cohesive ecosystem, tailored to meet the diverse needs of its users. The finance super app is particularly beneficial for individuals seeking a comprehensive and convenient solution for managing their financial activities in one place.
+                          - generic [ref=f265e976]: Track Topic
+                  - link "Transaction monitoring software 390 Volume +767% Growth Technology used by financial institutions and other organizations to monitor and analyze financial transactions in real-time or near real-time. The primary purpose of this software is to detect suspicious activities that may indicate money laundering, fraud, or other financial crimes, often utilizing rule-based alerts, risk scoring, and machine learning to enhance detection accuracy. It is primarily targeted at compliance teams within financial institutions to ensure regulatory compliance and mitigate financial crime risks. Track Topic" [ref=f265e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/transaction-monitoring-software
+                    - link "Transaction monitoring software 390 Volume +767% Growth Technology used by financial institutions and other organizations to monitor and analyze financial transactions in real-time or near real-time. The primary purpose of this software is to detect suspicious activities that may indicate money laundering, fraud, or other financial crimes, often utilizing rule-based alerts, risk scoring, and machine learning to enhance detection accuracy. It is primarily targeted at compliance teams within financial institutions to ensure regulatory compliance and mitigate financial crime risks. Track Topic" [ref=f265e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/transaction-monitoring-software
+                      - generic [ref=f265e980]:
+                        - generic [ref=f265e981]:
+                          - generic [ref=f265e983]: Transaction monitoring software
+                          - generic [ref=f265e986]:
+                            - generic [ref=f265e987]:
+                              - generic [ref=f265e988]: "390"
+                              - generic [ref=f265e989]: Volume
+                            - generic [ref=f265e990]:
+                              - generic [ref=f265e991]: +767%
+                              - generic [ref=f265e992]: Growth
+                        - generic [ref=f265e996]:
+                          - generic [ref=f265e997]: Technology used by financial institutions and other organizations to monitor and analyze financial transactions in real-time or near real-time. The primary purpose of this software is to detect suspicious activities that may indicate money laundering, fraud, or other financial crimes, often utilizing rule-based alerts, risk scoring, and machine learning to enhance detection accuracy. It is primarily targeted at compliance teams within financial institutions to ensure regulatory compliance and mitigate financial crime risks.
+                          - generic [ref=f265e1001]: Track Topic
+                - generic [ref=f265e1003]:
+                  - generic [ref=f265e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f265e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/finance-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f265e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/finance-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f265e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/finance-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f265e1008]
+              - contentinfo [ref=f265e1010]:
+                - paragraph [ref=f265e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f264e39]:
+          - list "유용한 링크" [ref=f264e41]:
+            - listitem [ref=f264e42]:
+              - link "쿠키 설정" [ref=f264e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f264e44]:
+              - link "법률 정보" [ref=f264e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f264e46]:
+              - link "문의하기" [ref=f264e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f264e48] [cursor=pointer]
+        - contentinfo [ref=f264e53]:
+          - generic [ref=f264e54]:
+            - generic [ref=f264e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f264e56]
+              - paragraph [ref=f264e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f264e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f264e59]:
+              - generic [ref=f264e60]:
+                - paragraph [ref=f264e61]: Semrush
+                - list [ref=f264e62]:
+                  - listitem [ref=f264e63]:
+                    - link "Semrush One" [ref=f264e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f264e65]:
+                    - link "기능" [ref=f264e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f264e67]:
+                    - link "가격" [ref=f264e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f264e69]:
+                    - link "Semrush 비교" [ref=f264e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f264e71]:
+                    - link "성공사례" [ref=f264e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f264e73]:
+                    - link "통계 자료 및 수치" [ref=f264e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f264e75]:
+                    - link "제휴 프로그램" [ref=f264e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f264e77]:
+                - paragraph [ref=f264e78]: 추가 도구
+                - list [ref=f264e79]:
+                  - listitem [ref=f264e80]:
+                    - link "엔터프라이즈 SEO" [ref=f264e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e82]:
+                    - link "엔터프라이즈 AIO" [ref=f264e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f264e84]:
+                    - link "엔터프라이즈 SI" [ref=f264e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f264e86]:
+                    - link "Insights24" [ref=f264e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e88]:
+                    - link "Mfour" [ref=f264e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e90]:
+                    - link "App Center" [ref=f264e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e92]:
+                    - link "상위 웹사이트" [ref=f264e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e94]:
+                    - link "무료 도구" [ref=f264e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e96]:
+                    - link "Sensor" [ref=f264e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f264e98]:
+                - paragraph [ref=f264e99]: 회사
+                - list [ref=f264e100]:
+                  - listitem [ref=f264e101]:
+                    - link "회사 정보" [ref=f264e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f264e103]:
+                    - link "뉴스" [ref=f264e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f264e105]:
+                    - link "지원 가능 직무" [ref=f264e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f264e107]:
+                    - link "파트너" [ref=f264e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f264e109]:
+                    - link "Semrush Select" [ref=f264e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f264e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f264e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f264e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f264e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f264e115]:
+                    - link "문의하기" [ref=f264e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f264e117]:
+                - generic [ref=f264e118]:
+                  - paragraph [ref=f264e119]: 지원
+                  - list [ref=f264e120]:
+                    - listitem [ref=f264e121]:
+                      - link "지식 베이스" [ref=f264e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f264e123]:
+                      - link "아카데미" [ref=f264e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f264e125]:
+                      - link "Semrush API" [ref=f264e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f264e127]:
+                  - paragraph [ref=f264e128]: 업계 뉴스
+                  - list [ref=f264e129]:
+                    - listitem [ref=f264e130]:
+                      - link "Semrush 블로그" [ref=f264e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f264e132]:
+                      - link "웨비나" [ref=f264e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f264e134]:
+                      - link "앰배서더 프로그램" [ref=f264e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f264e136]:
+              - list [ref=f264e137]:
+                - listitem [ref=f264e138]:
+                  - link "Semrush linkedin" [ref=f264e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f264e140]:
+                  - link "Semrush instagram" [ref=f264e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f264e142]:
+                  - link "Semrush tiktok" [ref=f264e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f264e144]:
+                  - link "Semrush youtube" [ref=f264e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f264e146]:
+                  - link "Semrush facebook" [ref=f264e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f264e148]:
+                  - link "Semrush twitter" [ref=f264e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f264e150]:
+                - link "Adobe" [ref=f264e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f264e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f264e154]:
+              - listitem [ref=f264e155]:
+                - link "개인정보처리방침" [ref=f264e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f264e157]:
+                - link "서비스 약관" [ref=f264e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f264e159]:
+                - link "쿠키 설정" [ref=f264e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f264e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f264e164]:
+    
+  - button "Open Intercom Messenger" [ref=f264e165] [cursor=pointer]:
+    - img [ref=f264e167]
+    - generic:
+      - img

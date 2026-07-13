@@ -1,0 +1,813 @@
+- generic [active] [ref=f418e1]:
+  - generic [ref=f418e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f418e4]
+    - generic [ref=f418e5]:
+      - main [ref=f418e6]:
+        - generic [ref=f418e8]:
+          - generic [ref=f418e10]:
+            - generic [ref=f418e11]:
+              - link "Go to Semrush home" [ref=f418e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f418e13]
+              - navigation [ref=f418e15]:
+                - link "My apps" [ref=f418e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f418e18]: My apps
+                - link "Store" [ref=f418e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f418e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f418e22]:
+              - link "Exploding Topics" [ref=f418e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f418e25]: Exploding Topics
+            - generic [ref=f418e26]:
+              - link "User manual" [ref=f418e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f418e28]:
+                  - img
+                  - generic [ref=f418e29]: User manual
+              - button "Send feedback" [ref=f418e30] [cursor=pointer]:
+                - generic [ref=f418e31]:
+                  - img
+                  - generic [ref=f418e32]: Send feedback
+              - button "Open the app settings menu" [ref=f418e33] [cursor=pointer]:
+                - img [ref=f418e35]
+          - iframe [ref=f418e38]:
+            - generic [ref=f419e81]:
+              - generic [ref=f419e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f419e83]:
+                  - link [ref=f419e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f419e85]
+                  - link "Dashboard" [ref=f419e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f419e105]
+                    - generic [ref=f419e109]: Dashboard
+                  - link "Trend Tracking" [ref=f419e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f419e112]
+                    - generic [ref=f419e120]: Trend Tracking
+                  - link "Trends Database" [ref=f419e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f419e123]
+                    - generic [ref=f419e128]: Trends Database
+                    - img [ref=f419e129]
+                  - link "TikTok Insights BETA" [ref=f419e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f419e133]
+                    - generic [ref=f419e137]: TikTok Insights
+                    - generic [ref=f419e138]: BETA
+                  - link "Trend Analysis" [ref=f419e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f419e141]
+                    - generic [ref=f419e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f419e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f419e148]
+                    - generic [ref=f419e151]: Trending Startups
+                  - link "Trending Products" [ref=f419e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f419e154]
+                    - generic [ref=f419e161]: Trending Products
+                  - link "Meta Trends" [ref=f419e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f419e164]
+                    - generic [ref=f419e168]: Meta Trends
+                  - link "Reports Library" [ref=f419e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f419e171]
+                    - generic [ref=f419e178]: Reports Library
+                  - link "API Access" [ref=f419e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f419e181]
+                    - generic [ref=f419e185]: API Access
+              - generic [ref=f419e186]:
+                - generic [ref=f419e187]:
+                  - link "Database" [ref=f419e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f419e189]: /
+                  - generic [ref=f419e190]: Marketing
+                - generic [ref=f419e191]:
+                  - generic [ref=f419e192]: Marketing Topics
+                  - button "Export Trend Data to CSV" [ref=f419e194] [cursor=pointer]:
+                    - img [ref=f419e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f419e199]:
+                  - generic [ref=f419e200]:
+                    - generic [ref=f419e201]: Sort By
+                    - generic [ref=f419e206] [cursor=pointer]:
+                      - generic [ref=f419e207]: Lowest Volume
+                      - img [ref=f419e208]
+                  - generic [ref=f419e210]:
+                    - generic [ref=f419e211]: Timeframe
+                    - generic [ref=f419e216] [cursor=pointer]:
+                      - generic [ref=f419e217]: 5 years
+                      - img [ref=f419e218]
+                  - generic [ref=f419e220]:
+                    - generic [ref=f419e221]: Growth
+                    - generic [ref=f419e226] [cursor=pointer]:
+                      - generic [ref=f419e227]: regular
+                      - img [ref=f419e228]
+                  - generic [ref=f419e230]:
+                    - generic [ref=f419e231]: Type
+                    - generic [ref=f419e236] [cursor=pointer]:
+                      - generic [ref=f419e237]: non-brands
+                      - img [ref=f419e238]
+                  - generic [ref=f419e240]:
+                    - generic [ref=f419e241]: Volatility
+                    - generic [ref=f419e246] [cursor=pointer]:
+                      - generic [ref=f419e247]: Volatile + Stable
+                      - img [ref=f419e248]
+                - generic [ref=f419e251]:
+                  - link "All in one task management 0-100 Volume +140% Growth Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency. Track Topic" [ref=f419e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/all-in-one-task-management
+                    - link "All in one task management 0-100 Volume +140% Growth Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency. Track Topic" [ref=f419e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/all-in-one-task-management
+                      - generic [ref=f419e255]:
+                        - generic [ref=f419e256]:
+                          - generic [ref=f419e258]: All in one task management
+                          - generic [ref=f419e261]:
+                            - generic [ref=f419e262]:
+                              - generic [ref=f419e263]: 0-100
+                              - generic [ref=f419e264]: Volume
+                            - generic [ref=f419e265]:
+                              - generic [ref=f419e266]: +140%
+                              - generic [ref=f419e267]: Growth
+                        - generic [ref=f419e271]:
+                          - generic [ref=f419e272]: Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency.
+                          - generic [ref=f419e276]: Track Topic
+                  - link "Cloud visualization software 0-100 Volume +2700% Growth Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments. Track Topic" [ref=f419e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloud-visualization-software
+                    - link "Cloud visualization software 0-100 Volume +2700% Growth Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments. Track Topic" [ref=f419e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloud-visualization-software
+                      - generic [ref=f419e280]:
+                        - generic [ref=f419e281]:
+                          - generic [ref=f419e283]: Cloud visualization software
+                          - generic [ref=f419e286]:
+                            - generic [ref=f419e287]:
+                              - generic [ref=f419e288]: 0-100
+                              - generic [ref=f419e289]: Volume
+                            - generic [ref=f419e290]:
+                              - generic [ref=f419e291]: +2700%
+                              - generic [ref=f419e292]: Growth
+                        - generic [ref=f419e296]:
+                          - generic [ref=f419e297]: Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments.
+                          - generic [ref=f419e301]: Track Topic
+                  - link "Fan data software 0-100 Volume +4000% Growth Software that aggregates data from various sources to create comprehensive fan profiles. Fan data software, such as Fanbase™, is designed for professional fundraisers and focuses on analytics to identify new prospects, re-engage lapsed donors, and optimize individual donor performance, particularly in the context of athletic departments. This software is primarily targeted at fundraising professionals and athletic departments seeking to enhance their donor engagement and fundraising strategies. Track Topic" [ref=f419e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fan-data-software
+                    - link "Fan data software 0-100 Volume +4000% Growth Software that aggregates data from various sources to create comprehensive fan profiles. Fan data software, such as Fanbase™, is designed for professional fundraisers and focuses on analytics to identify new prospects, re-engage lapsed donors, and optimize individual donor performance, particularly in the context of athletic departments. This software is primarily targeted at fundraising professionals and athletic departments seeking to enhance their donor engagement and fundraising strategies. Track Topic" [ref=f419e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fan-data-software
+                      - generic [ref=f419e305]:
+                        - generic [ref=f419e306]:
+                          - generic [ref=f419e308]: Fan data software
+                          - generic [ref=f419e311]:
+                            - generic [ref=f419e312]:
+                              - generic [ref=f419e313]: 0-100
+                              - generic [ref=f419e314]: Volume
+                            - generic [ref=f419e315]:
+                              - generic [ref=f419e316]: +4000%
+                              - generic [ref=f419e317]: Growth
+                        - generic [ref=f419e321]:
+                          - generic [ref=f419e322]: Software that aggregates data from various sources to create comprehensive fan profiles. Fan data software, such as Fanbase™, is designed for professional fundraisers and focuses on analytics to identify new prospects, re-engage lapsed donors, and optimize individual donor performance, particularly in the context of athletic departments. This software is primarily targeted at fundraising professionals and athletic departments seeking to enhance their donor engagement and fundraising strategies.
+                          - generic [ref=f419e326]: Track Topic
+                  - link "The Content Champion 0-100 Volume +5200% Growth A term used in Active Agile Leadership to describe a \"sensei\" in a particular field. A content champion is someone who distills and shares essential practices for mastering a specific area. Track Topic" [ref=f419e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-content-champion
+                    - link "The Content Champion 0-100 Volume +5200% Growth A term used in Active Agile Leadership to describe a \"sensei\" in a particular field. A content champion is someone who distills and shares essential practices for mastering a specific area. Track Topic" [ref=f419e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-content-champion
+                      - generic [ref=f419e330]:
+                        - generic [ref=f419e331]:
+                          - generic [ref=f419e333]: The Content Champion
+                          - generic [ref=f419e336]:
+                            - generic [ref=f419e337]:
+                              - generic [ref=f419e338]: 0-100
+                              - generic [ref=f419e339]: Volume
+                            - generic [ref=f419e340]:
+                              - generic [ref=f419e341]: +5200%
+                              - generic [ref=f419e342]: Growth
+                        - generic [ref=f419e346]:
+                          - generic [ref=f419e347]: A term used in Active Agile Leadership to describe a "sensei" in a particular field. A content champion is someone who distills and shares essential practices for mastering a specific area.
+                          - generic [ref=f419e351]: Track Topic
+                  - link "Instagram caption service 10 Volume +1400% Growth Specialized offerings by freelancers or agencies that create engaging and effective captions for Instagram posts. These services help enhance social media presence by providing well-crafted content, incorporating relevant hashtags, maintaining brand consistency, and encouraging follower engagement. Instagram caption services are particularly beneficial for businesses, influencers, and individuals looking to improve their social media engagement and brand visibility. Track Topic" [ref=f419e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/instagram-caption-service
+                    - link "Instagram caption service 10 Volume +1400% Growth Specialized offerings by freelancers or agencies that create engaging and effective captions for Instagram posts. These services help enhance social media presence by providing well-crafted content, incorporating relevant hashtags, maintaining brand consistency, and encouraging follower engagement. Instagram caption services are particularly beneficial for businesses, influencers, and individuals looking to improve their social media engagement and brand visibility. Track Topic" [ref=f419e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/instagram-caption-service
+                      - generic [ref=f419e355]:
+                        - generic [ref=f419e356]:
+                          - generic [ref=f419e358]: Instagram caption service
+                          - generic [ref=f419e361]:
+                            - generic [ref=f419e362]:
+                              - generic [ref=f419e363]: "10"
+                              - generic [ref=f419e364]: Volume
+                            - generic [ref=f419e365]:
+                              - generic [ref=f419e366]: +1400%
+                              - generic [ref=f419e367]: Growth
+                        - generic [ref=f419e371]:
+                          - generic [ref=f419e372]: Specialized offerings by freelancers or agencies that create engaging and effective captions for Instagram posts. These services help enhance social media presence by providing well-crafted content, incorporating relevant hashtags, maintaining brand consistency, and encouraging follower engagement. Instagram caption services are particularly beneficial for businesses, influencers, and individuals looking to improve their social media engagement and brand visibility.
+                          - generic [ref=f419e376]: Track Topic
+                  - link "Performance UGC 10 Volume +4300% Growth Performance UGC (User-Generated Content) is a marketing approach that utilizes user-created photos, videos, and reviews specifically optimized to drive measurable outcomes such as conversions or click-through rates. Unlike organic UGC, performance UGC is often scripted or guided to align with brand messaging and is used in paid advertising campaigns to enhance relatability and effectiveness. This strategy is primarily aimed at direct-to-consumer brands and digital marketers focused on performance-driven content that mimics authentic user experiences while delivering trackable ROI. Track Topic" [ref=f419e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/performance-ugc
+                    - link "Performance UGC 10 Volume +4300% Growth Performance UGC (User-Generated Content) is a marketing approach that utilizes user-created photos, videos, and reviews specifically optimized to drive measurable outcomes such as conversions or click-through rates. Unlike organic UGC, performance UGC is often scripted or guided to align with brand messaging and is used in paid advertising campaigns to enhance relatability and effectiveness. This strategy is primarily aimed at direct-to-consumer brands and digital marketers focused on performance-driven content that mimics authentic user experiences while delivering trackable ROI. Track Topic" [ref=f419e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/performance-ugc
+                      - generic [ref=f419e380]:
+                        - generic [ref=f419e381]:
+                          - generic [ref=f419e383]: Performance UGC
+                          - generic [ref=f419e386]:
+                            - generic [ref=f419e387]:
+                              - generic [ref=f419e388]: "10"
+                              - generic [ref=f419e389]: Volume
+                            - generic [ref=f419e390]:
+                              - generic [ref=f419e391]: +4300%
+                              - generic [ref=f419e392]: Growth
+                        - generic [ref=f419e396]:
+                          - generic [ref=f419e397]: Performance UGC (User-Generated Content) is a marketing approach that utilizes user-created photos, videos, and reviews specifically optimized to drive measurable outcomes such as conversions or click-through rates. Unlike organic UGC, performance UGC is often scripted or guided to align with brand messaging and is used in paid advertising campaigns to enhance relatability and effectiveness. This strategy is primarily aimed at direct-to-consumer brands and digital marketers focused on performance-driven content that mimics authentic user experiences while delivering trackable ROI.
+                          - generic [ref=f419e401]: Track Topic
+                  - link "Web syndication 10 Volume +183% Growth Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually. Track Topic" [ref=f419e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/web-syndication
+                    - link "Web syndication 10 Volume +183% Growth Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually. Track Topic" [ref=f419e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/web-syndication
+                      - generic [ref=f419e405]:
+                        - generic [ref=f419e406]:
+                          - generic [ref=f419e408]: Web syndication
+                          - generic [ref=f419e411]:
+                            - generic [ref=f419e412]:
+                              - generic [ref=f419e413]: "10"
+                              - generic [ref=f419e414]: Volume
+                            - generic [ref=f419e415]:
+                              - generic [ref=f419e416]: +183%
+                              - generic [ref=f419e417]: Growth
+                        - generic [ref=f419e421]:
+                          - generic [ref=f419e422]: Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually.
+                          - generic [ref=f419e426]: Track Topic
+                  - link "Ai website analytics 30 Volume +4200% Growth AI website analytics involves the use of artificial intelligence to automate the collection and analysis of user actions on a website. These tools provide businesses with valuable insights into visitor demographics, interests, and behavior patterns, facilitating more informed decision-making and optimization of the user experience. AI website analytics is particularly beneficial for digital marketers, web developers, and business owners looking to enhance their online presence and improve user engagement. Track Topic" [ref=f419e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-website-analytics
+                    - link "Ai website analytics 30 Volume +4200% Growth AI website analytics involves the use of artificial intelligence to automate the collection and analysis of user actions on a website. These tools provide businesses with valuable insights into visitor demographics, interests, and behavior patterns, facilitating more informed decision-making and optimization of the user experience. AI website analytics is particularly beneficial for digital marketers, web developers, and business owners looking to enhance their online presence and improve user engagement. Track Topic" [ref=f419e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-website-analytics
+                      - generic [ref=f419e430]:
+                        - generic [ref=f419e431]:
+                          - generic [ref=f419e433]: Ai website analytics
+                          - generic [ref=f419e436]:
+                            - generic [ref=f419e437]:
+                              - generic [ref=f419e438]: "30"
+                              - generic [ref=f419e439]: Volume
+                            - generic [ref=f419e440]:
+                              - generic [ref=f419e441]: +4200%
+                              - generic [ref=f419e442]: Growth
+                        - generic [ref=f419e446]:
+                          - generic [ref=f419e447]: AI website analytics involves the use of artificial intelligence to automate the collection and analysis of user actions on a website. These tools provide businesses with valuable insights into visitor demographics, interests, and behavior patterns, facilitating more informed decision-making and optimization of the user experience. AI website analytics is particularly beneficial for digital marketers, web developers, and business owners looking to enhance their online presence and improve user engagement.
+                          - generic [ref=f419e451]: Track Topic
+                  - link "Composable data 30 Volume +4200% Growth Framework that allows users to create their own analytics experiences by leveraging existing assets. Utilizing a microservices-based architecture, it is built from individual components, providing flexibility and modularity for customized data and analytics solutions. This approach is particularly beneficial for organizations seeking tailored analytics capabilities to meet specific business needs. Track Topic" [ref=f419e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/composable-data
+                    - link "Composable data 30 Volume +4200% Growth Framework that allows users to create their own analytics experiences by leveraging existing assets. Utilizing a microservices-based architecture, it is built from individual components, providing flexibility and modularity for customized data and analytics solutions. This approach is particularly beneficial for organizations seeking tailored analytics capabilities to meet specific business needs. Track Topic" [ref=f419e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/composable-data
+                      - generic [ref=f419e455]:
+                        - generic [ref=f419e456]:
+                          - generic [ref=f419e458]: Composable data
+                          - generic [ref=f419e461]:
+                            - generic [ref=f419e462]:
+                              - generic [ref=f419e463]: "30"
+                              - generic [ref=f419e464]: Volume
+                            - generic [ref=f419e465]:
+                              - generic [ref=f419e466]: +4200%
+                              - generic [ref=f419e467]: Growth
+                        - generic [ref=f419e471]:
+                          - generic [ref=f419e472]: Framework that allows users to create their own analytics experiences by leveraging existing assets. Utilizing a microservices-based architecture, it is built from individual components, providing flexibility and modularity for customized data and analytics solutions. This approach is particularly beneficial for organizations seeking tailored analytics capabilities to meet specific business needs.
+                          - generic [ref=f419e476]: Track Topic
+                  - link "Esg advertising 40 Volume +4400% Growth Marketing strategies that highlight a company's commitment to Environmental, Social, and Governance (ESG) principles. These strategies aim to build a positive brand image and connect with stakeholders who value sustainability and ethical business practices. Companies can attract customers, investors, and partners who prioritize these values by showcasing their efforts in areas such as environmental sustainability, social responsibility, and good governance. Track Topic" [ref=f419e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/esg-advertising
+                    - link "Esg advertising 40 Volume +4400% Growth Marketing strategies that highlight a company's commitment to Environmental, Social, and Governance (ESG) principles. These strategies aim to build a positive brand image and connect with stakeholders who value sustainability and ethical business practices. Companies can attract customers, investors, and partners who prioritize these values by showcasing their efforts in areas such as environmental sustainability, social responsibility, and good governance. Track Topic" [ref=f419e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/esg-advertising
+                      - generic [ref=f419e480]:
+                        - generic [ref=f419e481]:
+                          - generic [ref=f419e483]: Esg advertising
+                          - generic [ref=f419e486]:
+                            - generic [ref=f419e487]:
+                              - generic [ref=f419e488]: "40"
+                              - generic [ref=f419e489]: Volume
+                            - generic [ref=f419e490]:
+                              - generic [ref=f419e491]: +4400%
+                              - generic [ref=f419e492]: Growth
+                        - generic [ref=f419e496]:
+                          - generic [ref=f419e497]: Marketing strategies that highlight a company's commitment to Environmental, Social, and Governance (ESG) principles. These strategies aim to build a positive brand image and connect with stakeholders who value sustainability and ethical business practices. Companies can attract customers, investors, and partners who prioritize these values by showcasing their efforts in areas such as environmental sustainability, social responsibility, and good governance.
+                          - generic [ref=f419e501]: Track Topic
+                  - link "Video game monetization 50 Volume +4900% Growth Video game monetization encompasses various strategies and methods used by game developers and publishers to generate revenue from their games. These methods include premium models, free-to-play models with in-game purchases, subscription services, in-game advertising, battle passes, downloadable content, loot boxes, and crowdfunding. The target demographic for these monetization strategies includes gamers across different platforms, ranging from casual mobile players to dedicated console and PC gamers. Track Topic" [ref=f419e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/video-game-monetization
+                    - link "Video game monetization 50 Volume +4900% Growth Video game monetization encompasses various strategies and methods used by game developers and publishers to generate revenue from their games. These methods include premium models, free-to-play models with in-game purchases, subscription services, in-game advertising, battle passes, downloadable content, loot boxes, and crowdfunding. The target demographic for these monetization strategies includes gamers across different platforms, ranging from casual mobile players to dedicated console and PC gamers. Track Topic" [ref=f419e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/video-game-monetization
+                      - generic [ref=f419e505]:
+                        - generic [ref=f419e506]:
+                          - generic [ref=f419e508]: Video game monetization
+                          - generic [ref=f419e511]:
+                            - generic [ref=f419e512]:
+                              - generic [ref=f419e513]: "50"
+                              - generic [ref=f419e514]: Volume
+                            - generic [ref=f419e515]:
+                              - generic [ref=f419e516]: +4900%
+                              - generic [ref=f419e517]: Growth
+                        - generic [ref=f419e521]:
+                          - generic [ref=f419e522]: Video game monetization encompasses various strategies and methods used by game developers and publishers to generate revenue from their games. These methods include premium models, free-to-play models with in-game purchases, subscription services, in-game advertising, battle passes, downloadable content, loot boxes, and crowdfunding. The target demographic for these monetization strategies includes gamers across different platforms, ranging from casual mobile players to dedicated console and PC gamers.
+                          - generic [ref=f419e526]: Track Topic
+                  - link "Influencer search engine 70 Volume +3100% Growth A tool designed to help brands identify and connect with social media influencers across various platforms such as YouTube, Instagram, and TikTok. It provides valuable insights and data to facilitate collaborations for marketing campaigns, differentiating itself by offering advanced search filters and analytics to find the most suitable influencers. This tool is primarily targeted at e-commerce and direct-to-consumer brands looking to enhance their marketing strategies through influencer partnerships. Track Topic" [ref=f419e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/influencer-search-engine
+                    - link "Influencer search engine 70 Volume +3100% Growth A tool designed to help brands identify and connect with social media influencers across various platforms such as YouTube, Instagram, and TikTok. It provides valuable insights and data to facilitate collaborations for marketing campaigns, differentiating itself by offering advanced search filters and analytics to find the most suitable influencers. This tool is primarily targeted at e-commerce and direct-to-consumer brands looking to enhance their marketing strategies through influencer partnerships. Track Topic" [ref=f419e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/influencer-search-engine
+                      - generic [ref=f419e530]:
+                        - generic [ref=f419e531]:
+                          - generic [ref=f419e533]: Influencer search engine
+                          - generic [ref=f419e536]:
+                            - generic [ref=f419e537]:
+                              - generic [ref=f419e538]: "70"
+                              - generic [ref=f419e539]: Volume
+                            - generic [ref=f419e540]:
+                              - generic [ref=f419e541]: +3100%
+                              - generic [ref=f419e542]: Growth
+                        - generic [ref=f419e546]:
+                          - generic [ref=f419e547]: A tool designed to help brands identify and connect with social media influencers across various platforms such as YouTube, Instagram, and TikTok. It provides valuable insights and data to facilitate collaborations for marketing campaigns, differentiating itself by offering advanced search filters and analytics to find the most suitable influencers. This tool is primarily targeted at e-commerce and direct-to-consumer brands looking to enhance their marketing strategies through influencer partnerships.
+                          - generic [ref=f419e551]: Track Topic
+                  - link "Five-step model 90 Volume +4600% Growth Framework used in accounting for revenue recognition, involving a systematic approach to ensure accurate financial reporting. The model includes identifying the contract with a customer, identifying the performance obligations, determining the transaction price, allocating the transaction price to the performance obligations, and recognizing revenue when the performance obligation is satisfied. This model is particularly beneficial for accountants and financial professionals who need to ensure compliance with revenue recognition standards. Track Topic" [ref=f419e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/five-step-model
+                    - link "Five-step model 90 Volume +4600% Growth Framework used in accounting for revenue recognition, involving a systematic approach to ensure accurate financial reporting. The model includes identifying the contract with a customer, identifying the performance obligations, determining the transaction price, allocating the transaction price to the performance obligations, and recognizing revenue when the performance obligation is satisfied. This model is particularly beneficial for accountants and financial professionals who need to ensure compliance with revenue recognition standards. Track Topic" [ref=f419e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/five-step-model
+                      - generic [ref=f419e555]:
+                        - generic [ref=f419e556]:
+                          - generic [ref=f419e558]: Five-step model
+                          - generic [ref=f419e561]:
+                            - generic [ref=f419e562]:
+                              - generic [ref=f419e563]: "90"
+                              - generic [ref=f419e564]: Volume
+                            - generic [ref=f419e565]:
+                              - generic [ref=f419e566]: +4600%
+                              - generic [ref=f419e567]: Growth
+                        - generic [ref=f419e571]:
+                          - generic [ref=f419e572]: Framework used in accounting for revenue recognition, involving a systematic approach to ensure accurate financial reporting. The model includes identifying the contract with a customer, identifying the performance obligations, determining the transaction price, allocating the transaction price to the performance obligations, and recognizing revenue when the performance obligation is satisfied. This model is particularly beneficial for accountants and financial professionals who need to ensure compliance with revenue recognition standards.
+                          - generic [ref=f419e576]: Track Topic
+                  - link "Martech saas 90 Volume +3400% Growth Cloud-based tools and platforms designed to assist companies in their marketing efforts. These solutions help businesses manage and optimize their marketing strategies, campaigns, and customer interactions through functionalities like CRM, email marketing, social media management, CMS, analytics, and automation tools. Martech SaaS is primarily targeted at marketing professionals and businesses seeking to enhance marketing efficiency, improve customer engagement, and drive better business outcomes. Track Topic" [ref=f419e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/martech-saas
+                    - link "Martech saas 90 Volume +3400% Growth Cloud-based tools and platforms designed to assist companies in their marketing efforts. These solutions help businesses manage and optimize their marketing strategies, campaigns, and customer interactions through functionalities like CRM, email marketing, social media management, CMS, analytics, and automation tools. Martech SaaS is primarily targeted at marketing professionals and businesses seeking to enhance marketing efficiency, improve customer engagement, and drive better business outcomes. Track Topic" [ref=f419e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/martech-saas
+                      - generic [ref=f419e580]:
+                        - generic [ref=f419e581]:
+                          - generic [ref=f419e583]: Martech saas
+                          - generic [ref=f419e586]:
+                            - generic [ref=f419e587]:
+                              - generic [ref=f419e588]: "90"
+                              - generic [ref=f419e589]: Volume
+                            - generic [ref=f419e590]:
+                              - generic [ref=f419e591]: +3400%
+                              - generic [ref=f419e592]: Growth
+                        - generic [ref=f419e596]:
+                          - generic [ref=f419e597]: Cloud-based tools and platforms designed to assist companies in their marketing efforts. These solutions help businesses manage and optimize their marketing strategies, campaigns, and customer interactions through functionalities like CRM, email marketing, social media management, CMS, analytics, and automation tools. Martech SaaS is primarily targeted at marketing professionals and businesses seeking to enhance marketing efficiency, improve customer engagement, and drive better business outcomes.
+                          - generic [ref=f419e601]: Track Topic
+                  - link "human norms 90 Volume +364% Growth Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation. Track Topic" [ref=f419e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/human-norms
+                    - link "human norms 90 Volume +364% Growth Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation. Track Topic" [ref=f419e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/human-norms
+                      - generic [ref=f419e605]:
+                        - generic [ref=f419e606]:
+                          - generic [ref=f419e608]: human norms
+                          - generic [ref=f419e611]:
+                            - generic [ref=f419e612]:
+                              - generic [ref=f419e613]: "90"
+                              - generic [ref=f419e614]: Volume
+                            - generic [ref=f419e615]:
+                              - generic [ref=f419e616]: +364%
+                              - generic [ref=f419e617]: Growth
+                        - generic [ref=f419e621]:
+                          - generic [ref=f419e622]: Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation.
+                          - generic [ref=f419e626]: Track Topic
+                  - link "Ai keyword research 210 Volume +4800% Growth Process that utilizes advanced tools and algorithms to analyze search trends and identify relevant keywords. AI keyword research enhances the efficiency and effectiveness of keyword selection for SEO and content marketing strategies by leveraging vast datasets and sophisticated algorithms. This approach is particularly beneficial for digital marketers and SEO professionals seeking to optimize their online content and improve search engine rankings. Track Topic" [ref=f419e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-keyword-research
+                    - link "Ai keyword research 210 Volume +4800% Growth Process that utilizes advanced tools and algorithms to analyze search trends and identify relevant keywords. AI keyword research enhances the efficiency and effectiveness of keyword selection for SEO and content marketing strategies by leveraging vast datasets and sophisticated algorithms. This approach is particularly beneficial for digital marketers and SEO professionals seeking to optimize their online content and improve search engine rankings. Track Topic" [ref=f419e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-keyword-research
+                      - generic [ref=f419e630]:
+                        - generic [ref=f419e631]:
+                          - generic [ref=f419e633]: Ai keyword research
+                          - generic [ref=f419e636]:
+                            - generic [ref=f419e637]:
+                              - generic [ref=f419e638]: "210"
+                              - generic [ref=f419e639]: Volume
+                            - generic [ref=f419e640]:
+                              - generic [ref=f419e641]: +4800%
+                              - generic [ref=f419e642]: Growth
+                        - generic [ref=f419e646]:
+                          - generic [ref=f419e647]: Process that utilizes advanced tools and algorithms to analyze search trends and identify relevant keywords. AI keyword research enhances the efficiency and effectiveness of keyword selection for SEO and content marketing strategies by leveraging vast datasets and sophisticated algorithms. This approach is particularly beneficial for digital marketers and SEO professionals seeking to optimize their online content and improve search engine rankings.
+                          - generic [ref=f419e651]: Track Topic
+                  - link "Smartphone wireless mic 320 Volume +2200% Growth A smartphone wireless microphone is a compact audio device designed to capture high-quality sound while offering the convenience of wireless connectivity. It typically features Bluetooth or dedicated transmitters, noise reduction technology, and compatibility with various smartphones and recording apps. This microphone is ideal for content creators, vloggers, and professionals who need portable and reliable audio solutions for videos, interviews, or live streaming. Track Topic" [ref=f419e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smartphone-wireless-mic
+                    - link "Smartphone wireless mic 320 Volume +2200% Growth A smartphone wireless microphone is a compact audio device designed to capture high-quality sound while offering the convenience of wireless connectivity. It typically features Bluetooth or dedicated transmitters, noise reduction technology, and compatibility with various smartphones and recording apps. This microphone is ideal for content creators, vloggers, and professionals who need portable and reliable audio solutions for videos, interviews, or live streaming. Track Topic" [ref=f419e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smartphone-wireless-mic
+                      - generic [ref=f419e655]:
+                        - generic [ref=f419e656]:
+                          - generic [ref=f419e658]: Smartphone wireless mic
+                          - generic [ref=f419e661]:
+                            - generic [ref=f419e662]:
+                              - generic [ref=f419e663]: "320"
+                              - generic [ref=f419e664]: Volume
+                            - generic [ref=f419e665]:
+                              - generic [ref=f419e666]: +2200%
+                              - generic [ref=f419e667]: Growth
+                        - generic [ref=f419e671]:
+                          - generic [ref=f419e672]: A smartphone wireless microphone is a compact audio device designed to capture high-quality sound while offering the convenience of wireless connectivity. It typically features Bluetooth or dedicated transmitters, noise reduction technology, and compatibility with various smartphones and recording apps. This microphone is ideal for content creators, vloggers, and professionals who need portable and reliable audio solutions for videos, interviews, or live streaming.
+                          - generic [ref=f419e676]: Track Topic
+                  - link "Disruptive marketing 390 Volume +54% Growth Marketing strategy that aims to challenge and change the status quo in a market by introducing innovative products, services, or techniques. Disruptive marketing leverages new technologies, creative thinking, and unconventional methods to stand out from competitors and capture consumer interest. This approach is often used by startups and smaller companies to make a significant impact with limited resources, but it can also be employed by larger companies seeking to innovate and stay ahead of the competition. Track Topic" [ref=f419e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/disruptive-marketing
+                    - link "Disruptive marketing 390 Volume +54% Growth Marketing strategy that aims to challenge and change the status quo in a market by introducing innovative products, services, or techniques. Disruptive marketing leverages new technologies, creative thinking, and unconventional methods to stand out from competitors and capture consumer interest. This approach is often used by startups and smaller companies to make a significant impact with limited resources, but it can also be employed by larger companies seeking to innovate and stay ahead of the competition. Track Topic" [ref=f419e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/disruptive-marketing
+                      - generic [ref=f419e680]:
+                        - generic [ref=f419e681]:
+                          - generic [ref=f419e683]: Disruptive marketing
+                          - generic [ref=f419e686]:
+                            - generic [ref=f419e687]:
+                              - generic [ref=f419e688]: "390"
+                              - generic [ref=f419e689]: Volume
+                            - generic [ref=f419e690]:
+                              - generic [ref=f419e691]: +54%
+                              - generic [ref=f419e692]: Growth
+                        - generic [ref=f419e696]:
+                          - generic [ref=f419e697]: Marketing strategy that aims to challenge and change the status quo in a market by introducing innovative products, services, or techniques. Disruptive marketing leverages new technologies, creative thinking, and unconventional methods to stand out from competitors and capture consumer interest. This approach is often used by startups and smaller companies to make a significant impact with limited resources, but it can also be employed by larger companies seeking to innovate and stay ahead of the competition.
+                          - generic [ref=f419e701]: Track Topic
+                  - link "Email funnels 390 Volume +457% Growth Email funnels are marketing strategies designed to guide potential customers through a series of emails with the goal of converting them into loyal customers. In 2023, these funnels focus on interactive emails, personalization, automation, AI and machine learning, mobile optimization, data privacy, and omnichannel integration to enhance engagement and conversion rates. Email funnels are particularly beneficial for businesses looking to build strong customer relationships and improve their marketing ROI. Track Topic" [ref=f419e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/email-funnels
+                    - link "Email funnels 390 Volume +457% Growth Email funnels are marketing strategies designed to guide potential customers through a series of emails with the goal of converting them into loyal customers. In 2023, these funnels focus on interactive emails, personalization, automation, AI and machine learning, mobile optimization, data privacy, and omnichannel integration to enhance engagement and conversion rates. Email funnels are particularly beneficial for businesses looking to build strong customer relationships and improve their marketing ROI. Track Topic" [ref=f419e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/email-funnels
+                      - generic [ref=f419e705]:
+                        - generic [ref=f419e706]:
+                          - generic [ref=f419e708]: Email funnels
+                          - generic [ref=f419e711]:
+                            - generic [ref=f419e712]:
+                              - generic [ref=f419e713]: "390"
+                              - generic [ref=f419e714]: Volume
+                            - generic [ref=f419e715]:
+                              - generic [ref=f419e716]: +457%
+                              - generic [ref=f419e717]: Growth
+                        - generic [ref=f419e721]:
+                          - generic [ref=f419e722]: Email funnels are marketing strategies designed to guide potential customers through a series of emails with the goal of converting them into loyal customers. In 2023, these funnels focus on interactive emails, personalization, automation, AI and machine learning, mobile optimization, data privacy, and omnichannel integration to enhance engagement and conversion rates. Email funnels are particularly beneficial for businesses looking to build strong customer relationships and improve their marketing ROI.
+                          - generic [ref=f419e726]: Track Topic
+                  - link "Content creation studio 480 Volume +4800% Growth A facility or service that assists companies in developing and producing digital content for their clients. Content creation studios offer a range of services including video and audio production, social media copywriting, visual design, and paid media plan development, ensuring high-quality digital content to engage audiences and promote brands. These studios are essential for businesses aiming to enhance their digital presence and effectively communicate with their target audience. Track Topic" [ref=f419e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/content-creation-studio
+                    - link "Content creation studio 480 Volume +4800% Growth A facility or service that assists companies in developing and producing digital content for their clients. Content creation studios offer a range of services including video and audio production, social media copywriting, visual design, and paid media plan development, ensuring high-quality digital content to engage audiences and promote brands. These studios are essential for businesses aiming to enhance their digital presence and effectively communicate with their target audience. Track Topic" [ref=f419e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/content-creation-studio
+                      - generic [ref=f419e730]:
+                        - generic [ref=f419e731]:
+                          - generic [ref=f419e733]: Content creation studio
+                          - generic [ref=f419e736]:
+                            - generic [ref=f419e737]:
+                              - generic [ref=f419e738]: "480"
+                              - generic [ref=f419e739]: Volume
+                            - generic [ref=f419e740]:
+                              - generic [ref=f419e741]: +4800%
+                              - generic [ref=f419e742]: Growth
+                        - generic [ref=f419e746]:
+                          - generic [ref=f419e747]: A facility or service that assists companies in developing and producing digital content for their clients. Content creation studios offer a range of services including video and audio production, social media copywriting, visual design, and paid media plan development, ensuring high-quality digital content to engage audiences and promote brands. These studios are essential for businesses aiming to enhance their digital presence and effectively communicate with their target audience.
+                          - generic [ref=f419e751]: Track Topic
+                  - link "Dog ai images 480 Volume +1800% Growth Images of dogs that are generated, analyzed, or manipulated using artificial intelligence technologies. These images can be created to appear realistic, used to recognize and classify dog breeds, predict dog behaviors, or enhance and edit existing dog images through AI models. Dog AI images are particularly useful for researchers, pet owners, and developers working on pet-related applications and technologies. Track Topic" [ref=f419e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dog-ai-images
+                    - link "Dog ai images 480 Volume +1800% Growth Images of dogs that are generated, analyzed, or manipulated using artificial intelligence technologies. These images can be created to appear realistic, used to recognize and classify dog breeds, predict dog behaviors, or enhance and edit existing dog images through AI models. Dog AI images are particularly useful for researchers, pet owners, and developers working on pet-related applications and technologies. Track Topic" [ref=f419e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dog-ai-images
+                      - generic [ref=f419e755]:
+                        - generic [ref=f419e756]:
+                          - generic [ref=f419e758]: Dog ai images
+                          - generic [ref=f419e761]:
+                            - generic [ref=f419e762]:
+                              - generic [ref=f419e763]: "480"
+                              - generic [ref=f419e764]: Volume
+                            - generic [ref=f419e765]:
+                              - generic [ref=f419e766]: +1800%
+                              - generic [ref=f419e767]: Growth
+                        - generic [ref=f419e771]:
+                          - generic [ref=f419e772]: Images of dogs that are generated, analyzed, or manipulated using artificial intelligence technologies. These images can be created to appear realistic, used to recognize and classify dog breeds, predict dog behaviors, or enhance and edit existing dog images through AI models. Dog AI images are particularly useful for researchers, pet owners, and developers working on pet-related applications and technologies.
+                          - generic [ref=f419e776]: Track Topic
+                  - link "Ephemeral content 480 Volume +500% Growth Media that is short-lived and typically disappears after a certain period, usually 24 hours. This type of content is popular on social media platforms like Snapchat, Instagram, and Facebook Stories, creating a sense of urgency and exclusivity to drive higher engagement rates. It is particularly appealing to younger audiences and social media users who enjoy sharing spontaneous, temporary updates. Track Topic" [ref=f419e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ephemeral-content
+                    - link "Ephemeral content 480 Volume +500% Growth Media that is short-lived and typically disappears after a certain period, usually 24 hours. This type of content is popular on social media platforms like Snapchat, Instagram, and Facebook Stories, creating a sense of urgency and exclusivity to drive higher engagement rates. It is particularly appealing to younger audiences and social media users who enjoy sharing spontaneous, temporary updates. Track Topic" [ref=f419e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ephemeral-content
+                      - generic [ref=f419e780]:
+                        - generic [ref=f419e781]:
+                          - generic [ref=f419e783]: Ephemeral content
+                          - generic [ref=f419e786]:
+                            - generic [ref=f419e787]:
+                              - generic [ref=f419e788]: "480"
+                              - generic [ref=f419e789]: Volume
+                            - generic [ref=f419e790]:
+                              - generic [ref=f419e791]: +500%
+                              - generic [ref=f419e792]: Growth
+                        - generic [ref=f419e796]:
+                          - generic [ref=f419e797]: Media that is short-lived and typically disappears after a certain period, usually 24 hours. This type of content is popular on social media platforms like Snapchat, Instagram, and Facebook Stories, creating a sense of urgency and exclusivity to drive higher engagement rates. It is particularly appealing to younger audiences and social media users who enjoy sharing spontaneous, temporary updates.
+                          - generic [ref=f419e801]: Track Topic
+                  - link "Marketing as a service 480 Volume +88% Growth Business model where marketing services are provided on a subscription basis, allowing companies to outsource their marketing needs to specialized agencies or service providers. This model includes strategy development, content creation, digital marketing, analytics and reporting, and consulting and support, offering a comprehensive solution for businesses looking to enhance their marketing efforts without maintaining an in-house team. It is particularly beneficial for small to medium-sized businesses that may not have the resources to maintain an in-house marketing team. Track Topic" [ref=f419e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/marketing-as-a-service
+                    - link "Marketing as a service 480 Volume +88% Growth Business model where marketing services are provided on a subscription basis, allowing companies to outsource their marketing needs to specialized agencies or service providers. This model includes strategy development, content creation, digital marketing, analytics and reporting, and consulting and support, offering a comprehensive solution for businesses looking to enhance their marketing efforts without maintaining an in-house team. It is particularly beneficial for small to medium-sized businesses that may not have the resources to maintain an in-house marketing team. Track Topic" [ref=f419e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/marketing-as-a-service
+                      - generic [ref=f419e805]:
+                        - generic [ref=f419e806]:
+                          - generic [ref=f419e808]: Marketing as a service
+                          - generic [ref=f419e811]:
+                            - generic [ref=f419e812]:
+                              - generic [ref=f419e813]: "480"
+                              - generic [ref=f419e814]: Volume
+                            - generic [ref=f419e815]:
+                              - generic [ref=f419e816]: +88%
+                              - generic [ref=f419e817]: Growth
+                        - generic [ref=f419e821]:
+                          - generic [ref=f419e822]: Business model where marketing services are provided on a subscription basis, allowing companies to outsource their marketing needs to specialized agencies or service providers. This model includes strategy development, content creation, digital marketing, analytics and reporting, and consulting and support, offering a comprehensive solution for businesses looking to enhance their marketing efforts without maintaining an in-house team. It is particularly beneficial for small to medium-sized businesses that may not have the resources to maintain an in-house marketing team.
+                          - generic [ref=f419e826]: Track Topic
+                  - link "Revenue enablement 480 Volume +2100% Growth Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth. Track Topic" [ref=f419e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/revenue-enablement
+                    - link "Revenue enablement 480 Volume +2100% Growth Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth. Track Topic" [ref=f419e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/revenue-enablement
+                      - generic [ref=f419e830]:
+                        - generic [ref=f419e831]:
+                          - generic [ref=f419e833]: Revenue enablement
+                          - generic [ref=f419e836]:
+                            - generic [ref=f419e837]:
+                              - generic [ref=f419e838]: "480"
+                              - generic [ref=f419e839]: Volume
+                            - generic [ref=f419e840]:
+                              - generic [ref=f419e841]: +2100%
+                              - generic [ref=f419e842]: Growth
+                        - generic [ref=f419e846]:
+                          - generic [ref=f419e847]: Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth.
+                          - generic [ref=f419e851]: Track Topic
+                  - link "Personalization AI 590 Volume +5200% Growth Technology that uses artificial intelligence to customize content, recommendations, and experiences for individual users based on their preferences, behaviors, and interactions. Personalization AI analyzes visitor data to segment users and deliver the most relevant content to each segment, enhancing user engagement and satisfaction. This technology is particularly beneficial for businesses and platforms aiming to improve user experience and increase customer retention through tailored interactions. Track Topic" [ref=f419e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/personalization-ai
+                    - link "Personalization AI 590 Volume +5200% Growth Technology that uses artificial intelligence to customize content, recommendations, and experiences for individual users based on their preferences, behaviors, and interactions. Personalization AI analyzes visitor data to segment users and deliver the most relevant content to each segment, enhancing user engagement and satisfaction. This technology is particularly beneficial for businesses and platforms aiming to improve user experience and increase customer retention through tailored interactions. Track Topic" [ref=f419e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/personalization-ai
+                      - generic [ref=f419e855]:
+                        - generic [ref=f419e856]:
+                          - generic [ref=f419e858]: Personalization AI
+                          - generic [ref=f419e861]:
+                            - generic [ref=f419e862]:
+                              - generic [ref=f419e863]: "590"
+                              - generic [ref=f419e864]: Volume
+                            - generic [ref=f419e865]:
+                              - generic [ref=f419e866]: +5200%
+                              - generic [ref=f419e867]: Growth
+                        - generic [ref=f419e871]:
+                          - generic [ref=f419e872]: Technology that uses artificial intelligence to customize content, recommendations, and experiences for individual users based on their preferences, behaviors, and interactions. Personalization AI analyzes visitor data to segment users and deliver the most relevant content to each segment, enhancing user engagement and satisfaction. This technology is particularly beneficial for businesses and platforms aiming to improve user experience and increase customer retention through tailored interactions.
+                          - generic [ref=f419e876]: Track Topic
+                  - link "AI copywriting tool 720 Volume +291% Growth Software applications that use artificial intelligence to generate written content. These tools analyze data from various sources to create optimized content, improving search engine rankings and enhancing user experience. AI copywriting tools are beneficial for marketers, content creators, and businesses looking to streamline their content production process and improve SEO performance. Track Topic" [ref=f419e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-copywriting-tool
+                    - link "AI copywriting tool 720 Volume +291% Growth Software applications that use artificial intelligence to generate written content. These tools analyze data from various sources to create optimized content, improving search engine rankings and enhancing user experience. AI copywriting tools are beneficial for marketers, content creators, and businesses looking to streamline their content production process and improve SEO performance. Track Topic" [ref=f419e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-copywriting-tool
+                      - generic [ref=f419e880]:
+                        - generic [ref=f419e881]:
+                          - generic [ref=f419e883]: AI copywriting tool
+                          - generic [ref=f419e886]:
+                            - generic [ref=f419e887]:
+                              - generic [ref=f419e888]: "720"
+                              - generic [ref=f419e889]: Volume
+                            - generic [ref=f419e890]:
+                              - generic [ref=f419e891]: +291%
+                              - generic [ref=f419e892]: Growth
+                        - generic [ref=f419e896]:
+                          - generic [ref=f419e897]: Software applications that use artificial intelligence to generate written content. These tools analyze data from various sources to create optimized content, improving search engine rankings and enhancing user experience. AI copywriting tools are beneficial for marketers, content creators, and businesses looking to streamline their content production process and improve SEO performance.
+                          - generic [ref=f419e901]: Track Topic
+                  - link "Notion website builder 720 Volume +2400% Growth Versatile tool that allows users to create websites easily by sharing and publishing pages. Notion offers features such as ease of use, templates, content creation, customization, integration, collaboration, and responsive design, making it a functional and visually appealing website builder. It is particularly beneficial for individuals and teams looking for a user-friendly and flexible tool to create simple websites. Track Topic" [ref=f419e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/notion-website-builder
+                    - link "Notion website builder 720 Volume +2400% Growth Versatile tool that allows users to create websites easily by sharing and publishing pages. Notion offers features such as ease of use, templates, content creation, customization, integration, collaboration, and responsive design, making it a functional and visually appealing website builder. It is particularly beneficial for individuals and teams looking for a user-friendly and flexible tool to create simple websites. Track Topic" [ref=f419e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/notion-website-builder
+                      - generic [ref=f419e905]:
+                        - generic [ref=f419e906]:
+                          - generic [ref=f419e908]: Notion website builder
+                          - generic [ref=f419e911]:
+                            - generic [ref=f419e912]:
+                              - generic [ref=f419e913]: "720"
+                              - generic [ref=f419e914]: Volume
+                            - generic [ref=f419e915]:
+                              - generic [ref=f419e916]: +2400%
+                              - generic [ref=f419e917]: Growth
+                        - generic [ref=f419e921]:
+                          - generic [ref=f419e922]: Versatile tool that allows users to create websites easily by sharing and publishing pages. Notion offers features such as ease of use, templates, content creation, customization, integration, collaboration, and responsive design, making it a functional and visually appealing website builder. It is particularly beneficial for individuals and teams looking for a user-friendly and flexible tool to create simple websites.
+                          - generic [ref=f419e926]: Track Topic
+                  - link "Ai video software 1K Volume +4000% Growth Software tools that utilize artificial intelligence to aid in video creation, editing, enhancement, and personalization. These tools offer features such as automated editing, video enhancement, deepfake creation, content generation, object and scene recognition, voice synthesis, and personalized recommendations, differentiating them from traditional video software by significantly reducing manual effort and increasing efficiency. AI video software is particularly beneficial for content creators, marketers, and media professionals seeking to streamline their video production processes and enhance the quality of their video content. Track Topic" [ref=f419e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-video-software
+                    - link "Ai video software 1K Volume +4000% Growth Software tools that utilize artificial intelligence to aid in video creation, editing, enhancement, and personalization. These tools offer features such as automated editing, video enhancement, deepfake creation, content generation, object and scene recognition, voice synthesis, and personalized recommendations, differentiating them from traditional video software by significantly reducing manual effort and increasing efficiency. AI video software is particularly beneficial for content creators, marketers, and media professionals seeking to streamline their video production processes and enhance the quality of their video content. Track Topic" [ref=f419e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-video-software
+                      - generic [ref=f419e930]:
+                        - generic [ref=f419e931]:
+                          - generic [ref=f419e933]: Ai video software
+                          - generic [ref=f419e936]:
+                            - generic [ref=f419e937]:
+                              - generic [ref=f419e938]: 1K
+                              - generic [ref=f419e939]: Volume
+                            - generic [ref=f419e940]:
+                              - generic [ref=f419e941]: +4000%
+                              - generic [ref=f419e942]: Growth
+                        - generic [ref=f419e946]:
+                          - generic [ref=f419e947]: Software tools that utilize artificial intelligence to aid in video creation, editing, enhancement, and personalization. These tools offer features such as automated editing, video enhancement, deepfake creation, content generation, object and scene recognition, voice synthesis, and personalized recommendations, differentiating them from traditional video software by significantly reducing manual effort and increasing efficiency. AI video software is particularly beneficial for content creators, marketers, and media professionals seeking to streamline their video production processes and enhance the quality of their video content.
+                          - generic [ref=f419e951]: Track Topic
+                  - link "keybert 1.3K Volume +65% Growth Keyword extraction technique that leverages BERT embeddings to identify the most relevant keywords in a text. KeyBERT works by using BERT embeddings to create document and candidate keyword embeddings, then calculates the cosine similarity between them to identify the most relevant keywords. It is particularly useful for tasks such as summarization, information retrieval, and improving search engine optimization (SEO). Track Topic" [ref=f419e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/keybert
+                    - link "keybert 1.3K Volume +65% Growth Keyword extraction technique that leverages BERT embeddings to identify the most relevant keywords in a text. KeyBERT works by using BERT embeddings to create document and candidate keyword embeddings, then calculates the cosine similarity between them to identify the most relevant keywords. It is particularly useful for tasks such as summarization, information retrieval, and improving search engine optimization (SEO). Track Topic" [ref=f419e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/keybert
+                      - generic [ref=f419e955]:
+                        - generic [ref=f419e956]:
+                          - generic [ref=f419e958]: keybert
+                          - generic [ref=f419e961]:
+                            - generic [ref=f419e962]:
+                              - generic [ref=f419e963]: 1.3K
+                              - generic [ref=f419e964]: Volume
+                            - generic [ref=f419e965]:
+                              - generic [ref=f419e966]: +65%
+                              - generic [ref=f419e967]: Growth
+                        - generic [ref=f419e971]:
+                          - generic [ref=f419e972]: Keyword extraction technique that leverages BERT embeddings to identify the most relevant keywords in a text. KeyBERT works by using BERT embeddings to create document and candidate keyword embeddings, then calculates the cosine similarity between them to identify the most relevant keywords. It is particularly useful for tasks such as summarization, information retrieval, and improving search engine optimization (SEO).
+                          - generic [ref=f419e976]: Track Topic
+                  - link "Uncanny automator 1.6K Volume +263% Growth Tool designed to automate WordPress sites without requiring any coding. It allows users to create automations that connect various WordPress plugins, sites, and applications, offering billions of possible recipe combinations to streamline workflows and enhance functionality. Uncanny Automator is particularly useful for WordPress site administrators and developers looking to enhance site efficiency and user experience through automation. Track Topic" [ref=f419e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/uncanny-automator
+                    - link "Uncanny automator 1.6K Volume +263% Growth Tool designed to automate WordPress sites without requiring any coding. It allows users to create automations that connect various WordPress plugins, sites, and applications, offering billions of possible recipe combinations to streamline workflows and enhance functionality. Uncanny Automator is particularly useful for WordPress site administrators and developers looking to enhance site efficiency and user experience through automation. Track Topic" [ref=f419e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/uncanny-automator
+                      - generic [ref=f419e980]:
+                        - generic [ref=f419e981]:
+                          - generic [ref=f419e983]: Uncanny automator
+                          - generic [ref=f419e986]:
+                            - generic [ref=f419e987]:
+                              - generic [ref=f419e988]: 1.6K
+                              - generic [ref=f419e989]: Volume
+                            - generic [ref=f419e990]:
+                              - generic [ref=f419e991]: +263%
+                              - generic [ref=f419e992]: Growth
+                        - generic [ref=f419e996]:
+                          - generic [ref=f419e997]: Tool designed to automate WordPress sites without requiring any coding. It allows users to create automations that connect various WordPress plugins, sites, and applications, offering billions of possible recipe combinations to streamline workflows and enhance functionality. Uncanny Automator is particularly useful for WordPress site administrators and developers looking to enhance site efficiency and user experience through automation.
+                          - generic [ref=f419e1001]: Track Topic
+                - generic [ref=f419e1003]:
+                  - generic [ref=f419e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f419e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f419e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f419e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f419e1008]
+              - contentinfo [ref=f419e1010]:
+                - paragraph [ref=f419e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f418e39]:
+          - list "유용한 링크" [ref=f418e41]:
+            - listitem [ref=f418e42]:
+              - link "쿠키 설정" [ref=f418e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f418e44]:
+              - link "법률 정보" [ref=f418e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f418e46]:
+              - link "문의하기" [ref=f418e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f418e48] [cursor=pointer]
+        - contentinfo [ref=f418e53]:
+          - generic [ref=f418e54]:
+            - generic [ref=f418e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f418e56]
+              - paragraph [ref=f418e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f418e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f418e59]:
+              - generic [ref=f418e60]:
+                - paragraph [ref=f418e61]: Semrush
+                - list [ref=f418e62]:
+                  - listitem [ref=f418e63]:
+                    - link "Semrush One" [ref=f418e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f418e65]:
+                    - link "기능" [ref=f418e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f418e67]:
+                    - link "가격" [ref=f418e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f418e69]:
+                    - link "Semrush 비교" [ref=f418e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f418e71]:
+                    - link "성공사례" [ref=f418e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f418e73]:
+                    - link "통계 자료 및 수치" [ref=f418e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f418e75]:
+                    - link "제휴 프로그램" [ref=f418e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f418e77]:
+                - paragraph [ref=f418e78]: 추가 도구
+                - list [ref=f418e79]:
+                  - listitem [ref=f418e80]:
+                    - link "엔터프라이즈 SEO" [ref=f418e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f418e82]:
+                    - link "엔터프라이즈 AIO" [ref=f418e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f418e84]:
+                    - link "엔터프라이즈 SI" [ref=f418e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f418e86]:
+                    - link "Insights24" [ref=f418e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f418e88]:
+                    - link "Mfour" [ref=f418e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f418e90]:
+                    - link "App Center" [ref=f418e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f418e92]:
+                    - link "상위 웹사이트" [ref=f418e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f418e94]:
+                    - link "무료 도구" [ref=f418e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f418e96]:
+                    - link "Sensor" [ref=f418e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f418e98]:
+                - paragraph [ref=f418e99]: 회사
+                - list [ref=f418e100]:
+                  - listitem [ref=f418e101]:
+                    - link "회사 정보" [ref=f418e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f418e103]:
+                    - link "뉴스" [ref=f418e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f418e105]:
+                    - link "지원 가능 직무" [ref=f418e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f418e107]:
+                    - link "파트너" [ref=f418e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f418e109]:
+                    - link "Semrush Select" [ref=f418e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f418e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f418e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f418e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f418e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f418e115]:
+                    - link "문의하기" [ref=f418e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f418e117]:
+                - generic [ref=f418e118]:
+                  - paragraph [ref=f418e119]: 지원
+                  - list [ref=f418e120]:
+                    - listitem [ref=f418e121]:
+                      - link "지식 베이스" [ref=f418e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f418e123]:
+                      - link "아카데미" [ref=f418e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f418e125]:
+                      - link "Semrush API" [ref=f418e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f418e127]:
+                  - paragraph [ref=f418e128]: 업계 뉴스
+                  - list [ref=f418e129]:
+                    - listitem [ref=f418e130]:
+                      - link "Semrush 블로그" [ref=f418e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f418e132]:
+                      - link "웨비나" [ref=f418e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f418e134]:
+                      - link "앰배서더 프로그램" [ref=f418e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f418e136]:
+              - list [ref=f418e137]:
+                - listitem [ref=f418e138]:
+                  - link "Semrush linkedin" [ref=f418e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f418e140]:
+                  - link "Semrush instagram" [ref=f418e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f418e142]:
+                  - link "Semrush tiktok" [ref=f418e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f418e144]:
+                  - link "Semrush youtube" [ref=f418e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f418e146]:
+                  - link "Semrush facebook" [ref=f418e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f418e148]:
+                  - link "Semrush twitter" [ref=f418e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f418e150]:
+                - link "Adobe" [ref=f418e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f418e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f418e154]:
+              - listitem [ref=f418e155]:
+                - link "개인정보처리방침" [ref=f418e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f418e157]:
+                - link "서비스 약관" [ref=f418e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f418e159]:
+                - link "쿠키 설정" [ref=f418e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f418e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f418e164]:
+    
+  - button "Open Intercom Messenger" [ref=f418e165] [cursor=pointer]:
+    - img [ref=f418e167]
+    - generic:
+      - img

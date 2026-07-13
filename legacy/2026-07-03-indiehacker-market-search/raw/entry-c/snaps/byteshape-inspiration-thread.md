@@ -1,0 +1,706 @@
+- generic [active] [ref=f407e1]:
+  - link "메인 콘텐츠로 바로가기" [ref=f407e2] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=f407e4]: 메인 콘텐츠로 바로가기
+  - generic [ref=f407e6]:
+    - generic:
+      - generic [ref=f407e7]:
+        - generic: "I got inspiration from ByteShape : r/LocalLLaMA"
+      - banner [ref=f407e10]:
+        - navigation [ref=f407e11]:
+          - link "홈" [ref=f407e15] [cursor=pointer]:
+            - /url: https://www.reddit.com/
+            - img [ref=f407e17]
+          - search [ref=f407e33]:
+            - generic [ref=f407e35]:
+              - img [ref=f407e38]
+              - generic [ref=f407e41]:
+                - 'button "현재 검색 범위: r/LocalLLaMA" [ref=f407e42] [cursor=pointer]':
+                  - generic [ref=f407e50]: r/LocalLLaMA
+                  - generic [ref=f407e51]:
+                    - generic: "현재 검색 범위: r/LocalLLaMA"
+                - button "r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다" [ref=f407e53] [cursor=pointer]:
+                  - img [ref=f407e56]
+                  - generic [ref=f407e58]:
+                    - generic: r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다
+              - 'textbox "현재 검색 범위: r/LocalLLaMA r/LocalLLaMA 필터를 제거하고 Reddit 전체로 검색 범위를 확대합니다" [ref=f407e61]':
+                - /placeholder: "검색 범위: ⁨r/LocalLLaMA⁩"
+          - generic [ref=f407e62]:
+            - generic [ref=f407e63]:
+              - link "Reddit에서 광고합니다" [ref=f407e69] [cursor=pointer]:
+                - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=nav_cta
+                - img [ref=f407e72]
+                - generic [ref=f407e74]:
+                  - generic: Reddit에서 광고합니다
+              - button "채팅 열기" [ref=f407e80] [cursor=pointer]:
+                - img [ref=f407e83]
+                - generic [ref=f407e85]:
+                  - generic: 채팅 열기
+              - link "게시물 만들기" [ref=f407e90] [cursor=pointer]:
+                - /url: /r/LocalLLaMA/submit/
+                - generic [ref=f407e91]:
+                  - img [ref=f407e93]
+                  - generic [ref=f407e95]: 만들기
+                - generic [ref=f407e96]:
+                  - generic: 게시물 만들기
+              - generic [ref=f407e98]:
+                - link "받은 편지함 열기" [ref=f407e101] [cursor=pointer]:
+                  - /url: /notifications
+                  - img [ref=f407e104]
+                  - generic [ref=f407e106]:
+                    - generic: 받은 편지함 열기
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: "1"
+            - button "사용자 아바타 사용자 메뉴 펼치기" [ref=f407e111] [cursor=pointer]:
+              - img "사용자 아바타" [ref=f407e119]
+              - generic [ref=f407e121]:
+                - generic: 사용자 메뉴 펼치기
+      - generic [ref=f407e122]:
+        - generic [ref=f407e123]:
+          - generic [ref=f407e124]:
+            - generic:
+              - generic:
+                - link "탐색 메뉴 바로가기" [ref=f407e125] [cursor=pointer]:
+                  - /url: "#left-sidebar-container"
+                - link "오른쪽 사이드바 바로가기" [ref=f407e126] [cursor=pointer]:
+                  - /url: "#right-sidebar-container"
+          - generic [ref=f407e127]:
+            - main [ref=f407e128]:
+              - 'generic "I got inspiration from ByteShape : r/LocalLLaMA"'
+              - generic [ref=f407e129]:
+                - generic [ref=f407e130]:
+                  - generic [ref=f407e131]:
+                    - button "뒤로" [ref=f407e133] [cursor=pointer]:
+                      - img [ref=f407e136]
+                      - generic [ref=f407e138]:
+                        - generic: 뒤로
+                    - link "LocalLLaMA 커뮤니티로 이동" [ref=f407e141] [cursor=pointer]:
+                      - /url: https://www.reddit.com/r/LocalLLaMA/
+                      - generic [ref=f407e145]:
+                        - generic: LocalLLaMA 커뮤니티로 이동
+                    - group [ref=f407e146]:
+                      - generic [ref=f407e147]:
+                        - link "r/LocalLLaMA" [ref=f407e151] [cursor=pointer]:
+                          - /url: https://www.reddit.com/r/LocalLLaMA/
+                        - generic [ref=f407e152]: •
+                        - time [ref=f407e154]: 5개월 전
+                      - link "작성자는 fais-1669입니다" [ref=f407e160] [cursor=pointer]:
+                        - /url: https://www.reddit.com/user/fais-1669/
+                        - generic [ref=f407e161]: fais-1669
+                  - button "사용자 작업 열기" [ref=f407e165] [cursor=pointer]:
+                    - img [ref=f407e168]
+                - generic [ref=f407e171]:
+                  - 'heading "게시물 제목: I got inspiration from ByteShape" [level=1] [ref=f407e172]': I got inspiration from ByteShape
+                  - link "Question | Help 플레어입니다" [ref=f407e175] [cursor=pointer]:
+                    - /url: /r/LocalLLaMA/?f=flair_name%3A%22Question%20%7C%20Help%22
+                    - generic "Question | Help 플레어입니다" [ref=f407e177]: Question | Help
+                - generic [ref=f407e181]:
+                  - paragraph [ref=f407e182]: Hi everyone,
+                  - paragraph [ref=f407e183]:
+                    - text: I’ve been really inspired by
+                    - link "ByteShape’s" [ref=f407e184] [cursor=pointer]:
+                      - /url: https://byteshape.com/blogs/Qwen3-30B-A3B-Instruct-2507/
+                    - text: work where they optimized a 30B Qwen LLM to run on a Raspberry Pi 5 with 16GB RAM. I’m super curious and excited about how they achieved this technically.
+                  - paragraph [ref=f407e185]: I’d love to adapt a similar approach for my own project, and ideally also integrate Whisper Large for real-time speech processing on edge hardware.
+                  - paragraph [ref=f407e186]: I’m a computer science student, but I feel like I still don’t deeply understand the system-level concepts behind this (model optimization, quantization, memory tricks, etc.).
+                  - paragraph [ref=f407e187]: Could anyone share learning resources, papers, tools, or explanations that could help me understand how this kind of optimization is done?
+                  - paragraph [ref=f407e188]: Thanks a lot — I really want to learn this properly 🙏
+                - generic "이 게시물에서 실행할 수 있는 작업" [ref=f407e190]:
+                  - generic [ref=f407e193]:
+                    - button "좋아요" [ref=f407e194] [cursor=pointer]:
+                      - img [ref=f407e196]
+                      - generic [ref=f407e198]:
+                        - generic: 좋아요
+                    - generic [ref=f407e200]: "4"
+                    - button "싫어요" [ref=f407e201] [cursor=pointer]:
+                      - img [ref=f407e203]
+                      - generic [ref=f407e205]:
+                        - generic: 싫어요
+                  - button "1 댓글로 이동" [ref=f407e206] [cursor=pointer]:
+                    - generic [ref=f407e207]:
+                      - img [ref=f407e209]
+                      - generic [ref=f407e212]: "1"
+                    - generic [ref=f407e213]:
+                      - generic: 댓글로 이동
+                  - button "어워드 수여" [ref=f407e215] [cursor=pointer]:
+                    - img [ref=f407e220]
+                  - button "공유" [ref=f407e225] [cursor=pointer]:
+                    - generic [ref=f407e226]:
+                      - img [ref=f407e229]
+                      - generic [ref=f407e232]: 공유
+              - generic "캐드(CAD) 필요 없습니다. 텍스트나 사진만으로 프린트 가능한 3D 모델을 만들어 드립니다. 신규 가입자 50% 할인." [ref=f407e233]:
+                - generic [ref=f407e234]:
+                  - 'generic "Advertisement: 캐드(CAD) 필요 없습니다. 텍스트나 사진만으로 프린트 가능한 3D 모델을 만들어 드립니다. 신규 가입자 50% 할인." [ref=f407e235]':
+                    - 'link "Advertisement: 캐드(CAD) 필요 없습니다. 텍스트나 사진만으로 프린트 가능한 3D 모델을 만들어 드립니다. 신규 가입자 50% 할인." [ref=f407e236] [cursor=pointer]':
+                      - /url: https://alb.reddit.com/cr?za=ipYWvI7rAtt6qdlAsR0_jgTd07sgXpfQt_FysD5WMBFoYBlLtz5CXJiDHe9qgCVvc6cQrN8xrO3jhe3rYgxGyFlQL-NPYOzt0zYU5RfvsobB3uhlzgSY7_NPUkXc0wEG4wraean4Y55I-x3i1cQ0QUZVCR0VOgQbCRyLGswm8f2VSxF52fy9ZxdQ4bS28n8ShktQsVHZGapOlK-9VcPsp-QkFrnV0sJSAFKMLVw88TC3yshPrq2mQf6NVU_-ozxL7Fo8XmQQ9VAK4ftCTinHfEtjlbii2NE-Unju5MqpFQ9XE0dQ4wf2-ideGGAKj70G-Xd_F9fRs0Y_sW_6SdeeU6u172eg6eewXG7bonlXlf5RTrDqYkKTULy581CtL6lyvTP8k0Cv65Dg1cudhgJIKp7mIRMRsYEt9Co_nZoCLYTbUmHSYpSk_aq0viit63Rr5JZGuFhNJG_5kLSam0vUfSjFzU4EEwWo_o9paGZUGbCXxpsZ2AOqOFcwJTRX4Y07tLKNQzDgy3ImoM1VQxF3w3Ln6Qqv4i310UuKwRAA_oFFoB9cS1_Rlj5FU6GxBi5cXC6HVSqP5lfdjtEsbujGYhjuurK9IJqxrfiMit0alQk2FalcY71-CguptsaJjaG8T71JZrqlVfKWnVJbMfg-PnNfhw_efqrkDAbuhuryZfUnRkaZj1jrJAM7Q1eVIswyT4BQsK4DLf6x4l-JnU9Gji8EqfXEc8s_U5ly43GtCRls8InAU704bE8eY_o&zp=Ezze4nkGjNoRkYzdeFEtQrEKGETcyEh4csVQ-YCPuYU5dewCG5xzjbfymG-Ev63imr68CJLpOWlAE4SAb69bZlNk2P4MAq85vjatFw45ky3Yk7IRtJ-NKTDpglR6fBbRtE3HSVvsC26HhVYc2Gl2jWpGPNC82hxTFGKx4bHp2S5YkrXmFsp9LglLewhCPIJFwgJZ7U65NUH0G4ZMPJCzbYR8kS8YfPgqzBMtlJepZg7q6yR_Lpxo0OLIgsdVbJOMs1HiY246AWdRYjlGFIR1MxKcO3Zv
+                  - generic [ref=f407e237]:
+                    - generic [ref=f407e238]:
+                      - link "Meshyai" [ref=f407e241] [cursor=pointer]:
+                        - /url: /user/Meshyai/
+                        - img "u/Meshyai 님의 아바타입니다" [ref=f407e244]
+                        - generic [ref=f407e245]: Meshyai
+                      - generic [ref=f407e246]: •
+                      - link "홍보 광고" [ref=f407e248] [cursor=pointer]:
+                        - /url: /user/Meshyai/
+                        - generic [ref=f407e249]: 홍보 광고
+                      - link [ref=f407e251] [cursor=pointer]:
+                        - /url: https://alb.reddit.com/cr?za=ipYWvI7rAtt6qdlAsR0_jgTd07sgXpfQt_FysD5WMBFoYBlLtz5CXJiDHe9qgCVvc6cQrN8xrO3jhe3rYgxGyFlQL-NPYOzt0zYU5RfvsobB3uhlzgSY7_NPUkXc0wEG4wraean4Y55I-x3i1cQ0QUZVCR0VOgQbCRyLGswm8f2VSxF52fy9ZxdQ4bS28n8ShktQsVHZGapOlK-9VcPsp-QkFrnV0sJSAFKMLVw88TC3yshPrq2mQf6NVU_-ozxL7Fo8XmQQ9VAK4ftCTinHfEtjlbii2NE-Unju5MqpFQ9XE0dQ4wf2-ideGGAKj70G-Xd_F9fRs0Y_sW_6SdeeU6u172eg6eewXG7bonlXlf5RTrDqYkKTULy581CtL6lyvTP8k0Cv65Dg1cudhgJIKp7mIRMRsYEt9Co_nZoCLYTbUmHSYpSk_aq0viit63Rr5JZGuFhNJG_5kLSam0vUfSjFzU4EEwWo_o9paGZUGbCXxpsZ2AOqOFcwJTRX4Y07tLKNQzDgy3ImoM1VQxF3w3Ln6Qqv4i310UuKwRAA_oFFoB9cS1_Rlj5FU6GxBi5cXC6HVSqP5lfdjtEsbujGYhjuurK9IJqxrfiMit0alQk2FalcY71-CguptsaJjaG8T71JZrqlVfKWnVJbMfg-PnNfhw_efqrkDAbuhuryZfUnRkaZj1jrJAM7Q1eVIswyT4BQsK4DLf6x4l-JnU9Gji8EqfXEc8s_U5ly43GtCRls8InAU704bE8eY_o&zp=Ezze4nkGjNoRkYzdeFEtQrEKGETcyEh4csVQ-YCPuYU5dewCG5xzjbfymG-Ev63imr68CJLpOWlAE4SAb69bZlNk2P4MAq85vjatFw45ky3Yk7IRtJ-NKTDpglR6fBbRtE3HSVvsC26HhVYc2Gl2jWpGPNC82hxTFGKx4bHp2S5YkrXmFsp9LglLewhCPIJFwgJZ7U65NUH0G4ZMPJCzbYR8kS8YfPgqzBMtlJepZg7q6yR_Lpxo0OLIgsdVbJOMs1HiY246AWdRYjlGFIR1MxKcO3Zv
+                    - button "사용자 작업 열기" [ref=f407e256] [cursor=pointer]:
+                      - img [ref=f407e259]
+                  - generic [ref=f407e262]:
+                    - generic [ref=f407e263]:
+                      - link "캐드(CAD) 필요 없습니다. 텍스트나 사진만으로 프린트 가능한 3D 모델을 만들어 드립니다. 신규 가입자 50% 할인." [ref=f407e265] [cursor=pointer]:
+                        - /url: https://alb.reddit.com/cr?za=ipYWvI7rAtt6qdlAsR0_jgTd07sgXpfQt_FysD5WMBFoYBlLtz5CXJiDHe9qgCVvc6cQrN8xrO3jhe3rYgxGyFlQL-NPYOzt0zYU5RfvsobB3uhlzgSY7_NPUkXc0wEG4wraean4Y55I-x3i1cQ0QUZVCR0VOgQbCRyLGswm8f2VSxF52fy9ZxdQ4bS28n8ShktQsVHZGapOlK-9VcPsp-QkFrnV0sJSAFKMLVw88TC3yshPrq2mQf6NVU_-ozxL7Fo8XmQQ9VAK4ftCTinHfEtjlbii2NE-Unju5MqpFQ9XE0dQ4wf2-ideGGAKj70G-Xd_F9fRs0Y_sW_6SdeeU6u172eg6eewXG7bonlXlf5RTrDqYkKTULy581CtL6lyvTP8k0Cv65Dg1cudhgJIKp7mIRMRsYEt9Co_nZoCLYTbUmHSYpSk_aq0viit63Rr5JZGuFhNJG_5kLSam0vUfSjFzU4EEwWo_o9paGZUGbCXxpsZ2AOqOFcwJTRX4Y07tLKNQzDgy3ImoM1VQxF3w3Ln6Qqv4i310UuKwRAA_oFFoB9cS1_Rlj5FU6GxBi5cXC6HVSqP5lfdjtEsbujGYhjuurK9IJqxrfiMit0alQk2FalcY71-CguptsaJjaG8T71JZrqlVfKWnVJbMfg-PnNfhw_efqrkDAbuhuryZfUnRkaZj1jrJAM7Q1eVIswyT4BQsK4DLf6x4l-JnU9Gji8EqfXEc8s_U5ly43GtCRls8InAU704bE8eY_o&zp=Ezze4nkGjNoRkYzdeFEtQrEKGETcyEh4csVQ-YCPuYU5dewCG5xzjbfymG-Ev63imr68CJLpOWlAE4SAb69bZlNk2P4MAq85vjatFw45ky3Yk7IRtJ-NKTDpglR6fBbRtE3HSVvsC26HhVYc2Gl2jWpGPNC82hxTFGKx4bHp2S5YkrXmFsp9LglLewhCPIJFwgJZ7U65NUH0G4ZMPJCzbYR8kS8YfPgqzBMtlJepZg7q6yR_Lpxo0OLIgsdVbJOMs1HiY246AWdRYjlGFIR1MxKcO3Zv
+                        - generic: 캐드(CAD) 필요 없습니다. 텍스트나 사진만으로 프린트 가능한 3D 모델을 만들어 드립니다. 신규 가입자 50% 할인.
+                      - generic [ref=f407e266]:
+                        - link [ref=f407e268] [cursor=pointer]:
+                          - /url: https://alb.reddit.com/cr?za=ipYWvI7rAtt6qdlAsR0_jgTd07sgXpfQt_FysD5WMBFoYBlLtz5CXJiDHe9qgCVvc6cQrN8xrO3jhe3rYgxGyFlQL-NPYOzt0zYU5RfvsobB3uhlzgSY7_NPUkXc0wEG4wraean4Y55I-x3i1cQ0QUZVCR0VOgQbCRyLGswm8f2VSxF52fy9ZxdQ4bS28n8ShktQsVHZGapOlK-9VcPsp-QkFrnV0sJSAFKMLVw88TC3yshPrq2mQf6NVU_-ozxL7Fo8XmQQ9VAK4ftCTinHfEtjlbii2NE-Unju5MqpFQ9XE0dQ4wf2-ideGGAKj70G-Xd_F9fRs0Y_sW_6SdeeU6u172eg6eewXG7bonlXlf5RTrDqYkKTULy581CtL6lyvTP8k0Cv65Dg1cudhgJIKp7mIRMRsYEt9Co_nZoCLYTbUmHSYpSk_aq0viit63Rr5JZGuFhNJG_5kLSam0vUfSjFzU4EEwWo_o9paGZUGbCXxpsZ2AOqOFcwJTRX4Y07tLKNQzDgy3ImoM1VQxF3w3Ln6Qqv4i310UuKwRAA_oFFoB9cS1_Rlj5FU6GxBi5cXC6HVSqP5lfdjtEsbujGYhjuurK9IJqxrfiMit0alQk2FalcY71-CguptsaJjaG8T71JZrqlVfKWnVJbMfg-PnNfhw_efqrkDAbuhuryZfUnRkaZj1jrJAM7Q1eVIswyT4BQsK4DLf6x4l-JnU9Gji8EqfXEc8s_U5ly43GtCRls8InAU704bE8eY_o&zp=Ezze4nkGjNoRkYzdeFEtQrEKGETcyEh4csVQ-YCPuYU5dewCG5xzjbfymG-Ev63imr68CJLpOWlAE4SAb69bZlNk2P4MAq85vjatFw45ky3Yk7IRtJ-NKTDpglR6fBbRtE3HSVvsC26HhVYc2Gl2jWpGPNC82hxTFGKx4bHp2S5YkrXmFsp9LglLewhCPIJFwgJZ7U65NUH0G4ZMPJCzbYR8kS8YfPgqzBMtlJepZg7q6yR_Lpxo0OLIgsdVbJOMs1HiY246AWdRYjlGFIR1MxKcO3Zv
+                        - generic [ref=f407e269]:
+                          - link "가입" [ref=f407e271] [cursor=pointer]:
+                            - /url: https://alb.reddit.com/cr?za=ipYWvI7rAtt6qdlAsR0_jgTd07sgXpfQt_FysD5WMBFoYBlLtz5CXJiDHe9qgCVvc6cQrN8xrO3jhe3rYgxGyFlQL-NPYOzt0zYU5RfvsobB3uhlzgSY7_NPUkXc0wEG4wraean4Y55I-x3i1cQ0QUZVCR0VOgQbCRyLGswm8f2VSxF52fy9ZxdQ4bS28n8ShktQsVHZGapOlK-9VcPsp-QkFrnV0sJSAFKMLVw88TC3yshPrq2mQf6NVU_-ozxL7Fo8XmQQ9VAK4ftCTinHfEtjlbii2NE-Unju5MqpFQ9XE0dQ4wf2-ideGGAKj70G-Xd_F9fRs0Y_sW_6SdeeU6u172eg6eewXG7bonlXlf5RTrDqYkKTULy581CtL6lyvTP8k0Cv65Dg1cudhgJIKp7mIRMRsYEt9Co_nZoCLYTbUmHSYpSk_aq0viit63Rr5JZGuFhNJG_5kLSam0vUfSjFzU4EEwWo_o9paGZUGbCXxpsZ2AOqOFcwJTRX4Y07tLKNQzDgy3ImoM1VQxF3w3Ln6Qqv4i310UuKwRAA_oFFoB9cS1_Rlj5FU6GxBi5cXC6HVSqP5lfdjtEsbujGYhjuurK9IJqxrfiMit0alQk2FalcY71-CguptsaJjaG8T71JZrqlVfKWnVJbMfg-PnNfhw_efqrkDAbuhuryZfUnRkaZj1jrJAM7Q1eVIswyT4BQsK4DLf6x4l-JnU9Gji8EqfXEc8s_U5ly43GtCRls8InAU704bE8eY_o&zp=Ezze4nkGjNoRkYzdeFEtQrEKGETcyEh4csVQ-YCPuYU5dewCG5xzjbfymG-Ev63imr68CJLpOWlAE4SAb69bZlNk2P4MAq85vjatFw45ky3Yk7IRtJ-NKTDpglR6fBbRtE3HSVvsC26HhVYc2Gl2jWpGPNC82hxTFGKx4bHp2S5YkrXmFsp9LglLewhCPIJFwgJZ7U65NUH0G4ZMPJCzbYR8kS8YfPgqzBMtlJepZg7q6yR_Lpxo0OLIgsdVbJOMs1HiY246AWdRYjlGFIR1MxKcO3Zv
+                            - generic [ref=f407e273]:
+                              - generic: 가입
+                          - link "meshy.ai" [ref=f407e276] [cursor=pointer]:
+                            - /url: https://alb.reddit.com/cr?za=ipYWvI7rAtt6qdlAsR0_jgTd07sgXpfQt_FysD5WMBFoYBlLtz5CXJiDHe9qgCVvc6cQrN8xrO3jhe3rYgxGyFlQL-NPYOzt0zYU5RfvsobB3uhlzgSY7_NPUkXc0wEG4wraean4Y55I-x3i1cQ0QUZVCR0VOgQbCRyLGswm8f2VSxF52fy9ZxdQ4bS28n8ShktQsVHZGapOlK-9VcPsp-QkFrnV0sJSAFKMLVw88TC3yshPrq2mQf6NVU_-ozxL7Fo8XmQQ9VAK4ftCTinHfEtjlbii2NE-Unju5MqpFQ9XE0dQ4wf2-ideGGAKj70G-Xd_F9fRs0Y_sW_6SdeeU6u172eg6eewXG7bonlXlf5RTrDqYkKTULy581CtL6lyvTP8k0Cv65Dg1cudhgJIKp7mIRMRsYEt9Co_nZoCLYTbUmHSYpSk_aq0viit63Rr5JZGuFhNJG_5kLSam0vUfSjFzU4EEwWo_o9paGZUGbCXxpsZ2AOqOFcwJTRX4Y07tLKNQzDgy3ImoM1VQxF3w3Ln6Qqv4i310UuKwRAA_oFFoB9cS1_Rlj5FU6GxBi5cXC6HVSqP5lfdjtEsbujGYhjuurK9IJqxrfiMit0alQk2FalcY71-CguptsaJjaG8T71JZrqlVfKWnVJbMfg-PnNfhw_efqrkDAbuhuryZfUnRkaZj1jrJAM7Q1eVIswyT4BQsK4DLf6x4l-JnU9Gji8EqfXEc8s_U5ly43GtCRls8InAU704bE8eY_o&zp=Ezze4nkGjNoRkYzdeFEtQrEKGETcyEh4csVQ-YCPuYU5dewCG5xzjbfymG-Ev63imr68CJLpOWlAE4SAb69bZlNk2P4MAq85vjatFw45ky3Yk7IRtJ-NKTDpglR6fBbRtE3HSVvsC26HhVYc2Gl2jWpGPNC82hxTFGKx4bHp2S5YkrXmFsp9LglLewhCPIJFwgJZ7U65NUH0G4ZMPJCzbYR8kS8YfPgqzBMtlJepZg7q6yR_Lpxo0OLIgsdVbJOMs1HiY246AWdRYjlGFIR1MxKcO3Zv
+                            - generic: meshy.ai
+                    - generic [ref=f407e277] [cursor=pointer]:
+                      - 'img "Clickable image which will reveal the video player: 캐드(CAD) 필요 없습니다. 텍스트나 사진만으로 프린트 가능한 3D 모델을 만들어 드립니다. 신규 가입자 50% 할인." [ref=f407e278]'
+                      - button "동영상 재생" [ref=f407e279]:
+                        - img [ref=f407e280]
+                  - generic:
+                    - generic:
+                      - button "동영상 플레이어 접기" [ref=f407e282] [cursor=pointer]:
+                        - img [ref=f407e283]
+                        - generic [ref=f407e285]:
+                          - generic: 동영상 플레이어 접기
+                      - generic [ref=f407e291]:
+                        - generic [ref=f407e292]:
+                          - button "재생 토글" [ref=f407e293] [cursor=pointer]:
+                            - img [ref=f407e294]
+                          - generic "미디어 시간" [ref=f407e296]
+                          - generic [ref=f407e301]:
+                            - generic [ref=f407e302]: 0:00
+                            - generic [ref=f407e303]: / 0:00
+                          - button "캡션 토글" [ref=f407e304] [cursor=pointer]:
+                            - img [ref=f407e305]
+                          - generic [ref=f407e308]:
+                            - button "설정" [ref=f407e309] [cursor=pointer]:
+                              - img [ref=f407e310]
+                            - generic:
+                              - button:
+                                - generic:
+                                  - img
+                                - generic: 자동
+                          - button "전체 화면 토글" [ref=f407e312] [cursor=pointer]:
+                            - img [ref=f407e313]
+                        - button "볼륨 토글" [ref=f407e318] [cursor=pointer]:
+                          - img [ref=f407e319]
+              - generic [ref=f407e323]:
+                - generic:
+                  - textbox [ref=f407e334]:
+                    - /placeholder: 대화에 참여해보세요
+                  - generic [ref=f407e340]:
+                    - generic [ref=f407e342]:
+                      - generic [ref=f407e343]: "정렬 기준:"
+                      - button "정렬 기준 좋아요 비율 높은 순" [ref=f407e348] [cursor=pointer]:
+                        - generic [ref=f407e350]: 좋아요 비율 높은 순
+                    - button "댓글 검색 댓글 검색 펼치기" [ref=f407e357] [cursor=pointer]:
+                      - generic [ref=f407e358]:
+                        - img [ref=f407e361]
+                        - generic [ref=f407e364]: 댓글 검색
+                      - generic [ref=f407e365]:
+                        - generic: 댓글 검색 펼치기
+              - region "댓글" [ref=f407e368]:
+                - heading "댓글 섹션" [level=1] [ref=f407e369]
+                - article "TomLucidor 4개월 전 댓글" [ref=f407e371]:
+                  - generic "TomLucidor 님의 프로필 --- 아바타 TomLucidor 님의 프로필 4개월 전" [ref=f407e372] [cursor=pointer]:
+                    - link "TomLucidor 님의 프로필 --- 아바타" [ref=f407e378]:
+                      - /url: https://www.reddit.com/user/TomLucidor/
+                      - img "u/TomLucidor 님의 아바타입니다" [ref=f407e381]
+                    - generic [ref=f407e385]:
+                      - link "TomLucidor 님의 프로필" [ref=f407e389]:
+                        - /url: https://www.reddit.com/user/TomLucidor/
+                        - text: TomLucidor
+                      - generic [ref=f407e390]: •
+                      - link "4개월 전" [ref=f407e392]:
+                        - /url: https://www.reddit.com/r/LocalLLaMA/comments/1qwcnwe/comment/o6kblsx/
+                        - time [ref=f407e394]: 4개월 전
+                  - generic [ref=f407e397]:
+                    - paragraph [ref=f407e401]:
+                      - text: A shot in the dark
+                      - link "https://github.com/hestia2026/Hestia" [ref=f407e402] [cursor=pointer]:
+                        - /url: https://github.com/hestia2026/Hestia
+                    - generic [ref=f407e408]:
+                      - generic [ref=f407e410]:
+                        - button "좋아요" [ref=f407e411] [cursor=pointer]:
+                          - img [ref=f407e413]
+                          - generic [ref=f407e415]:
+                            - generic: 좋아요
+                        - generic [ref=f407e417]: "1"
+                        - button "싫어요" [ref=f407e418] [cursor=pointer]:
+                          - img [ref=f407e420]
+                          - generic [ref=f407e422]:
+                            - generic: 싫어요
+                      - button "답글 달기" [ref=f407e424] [cursor=pointer]:
+                        - generic [ref=f407e425]:
+                          - img [ref=f407e427]
+                          - generic [ref=f407e429]: 답글 달기
+                      - button "어워드 수여" [ref=f407e431] [cursor=pointer]:
+                        - generic [ref=f407e432]:
+                          - img [ref=f407e436]
+                          - generic [ref=f407e439]: 어워드
+                      - button "공유" [ref=f407e442] [cursor=pointer]:
+                        - generic [ref=f407e443]:
+                          - img [ref=f407e445]
+                          - generic [ref=f407e447]: 공유
+                      - button "사용자 작업 열기" [ref=f407e451] [cursor=pointer]:
+                        - img [ref=f407e454]
+            - generic [ref=f407e456]:
+              - generic [ref=f407e459]:
+                - generic:
+                  - generic [ref=f407e460]:
+                    - generic [ref=f407e462]:
+                      - heading "커뮤니티 운영에 참여해주세요" [level=2] [ref=f407e463]
+                      - paragraph [ref=f407e464]: 모더레이터 지원하기
+                    - generic [ref=f407e465]:
+                      - button "닫기" [ref=f407e466] [cursor=pointer]:
+                        - generic [ref=f407e468]: 닫기
+                      - link "적용" [ref=f407e469] [cursor=pointer]:
+                        - /url: /r/LocalLLaMA/application/
+                        - generic [ref=f407e471]: 적용
+                  - complementary "커뮤니티 정보" [ref=f407e472]:
+                    - generic [ref=f407e473]:
+                      - generic [ref=f407e475]:
+                        - heading "커뮤니티 정보 섹션" [level=1] [ref=f407e476]
+                        - generic [ref=f407e477]:
+                          - generic [ref=f407e478]:
+                            - link "r/LocalLLaMA" [ref=f407e479] [cursor=pointer]:
+                              - /url: /r/LocalLLaMA/
+                              - generic [ref=f407e480]: r/LocalLLaMA
+                            - button "커뮤니티 상태는 https://x.com/localllamasub입니다." [ref=f407e483] [cursor=pointer]:
+                              - img "Llama" [ref=f407e484]
+                          - button "가입" [ref=f407e488] [cursor=pointer]
+                        - generic [ref=f407e489]:
+                          - generic [ref=f407e490]: LocalLlama
+                          - generic [ref=f407e491]: Subreddit to discuss locally hostable AI.
+                          - generic [ref=f407e492]:
+                            - generic [ref=f407e494]:
+                              - img [ref=f407e495]
+                              - text: "생성일: 2023년 3월 10일"
+                            - generic [ref=f407e498]:
+                              - img [ref=f407e499]
+                              - text: 공개
+                          - button "커뮤니티 가이드" [ref=f407e502] [cursor=pointer]:
+                            - generic [ref=f407e503]:
+                              - img [ref=f407e505]
+                              - generic [ref=f407e508]: 커뮤니티 가이드
+                        - generic [ref=f407e509]:
+                          - generic [ref=f407e510]:
+                            - strong [ref=f407e512]:
+                              - generic: 92만
+                            - generic [ref=f407e513]: Llamas
+                          - generic [ref=f407e514]:
+                            - strong [ref=f407e516]:
+                              - generic: 1.9만
+                            - generic [ref=f407e517]: 주간 기여 수
+                      - separator [ref=f407e518]
+                      - generic [ref=f407e519]:
+                        - heading "커뮤니티 북마크" [level=2] [ref=f407e521]:
+                          - generic [ref=f407e522]: 커뮤니티 북마크
+                        - generic [ref=f407e523]:
+                          - link "위키" [ref=f407e525] [cursor=pointer]:
+                            - /url: /r/LocalLLaMA/wiki/index/
+                            - generic [ref=f407e528]: 위키
+                          - link "Best LLMs Megathread" [ref=f407e530] [cursor=pointer]:
+                            - /url: https://www.reddit.com/r/LocalLLaMA/comments/1sknx6n/best_local_llms_apr_2026/
+                            - generic [ref=f407e533]: Best LLMs Megathread
+                          - link "Best VLMs Megathread" [ref=f407e535] [cursor=pointer]:
+                            - /url: https://www.reddit.com/r/LocalLLaMA/comments/1p5retd/best_local_vlms_november_2025/
+                            - generic [ref=f407e538]: Best VLMs Megathread
+                          - link "Best TTS/STT Models" [ref=f407e540] [cursor=pointer]:
+                            - /url: https://www.reddit.com/r/LocalLLaMA/comments/1r7bsfd/best_audio_models_feb_2026/
+                            - generic [ref=f407e543]: Best TTS/STT Models
+                      - separator [ref=f407e544]
+                      - generic [ref=f407e545]:
+                        - heading "r/LocalLLaMA 이용 수칙" [level=2] [ref=f407e547]:
+                          - generic [ref=f407e548]: r/LocalLLaMA 이용 수칙
+                        - generic [ref=f407e549]:
+                          - group [ref=f407e551]:
+                            - generic "1 Please search before asking" [ref=f407e552] [cursor=pointer]:
+                              - generic [ref=f407e554]:
+                                - generic [ref=f407e555]:
+                                  - generic [ref=f407e557]: "1"
+                                  - heading "Please search before asking" [level=2] [ref=f407e561]
+                                - img [ref=f407e564]
+                          - group [ref=f407e567]:
+                            - generic "2 Off-Topic Posts" [ref=f407e568] [cursor=pointer]:
+                              - generic [ref=f407e570]:
+                                - generic [ref=f407e571]:
+                                  - generic [ref=f407e573]: "2"
+                                  - heading "Off-Topic Posts" [level=2] [ref=f407e577]
+                                - img [ref=f407e580]
+                          - group [ref=f407e583]:
+                            - generic "3 Low Effort Posts" [ref=f407e584] [cursor=pointer]:
+                              - generic [ref=f407e586]:
+                                - generic [ref=f407e587]:
+                                  - generic [ref=f407e589]: "3"
+                                  - heading "Low Effort Posts" [level=2] [ref=f407e593]
+                                - img [ref=f407e596]
+                          - group [ref=f407e599]:
+                            - generic "4 Limit Self-Promotion" [ref=f407e600] [cursor=pointer]:
+                              - generic [ref=f407e602]:
+                                - generic [ref=f407e603]:
+                                  - generic [ref=f407e605]: "4"
+                                  - heading "Limit Self-Promotion" [level=2] [ref=f407e609]
+                                - img [ref=f407e612]
+                          - group [ref=f407e615]:
+                            - generic "5 Follow Reddit's Content Policy" [ref=f407e616] [cursor=pointer]:
+                              - generic [ref=f407e618]:
+                                - generic [ref=f407e619]:
+                                  - generic [ref=f407e621]: "5"
+                                  - heading "Follow Reddit's Content Policy" [level=2] [ref=f407e625]
+                                - img [ref=f407e628]
+                      - separator [ref=f407e630]
+                      - generic [ref=f407e631]:
+                        - heading "Socials" [level=2] [ref=f407e633]:
+                          - generic [ref=f407e634]: Socials
+                        - link [ref=f407e635] [cursor=pointer]:
+                          - /url: https://x.com/localllamasub
+                      - separator [ref=f407e636]
+                      - generic [ref=f407e637]:
+                        - heading "AMA" [level=2] [ref=f407e639]:
+                          - generic [ref=f407e640]: AMA
+                        - link [ref=f407e641] [cursor=pointer]:
+                          - /url: https://discord.gg/4R7xS5hMdN
+                      - separator [ref=f407e642]
+                      - generic [ref=f407e643]:
+                        - heading "모더레이터" [level=2] [ref=f407e645]:
+                          - generic [ref=f407e646]: 모더레이터
+                        - link "모더레이터에게 메시지 보내기" [ref=f407e648] [cursor=pointer]:
+                          - /url: https://www.reddit.com/message/compose?to=r/LocalLLaMA
+                          - generic [ref=f407e649]:
+                            - img [ref=f407e651]
+                            - generic [ref=f407e653]: 모더레이터에게 메시지 보내기
+                        - generic [ref=f407e655]:
+                          - img "u/HOLUPREDICTIONS 님의 아바타입니다" [ref=f407e660]
+                          - generic [ref=f407e661]:
+                            - generic [ref=f407e663]:
+                              - link "u/HOLUPREDICTIONS" [ref=f407e664] [cursor=pointer]:
+                                - /url: /user/HOLUPREDICTIONS/
+                                - generic [ref=f407e665]: u/HOLUPREDICTIONS
+                              - 'generic ":X: Sorcerer Supreme 플레어입니다" [ref=f407e667]':
+                                - generic [ref=f407e668]: Sorcerer Supreme
+                            - generic [ref=f407e672]: Yo
+                        - generic [ref=f407e674]:
+                          - img "u/AskGrok 님의 아바타입니다" [ref=f407e679]
+                          - generic [ref=f407e680]:
+                            - link "u/AskGrok" [ref=f407e683] [cursor=pointer]:
+                              - /url: /user/AskGrok/
+                              - generic [ref=f407e684]: u/AskGrok
+                            - generic [ref=f407e686]: Grok
+                        - generic [ref=f407e688]:
+                          - img [ref=f407e695]
+                          - link "u/ArcaneThoughts" [ref=f407e700] [cursor=pointer]:
+                            - /url: /user/ArcaneThoughts/
+                            - generic [ref=f407e701]: u/ArcaneThoughts
+                        - generic [ref=f407e703]:
+                          - img "u/Lissanro 님의 아바타입니다" [ref=f407e708]
+                          - link "u/Lissanro" [ref=f407e712] [cursor=pointer]:
+                            - /url: /user/Lissanro/
+                            - generic [ref=f407e713]: u/Lissanro
+                        - generic [ref=f407e715]:
+                          - generic [ref=f407e719]:
+                            - img [ref=f407e721]
+                            - img [ref=f407e725]
+                            - img [ref=f407e728]
+                          - link "u/townofsalemfangay" [ref=f407e733] [cursor=pointer]:
+                            - /url: /user/townofsalemfangay/
+                            - generic [ref=f407e734]: u/townofsalemfangay
+                        - generic [ref=f407e736]:
+                          - img "u/XMasterrrr 님의 아바타입니다" [ref=f407e741]
+                          - generic [ref=f407e742]:
+                            - generic [ref=f407e744]:
+                              - link "u/XMasterrrr" [ref=f407e745] [cursor=pointer]:
+                                - /url: /user/XMasterrrr/
+                                - generic [ref=f407e746]: u/XMasterrrr
+                              - generic "LocalLLaMA Home Server Final Boss 😎 플레어입니다" [ref=f407e748]: LocalLLaMA Home Server Final Boss 😎
+                            - generic [ref=f407e750]: "@TheAhmadOsman"
+                        - generic [ref=f407e752]:
+                          - img [ref=f407e759]
+                          - generic [ref=f407e763]:
+                            - link "u/rm-rf-rm" [ref=f407e764] [cursor=pointer]:
+                              - /url: /user/rm-rf-rm/
+                              - generic [ref=f407e765]: u/rm-rf-rm
+                            - 'generic ":Discord: 플레어입니다" [ref=f407e767]'
+                        - generic [ref=f407e772]:
+                          - img "u/WithoutReason1729 님의 아바타입니다" [ref=f407e777]
+                          - link "u/WithoutReason1729" [ref=f407e781] [cursor=pointer]:
+                            - /url: /user/WithoutReason1729/
+                            - generic [ref=f407e782]: u/WithoutReason1729
+                        - generic [ref=f407e784]:
+                          - generic [ref=f407e788]:
+                            - img [ref=f407e790]
+                            - img [ref=f407e794]
+                            - img [ref=f407e797]
+                          - generic [ref=f407e801]:
+                            - link "u/No_Afternoon_4260" [ref=f407e802] [cursor=pointer]:
+                              - /url: /user/No_Afternoon_4260/
+                              - generic [ref=f407e803]: u/No_Afternoon_4260
+                            - generic "llama.cpp 플레어입니다" [ref=f407e805]: llama.cpp
+                        - generic [ref=f407e807]:
+                          - img "u/ttkciar 님의 아바타입니다" [ref=f407e812]
+                          - generic [ref=f407e815]:
+                            - link "u/ttkciar" [ref=f407e816] [cursor=pointer]:
+                              - /url: /user/ttkciar/
+                              - generic [ref=f407e817]: u/ttkciar
+                            - generic "llama.cpp 플레어입니다" [ref=f407e819]: llama.cpp
+                        - link "모더레이터 모두 보기" [ref=f407e820] [cursor=pointer]:
+                          - /url: /mod/LocalLLaMA/moderators/
+                          - generic [ref=f407e822]: 모더레이터 모두 보기
+                      - separator [ref=f407e823]
+                      - generic [ref=f407e824]:
+                        - heading "설치된 앱" [level=2] [ref=f407e826]:
+                          - generic [ref=f407e827]: 설치된 앱
+                        - link "Admin Tattler" [ref=f407e828] [cursor=pointer]:
+                          - /url: https://developers.reddit.com/apps/admin-tattler
+                          - generic [ref=f407e831]: Admin Tattler
+                          - img [ref=f407e834]
+                        - link "Bot Bouncer" [ref=f407e836] [cursor=pointer]:
+                          - /url: https://developers.reddit.com/apps/bot-bouncer
+                          - generic [ref=f407e839]: Bot Bouncer
+                          - img [ref=f407e842]
+              - list [ref=f407e845]:
+                - listitem [ref=f407e846]:
+                  - link "Reddit 콘텐츠 규정" [ref=f407e848] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                - listitem [ref=f407e849]:
+                  - link "개인정보 처리방침" [ref=f407e851] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                - listitem [ref=f407e852]:
+                  - link "이용 약관" [ref=f407e854] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                - listitem [ref=f407e855]:
+                  - link "접근성" [ref=f407e857] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                - listitem [ref=f407e858]:
+                  - link "Reddit, Inc. © 2026. All rights reserved." [ref=f407e859] [cursor=pointer]:
+                    - /url: https://redditinc.com
+        - generic [ref=f407e861]:
+          - button "탐색 메뉴 접기" [ref=f407e864] [cursor=pointer]:
+            - img [ref=f407e867]
+            - generic [ref=f407e869]:
+              - generic: 탐색 메뉴 접기
+          - navigation "기본" [ref=f407e874]:
+            - generic [ref=f407e876]:
+              - link "홈" [ref=f407e878] [cursor=pointer]:
+                - /url: https://www.reddit.com/?feed=home
+                - generic [ref=f407e879]:
+                  - img [ref=f407e881]
+                  - generic [ref=f407e884]: 홈
+              - link "인기" [ref=f407e886] [cursor=pointer]:
+                - /url: https://www.reddit.com/r/popular/
+                - generic [ref=f407e887]:
+                  - img [ref=f407e889]
+                  - generic [ref=f407e892]: 인기
+              - link "뉴스" [ref=f407e893] [cursor=pointer]:
+                - /url: https://www.reddit.com/news/
+                - generic [ref=f407e894]:
+                  - img [ref=f407e896]
+                  - generic [ref=f407e900]: 뉴스
+              - link "둘러보기" [ref=f407e902] [cursor=pointer]:
+                - /url: https://www.reddit.com/explore/
+                - generic [ref=f407e903]:
+                  - img [ref=f407e905]
+                  - generic [ref=f407e908]: 둘러보기
+              - button "커뮤니티 만들기" [ref=f407e909] [cursor=pointer]:
+                - generic [ref=f407e910]:
+                  - img [ref=f407e912]
+                  - generic [ref=f407e915]: 커뮤니티 만들기
+            - separator [ref=f407e916]
+            - group [ref=f407e920]:
+              - generic "REDDIT 게임" [ref=f407e921] [cursor=pointer]:
+                - generic [ref=f407e922]:
+                  - generic [ref=f407e927]:
+                    - generic: REDDIT 게임
+                  - img [ref=f407e930]
+              - generic [ref=f407e933]:
+                - link "추천 게임" [ref=f407e937] [cursor=pointer]:
+                  - /url: https://www.reddit.com/r/ColorPuzzleGame/comments/1ulxfmr?entry_point=games_drawer_featured_game
+                  - generic [ref=f407e939]:
+                    - generic [ref=f407e943]:
+                      - heading "Color Puzzle" [level=3] [ref=f407e944]
+                      - paragraph [ref=f407e945]: Stack the colors to win!
+                      - paragraph [ref=f407e946]:
+                        - text: 월간 플레이어
+                        - generic [ref=f407e947]: 78만
+                        - text: 명
+                    - generic [ref=f407e949]:
+                      - generic: 신규
+                - generic [ref=f407e951]:
+                  - link "Kaboom" [ref=f407e953] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/kaboom_game/comments/1ry7zkq?entry_point=games_drawer_personalized_game
+                    - generic [ref=f407e954]:
+                      - img [ref=f407e959]
+                      - generic [ref=f407e963]: Kaboom
+                  - 'link "Path of Baa: Flocklands" [ref=f407e965] [cursor=pointer]':
+                    - /url: https://www.reddit.com/r/PathOfBaa/comments/1um4kia?entry_point=games_drawer_personalized_game
+                    - generic [ref=f407e966]:
+                      - img [ref=f407e971]
+                      - generic [ref=f407e975]: "Path of Baa: Flocklands"
+                  - link "Spell Royale" [ref=f407e977] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/SpellRoyale/comments/1tcwbwa?entry_point=games_drawer_personalized_game
+                    - generic [ref=f407e978]:
+                      - img [ref=f407e983]
+                      - generic [ref=f407e987]: Spell Royale
+                - link "더 둘러보기" [ref=f407e989] [cursor=pointer]:
+                  - /url: /r/GamesOnReddit
+                  - generic [ref=f407e990]:
+                    - img [ref=f407e992]
+                    - generic [ref=f407e996]: 더 둘러보기
+            - separator [ref=f407e997]
+            - group [ref=f407e999]:
+              - generic "REDDIT PRO" [ref=f407e1000] [cursor=pointer]:
+                - generic [ref=f407e1001]:
+                  - generic [ref=f407e1004]: REDDIT PRO
+                  - img [ref=f407e1007]
+              - generic [ref=f407e1010]:
+                - link "대시보드" [ref=f407e1012] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/dashboard/
+                  - generic [ref=f407e1013]:
+                    - img [ref=f407e1015]
+                    - generic [ref=f407e1019]: 대시보드
+                - link "성과" [ref=f407e1021] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/performance/
+                  - generic [ref=f407e1022]:
+                    - img [ref=f407e1024]
+                    - generic [ref=f407e1028]: 성과
+                - link "트렌드" [ref=f407e1030] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/trends/
+                  - generic [ref=f407e1031]:
+                    - img [ref=f407e1033]
+                    - generic [ref=f407e1037]: 트렌드
+                - link "링크 신규" [ref=f407e1039] [cursor=pointer]:
+                  - /url: /user/Lower-Annual-9429/links/
+                  - generic [ref=f407e1040]:
+                    - img [ref=f407e1042]
+                    - generic [ref=f407e1047]:
+                      - text: 링크
+                      - generic [ref=f407e1048]: 신규
+            - separator [ref=f407e1049]
+            - group [ref=f407e1249]:
+              - generic "CUSTOM FEEDS" [ref=f407e1250] [cursor=pointer]:
+                - generic [ref=f407e1252]:
+                  - generic [ref=f407e1255]: CUSTOM FEEDS
+                  - img [ref=f407e1258]
+              - button "맞춤 피드 만들기" [ref=f407e1264] [cursor=pointer]:
+                - generic [ref=f407e1265]:
+                  - img [ref=f407e1267]
+                  - generic [ref=f407e1270]: 맞춤 피드 만들기
+            - separator [ref=f407e1271]
+            - group [ref=f407e1052]:
+              - generic "최근 방문" [ref=f407e1053] [cursor=pointer]:
+                - generic [ref=f407e1054]:
+                  - generic [ref=f407e1057]: 최근 방문
+                  - img [ref=f407e1060]
+              - generic [ref=f407e1063]:
+                - link "r/nondestructivetesting" [ref=f407e1064] [cursor=pointer]:
+                  - /url: /r/nondestructivetesting/
+                  - generic [ref=f407e1065]:
+                    - img [ref=f407e1070]
+                    - generic [ref=f407e1073]: r/nondestructivetesting
+                - link "r/PriorAuthorization" [ref=f407e1074] [cursor=pointer]:
+                  - /url: /r/PriorAuthorization/
+                  - generic [ref=f407e1075]:
+                    - img [ref=f407e1080]
+                    - generic [ref=f407e1083]: r/PriorAuthorization
+            - group [ref=f407e1085]:
+              - generic "커뮤니티" [ref=f407e1086] [cursor=pointer]:
+                - generic [ref=f407e1088]:
+                  - generic [ref=f407e1091]: 커뮤니티
+                  - img [ref=f407e1094]
+              - link "커뮤니티 관리" [ref=f407e1098] [cursor=pointer]:
+                - /url: /user/Lower-Annual-9429/communities
+                - generic [ref=f407e1099]:
+                  - img [ref=f407e1101]
+                  - generic [ref=f407e1104]: 커뮤니티 관리
+            - separator [ref=f407e1105]
+            - navigation "Reddit 리소스" [ref=f407e1106]:
+              - group [ref=f407e1108]:
+                - generic "리소스" [ref=f407e1109] [cursor=pointer]:
+                  - generic [ref=f407e1111]:
+                    - generic [ref=f407e1114]: 리소스
+                    - img [ref=f407e1117]
+                - generic [ref=f407e1120]:
+                  - link "Reddit 소개" [ref=f407e1122] [cursor=pointer]:
+                    - /url: https://www.redditinc.com
+                    - generic [ref=f407e1123]:
+                      - img [ref=f407e1125]
+                      - generic [ref=f407e1129]: Reddit 소개
+                  - link "광고" [ref=f407e1131] [cursor=pointer]:
+                    - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=left_nav_cta
+                    - generic [ref=f407e1132]:
+                      - img [ref=f407e1134]
+                      - generic [ref=f407e1138]: 광고
+                  - link "개발자 플랫폼" [ref=f407e1140] [cursor=pointer]:
+                    - /url: https://developers.reddit.com/?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=f407e1141]:
+                      - img [ref=f407e1143]
+                      - generic [ref=f407e1147]: 개발자 플랫폼
+                  - link "Reddit Pro 베타" [ref=f407e1149] [cursor=pointer]:
+                    - /url: /reddit-pro?utm_source=reddit&utm_medium=left_nav_resources
+                    - generic [ref=f407e1150]:
+                      - img [ref=f407e1152]
+                      - generic [ref=f407e1156]:
+                        - generic [ref=f407e1157]: Reddit Pro
+                        - generic [ref=f407e1158]: 베타
+                  - link "도움말" [ref=f407e1160] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc?utm_source=reddit&utm_medium=footer&utm_campaign=evergreen
+                    - generic [ref=f407e1161]:
+                      - img [ref=f407e1163]
+                      - generic [ref=f407e1167]: 도움말
+                  - link "블로그" [ref=f407e1169] [cursor=pointer]:
+                    - /url: https://redditblog.com/
+                    - generic [ref=f407e1170]:
+                      - img [ref=f407e1172]
+                      - generic [ref=f407e1176]: 블로그
+                  - link "채용" [ref=f407e1178] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/careers
+                    - generic [ref=f407e1179]:
+                      - img [ref=f407e1181]
+                      - generic [ref=f407e1185]: 채용
+                  - link "보도 자료" [ref=f407e1187] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/press
+                    - generic [ref=f407e1188]:
+                      - img [ref=f407e1190]
+                      - generic [ref=f407e1194]: 보도 자료
+                  - separator [ref=f407e1195]
+                  - link "Reddit 베스트 콘텐츠" [ref=f407e1197] [cursor=pointer]:
+                    - /url: https://www.reddit.com/posts/2026/global/
+                    - generic [ref=f407e1198]:
+                      - img [ref=f407e1200]
+                      - generic [ref=f407e1205]: Reddit 베스트 콘텐츠
+                  - separator [ref=f407e1206]
+                  - link "Reddit 콘텐츠 규정" [ref=f407e1208] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/content-policy
+                    - generic [ref=f407e1209]:
+                      - img [ref=f407e1211]
+                      - generic [ref=f407e1215]: Reddit 콘텐츠 규정
+                  - link "개인정보 처리방침" [ref=f407e1217] [cursor=pointer]:
+                    - /url: https://www.reddit.com/policies/privacy-policy
+                    - generic [ref=f407e1218]:
+                      - img [ref=f407e1220]
+                      - generic [ref=f407e1224]: 개인정보 처리방침
+                  - link "이용 약관" [ref=f407e1226] [cursor=pointer]:
+                    - /url: https://www.redditinc.com/policies/user-agreement
+                    - generic [ref=f407e1227]:
+                      - img [ref=f407e1229]
+                      - generic [ref=f407e1233]: 이용 약관
+                  - link "접근성" [ref=f407e1235] [cursor=pointer]:
+                    - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                    - generic [ref=f407e1236]:
+                      - img [ref=f407e1238]
+                      - generic [ref=f407e1243]: 접근성
+            - link "Reddit, Inc. © 2026. All rights reserved." [ref=f407e1245] [cursor=pointer]:
+              - /url: https://redditinc.com

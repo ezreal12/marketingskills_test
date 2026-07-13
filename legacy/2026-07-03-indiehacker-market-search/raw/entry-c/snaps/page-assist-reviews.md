@@ -1,0 +1,146 @@
+- generic [ref=f474e1]:
+  - banner [ref=f474e2]:
+    - link "주요 콘텐츠로 이동" [ref=f474e3] [cursor=pointer]
+    - generic [ref=f474e4]:
+      - generic [ref=f474e5]:
+        - link "Chrome 웹 스토어 로고 Chrome 웹 스토어" [ref=f474e7] [cursor=pointer]:
+          - /url: ./
+          - img "Chrome 웹 스토어 로고" [ref=f474e8]
+          - generic [ref=f474e9]: Chrome 웹 스토어
+        - search "사이트 전체" [ref=f474e10]:
+          - generic [ref=f474e13]:
+            - generic:
+              - img
+            - combobox "Chrome 웹 스토어 검색" [active] [ref=f474e15]
+        - generic [ref=f474e16]:
+          - button "옵션 메뉴 더보기" [ref=f474e20] [cursor=pointer]:
+            - img [ref=f474e23]
+          - generic [ref=f474e30]:
+            - button "Google 앱" [ref=f474e34] [cursor=pointer]:
+              - img [ref=f474e35]
+            - 'button "Google 계정: SiuSiu_시우시우 (ezreal9082@gmail.com)" [ref=f474e40] [cursor=pointer]':
+              - img [ref=f474e42]
+      - tablist [ref=f474e46]:
+        - generic [ref=f474e49]:
+          - tab "탐색" [ref=f474e50] [cursor=pointer]:
+            - generic:
+              - generic: 탐색
+          - tab "확장 프로그램" [selected] [ref=f474e51] [cursor=pointer]:
+            - generic:
+              - generic: 확장 프로그램
+          - tab "테마" [ref=f474e52] [cursor=pointer]:
+            - generic:
+              - generic: 테마
+  - main [ref=f474e56]:
+    - generic [ref=f474e57]:
+      - generic [ref=f474e59]:
+        - generic [ref=f474e60] [cursor=pointer]:
+          - img [ref=f474e63]
+          - link "항목 세부정보 페이지로 돌아가기" [ref=f474e65]:
+            - /url: ./detail/Page%20Assist%20-%20A%20Web%20UI%20for%20Local%20AI%20Models/jfgfiigpkhlkbnfnbobbkinehhfdhndo
+        - generic [ref=f474e66]:
+          - link "Page Assist - A Web UI for Local AI Models의 상품 로고 이미지 Page Assist - A Web UI for Local AI Models" [ref=f474e67] [cursor=pointer]:
+            - /url: ./detail/page-assist-a-web-ui-for/jfgfiigpkhlkbnfnbobbkinehhfdhndo
+            - img "Page Assist - A Web UI for Local AI Models의 상품 로고 이미지" [ref=f474e68]
+            - heading "Page Assist - A Web UI for Local AI Models" [level=1] [ref=f474e69]
+          - generic [ref=f474e70]:
+            - generic [ref=f474e71]:
+              - generic [ref=f474e74] [cursor=pointer]:
+                - img [ref=f474e77]
+                - link "Chrome 확장 프로그램의 권장사항을 따릅니다. 자세히 알아보기" [ref=f474e80]:
+                  - /url: https://support.google.com/chrome_webstore/?hl=ko&p=cws_badges
+              - generic [ref=f474e81]: 추천
+            - generic [ref=f474e82]:
+              - img "평균 평점은 별점 5점 중 4.8점입니다. 평점 235개." [ref=f474e83]:
+                - generic [ref=f474e84]: "4.8"
+                - img [ref=f474e85]
+                - generic [ref=f474e87]:
+                  - text: (
+                  - paragraph [ref=f474e88]: 평점 235개
+                  - text: )
+              - button "평점은 매일 업데이트되며, 최신 리뷰가 반영되지 않을 수도 있습니다." [ref=f474e90] [cursor=pointer]:
+                - img [ref=f474e93]
+            - button "공유" [ref=f474e99] [cursor=pointer]:
+              - img [ref=f474e102]
+              - generic [ref=f474e104]: 공유
+          - generic [ref=f474e105]:
+            - link "확장 프로그램" [ref=f474e106] [cursor=pointer]:
+              - /url: ./category/extensions
+            - link "도구" [ref=f474e107] [cursor=pointer]:
+              - /url: ./category/extensions/productivity/tools
+            - text: 300,000 사용자
+          - button "Chrome에 추가" [ref=f474e111] [cursor=pointer]:
+            - generic [ref=f474e113]: Chrome에 추가
+      - heading "5점 만점에 4.8점 별점 5점 중 4.8점" [level=2] [ref=f474e115]:
+        - generic [ref=f474e116]:
+          - text: 5점 만점에 4.8점
+          - img "별점 5점 중 4.8점" [ref=f474e117]:
+            - generic [ref=f474e118]:
+              - generic [ref=f474e119]:
+                - img [ref=f474e120]
+                - img [ref=f474e123]
+                - img [ref=f474e126]
+                - img [ref=f474e129]
+                - img [ref=f474e132]
+              - generic [ref=f474e135]:
+                - img [ref=f474e136]
+                - img [ref=f474e138]
+                - img [ref=f474e140]
+                - img [ref=f474e142]
+                - img [ref=f474e144]
+      - text: 평점 235개•
+      - paragraph [ref=f474e146]:
+        - link "검색결과 및 리뷰에 관해 자세히 알아보기" [ref=f474e147] [cursor=pointer]:
+          - /url: https://support.google.com/chrome_webstore/answer/12225786?p=cws_reviews_results
+      - generic [ref=f474e148]:
+        - combobox "필터링 기준" [ref=f474e151] [cursor=pointer]:
+          - generic:
+            - generic:
+              - generic: 필터링 기준
+              - generic: 필터링 기준
+          - generic:
+            - generic: 모든 리뷰
+          - generic:
+            - img
+        - combobox "정렬 기준" [ref=f474e155] [cursor=pointer]:
+          - generic:
+            - generic:
+              - generic: 정렬 기준
+              - generic: 정렬 기준
+          - generic:
+            - generic: 날짜순
+          - generic:
+            - img
+        - combobox "언어" [ref=f474e160] [cursor=pointer]:
+          - generic:
+            - generic:
+              - generic: 언어
+              - generic: 언어
+          - generic:
+            - generic: 한국어
+          - generic:
+            - img
+    - generic [ref=f474e163]:
+      - img [ref=f474e164]
+      - paragraph [ref=f474e166]: 현재 이 항목에 대한 리뷰가 없습니다.
+  - contentinfo [ref=f474e167]:
+    - list [ref=f474e168]:
+      - listitem [ref=f474e169]:
+        - link "Chrome 웹 스토어 정보" [ref=f474e170] [cursor=pointer]:
+          - /url: https://support.google.com/chrome_webstore/answer/1047776?hl=ko
+        - text: •
+      - listitem [ref=f474e171]:
+        - link "개발자 대시보드" [ref=f474e172] [cursor=pointer]:
+          - /url: https://chrome.google.com/webstore/devconsole/
+        - text: •
+      - listitem [ref=f474e173]:
+        - link "개인정보처리방침" [ref=f474e174] [cursor=pointer]:
+          - /url: https://myaccount.google.com/privacypolicy?hl=ko
+        - text: •
+      - listitem [ref=f474e175]:
+        - link "서비스 약관" [ref=f474e176] [cursor=pointer]:
+          - /url: https://ssl.gstatic.com/chrome/webstore/intl/ko/gallery_tos.html
+        - text: •
+      - listitem [ref=f474e177]:
+        - link "도움말" [ref=f474e178] [cursor=pointer]:
+          - /url: https://support.google.com/chrome_webstore?hl=ko

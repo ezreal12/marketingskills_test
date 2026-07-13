@@ -1,0 +1,813 @@
+- generic [active] [ref=f319e1]:
+  - generic [ref=f319e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f319e4]
+    - generic [ref=f319e5]:
+      - main [ref=f319e6]:
+        - generic [ref=f319e8]:
+          - generic [ref=f319e10]:
+            - generic [ref=f319e11]:
+              - link "Go to Semrush home" [ref=f319e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f319e13]
+              - navigation [ref=f319e15]:
+                - link "My apps" [ref=f319e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f319e18]: My apps
+                - link "Store" [ref=f319e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f319e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f319e22]:
+              - link "Exploding Topics" [ref=f319e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f319e25]: Exploding Topics
+            - generic [ref=f319e26]:
+              - link "User manual" [ref=f319e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f319e28]:
+                  - img
+                  - generic [ref=f319e29]: User manual
+              - button "Send feedback" [ref=f319e30] [cursor=pointer]:
+                - generic [ref=f319e31]:
+                  - img
+                  - generic [ref=f319e32]: Send feedback
+              - button "Open the app settings menu" [ref=f319e33] [cursor=pointer]:
+                - img [ref=f319e35]
+          - iframe [ref=f319e38]:
+            - generic [ref=f320e81]:
+              - generic [ref=f320e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f320e83]:
+                  - link [ref=f320e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f320e85]
+                  - link "Dashboard" [ref=f320e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f320e105]
+                    - generic [ref=f320e109]: Dashboard
+                  - link "Trend Tracking" [ref=f320e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f320e112]
+                    - generic [ref=f320e120]: Trend Tracking
+                  - link "Trends Database" [ref=f320e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f320e123]
+                    - generic [ref=f320e128]: Trends Database
+                    - img [ref=f320e129]
+                  - link "TikTok Insights BETA" [ref=f320e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f320e133]
+                    - generic [ref=f320e137]: TikTok Insights
+                    - generic [ref=f320e138]: BETA
+                  - link "Trend Analysis" [ref=f320e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f320e141]
+                    - generic [ref=f320e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f320e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f320e148]
+                    - generic [ref=f320e151]: Trending Startups
+                  - link "Trending Products" [ref=f320e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f320e154]
+                    - generic [ref=f320e161]: Trending Products
+                  - link "Meta Trends" [ref=f320e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f320e164]
+                    - generic [ref=f320e168]: Meta Trends
+                  - link "Reports Library" [ref=f320e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f320e171]
+                    - generic [ref=f320e178]: Reports Library
+                  - link "API Access" [ref=f320e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f320e181]
+                    - generic [ref=f320e185]: API Access
+              - generic [ref=f320e186]:
+                - generic [ref=f320e187]:
+                  - link "Database" [ref=f320e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f320e189]: /
+                  - generic [ref=f320e190]: Lifestyle & Culture
+                - generic [ref=f320e191]:
+                  - generic [ref=f320e192]: Lifestyle & Culture Topics
+                  - button "Export Trend Data to CSV" [ref=f320e194] [cursor=pointer]:
+                    - img [ref=f320e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f320e199]:
+                  - generic [ref=f320e200]:
+                    - generic [ref=f320e201]: Sort By
+                    - generic [ref=f320e206] [cursor=pointer]:
+                      - generic [ref=f320e207]: Highest Volume
+                      - img [ref=f320e208]
+                  - generic [ref=f320e210]:
+                    - generic [ref=f320e211]: Timeframe
+                    - generic [ref=f320e216] [cursor=pointer]:
+                      - generic [ref=f320e217]: 5 years
+                      - img [ref=f320e218]
+                  - generic [ref=f320e220]:
+                    - generic [ref=f320e221]: Growth
+                    - generic [ref=f320e226] [cursor=pointer]:
+                      - generic [ref=f320e227]: exploding
+                      - img [ref=f320e228]
+                  - generic [ref=f320e230]:
+                    - generic [ref=f320e231]: Type
+                    - generic [ref=f320e236] [cursor=pointer]:
+                      - generic [ref=f320e237]: brands
+                      - img [ref=f320e238]
+                  - generic [ref=f320e240]:
+                    - generic [ref=f320e241]: Volatility
+                    - generic [ref=f320e246] [cursor=pointer]:
+                      - generic [ref=f320e247]: Volatile + Stable
+                      - img [ref=f320e248]
+                - generic [ref=f320e251]:
+                  - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f320e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                    - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f320e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                      - generic [ref=f320e255]:
+                        - generic [ref=f320e256]:
+                          - generic [ref=f320e258]: Jellycat
+                          - generic [ref=f320e261]:
+                            - generic [ref=f320e262]:
+                              - generic [ref=f320e263]: 6.12M
+                              - generic [ref=f320e264]: Volume
+                            - generic [ref=f320e265]:
+                              - generic [ref=f320e266]: +1150%
+                              - generic [ref=f320e267]: Growth
+                        - generic [ref=f320e271]:
+                          - generic [ref=f320e272]: London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys.
+                          - generic [ref=f320e276]: Track Topic
+                  - link "Stitched 4.09M Volume +109% Growth Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives. Track Topic" [ref=f320e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stitched
+                    - link "Stitched 4.09M Volume +109% Growth Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives. Track Topic" [ref=f320e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stitched
+                      - generic [ref=f320e280]:
+                        - generic [ref=f320e281]:
+                          - generic [ref=f320e283]: Stitched
+                          - generic [ref=f320e286]:
+                            - generic [ref=f320e287]:
+                              - generic [ref=f320e288]: 4.09M
+                              - generic [ref=f320e289]: Volume
+                            - generic [ref=f320e290]:
+                              - generic [ref=f320e291]: +109%
+                              - generic [ref=f320e292]: Growth
+                        - generic [ref=f320e296]:
+                          - generic [ref=f320e297]: Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives.
+                          - generic [ref=f320e301]: Track Topic
+                  - link "buc-ees 4.09M Volume +194% Growth American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road. Track Topic" [ref=f320e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/buc-ees
+                    - link "buc-ees 4.09M Volume +194% Growth American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road. Track Topic" [ref=f320e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/buc-ees
+                      - generic [ref=f320e305]:
+                        - generic [ref=f320e306]:
+                          - generic [ref=f320e308]: buc-ees
+                          - generic [ref=f320e311]:
+                            - generic [ref=f320e312]:
+                              - generic [ref=f320e313]: 4.09M
+                              - generic [ref=f320e314]: Volume
+                            - generic [ref=f320e315]:
+                              - generic [ref=f320e316]: +194%
+                              - generic [ref=f320e317]: Growth
+                        - generic [ref=f320e321]:
+                          - generic [ref=f320e322]: American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road.
+                          - generic [ref=f320e326]: Track Topic
+                  - link "Onitsuka Tiger 3.35M Volume +538% Growth Japanese sports fashion brand established in 1949 by Kihachiro Onitsuka, known for its stylish and functional sports shoes. The brand differentiates itself through its blend of traditional craftsmanship and modern design, offering a unique aesthetic that appeals to both athletes and fashion enthusiasts. Onitsuka Tiger primarily targets individuals who value high-quality, fashionable sportswear and footwear. Track Topic" [ref=f320e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/onitsuka-tiger
+                    - link "Onitsuka Tiger 3.35M Volume +538% Growth Japanese sports fashion brand established in 1949 by Kihachiro Onitsuka, known for its stylish and functional sports shoes. The brand differentiates itself through its blend of traditional craftsmanship and modern design, offering a unique aesthetic that appeals to both athletes and fashion enthusiasts. Onitsuka Tiger primarily targets individuals who value high-quality, fashionable sportswear and footwear. Track Topic" [ref=f320e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/onitsuka-tiger
+                      - generic [ref=f320e330]:
+                        - generic [ref=f320e331]:
+                          - generic [ref=f320e333]: Onitsuka Tiger
+                          - generic [ref=f320e336]:
+                            - generic [ref=f320e337]:
+                              - generic [ref=f320e338]: 3.35M
+                              - generic [ref=f320e339]: Volume
+                            - generic [ref=f320e340]:
+                              - generic [ref=f320e341]: +538%
+                              - generic [ref=f320e342]: Growth
+                        - generic [ref=f320e346]:
+                          - generic [ref=f320e347]: Japanese sports fashion brand established in 1949 by Kihachiro Onitsuka, known for its stylish and functional sports shoes. The brand differentiates itself through its blend of traditional craftsmanship and modern design, offering a unique aesthetic that appeals to both athletes and fashion enthusiasts. Onitsuka Tiger primarily targets individuals who value high-quality, fashionable sportswear and footwear.
+                          - generic [ref=f320e351]: Track Topic
+                  - link "Spicychat 3.35M Volume +99X+ Growth Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions. Track Topic" [ref=f320e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spicychat
+                    - link "Spicychat 3.35M Volume +99X+ Growth Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions. Track Topic" [ref=f320e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spicychat
+                      - generic [ref=f320e355]:
+                        - generic [ref=f320e356]:
+                          - generic [ref=f320e358]: Spicychat
+                          - generic [ref=f320e361]:
+                            - generic [ref=f320e362]:
+                              - generic [ref=f320e363]: 3.35M
+                              - generic [ref=f320e364]: Volume
+                            - generic [ref=f320e365]:
+                              - generic [ref=f320e366]: +99X+
+                              - generic [ref=f320e367]: Growth
+                        - generic [ref=f320e371]:
+                          - generic [ref=f320e372]: Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions.
+                          - generic [ref=f320e376]: Track Topic
+                  - link "Matific 1.83M Volume +520% Growth Collection of interactive math games and activities designed for students in grades K-6. It aims to help children build a conceptual understanding of various foundational math skills through engaging and educational content available on the website, tablet, or Chrome app. Matific is primarily targeted at young students and educators seeking to enhance math learning through interactive and fun methods. Track Topic" [ref=f320e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/matific
+                    - link "Matific 1.83M Volume +520% Growth Collection of interactive math games and activities designed for students in grades K-6. It aims to help children build a conceptual understanding of various foundational math skills through engaging and educational content available on the website, tablet, or Chrome app. Matific is primarily targeted at young students and educators seeking to enhance math learning through interactive and fun methods. Track Topic" [ref=f320e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/matific
+                      - generic [ref=f320e380]:
+                        - generic [ref=f320e381]:
+                          - generic [ref=f320e383]: Matific
+                          - generic [ref=f320e386]:
+                            - generic [ref=f320e387]:
+                              - generic [ref=f320e388]: 1.83M
+                              - generic [ref=f320e389]: Volume
+                            - generic [ref=f320e390]:
+                              - generic [ref=f320e391]: +520%
+                              - generic [ref=f320e392]: Growth
+                        - generic [ref=f320e396]:
+                          - generic [ref=f320e397]: Collection of interactive math games and activities designed for students in grades K-6. It aims to help children build a conceptual understanding of various foundational math skills through engaging and educational content available on the website, tablet, or Chrome app. Matific is primarily targeted at young students and educators seeking to enhance math learning through interactive and fun methods.
+                          - generic [ref=f320e401]: Track Topic
+                  - link "Atolea 1.22M Volume +2800% Growth Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions. Track Topic" [ref=f320e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/atolea-JCAwQE5z
+                    - link "Atolea 1.22M Volume +2800% Growth Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions. Track Topic" [ref=f320e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/atolea-JCAwQE5z
+                      - generic [ref=f320e405]:
+                        - generic [ref=f320e406]:
+                          - generic [ref=f320e408]: Atolea
+                          - generic [ref=f320e411]:
+                            - generic [ref=f320e412]:
+                              - generic [ref=f320e413]: 1.22M
+                              - generic [ref=f320e414]: Volume
+                            - generic [ref=f320e415]:
+                              - generic [ref=f320e416]: +2800%
+                              - generic [ref=f320e417]: Growth
+                        - generic [ref=f320e421]:
+                          - generic [ref=f320e422]: Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions.
+                          - generic [ref=f320e426]: Track Topic
+                  - link "Preply 1.22M Volume +394% Growth Online platform that connects students with independent tutors via video chat. Founded in 2012 in Ukraine, Preply offers a wide range of subjects and languages, differentiating itself with personalized learning plans and a global network of tutors. The platform primarily targets students and professionals seeking flexible, one-on-one tutoring sessions to enhance their skills and knowledge. Track Topic" [ref=f320e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/preply
+                    - link "Preply 1.22M Volume +394% Growth Online platform that connects students with independent tutors via video chat. Founded in 2012 in Ukraine, Preply offers a wide range of subjects and languages, differentiating itself with personalized learning plans and a global network of tutors. The platform primarily targets students and professionals seeking flexible, one-on-one tutoring sessions to enhance their skills and knowledge. Track Topic" [ref=f320e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/preply
+                      - generic [ref=f320e430]:
+                        - generic [ref=f320e431]:
+                          - generic [ref=f320e433]: Preply
+                          - generic [ref=f320e436]:
+                            - generic [ref=f320e437]:
+                              - generic [ref=f320e438]: 1.22M
+                              - generic [ref=f320e439]: Volume
+                            - generic [ref=f320e440]:
+                              - generic [ref=f320e441]: +394%
+                              - generic [ref=f320e442]: Growth
+                        - generic [ref=f320e446]:
+                          - generic [ref=f320e447]: Online platform that connects students with independent tutors via video chat. Founded in 2012 in Ukraine, Preply offers a wide range of subjects and languages, differentiating itself with personalized learning plans and a global network of tutors. The platform primarily targets students and professionals seeking flexible, one-on-one tutoring sessions to enhance their skills and knowledge.
+                          - generic [ref=f320e451]: Track Topic
+                  - link "Viator 823K Volume +359% Growth Online platform that offers a variety of tours, activities, and travel experiences globally. As a subsidiary of TripAdvisor, it partners with local tour operators to provide these services, often including user reviews and ratings to help travelers make informed decisions. Viator primarily targets tourists and travelers seeking curated and reliable travel experiences worldwide. Track Topic" [ref=f320e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/viator
+                    - link "Viator 823K Volume +359% Growth Online platform that offers a variety of tours, activities, and travel experiences globally. As a subsidiary of TripAdvisor, it partners with local tour operators to provide these services, often including user reviews and ratings to help travelers make informed decisions. Viator primarily targets tourists and travelers seeking curated and reliable travel experiences worldwide. Track Topic" [ref=f320e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/viator
+                      - generic [ref=f320e455]:
+                        - generic [ref=f320e456]:
+                          - generic [ref=f320e458]: Viator
+                          - generic [ref=f320e461]:
+                            - generic [ref=f320e462]:
+                              - generic [ref=f320e463]: 823K
+                              - generic [ref=f320e464]: Volume
+                            - generic [ref=f320e465]:
+                              - generic [ref=f320e466]: +359%
+                              - generic [ref=f320e467]: Growth
+                        - generic [ref=f320e471]:
+                          - generic [ref=f320e472]: Online platform that offers a variety of tours, activities, and travel experiences globally. As a subsidiary of TripAdvisor, it partners with local tour operators to provide these services, often including user reviews and ratings to help travelers make informed decisions. Viator primarily targets tourists and travelers seeking curated and reliable travel experiences worldwide.
+                          - generic [ref=f320e476]: Track Topic
+                  - link "Geek bar 673K Volume +106% Growth Brand of disposable electronic cigarettes known for their realistic flavors and stable taste performance. One of their notable products, the Geek Bar Pulse, features a rechargeable battery via a USB-C port and a significant 16ml e-liquid capacity, allowing for up to 15,000 puffs, making it a more sustainable option compared to other disposable vapes. Geek Bar primarily targets adult smokers and vapers looking for a convenient and flavorful vaping experience. Track Topic" [ref=f320e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/geek-bar
+                    - link "Geek bar 673K Volume +106% Growth Brand of disposable electronic cigarettes known for their realistic flavors and stable taste performance. One of their notable products, the Geek Bar Pulse, features a rechargeable battery via a USB-C port and a significant 16ml e-liquid capacity, allowing for up to 15,000 puffs, making it a more sustainable option compared to other disposable vapes. Geek Bar primarily targets adult smokers and vapers looking for a convenient and flavorful vaping experience. Track Topic" [ref=f320e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/geek-bar
+                      - generic [ref=f320e480]:
+                        - generic [ref=f320e481]:
+                          - generic [ref=f320e483]: Geek bar
+                          - generic [ref=f320e486]:
+                            - generic [ref=f320e487]:
+                              - generic [ref=f320e488]: 673K
+                              - generic [ref=f320e489]: Volume
+                            - generic [ref=f320e490]:
+                              - generic [ref=f320e491]: +106%
+                              - generic [ref=f320e492]: Growth
+                        - generic [ref=f320e496]:
+                          - generic [ref=f320e497]: Brand of disposable electronic cigarettes known for their realistic flavors and stable taste performance. One of their notable products, the Geek Bar Pulse, features a rechargeable battery via a USB-C port and a significant 16ml e-liquid capacity, allowing for up to 15,000 puffs, making it a more sustainable option compared to other disposable vapes. Geek Bar primarily targets adult smokers and vapers looking for a convenient and flavorful vaping experience.
+                          - generic [ref=f320e501]: Track Topic
+                  - link "Kinder's 673K Volume +671% Growth Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings. Track Topic" [ref=f320e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kinders
+                    - link "Kinder's 673K Volume +671% Growth Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings. Track Topic" [ref=f320e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kinders
+                      - generic [ref=f320e505]:
+                        - generic [ref=f320e506]:
+                          - generic [ref=f320e508]: Kinder's
+                          - generic [ref=f320e511]:
+                            - generic [ref=f320e512]:
+                              - generic [ref=f320e513]: 673K
+                              - generic [ref=f320e514]: Volume
+                            - generic [ref=f320e515]:
+                              - generic [ref=f320e516]: +671%
+                              - generic [ref=f320e517]: Growth
+                        - generic [ref=f320e521]:
+                          - generic [ref=f320e522]: Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings.
+                          - generic [ref=f320e526]: Track Topic
+                  - link "Nuuly 550K Volume +1775% Growth Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly. Track Topic" [ref=f320e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nuuly
+                    - link "Nuuly 550K Volume +1775% Growth Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly. Track Topic" [ref=f320e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nuuly
+                      - generic [ref=f320e530]:
+                        - generic [ref=f320e531]:
+                          - generic [ref=f320e533]: Nuuly
+                          - generic [ref=f320e536]:
+                            - generic [ref=f320e537]:
+                              - generic [ref=f320e538]: 550K
+                              - generic [ref=f320e539]: Volume
+                            - generic [ref=f320e540]:
+                              - generic [ref=f320e541]: +1775%
+                              - generic [ref=f320e542]: Growth
+                        - generic [ref=f320e546]:
+                          - generic [ref=f320e547]: Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly.
+                          - generic [ref=f320e551]: Track Topic
+                  - link "Royal Canin 550K Volume +16% Growth Global company specializing in pet food, particularly for cats and dogs. Founded in 1968 by French veterinarian Jean Cathary, it is known for scientifically formulated diets tailored to the specific needs of different breeds, sizes, ages, and health conditions of pets. The target demographic includes pet owners seeking specialized nutrition for their pets' unique dietary requirements. Track Topic" [ref=f320e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/royal-canin
+                    - link "Royal Canin 550K Volume +16% Growth Global company specializing in pet food, particularly for cats and dogs. Founded in 1968 by French veterinarian Jean Cathary, it is known for scientifically formulated diets tailored to the specific needs of different breeds, sizes, ages, and health conditions of pets. The target demographic includes pet owners seeking specialized nutrition for their pets' unique dietary requirements. Track Topic" [ref=f320e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/royal-canin
+                      - generic [ref=f320e555]:
+                        - generic [ref=f320e556]:
+                          - generic [ref=f320e558]: Royal Canin
+                          - generic [ref=f320e561]:
+                            - generic [ref=f320e562]:
+                              - generic [ref=f320e563]: 550K
+                              - generic [ref=f320e564]: Volume
+                            - generic [ref=f320e565]:
+                              - generic [ref=f320e566]: +16%
+                              - generic [ref=f320e567]: Growth
+                        - generic [ref=f320e571]:
+                          - generic [ref=f320e572]: Global company specializing in pet food, particularly for cats and dogs. Founded in 1968 by French veterinarian Jean Cathary, it is known for scientifically formulated diets tailored to the specific needs of different breeds, sizes, ages, and health conditions of pets. The target demographic includes pet owners seeking specialized nutrition for their pets' unique dietary requirements.
+                          - generic [ref=f320e576]: Track Topic
+                  - link "ScratchJr 550K Volume +555% Growth Introductory programming language designed for young children to create interactive stories and games. It simplifies programming concepts by using graphical blocks that children can snap together to animate characters and create sequences of actions, fostering creativity and logical thinking. ScratchJr is primarily targeted at children aged 5-7, helping them develop foundational skills in coding and problem-solving. Track Topic" [ref=f320e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scratchjr
+                    - link "ScratchJr 550K Volume +555% Growth Introductory programming language designed for young children to create interactive stories and games. It simplifies programming concepts by using graphical blocks that children can snap together to animate characters and create sequences of actions, fostering creativity and logical thinking. ScratchJr is primarily targeted at children aged 5-7, helping them develop foundational skills in coding and problem-solving. Track Topic" [ref=f320e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scratchjr
+                      - generic [ref=f320e580]:
+                        - generic [ref=f320e581]:
+                          - generic [ref=f320e583]: ScratchJr
+                          - generic [ref=f320e586]:
+                            - generic [ref=f320e587]:
+                              - generic [ref=f320e588]: 550K
+                              - generic [ref=f320e589]: Volume
+                            - generic [ref=f320e590]:
+                              - generic [ref=f320e591]: +555%
+                              - generic [ref=f320e592]: Growth
+                        - generic [ref=f320e596]:
+                          - generic [ref=f320e597]: Introductory programming language designed for young children to create interactive stories and games. It simplifies programming concepts by using graphical blocks that children can snap together to animate characters and create sequences of actions, fostering creativity and logical thinking. ScratchJr is primarily targeted at children aged 5-7, helping them develop foundational skills in coding and problem-solving.
+                          - generic [ref=f320e601]: Track Topic
+                  - link "Mana 510K Volume +104% Growth Concept that represents a spiritual life force or healing power in Oceanian cultures, and is also used in various other contexts. In Mandaeism, it is equivalent to 'nous', while in religious texts like the Bible and Quran, it refers to an edible substance. In gaming and fantasy literature, mana is commonly used as a resource for magical abilities, appealing to gamers and fantasy enthusiasts. Track Topic" [ref=f320e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mana
+                    - link "Mana 510K Volume +104% Growth Concept that represents a spiritual life force or healing power in Oceanian cultures, and is also used in various other contexts. In Mandaeism, it is equivalent to 'nous', while in religious texts like the Bible and Quran, it refers to an edible substance. In gaming and fantasy literature, mana is commonly used as a resource for magical abilities, appealing to gamers and fantasy enthusiasts. Track Topic" [ref=f320e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mana
+                      - generic [ref=f320e605]:
+                        - generic [ref=f320e606]:
+                          - generic [ref=f320e608]: Mana
+                          - generic [ref=f320e611]:
+                            - generic [ref=f320e612]:
+                              - generic [ref=f320e613]: 510K
+                              - generic [ref=f320e614]: Volume
+                            - generic [ref=f320e615]:
+                              - generic [ref=f320e616]: +104%
+                              - generic [ref=f320e617]: Growth
+                        - generic [ref=f320e621]:
+                          - generic [ref=f320e622]: Concept that represents a spiritual life force or healing power in Oceanian cultures, and is also used in various other contexts. In Mandaeism, it is equivalent to 'nous', while in religious texts like the Bible and Quran, it refers to an edible substance. In gaming and fantasy literature, mana is commonly used as a resource for magical abilities, appealing to gamers and fantasy enthusiasts.
+                          - generic [ref=f320e626]: Track Topic
+                  - link "Tala 450K Volume +48% Growth Mobile technology and data science company providing accessible financial services. It offers a credit scoring and reporting platform that enables users to apply for a loan and receive a decision quickly, differentiating itself with its use of alternative data to assess creditworthiness. Tala primarily targets underserved populations in emerging markets who lack access to traditional banking services. Track Topic" [ref=f320e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tala
+                    - link "Tala 450K Volume +48% Growth Mobile technology and data science company providing accessible financial services. It offers a credit scoring and reporting platform that enables users to apply for a loan and receive a decision quickly, differentiating itself with its use of alternative data to assess creditworthiness. Tala primarily targets underserved populations in emerging markets who lack access to traditional banking services. Track Topic" [ref=f320e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tala
+                      - generic [ref=f320e630]:
+                        - generic [ref=f320e631]:
+                          - generic [ref=f320e633]: Tala
+                          - generic [ref=f320e636]:
+                            - generic [ref=f320e637]:
+                              - generic [ref=f320e638]: 450K
+                              - generic [ref=f320e639]: Volume
+                            - generic [ref=f320e640]:
+                              - generic [ref=f320e641]: +48%
+                              - generic [ref=f320e642]: Growth
+                        - generic [ref=f320e646]:
+                          - generic [ref=f320e647]: Mobile technology and data science company providing accessible financial services. It offers a credit scoring and reporting platform that enables users to apply for a loan and receive a decision quickly, differentiating itself with its use of alternative data to assess creditworthiness. Tala primarily targets underserved populations in emerging markets who lack access to traditional banking services.
+                          - generic [ref=f320e651]: Track Topic
+                  - link "Speechify 368K Volume +527% Growth Text-to-speech application that converts written text into spoken words, designed to assist individuals with reading difficulties or those who prefer auditory learning. It supports multiple languages and can be used on various devices to improve accessibility and productivity, distinguishing itself with its user-friendly interface and high-quality voice options. The application is particularly beneficial for students, professionals, and individuals with visual impairments or dyslexia who seek an efficient way to consume written content audibly. Track Topic" [ref=f320e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/speechify-kBoYxxBJ
+                    - link "Speechify 368K Volume +527% Growth Text-to-speech application that converts written text into spoken words, designed to assist individuals with reading difficulties or those who prefer auditory learning. It supports multiple languages and can be used on various devices to improve accessibility and productivity, distinguishing itself with its user-friendly interface and high-quality voice options. The application is particularly beneficial for students, professionals, and individuals with visual impairments or dyslexia who seek an efficient way to consume written content audibly. Track Topic" [ref=f320e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/speechify-kBoYxxBJ
+                      - generic [ref=f320e655]:
+                        - generic [ref=f320e656]:
+                          - generic [ref=f320e658]: Speechify
+                          - generic [ref=f320e661]:
+                            - generic [ref=f320e662]:
+                              - generic [ref=f320e663]: 368K
+                              - generic [ref=f320e664]: Volume
+                            - generic [ref=f320e665]:
+                              - generic [ref=f320e666]: +527%
+                              - generic [ref=f320e667]: Growth
+                        - generic [ref=f320e671]:
+                          - generic [ref=f320e672]: Text-to-speech application that converts written text into spoken words, designed to assist individuals with reading difficulties or those who prefer auditory learning. It supports multiple languages and can be used on various devices to improve accessibility and productivity, distinguishing itself with its user-friendly interface and high-quality voice options. The application is particularly beneficial for students, professionals, and individuals with visual impairments or dyslexia who seek an efficient way to consume written content audibly.
+                          - generic [ref=f320e676]: Track Topic
+                  - link "momcozy 368K Volume +6700% Growth Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products. Track Topic" [ref=f320e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/momcozy
+                    - link "momcozy 368K Volume +6700% Growth Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products. Track Topic" [ref=f320e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/momcozy
+                      - generic [ref=f320e680]:
+                        - generic [ref=f320e681]:
+                          - generic [ref=f320e683]: momcozy
+                          - generic [ref=f320e686]:
+                            - generic [ref=f320e687]:
+                              - generic [ref=f320e688]: 368K
+                              - generic [ref=f320e689]: Volume
+                            - generic [ref=f320e690]:
+                              - generic [ref=f320e691]: +6700%
+                              - generic [ref=f320e692]: Growth
+                        - generic [ref=f320e696]:
+                          - generic [ref=f320e697]: Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products.
+                          - generic [ref=f320e701]: Track Topic
+                  - link "Dispo 301K Volume +74% Growth Digital disposable camera app designed to capture moments in a way that mimics the experience of using a traditional disposable camera. It differentiates itself by delaying the availability of photos until the next day at 9am, adding an element of anticipation and surprise, and encouraging users to live in the moment. Dispo primarily targets individuals who appreciate authentic, unedited photography and enjoy the nostalgic experience of traditional disposable cameras. Track Topic" [ref=f320e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dispo
+                    - link "Dispo 301K Volume +74% Growth Digital disposable camera app designed to capture moments in a way that mimics the experience of using a traditional disposable camera. It differentiates itself by delaying the availability of photos until the next day at 9am, adding an element of anticipation and surprise, and encouraging users to live in the moment. Dispo primarily targets individuals who appreciate authentic, unedited photography and enjoy the nostalgic experience of traditional disposable cameras. Track Topic" [ref=f320e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dispo
+                      - generic [ref=f320e705]:
+                        - generic [ref=f320e706]:
+                          - generic [ref=f320e708]: Dispo
+                          - generic [ref=f320e711]:
+                            - generic [ref=f320e712]:
+                              - generic [ref=f320e713]: 301K
+                              - generic [ref=f320e714]: Volume
+                            - generic [ref=f320e715]:
+                              - generic [ref=f320e716]: +74%
+                              - generic [ref=f320e717]: Growth
+                        - generic [ref=f320e721]:
+                          - generic [ref=f320e722]: Digital disposable camera app designed to capture moments in a way that mimics the experience of using a traditional disposable camera. It differentiates itself by delaying the availability of photos until the next day at 9am, adding an element of anticipation and surprise, and encouraging users to live in the moment. Dispo primarily targets individuals who appreciate authentic, unedited photography and enjoy the nostalgic experience of traditional disposable cameras.
+                          - generic [ref=f320e726]: Track Topic
+                  - link "Open english 301K Volume +146% Growth Online English language learning platform that offers a unique and flexible methodology. Open English provides tailored programs, 24/7 access, and unlimited live classes to help users improve their English skills, differentiating itself with its comprehensive and user-friendly approach. The platform is designed to cater to the needs of individuals and teams, making it a suitable solution for anyone looking to enhance their English proficiency. Track Topic" [ref=f320e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/open-english
+                    - link "Open english 301K Volume +146% Growth Online English language learning platform that offers a unique and flexible methodology. Open English provides tailored programs, 24/7 access, and unlimited live classes to help users improve their English skills, differentiating itself with its comprehensive and user-friendly approach. The platform is designed to cater to the needs of individuals and teams, making it a suitable solution for anyone looking to enhance their English proficiency. Track Topic" [ref=f320e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/open-english
+                      - generic [ref=f320e730]:
+                        - generic [ref=f320e731]:
+                          - generic [ref=f320e733]: Open english
+                          - generic [ref=f320e736]:
+                            - generic [ref=f320e737]:
+                              - generic [ref=f320e738]: 301K
+                              - generic [ref=f320e739]: Volume
+                            - generic [ref=f320e740]:
+                              - generic [ref=f320e741]: +146%
+                              - generic [ref=f320e742]: Growth
+                        - generic [ref=f320e746]:
+                          - generic [ref=f320e747]: Online English language learning platform that offers a unique and flexible methodology. Open English provides tailored programs, 24/7 access, and unlimited live classes to help users improve their English skills, differentiating itself with its comprehensive and user-friendly approach. The platform is designed to cater to the needs of individuals and teams, making it a suitable solution for anyone looking to enhance their English proficiency.
+                          - generic [ref=f320e751]: Track Topic
+                  - link "Buzzcast 246K Volume +9000% Growth Social community platform designed for young and active individuals to meet new friends, find dates, and form meaningful connections. BuzzCast differentiates itself by offering a user-friendly interface and features that facilitate easy interaction and engagement among its members. The platform primarily targets young adults seeking to expand their social circles and build relationships in a dynamic and interactive environment. Track Topic" [ref=f320e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/buzzcast
+                    - link "Buzzcast 246K Volume +9000% Growth Social community platform designed for young and active individuals to meet new friends, find dates, and form meaningful connections. BuzzCast differentiates itself by offering a user-friendly interface and features that facilitate easy interaction and engagement among its members. The platform primarily targets young adults seeking to expand their social circles and build relationships in a dynamic and interactive environment. Track Topic" [ref=f320e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/buzzcast
+                      - generic [ref=f320e755]:
+                        - generic [ref=f320e756]:
+                          - generic [ref=f320e758]: Buzzcast
+                          - generic [ref=f320e761]:
+                            - generic [ref=f320e762]:
+                              - generic [ref=f320e763]: 246K
+                              - generic [ref=f320e764]: Volume
+                            - generic [ref=f320e765]:
+                              - generic [ref=f320e766]: +9000%
+                              - generic [ref=f320e767]: Growth
+                        - generic [ref=f320e771]:
+                          - generic [ref=f320e772]: Social community platform designed for young and active individuals to meet new friends, find dates, and form meaningful connections. BuzzCast differentiates itself by offering a user-friendly interface and features that facilitate easy interaction and engagement among its members. The platform primarily targets young adults seeking to expand their social circles and build relationships in a dynamic and interactive environment.
+                          - generic [ref=f320e776]: Track Topic
+                  - link "Deconstruct 246K Volume +744% Growth Deconstruct is a conference that was scheduled to take place in Seattle, WA, in 2020 but was canceled due to the COVID-19 pandemic. The event focuses on software development, offering a platform for professionals to discuss and share insights on various technical topics. It primarily targets software developers, engineers, and tech enthusiasts looking to expand their knowledge and network within the industry. Track Topic" [ref=f320e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/deconstruct
+                    - link "Deconstruct 246K Volume +744% Growth Deconstruct is a conference that was scheduled to take place in Seattle, WA, in 2020 but was canceled due to the COVID-19 pandemic. The event focuses on software development, offering a platform for professionals to discuss and share insights on various technical topics. It primarily targets software developers, engineers, and tech enthusiasts looking to expand their knowledge and network within the industry. Track Topic" [ref=f320e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/deconstruct
+                      - generic [ref=f320e780]:
+                        - generic [ref=f320e781]:
+                          - generic [ref=f320e783]: Deconstruct
+                          - generic [ref=f320e786]:
+                            - generic [ref=f320e787]:
+                              - generic [ref=f320e788]: 246K
+                              - generic [ref=f320e789]: Volume
+                            - generic [ref=f320e790]:
+                              - generic [ref=f320e791]: +744%
+                              - generic [ref=f320e792]: Growth
+                        - generic [ref=f320e796]:
+                          - generic [ref=f320e797]: Deconstruct is a conference that was scheduled to take place in Seattle, WA, in 2020 but was canceled due to the COVID-19 pandemic. The event focuses on software development, offering a platform for professionals to discuss and share insights on various technical topics. It primarily targets software developers, engineers, and tech enthusiasts looking to expand their knowledge and network within the industry.
+                          - generic [ref=f320e801]: Track Topic
+                  - link "Ttsmaker 246K Volume +99X+ Growth Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service. Track Topic" [ref=f320e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                    - link "Ttsmaker 246K Volume +99X+ Growth Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service. Track Topic" [ref=f320e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                      - generic [ref=f320e805]:
+                        - generic [ref=f320e806]:
+                          - generic [ref=f320e808]: Ttsmaker
+                          - generic [ref=f320e811]:
+                            - generic [ref=f320e812]:
+                              - generic [ref=f320e813]: 246K
+                              - generic [ref=f320e814]: Volume
+                            - generic [ref=f320e815]:
+                              - generic [ref=f320e816]: +99X+
+                              - generic [ref=f320e817]: Growth
+                        - generic [ref=f320e821]:
+                          - generic [ref=f320e822]: Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service.
+                          - generic [ref=f320e826]: Track Topic
+                  - link "Vivaia 246K Volume +1017% Growth Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear. Track Topic" [ref=f320e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vivaia
+                    - link "Vivaia 246K Volume +1017% Growth Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear. Track Topic" [ref=f320e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vivaia
+                      - generic [ref=f320e830]:
+                        - generic [ref=f320e831]:
+                          - generic [ref=f320e833]: Vivaia
+                          - generic [ref=f320e836]:
+                            - generic [ref=f320e837]:
+                              - generic [ref=f320e838]: 246K
+                              - generic [ref=f320e839]: Volume
+                            - generic [ref=f320e840]:
+                              - generic [ref=f320e841]: +1017%
+                              - generic [ref=f320e842]: Growth
+                        - generic [ref=f320e846]:
+                          - generic [ref=f320e847]: Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear.
+                          - generic [ref=f320e851]: Track Topic
+                  - link "Wanderlog 246K Volume +5000% Growth A free travel app designed for planning various types of trips, including road trips and group travel. It allows users to create trip itineraries, budget costs, organize flight and hotel reservations, view places to visit on a map, and collaborate with friends, with an optional Pro subscription available for additional features. Wanderlog is particularly useful for travelers looking for a comprehensive tool to streamline their trip planning and coordination efforts. Track Topic" [ref=f320e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wanderlog
+                    - link "Wanderlog 246K Volume +5000% Growth A free travel app designed for planning various types of trips, including road trips and group travel. It allows users to create trip itineraries, budget costs, organize flight and hotel reservations, view places to visit on a map, and collaborate with friends, with an optional Pro subscription available for additional features. Wanderlog is particularly useful for travelers looking for a comprehensive tool to streamline their trip planning and coordination efforts. Track Topic" [ref=f320e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wanderlog
+                      - generic [ref=f320e855]:
+                        - generic [ref=f320e856]:
+                          - generic [ref=f320e858]: Wanderlog
+                          - generic [ref=f320e861]:
+                            - generic [ref=f320e862]:
+                              - generic [ref=f320e863]: 246K
+                              - generic [ref=f320e864]: Volume
+                            - generic [ref=f320e865]:
+                              - generic [ref=f320e866]: +5000%
+                              - generic [ref=f320e867]: Growth
+                        - generic [ref=f320e871]:
+                          - generic [ref=f320e872]: A free travel app designed for planning various types of trips, including road trips and group travel. It allows users to create trip itineraries, budget costs, organize flight and hotel reservations, view places to visit on a map, and collaborate with friends, with an optional Pro subscription available for additional features. Wanderlog is particularly useful for travelers looking for a comprehensive tool to streamline their trip planning and coordination efforts.
+                          - generic [ref=f320e876]: Track Topic
+                  - link "We work remotely 246K Volume +658% Growth Online platform that specializes in listing remote job opportunities, connecting employers with potential employees seeking remote work. It features a wide range of job categories, including web development, software engineering, customer support, and marketing, distinguished by its user-friendly interface and extensive listings. The platform is a popular resource for companies seeking to hire remote workers and individuals looking for remote job opportunities. Track Topic" [ref=f320e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/we-work-remotely
+                    - link "We work remotely 246K Volume +658% Growth Online platform that specializes in listing remote job opportunities, connecting employers with potential employees seeking remote work. It features a wide range of job categories, including web development, software engineering, customer support, and marketing, distinguished by its user-friendly interface and extensive listings. The platform is a popular resource for companies seeking to hire remote workers and individuals looking for remote job opportunities. Track Topic" [ref=f320e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/we-work-remotely
+                      - generic [ref=f320e880]:
+                        - generic [ref=f320e881]:
+                          - generic [ref=f320e883]: We work remotely
+                          - generic [ref=f320e886]:
+                            - generic [ref=f320e887]:
+                              - generic [ref=f320e888]: 246K
+                              - generic [ref=f320e889]: Volume
+                            - generic [ref=f320e890]:
+                              - generic [ref=f320e891]: +658%
+                              - generic [ref=f320e892]: Growth
+                        - generic [ref=f320e896]:
+                          - generic [ref=f320e897]: Online platform that specializes in listing remote job opportunities, connecting employers with potential employees seeking remote work. It features a wide range of job categories, including web development, software engineering, customer support, and marketing, distinguished by its user-friendly interface and extensive listings. The platform is a popular resource for companies seeking to hire remote workers and individuals looking for remote job opportunities.
+                          - generic [ref=f320e901]: Track Topic
+                  - link "Wild deodorant 246K Volume +382% Growth Natural, eco-friendly, refillable, vegan, and cruelty-free deodorant offering long-lasting protection. It differentiates itself with a variety of scents and colors, and its refillable design reduces waste, making it a sustainable choice. This product is targeted at environmentally conscious consumers seeking effective and ethical personal care solutions. Track Topic" [ref=f320e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wild-deodorant
+                    - link "Wild deodorant 246K Volume +382% Growth Natural, eco-friendly, refillable, vegan, and cruelty-free deodorant offering long-lasting protection. It differentiates itself with a variety of scents and colors, and its refillable design reduces waste, making it a sustainable choice. This product is targeted at environmentally conscious consumers seeking effective and ethical personal care solutions. Track Topic" [ref=f320e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wild-deodorant
+                      - generic [ref=f320e905]:
+                        - generic [ref=f320e906]:
+                          - generic [ref=f320e908]: Wild deodorant
+                          - generic [ref=f320e911]:
+                            - generic [ref=f320e912]:
+                              - generic [ref=f320e913]: 246K
+                              - generic [ref=f320e914]: Volume
+                            - generic [ref=f320e915]:
+                              - generic [ref=f320e916]: +382%
+                              - generic [ref=f320e917]: Growth
+                        - generic [ref=f320e921]:
+                          - generic [ref=f320e922]: Natural, eco-friendly, refillable, vegan, and cruelty-free deodorant offering long-lasting protection. It differentiates itself with a variety of scents and colors, and its refillable design reduces waste, making it a sustainable choice. This product is targeted at environmentally conscious consumers seeking effective and ethical personal care solutions.
+                          - generic [ref=f320e926]: Track Topic
+                  - link "dayuse 246K Volume +72% Growth Service that allows customers to book hotel rooms for use during the day, typically from 9am to 11pm, at significantly reduced rates. The service is flexible, allowing bookings without a credit card and offering free last-minute cancellations, providing convenience and cost savings. This can be useful for travelers needing a place to rest, freshen up, or work during the day without staying overnight. Track Topic" [ref=f320e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dayuse
+                    - link "dayuse 246K Volume +72% Growth Service that allows customers to book hotel rooms for use during the day, typically from 9am to 11pm, at significantly reduced rates. The service is flexible, allowing bookings without a credit card and offering free last-minute cancellations, providing convenience and cost savings. This can be useful for travelers needing a place to rest, freshen up, or work during the day without staying overnight. Track Topic" [ref=f320e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dayuse
+                      - generic [ref=f320e930]:
+                        - generic [ref=f320e931]:
+                          - generic [ref=f320e933]: dayuse
+                          - generic [ref=f320e936]:
+                            - generic [ref=f320e937]:
+                              - generic [ref=f320e938]: 246K
+                              - generic [ref=f320e939]: Volume
+                            - generic [ref=f320e940]:
+                              - generic [ref=f320e941]: +72%
+                              - generic [ref=f320e942]: Growth
+                        - generic [ref=f320e946]:
+                          - generic [ref=f320e947]: Service that allows customers to book hotel rooms for use during the day, typically from 9am to 11pm, at significantly reduced rates. The service is flexible, allowing bookings without a credit card and offering free last-minute cancellations, providing convenience and cost savings. This can be useful for travelers needing a place to rest, freshen up, or work during the day without staying overnight.
+                          - generic [ref=f320e951]: Track Topic
+                  - link "Bori 201K Volume +42% Growth Pre-Islamic traditional religion of the Hausa people of West Africa, involving practices such as magic and spirit possession. This form of animism, also known as Maguzanci, plays a significant cultural and religious role among the Hausa people, emphasizing the interaction with spirits and the supernatural. Bori primarily benefits the Hausa community by preserving their cultural heritage and providing a spiritual framework for understanding the world. Track Topic" [ref=f320e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bori
+                    - link "Bori 201K Volume +42% Growth Pre-Islamic traditional religion of the Hausa people of West Africa, involving practices such as magic and spirit possession. This form of animism, also known as Maguzanci, plays a significant cultural and religious role among the Hausa people, emphasizing the interaction with spirits and the supernatural. Bori primarily benefits the Hausa community by preserving their cultural heritage and providing a spiritual framework for understanding the world. Track Topic" [ref=f320e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bori
+                      - generic [ref=f320e955]:
+                        - generic [ref=f320e956]:
+                          - generic [ref=f320e958]: Bori
+                          - generic [ref=f320e961]:
+                            - generic [ref=f320e962]:
+                              - generic [ref=f320e963]: 201K
+                              - generic [ref=f320e964]: Volume
+                            - generic [ref=f320e965]:
+                              - generic [ref=f320e966]: +42%
+                              - generic [ref=f320e967]: Growth
+                        - generic [ref=f320e971]:
+                          - generic [ref=f320e972]: Pre-Islamic traditional religion of the Hausa people of West Africa, involving practices such as magic and spirit possession. This form of animism, also known as Maguzanci, plays a significant cultural and religious role among the Hausa people, emphasizing the interaction with spirits and the supernatural. Bori primarily benefits the Hausa community by preserving their cultural heritage and providing a spiritual framework for understanding the world.
+                          - generic [ref=f320e976]: Track Topic
+                  - link "Commense 201K Volume +4650% Growth Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear. Track Topic" [ref=f320e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/commense
+                    - link "Commense 201K Volume +4650% Growth Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear. Track Topic" [ref=f320e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/commense
+                      - generic [ref=f320e980]:
+                        - generic [ref=f320e981]:
+                          - generic [ref=f320e983]: Commense
+                          - generic [ref=f320e986]:
+                            - generic [ref=f320e987]:
+                              - generic [ref=f320e988]: 201K
+                              - generic [ref=f320e989]: Volume
+                            - generic [ref=f320e990]:
+                              - generic [ref=f320e991]: +4650%
+                              - generic [ref=f320e992]: Growth
+                        - generic [ref=f320e996]:
+                          - generic [ref=f320e997]: Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear.
+                          - generic [ref=f320e1001]: Track Topic
+                - generic [ref=f320e1003]:
+                  - generic [ref=f320e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f320e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f320e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f320e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f320e1008]
+              - contentinfo [ref=f320e1010]:
+                - paragraph [ref=f320e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f319e39]:
+          - list "유용한 링크" [ref=f319e41]:
+            - listitem [ref=f319e42]:
+              - link "쿠키 설정" [ref=f319e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f319e44]:
+              - link "법률 정보" [ref=f319e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f319e46]:
+              - link "문의하기" [ref=f319e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f319e48] [cursor=pointer]
+        - contentinfo [ref=f319e53]:
+          - generic [ref=f319e54]:
+            - generic [ref=f319e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f319e56]
+              - paragraph [ref=f319e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f319e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f319e59]:
+              - generic [ref=f319e60]:
+                - paragraph [ref=f319e61]: Semrush
+                - list [ref=f319e62]:
+                  - listitem [ref=f319e63]:
+                    - link "Semrush One" [ref=f319e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f319e65]:
+                    - link "기능" [ref=f319e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f319e67]:
+                    - link "가격" [ref=f319e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f319e69]:
+                    - link "Semrush 비교" [ref=f319e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f319e71]:
+                    - link "성공사례" [ref=f319e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f319e73]:
+                    - link "통계 자료 및 수치" [ref=f319e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f319e75]:
+                    - link "제휴 프로그램" [ref=f319e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f319e77]:
+                - paragraph [ref=f319e78]: 추가 도구
+                - list [ref=f319e79]:
+                  - listitem [ref=f319e80]:
+                    - link "엔터프라이즈 SEO" [ref=f319e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f319e82]:
+                    - link "엔터프라이즈 AIO" [ref=f319e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f319e84]:
+                    - link "엔터프라이즈 SI" [ref=f319e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f319e86]:
+                    - link "Insights24" [ref=f319e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f319e88]:
+                    - link "Mfour" [ref=f319e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f319e90]:
+                    - link "App Center" [ref=f319e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f319e92]:
+                    - link "상위 웹사이트" [ref=f319e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f319e94]:
+                    - link "무료 도구" [ref=f319e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f319e96]:
+                    - link "Sensor" [ref=f319e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f319e98]:
+                - paragraph [ref=f319e99]: 회사
+                - list [ref=f319e100]:
+                  - listitem [ref=f319e101]:
+                    - link "회사 정보" [ref=f319e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f319e103]:
+                    - link "뉴스" [ref=f319e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f319e105]:
+                    - link "지원 가능 직무" [ref=f319e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f319e107]:
+                    - link "파트너" [ref=f319e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f319e109]:
+                    - link "Semrush Select" [ref=f319e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f319e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f319e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f319e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f319e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f319e115]:
+                    - link "문의하기" [ref=f319e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f319e117]:
+                - generic [ref=f319e118]:
+                  - paragraph [ref=f319e119]: 지원
+                  - list [ref=f319e120]:
+                    - listitem [ref=f319e121]:
+                      - link "지식 베이스" [ref=f319e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f319e123]:
+                      - link "아카데미" [ref=f319e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f319e125]:
+                      - link "Semrush API" [ref=f319e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f319e127]:
+                  - paragraph [ref=f319e128]: 업계 뉴스
+                  - list [ref=f319e129]:
+                    - listitem [ref=f319e130]:
+                      - link "Semrush 블로그" [ref=f319e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f319e132]:
+                      - link "웨비나" [ref=f319e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f319e134]:
+                      - link "앰배서더 프로그램" [ref=f319e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f319e136]:
+              - list [ref=f319e137]:
+                - listitem [ref=f319e138]:
+                  - link "Semrush linkedin" [ref=f319e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f319e140]:
+                  - link "Semrush instagram" [ref=f319e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f319e142]:
+                  - link "Semrush tiktok" [ref=f319e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f319e144]:
+                  - link "Semrush youtube" [ref=f319e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f319e146]:
+                  - link "Semrush facebook" [ref=f319e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f319e148]:
+                  - link "Semrush twitter" [ref=f319e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f319e150]:
+                - link "Adobe" [ref=f319e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f319e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f319e154]:
+              - listitem [ref=f319e155]:
+                - link "개인정보처리방침" [ref=f319e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f319e157]:
+                - link "서비스 약관" [ref=f319e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f319e159]:
+                - link "쿠키 설정" [ref=f319e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f319e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f319e164]:
+    
+  - button "Open Intercom Messenger" [ref=f319e165] [cursor=pointer]:
+    - img [ref=f319e167]
+    - generic:
+      - img
