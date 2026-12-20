@@ -1,265 +1,105 @@
 # marketingskills_test
 
-Claude Code 기반 마케팅 스킬 툴킷 + 인디해커용 시장기회 리서치 워크플로우 프로젝트.
+Last updated: 2026-12-20
 
-이 프로젝트는 3층 구조로 되어 있다:
+Claude Code 기반 마케팅 스킬 툴킷(`.claude/skills/` 47종)과 인디해커용 시장기회 리서치 워크플로우(`CLAUDE.md` 규칙 1~6 + 훅 게이트)를 함께 담은 리서치·실험 저장소입니다.
 
+## 주요 기능 및 용도
+
+이 저장소는 3층 구조로 규칙을 강제합니다.
+
+```text
+1층: CLAUDE.md                 → 리서치 작업 규칙 (Claude Code가 대화 시작 시 자동으로 읽음)
+2층: .claude/skills/           → 도구·업무별 작업 매뉴얼 (필요할 때 키워드로 로드)
+3층: .claude/hooks/ + settings → 규칙 위반을 기계적으로 감지해 Edit/Write를 차단
 ```
-1층: CLAUDE.md          → "이렇게 하라"고 글로 적어둔 규칙 (Claude가 매 대화 시작 시 자동으로 읽음)
-2층: Skills (ET/SparkToro 등) → "이 도구는 이렇게 써라"는 도구별 작업 매뉴얼 (필요할 때만 불러옴)
-3층: Hooks (.sh 스크립트 + agent 훅) → 규칙을 실제로 어겼는지 기계적으로 감시해서 강제로 막는 장치
-```
 
-1층(CLAUDE.md)만 있으면 Claude가 규칙을 "안다"고 하면서도 실제로는 빼먹을 수 있다. 그래서 이 프로젝트는 **한 번 사고가 났던 지점마다 CLAUDE.md에 규칙을 적고, 그 규칙조차 지켜지지 않을 걸 대비해 훅(3층)을 심는** 방식으로 계속 진화해왔다. 아래 각 절은 이 3층을 하나씩 설명한다.
+### CLAUDE.md — 리서치 작업 규칙
 
-## 디렉터리 구성
+`customer-research`·`competitor-profiling`·`deep-research`·시장조사 등 리서치 작업에 적용되는 6개 규칙입니다.
 
-```
+1. **접근 실패 기록**: 열람에 실패한 사이트/자료는 해당 세션 파일에 `- [ ] URL/검색쿼리 — 조사 목적 — 실패 사유 — YYYY-MM-DD` 형식으로 기록합니다.
+2. **browsermcp 재조사**: 본 조사 후 막힌 목록을 `browsermcp` MCP로 위에서부터 순차 재조사하고, 성공 시 `[x]`, 실패 시 `재시도 실패: <사유>`와 대체 출처를 남깁니다.
+3. **최신성 검증**: `date +%F`로 오늘 날짜를 확인하고, 12개월 이내 자료를 우선하며, 오래됐거나 날짜 미상인 자료는 표시와 함께 신뢰도를 조정합니다.
+4. **적대적 검증**: 매 페이즈 종료 시 fork가 아닌 새 에이전트로 PASS/FAIL 이진 판정을 받습니다. 조건부 PASS는 금지이며, PASS 전까지 다음 페이즈로 넘어가지 않습니다.
+5. **백업·실시간 기록**: 서브 에이전트·브라우저 자동화 작업은 `raw/` 파일 백업과 `progress.md` 실시간 갱신을 의무로 하며, 수집 재료가 다음 단계로 전달됐는지 재료 추적표로 남깁니다.
+6. **도구별 프로세스**: Exploding Topics(ET) Depth Ladder와 SparkToro 사용 규칙, 백지상태 인디해커용 입구 A/B/C 통합 워크플로우를 정의합니다.
+
+### PreToolUse 훅 4종 (`.claude/hooks/*.sh`)
+
+`Edit|Write` 시도 시 실행되며, 조건에 맞으면 `exit 2`로 편집을 차단합니다.
+
+| 훅 | 대상 파일 | 차단 조건 |
+|---|---|---|
+| `gaps-retry-gate.sh` | `gaps.md` | 새 `- [ ]` 항목을 추가하려는데 `재시도 실패` 기재 없이 남은 항목이 5개 이상일 때 |
+| `progress-timestamp-gate.sh` | `progress.md` | 기록한 타임스탬프가 현재 시각과 15분 이상 차이 날 때(`(회고 기록)` 명시 시 예외) |
+| `dp-evidence-gate.sh` | `candidates.md` | `HOLD`/`REJECT` 등 판정을 적으려는데 같은 편집의 서로 다른 출처 도메인이 5개 미만이고 예외 표기가 없을 때 |
+| `stage2-3-scope-gate.sh` | `candidates.md` | Stage2/3(딥다이브) 스코프를 선언하면서 `스코프 대조표`와 필수 키워드(`WTP`, `유통`, `1인개발적합성`, `타이밍`, `리스크게이트`, `과금`)가 없을 때 |
+
+### Stop 훅 (`.claude/settings.json`)
+
+매 턴 종료 시 `type: "agent"` 훅이 실행되어 세션 파일 변경 여부를 확인한 뒤, 관련이 있으면 다음을 점검합니다: 수집 자료 방치(규칙 5-5), 후보의 스킬적합성, Stage2/3 스코프-루브릭 대조의 실질성. 문제가 있으면 `{"ok": false, "reason": "..."}`를 반환합니다.
+
+### 마케팅 스킬 `.claude/skills/`
+
+`ab-testing`부터 `video`까지 마케팅 업무 전 영역을 다루는 스킬 디렉터리 47개가 있습니다. `skills-lock.json`에는 46개 항목이 잠겨 있으며, 45개는 `coreyhaines31/marketingskills` 출처, `exploding-topics`는 `local`입니다. `sparktoro` 스킬 디렉터리는 `skills-lock.json`에 없습니다.
+
+- `exploding-topics`: ET 트렌드 발굴 절차(Sweep → Triage → Mid-dive → Deep-dive), 함정 목록, 리스크 게이트, `references/opportunity-evaluation.md` 기반 스코어링.
+- `sparktoro`: SparkToro MCP·Playwright 사용 경로, 제외 데이터, 리포트 생성 금지 규칙.
+
+### 연동 MCP 서버 (`.mcp.json`)
+
+| 서버 | 방식 | 용도 |
+|---|---|---|
+| `sparktoro` | HTTP (`https://mcp.sparktoro.com/mcp`) | 오디언스 리서치 (조회성 도구 중심, `create_report`와 무료 예시 리포트는 원칙적으로 금지) |
+| `browsermcp` | stdio (`npx -y @browsermcp/mcp@latest`) | 규칙 2 재조사용 브라우저 제어. 사용자가 브라우저 익스텐션을 활성화해야 동작 |
+| `playwright` | stdio (`npx -y @playwright/mcp@latest --browser chrome --user-data-dir .playwright-mcp/profile --viewport-size 1920x1080`) | Exploding Topics Pro 조작 전용 |
+
+## 사용법
+
+별도 빌드·테스트 스크립트나 패키지 매니페스트는 없습니다. Claude Code에서 이 저장소 루트를 열고 리서치를 요청하면 됩니다.
+
+1. Claude Code가 저장소의 `CLAUDE.md`를 자동으로 읽어 규칙 1~6을 적용합니다.
+2. 리서치 요청에 맞는 스킬이 로드됩니다. 예: "exploding topics", "트렌드", "trending startups" → `.claude/skills/exploding-topics/SKILL.md`; SparkToro 작업 → `.claude/skills/sparktoro/SKILL.md`.
+3. 새 리서치 세션은 저장소 루트에 `<YYYY-MM-DD>-<주제>/` 폴더를 만들어 시작합니다. 세션 폴더에는 `progress.md`(실시간 진행 기록), `gaps.md`(접근 실패·미해결 체크리스트), `candidates.md`(후보 SSOT), `raw/`(원본 백업)를 둡니다.
+4. `.claude/settings.json`의 훅 변경 사항은 Claude Code 세션을 재시작하거나 `/hooks` 메뉴를 열어 반영을 확인합니다.
+
+## 저장소 구조
+
+```text
 .
-├── CLAUDE.md                  # 리서치 작업 규칙 (규칙 1~6) — 이 프로젝트의 핵심 지침 문서
-├── .claude/
-│   ├── settings.json           # 프로젝트 공유 설정 — 훅(hooks) 등 팀 전체 적용 설정
-│   ├── settings.local.json     # 개인 전용 설정 (git 추적 제외)
-│   ├── hooks/                  # PreToolUse 훅 스크립트 4종 (아래 "훅" 절 참조)
-│   └── skills/                 # 47개 마케팅 스킬 모듈 (SKILL.md + references/)
+├── CLAUDE.md                                   # 리서치 작업 규칙 1~6 (핵심 지침)
+├── README.md
+├── .gitignore
 ├── .agents/
-│   └── product-marketing.md   # 제품/오디언스/포지셔닝 공통 컨텍스트
-├── .mcp.json                   # MCP 서버 설정 (sparktoro, browsermcp, playwright)
-├── skills-lock.json            # 스킬 출처·버전 잠금 파일
-├── <YYYY-MM-DD>-<주제>/         # 진행 중/완료된 리서치 세션 폴더 (프로젝트 루트에 날짜별로 생성됨)
-└── legacy/                      # 완료·아카이브된 과거 리서치 세션 (git 이력 보존)
+│   └── product-marketing.md                    # 제품/오디언스/포지셔닝 공통 컨텍스트
+├── .claude/
+│   ├── settings.json                           # PreToolUse·Stop 훅 설정
+│   ├── hooks/
+│   │   ├── gaps-retry-gate.sh
+│   │   ├── progress-timestamp-gate.sh
+│   │   ├── dp-evidence-gate.sh
+│   │   └── stage2-3-scope-gate.sh
+│   └── skills/                                 # 스킬 디렉터리 47개
+├── .mcp.json                                   # sparktoro / browsermcp / playwright MCP 설정
+├── skills-lock.json                            # 스킬 출처·해시 잠금 파일 (46개 항목)
+├── 2026-07-03-shotgun-painpoints/              # ET 스윕·Method D·Stage 3 딥다이브·제품 스펙·검증 라운드
+├── 2026-07-05-solopreneur-operating-practices/ # 5개 축 딥리서치 세션
+├── 2026-07-07-ai-for-ai-agent-tooling-gutcheck/ # AI 에이전트 툴링 gut-check synthesis
+├── backups/                                    # 이전 세션 백업
+├── handoff/                                    # 세션 핸드오프 문서
+├── legacy/                                     # 아카이브된 과거 리서치 세션
+└── raw-stage1-self-hosting-snapshot.md         # 초기 스냅샷 원본
 ```
 
-**세션 폴더 경로 주의**: 세션은 `sessions/` 하위가 아니라 **프로젝트 루트에 `<YYYY-MM-DD>-<주제>/` 형태로 직접** 생성된다(예: `2026-07-05-solopreneur-operating-practices/`). 각 세션 폴더는 `raw/`(원본 백업)·`progress.md`(실시간 진행기록)·`gaps.md`(접근실패/미해결 갭)·`candidates.md`(후보 SSOT) 구조를 따른다. 이 외에 `backups/`·`handoff/`·`test_0705_claude/` 같은 작업용 폴더도 루트에 존재한다(용도는 세션별로 다르며 이 문서의 범위 밖).
-
----
-
-## CLAUDE.md — 리서치 작업 규칙 (전체)
-
-`customer-research`·`competitor-profiling`·`deep-research`·시장조사류 작업을 수행할 때마다 자동 적용되는 6개 규칙. CLAUDE.md는 이 폴더에서 대화가 시작될 때마다 Claude Code가 자동으로 읽어 "기본 동작보다 우선"하는 특수 파일이다.
-
-### 규칙 1 — 접근 못 한 사이트/자료는 반드시 체크리스트로 기록한다
-
-조사 중 열람에 실패한 모든 사이트/자료(직접 fetch 차단·robots 차단·403/429/5xx, 로그인/페이월 요구, JS 렌더링 추출 실패, 검색 0건, 그 외 어떤 이유로든 원하는 내용을 끝까지 못 본 경우)는 CLAUDE.md가 아니라 **해당 세션의 synthesis/gaps 파일에** 즉시 아래 형식으로 기록한다:
-
-```
-- [ ] URL/검색쿼리 — 조사 목적 — 실패 사유 — YYYY-MM-DD
-```
-
-### 규칙 2 — 조사 완료 후, 막힌 목록을 browsermcp로 순차 재조사한다
-
-본 조사 패스가 끝나면 규칙 1의 체크리스트를 위에서부터 순차 처리한다. `browsermcp` MCP(`browser_navigate`/`browser_snapshot`/`browser_click`/`browser_type`/`browser_wait`/`browser_screenshot`)로 실제 브라우저를 열어 스크롤·페이지네이션·클릭까지 하며 원래 찾으려던 내용을 실제로 확보할 때까지 본다 — "한 번 열고 끝"은 금지. 성공하면 `[x]`로 체크하고 핵심 내용·링크·날짜를 기록, 여전히 실패하면 `[ ]`을 유지하되 "재시도 실패: 사유"와 대체 출처를 남긴다. 전부 `[x]` 또는 "재시도 실패+대체 출처 확보"로 종결될 때까지 멈추지 않는다.
-
-- Playwright MCP가 봇차단·리캡챠 등으로 접근을 거부하는 사이트는 browsermcp로 전환한다(단, ET·SparkToro처럼 도구 선택이 기술적으로 이미 고정된 작업에는 이 전환이 적용되지 않는다). browsermcp는 사용자가 브라우저 익스텐션을 직접 활성화해줘야 작동하므로, 전환 시도 후에도 연결·응답 문제가 있으면 임의로 다른 방법을 계속 시도하지 말고 작업을 일시 중단하고 사용자에게 조치를 요청한다.
-- **니치 개발자/딥테크 커뮤니티 대상 WebSearch "검색 0건"은 이 규칙(browsermcp 재조사)이 실제로 완료돼야 "미확인" 판정의 근거로 쓸 수 있다.** WebSearch는 Reddit·포럼 인덱싱이 구조적으로 약해서, 커뮤니티 규모가 실재하는데도 0건이 나온 경우 "수요 없음"이 아니라 "검색방법의 한계"일 수 있다. 과거 세션(`legacy/2026-07-02-indiehacker-blank-slate/`)에서 회원 186,357명짜리 r/arduino 커뮤니티가 WebSearch 0건이라는 이유만으로 후보에서 최종 탈락했는데, 정작 이 재조사 규칙이 실행되지 않은 채 판정이 확정된 규칙2 위반이었다.
-
-### 규칙 3 — 모든 자료의 최신성·유효성을 현재 날짜와 대조해 검증한다
-
-`date +%F`로 오늘 날짜를 먼저 확인한다(하드코딩 금지). 12개월 이내 자료 우선, 12개월 초과 시 "오래됨" 표시 + 내용이 여전히 유효한지 별도 확인. 발행일 미상은 "날짜 미상" 표시 + 신뢰도 하향. 인용 시 `(출처, YYYY-MM, 최신/오래됨/날짜 미상)`을 함께 표기한다.
-
-### 규칙 4 — 매 페이즈 종료 시 적대적 검증 에이전트를 실행하고, PASS 전까지 다음 페이즈로 넘어가지 않는다
-
-**실행 방법**: 반드시 새 general-purpose 에이전트로 띄운다(fork 금지 — fork는 원래 대화의 컨텍스트와 확증편향을 물려받아 "셀프 통과"를 시킨다). 검증 프롬프트에 합격 기준을 낮추는 문장("1차니까 완화해도 된다" 등)은 절대 넣지 않는다 — 이는 fork 금지와 동일한 편향을 프롬프트로 재주입하는 것이다. 검증자는 합격시키는 자가 아니라 **떨어뜨리는 자**다.
-
-**적대적 검증 체크리스트(§4-2, 리서치용 11개 항목)**: ①목적 달성도(하위 목표별 달성/부분/미달) ②근거 최신성(12개월 이내 출처인가) ③표본 적합성(타깃 ICP에서 나온 데이터인가) ④표본 크기(세그먼트당 독립 on-ICP 데이터포인트 5개 이상 — 단, "청중이 원래 조용한 vertical"로 판단되면 구인공고·애널리스트 리포트·RFP·G2/Capterra 같은 비-포럼성 근거로 대체 가능, 단 "왜 조용한지" 근거 명시 필수) ⑤데이터 독립성(동일 스레드/모집공고에 대한 복수 응답은 독립 DP 1개로만 침, 벤더 자기 홍보는 카운트 제외) ⑥시장 규모(잠재고객 수·시장 $규모를 숫자로 추정했는가) ⑦경쟁사 깊이(이름 확인만으론 부족, 핵심기능·가격·실제 트랙션까지) ⑧확증편향/반대신호(가설을 반증하는 증거를 능동적으로 찾았는가) ⑨출처 추적성(모든 주장이 URL·인용문으로 추적 가능한가) ⑩갭 명시(1차 조사가 필요한 갭이 솔직히 표기됐는가) ⑪절차 준수(명시된 순서를 실제로 따랐는가 — progress.md 타임스탬프로 실행 순서 재구성해 확인).
-
-**명세·인사이트 등 설계 산출물 검증(§4-2B, 8개 항목)**: 리서치가 아닌 산출물(차별점 인사이트, 제품 명세 등)은 ①근거 추적성 ②가정 명시 ③tech-push 색출(고객이 원한 적 없는 기능 적발) ④결과(outcome) vs 메커니즘 자랑 ⑤가격 정합성(데스크로 확인된 WTP 범위 안인가) ⑥범위 적정성(시장규모·1인 리소스 대비 과대하지 않은가) ⑦반증(틀리는 시나리오를 능동적으로 찾았는가) ⑧측정 가능성(성공기준이 측정 가능한가)을 본다.
-
-**판정(§4-3)**: PASS 또는 FAIL 이진 판정만 존재한다. **"조건부 PASS"는 금지** — "PASS, 단 N개를 먼저 처리할 것"은 그 N개가 데스크 리서치로 가능하면 FAIL이다. PASS는 메울 수 있는 결함이 0개일 때만(단, WTP 실측·트리거 이벤트처럼 1차 조사로만 해결 가능한 비가역 갭은 명시적으로 문서화된 한 PASS를 막지 않는다).
-
-**피드백 루프(§4-4)**: FAIL이면 보강 후 재검증, 각 라운드(판정·결함·수정 내역)를 세션 synthesis 파일에 기록. PASS 나올 때까지 반복. **게이트(§4-5)**: PASS(꼬리표 0개) 없이는 사용자에게 다음 페이즈 진입을 요청할 수 없다. 검증 결과는 축소·재해석·격하 없이 사용자에게 그대로 전달한다.
-
-**내용 검증 vs 문서 정합성 검증 구분(§4-6)**: 규칙4는 원래 "산출물의 **내용**이 맞는가"(Tier A: 근거 최신성·표본 적합성·확증편향·출처 추적성 등)를 검증하는 것이다. 반면 살아있는 계획/추적 문서(예: 세션 중 계속 편집되는 phase-plan)가 **스스로와 모순 없는지**(Tier B)는 완전히 다른 검증 대상이다 — 대상이 계속 편집되는 문서인 한 "완벽한 자기정합성"은 계속 후퇴하는 목표가 될 수 있다. **Tier A는 라운드 상한 없이 PASS까지 반복**하지만, **Tier B는 최대 2~3라운드로 상한**을 두고, 그 이상 같은 유형의 결함(같은 사실이 여러 문서에 서술돼 한쪽만 갱신되는 패턴)이 반복되면 즉시 **구조적 조치**(사실별 SSOT 파일 지정, 진행상태는 progress.md에만 서술)로 종결한다. 예방책은 계획/추적 문서를 처음 만들 때부터 SSOT 원칙을 적용하는 것이다.
-
-### 규칙 5 — 서브 에이전트·브라우저 자동화 작업은 반드시 파일 백업 + 실시간 현황 기록을 강제한다
-
-**적용 대상**: `Agent` 도구로 서브 에이전트를 띄울 때(종류 불문), `browsermcp`/Playwright MCP로 브라우저를 조작할 때, 위 도구를 조합한 모든 멀티스텝 자동 조사.
-
-**각 서브 에이전트/세션에 반드시 지시할 2가지**:
-1. **조사 내용 파일 백업(raw 보존)**: 스크랩한 본문·스냅샷·추출 데이터·인용문·출처 URL·접근 날짜를 즉시 파일로 저장한다(`<세션>/raw/<출처>/<YYYY-MM-DD>/<페이지>.md`). 응답으로만 반환하고 끝내지 않는다. 한 페이지 확보할 때마다 append로 저장 — "다 끝나고 한 번에 저장" 금지.
-2. **실시간 작업 현황 md 업데이트(progress log)**: 세션마다 `progress.md` 1개를 두고, 각 단계 착수/완료 시점에 즉시 갱신한다. 최소 항목: 무엇을·언제·상태(착수/완료/실패)·산출물 파일 경로.
-
-**오케스트레이터의 의무**: 서브 에이전트 프롬프트에 위 두 지시를 문장으로 명시(백업 경로·progress 파일 경로 포함)하고, 종료 후 실제로 생성·갱신됐는지 직접 확인한다. 없으면 미완료로 간주. 병렬 에이전트는 서로 다른 백업 경로/progress 파일을 배정한다. **게이트**: raw 백업과 progress 기록이 없는 산출물은 신뢰할 수 없는 산출물로 취급하며, 규칙4 §4-2-9(출처 추적성)에서 자동 FAIL 사유가 된다.
-
-**5-5. 재료 추적표**: 여러 단계로 나뉘는 리서치에서는 각 단계가 끝날 때, 그 단계가 수집한 데이터 소스(스윕 결과, 후보 목록 등)를 전부 나열하고 "다음 단계 입력으로 실제로 넘어갔는가(Y/N)"를 표로 기록한다:
-
-```
-| 이 단계에서 수집한 재료 | 개수 | 다음 단계에 실제로 넘겼나? | 안 넘겼다면 사유 |
-|---|---|---|---|
-| Meta Trends 카드 (9섹션) | 83 | N | ← 방치, 즉시 눈에 띄어야 함 |
-```
-
-"N"인데 사유가 없으면 그 자체로 §4-2-11(절차 준수) 자동 FAIL 사유다. 배경: 과거 세션에서 Meta Trends 83개 카드(그중 "MLOps Toolchain" 등 스킬 적합성 높은 항목 포함)를 raw 파일로 저장까지 했지만 Stage 1 사전컷 입력 목록에 안 들어가 방치됐고, 규칙4 검증을 10라운드 돌렸음에도 "산출물이 사실인가"만 확인했지 "수집한 것 중 빠진 게 있는가"는 아무도 확인하지 않아 끝까지 못 잡았다.
-
-**5-6. 백그라운드 에이전트 상태 확인**: `Agent` 도구로 띄운 비동기 서브에이전트의 `agentId`는, 완료 알림을 받기 전까지 유효한 미해결 항목으로 취급한다. "지금 돌고 있는 작업이 있나" 질문을 받으면 아직 완료 알림을 못 받은 모든 `agentId`에 대해 `TaskOutput(task_id=<agentId>, block=false)`를 직접 호출해 확인한다. **파일 최근 수정시각이나 TaskList는 백그라운드 에이전트 실행 여부의 대용 지표가 아니다** — 과거 세션에서 이 둘만 보고 "작업 없음"이라 답했는데 실제로는 에이전트가 224회 도구 호출을 하며 계속 실행 중이었던 사고가 있었다.
-
-### 규칙 6 — 도구별 작업 프로세스 (Exploding Topics · SparkToro)
-
-도구별 세부 절차는 아래 "Exploding Topics 스킬"·"SparkToro 스킬" 절에서 다룬다. 특히 **규칙 6-3(백지상태 인디해커용 통합 워크플로우)**이 핵심인데 요지는:
-
-- 진입 경로를 **입구 A**(업계 힌트 전혀 없음 → ET Stage 0 Sweep + Method E 부트스트랩 경쟁사 인접 틈새), **입구 B**(막연한 업계 힌트 있음 → 고통 먼저 찾고 스킬 매칭은 나중, tech-push 방지), **입구 C**(니치 딥테크 스킬 있음 → 해당 스킬의 오픈소스 프로젝트 GitHub 이슈·전용 커뮤니티·소프트웨어 전용 배포 생태계 리뷰를 1차 소싱 채널로) 세 갈래로 나누고, 해당하는 만큼 **동시에** 연다.
-- **공통 다운스트림**: (0) 스킬적합성 사전 게이트(무작위 3개 후보 뽑아 "이 사람만의 특정 강점을 살리는가" 확인, 2개 이상이 "아무나 가능"이면 경고) → (1) 상호 역검증(SparkToro발 후보는 ET로, ET발 후보는 웹서치로 교차확인) → (2) 조기 킬러게이트 Method D(펀딩 $10M+ 경쟁사·빅테크 로드맵 겹침을 **DP헌팅보다 먼저** 확인, 킬 조건 성립 시 그 자리에서 즉시 종결 — 단 킬 대상은 "이 각도"이지 "오디언스 전체"가 아니므로 다른 각도가 남아있는지 최소 1줄은 검토) → (2-1) Stage 2/3 스코프 확정 전 `opportunity-evaluation.md` 루브릭 전체와 대조하는 **스코프 대조표** 작성 필수 → (3) 통과 후보만 정식 ET Depth Ladder 진입 → (4) 채널 전략 연결 → (5) 규칙4를 SparkToro 발굴 단계에도 동일 적용 → (6) 실패 피드백 루프.
-- **후보 소싱 전 필수 사전 체크**: 이미 알고 있는 미해결 방법론적 갭이 있으면, (a) 먼저 해소하거나 (b) 영향받는 후보에 편향 위험 태그를 달고 우선순위를 낮춘 뒤 진행한다 — 갭을 알면서 아무 조치 없이 비싼 본조사에 착수하는 것은 금지.
-
----
-
-## Exploding Topics(ET) 스킬 — 트렌드 발굴 도구 매뉴얼
-
-`.claude/skills/exploding-topics/SKILL.md`(+ `references/opportunity-evaluation.md`, `playwright-recipes.md`, `pro-site-map.md`, `pro-data-fields.md`, `pro-buttons-and-filters.md`). "exploding topics", "트렌드", "trending startups" 등의 키워드로 자동 로드된다.
-
-이 스킬은 ET 앱 조작법이 아니라 **"ET를 쓸 때 사람이 흔히 저지르는 두 가지 실수를 막는 절차"**로 설계됐다: ①한 구역(exploding × 고volume × AI × VC펀딩)만 훑고 "다 봤다"고 착각하는 것, ②Volume·Growth 두 숫자만 보고 나머지 4개 지표와 수요/리스크 체크를 생략하는 것.
-
-**핵심 원칙**: ET는 **관심도·경쟁·자본(공급 측)**만 보여줄 뿐 **지불의사(수요 측)**는 절대 못 보여준다. ET에서 나온 모든 판단은 공급 측 신호로만 취급하고, 수요 검증은 항상 ET 밖(WebSearch)에서 한다.
-
-### Depth Ladder(깊이 사다리) — §4
-
-| 단계 | 몇 개를 보는가 | 얼마나 깊게 보는가 |
-|---|---|---|
-| 0. Sweep | 수백 개 | 행(Volume·Growth·Type)만 훑기 — 20개 카테고리 전부, Pass A(exploding·고volume·brands, 회피용)/Pass B(regular·저volume·non-brands, 기회탐색용) 둘 다. Meta Trends 전 섹션도 스윕해 서브트렌드를 후보 리스트에 feed |
-| 1. Triage | 수백→수십 | 5개 지표(Growth·Speed·Seasonality·Volatility·Sentiment) + Forecast로 기계적 컷 |
-| 2. Mid-dive | 수십→~10 | Channel Breakdown(스크린샷 필수, DOM에 없음)·Related Trends(snapshot)·15년 타임프레임·경쟁사 1차 확인 |
-| 3. Deep-dive | ~10→3~5 | 전체 스코어링 + 리스크게이트 + 수요크로스체크(WebSearch) + 바텀업 시장규모 + 핸드오프 |
-
-각 단계 종료 시 규칙4 적대적 검증 게이트를 통과해야 다음 단계 진입 가능하다. **Pass B 비중 강제 규칙**: Stage 1 Triage로 넘기는 후보 목록에서 Pass B 출신이 최소 40% 이상을 차지하도록 강제한다 — "성장률이 화려하지 않다"는 이유로 자동 탈락시키지 않는다(화려한 성장률=ET 패러독스=이미 크라우디드일 수 있음).
-
-### 함정(Trap) 목록 — §2
-
-ET Paradox(exploding=이미 크라우디드), 단일회사 착시("+8500%"가 카테고리가 아니라 회사 1곳의 성장), 헤드라인 숫자 유혹(TikTok $64B이지만 실제 지불자는 1~5%), 공급측 사각지대(ET는 관심만 보여줄 뿐 WTP는 못 봄), GT 정규화 함정(Google Trends는 0-100 상대 스케일), AI 부풀림 볼륨(LLM 키워드 스팸 PBN이 검색량 조작), 미디어 보도 착시(언론이 만든 관심을 실수요로 착각), 지역/투자자 호기심 스파이크(구매자 없이 벤더·투자자만 검색).
-
-### 리스크 게이트(§6) — Stage 2 진입 전에 실행
-
-블랙스완 5항목(①한 플랫폼에 매출 70%+ 의존 ②빅테크 로드맵 겹침 ③EU AI Act 금지목록 ④의존 API 가격인상 시 마진 ≤0 ⑤의존 AI모델 폐기 리스크) 중 하나라도 해당하면 자동 거부 — 단, 전체 세그먼트가 아닌 부분(예: 엔터프라이즈 슬라이스만)에만 겹치면 부분 히트로 점수에 캐션만 반영한다. 이후 API 의존도·규제 분류·방어력(Motte-and-Bailey: "코드는 더 이상 모트가 아니다")을 채점한다.
-
-### 도구 제약
-
-브라우저는 **Playwright MCP만**(browsermcp 금지 — ET가 크로스오리진 iframe 구조라 `browser_snapshot`이 필요). URL은 `ko.semrush.com/app/exploding-topics/` 밖으로 절대 안 나간다(공개 마케팅 사이트 explodingtopics.com 사용 금지). **URL을 절대 지어내지 않는다** — 슬러그에 랜덤 대소문자 접미사가 붙어 이름만으로 추측하면 404가 나며, 404는 "토픽이 사라졌다"는 증거가 아니라 실제 카테고리/리스팅 페이지에서 재확인이 필요하다는 뜻이다.
-
-세부 스코어링 공식(§1 가중치: WTP 25%·유통 20%·경쟁공백 20%·1인개발적합성 15%·타이밍 10%·페인빈도×강도 10%, 감점요인 포함), T-Score(§3), 리스크게이트 전체(§5), 수요크로스체크(§6), 시장규모 화이트리스트(§7), 딥다이브 전용 프레임워크(§8: PMF 4신호·과금모델 등)는 `references/opportunity-evaluation.md`에 있다. **이 문서는 딥다이브 스코프를 짜기 전 반드시 다시 Read해야 한다** — 과거 세션에서 SKILL.md 요약 기억만으로 스코프를 재구성했다가 유통전략·1인개발적합성의 구조적 모트·타이밍·리스크게이트 전체가 통째로 빠진 사고가 있었고, 이게 CLAUDE.md 규칙6-3 "2-1"(스코프 대조표 의무화)의 배경이다.
-
----
-
-## SparkToro 스킬 — 오디언스(청중) 리서치 도구 매뉴얼
-
-`.claude/skills/sparktoro/SKILL.md`(+ `references/mcp-tools.md`, `data-fields.md`, `site-map.md`, `buttons-and-filters.md`, `playwright-recipes.md`). SparkToro는 "이런 사람들이 어떤 웹사이트/팟캐스트/유튜브/서브레딧/검색어를 쓰는지"를 알려주는 오디언스 리서치 도구다. 데이터 출처는 익명화 클릭스트림(Datos 1000만+ 기기 패널)·구글 SERP(MarketMuse)·공개 소셜 프로필 세 가지.
-
-### 제외 데이터 — AI가 생성한 것은 절대 쓰지 않는다
-
-| 제외 대상 | 도구/위치 | 이유 |
-|---|---|---|
-| AI Prompt Topics | `get_prompts`, `/prompts` | 실제 검색어를 AI에게 넣어 "그럴듯한 프롬프트"를 생성한 것 — 누가 실제로 타이핑한 걸 관찰한 게 아님 |
-| Brands | `get_brands` | 앱 안 어디에도 대조할 리포트 페이지가 없는 순수 AI 추론 점수 |
-| AI Insights Summary | Overview → "View insights" | SparkToro 스스로 "AI-generated insights"라고 라벨링 |
-
-추가로 `get_bio_keywords`/`get_search_keywords`/`get_podcasts`는 첫 호출 시 내부적으로 OpenAI를 호출하는데 정확한 처리 내용이 문서화돼 있지 않아 **호출 금지**, 대신 같은 데이터를 보여주는 Playwright 페이지(`/bio-keywords`, `/keywords`, `/podcasts`)를 직접 읽는다.
-
-### 두 가지 도구 경로 — MCP vs Playwright, 서로 대체 불가
-
-| 기능 | 경로 |
-|---|---|
-| 리포트 생성/조회, TAM, 인구통계(일부 제외), 웹사이트, 언론, 유튜브, 소셜, Reddit, 7개 플랫폼 카테고리 | **MCP**(`mcp__sparktoro__*`) |
-| Lists, Projects, Hidden Gems, Skills & Education, 이메일 Import, 인앱 Take Action | **Playwright만**(MCP에 도구 자체가 없음) |
-| Bio/Profile Terms, Keywords, Podcasts | **Playwright만**(위 OpenAI 호출 우려) |
-| AI Prompt Topics, Brands, AI Insights | **둘 다 금지** |
-
-### 리포트 생성 금지 (규칙 6-2)
-
-**신규 리포트 생성(`create_report`)과 무료 예시 리포트 사용 둘 다 원칙적으로 금지**된다:
-1. 유료 플랜도 월 리포트 생성 개수가 매우 제한적(Personal=월 4개, Business=월 25개)이라 쿼터 낭비를 막기 위해.
-2. Help Hub 무료 예시 리포트는 오디언스 프롬프트가 고정돼 있어 우리가 찾는 세그먼트와 일치하는지 사전 검증이 불가능하다 — 실제로 "규제산업·거버넌스" 오디언스를 조사하려던 태스크가 "캐나다 IT 네트워크 보안 담당자" 리포트를 조사하고 있었던 사고가 있었다("둘 다 IT업계"라는 표면적 공통점 외엔 핵심 축이 없었음).
-
-대신 오디언스 조사는 **customer-research/competitor-profiling 스킬 방식(WebSearch 기반)**으로 하고, `list_reports`/`get_quota`처럼 쿼터를 소진하지 않는 조회성 도구만 자유롭게 쓴다. 두 금지 모두 사용자가 건별로 명시 승인한 경우에만 예외가 허용된다.
-
-### 인터페이스 우선순위 (규칙 6-2)
-
-MCP를 기본으로, Playwright는 MCP가 못 하는 기능에만 fallback으로 쓴다(browsermcp 금지). 오디언스는 "사람"으로 묘사(직업·행동·인구통계)하지 토픽으로 주지 않는다. `location`은 국가코드(us/ca/uk)만 받고 주/도시는 자연어 prompt 안에 넣는다.
-
----
-
-## `.claude/settings.json` — 훅(Hooks): CLAUDE.md 규칙을 기계적으로 강제하는 장치
-
-**훅이란**: Claude Code가 특정 이벤트(예: "파일을 수정하려는 순간", "이번 턴이 끝나는 순간")마다 자동 실행하는 셸 스크립트/에이전트 프롬프트다. CLAUDE.md는 "이렇게 하라"는 **글**이라 깜빡할 수 있지만, 훅은 **코드**라서 조건에 맞으면 무조건 실행되고, 스크립트가 `exit 2`를 반환하면 그 Edit/Write 자체가 **강제로 차단**된다. CLAUDE.md가 "부탁"이라면 훅은 "관문"이다.
-
-### PreToolUse 훅 4종 (`.claude/hooks/*.sh`) — Edit/Write 시도 시마다 실행
-
-| 훅 파일 | 감시 대상 파일 | 강제하는 규칙 | 차단 조건 |
-|---|---|---|---|
-| `gaps-retry-gate.sh` | `gaps.md` | 규칙2(browsermcp 재조사) | 새 미해결(`- [ ]`) 항목을 추가하려는데, "재시도 실패" 기재 없이 미해결로 남은 기존 항목이 이미 5개 이상이면 차단 |
-| `progress-timestamp-gate.sh` | `progress.md` | 규칙5("즉시 갱신") | 기록하려는 타임스탬프가 실제 현재 시각과 15분 이상 차이 나면 차단("(회고 기록)" 명시 시 예외) |
-| `dp-evidence-gate.sh` | `candidates.md` | 규칙4 §4-2-4(독립 DP 5개) | HOLD/REJECT 등 스코어 밴드 판정을 새로 적으려는데, 같은 편집 안의 서로 다른 출처 도메인이 5개 미만이면 차단(명시적 예외 태그 있으면 통과) |
-| `stage2-3-scope-gate.sh` | `candidates.md` | 규칙6-3 "2-1"(스코프 대조표) | Stage2/3 딥다이브 스코프를 새로 선언하는 편집(헤딩에서만 매칭)인데 "스코프 대조표" 문구 + WTP·유통·1인개발적합성·타이밍·리스크게이트·과금 키워드가 없으면 차단 |
-
-4개 훅 전부 파일 경로 패턴으로 자기가 관여할 편집인지 먼저 판단하고, 아니면 즉시 `exit 0`(통과)한다. 스크립트 주석에 스스로 명시하듯, 이들은 **키워드/도메인 존재 여부만 확인하는 조악한 프록시**이지 내용의 실제 타당성까지는 보지 못한다 — 그 몫은 아래 Stop 훅과 규칙4의 사람(에이전트) 검증이 담당한다.
-
-### Stop 훅(agent 기반) — 이번 턴이 끝날 때마다 실행
-
-셸 스크립트가 아니라 **`type: "agent"` 훅**으로, 매 턴 종료 시 별도의 작은 에이전트를 띄워 세션 파일이 이번 턴에 수정됐는지 먼저 확인하고, 관련 없으면 즉시 `{"ok": true}`로 끝낸다(비용 최소화). 수정됐다면 그 세션의 `candidates.md`/`progress.md`/`gaps.md`를 읽고 아래 3가지를 점검한다:
-
-1. **소스 방치 체크**: 수집했다고 기록된 데이터 소스 중 이후 어떤 단계에서도 재언급되지 않고 방치된 게 있는가(규칙5-5).
-2. **스킬적합성 체크**: 생존 후보들의 "1인개발 적합성" 근거가 사용자의 실제 구체적 스킬셋과 연결되는가, 아니면 "아무나 만들 수 있다"는 일반론에 그치는가.
-3. **스코프-루브릭 대조 체크**: Stage2/3 스코프를 선언했다면, 스코프 대조표가 형식적("Y"만 찍고 실질적 근거 없음)이 아니라 실질적인가.
-
-셋 중 하나라도 문제가 있으면 `{"ok": false, "reason": "..."}`를 반환해 다음 턴에 수정하도록 강제한다.
-
-**한계**: `type: "agent"` 훅은 Claude Code 공식 문서상 실험적(experimental) 기능이며, `Stop` 이벤트는 매처(matcher)를 지원하지 않아 리서치와 무관한 턴에도 항상 발동한다(그래서 훅 프롬프트 첫머리에서 자체적으로 조기 종료하도록 설계됨). 이 훅은 **보조 안전망**이지 CLAUDE.md 규칙 5-5·6-3 "0. 스킬적합성 사전 게이트"를 대체하지 않는다.
-
-### 훅 계층 정리
-
-| 위반 유형 | 잡는 장치 | 깊이 |
-|---|---|---|
-| 미해결 gaps 방치하고 새 것만 추가 | `gaps-retry-gate.sh` | 기계적, 즉시 차단 |
-| progress.md 시각 조작 | `progress-timestamp-gate.sh` | 기계적, 즉시 차단 |
-| 근거 부족한 채로 HOLD/REJECT 판정 | `dp-evidence-gate.sh` | 기계적, 즉시 차단 |
-| 딥다이브 스코프 짤 때 루브릭 재확인 누락 | `stage2-3-scope-gate.sh` | 기계적, 키워드 존재만 확인 |
-| 수집 자료 방치 / 스킬 부적합 후보 생존 / 대조표가 형식적 | Stop 훅 | 매 턴 종료 시 에이전트가 내용까지 판단 |
-| 산출물 내용 자체가 부실(근거 최신성·표본·확증편향 등) | CLAUDE.md 규칙4 — 별도 에이전트 PASS/FAIL 판정 | 가장 깊음, 라운드 상한 없음(Tier A) |
-
-훅으로 갈수록 "빠르고 얕은 기계적 체크", 규칙4 적대적 검증으로 갈수록 "느리지만 깊은 판단"인 계층 구조다.
-
-**설정 위치**: `.claude/settings.json`(프로젝트 공유, git 추적) — 팀 전체에 적용된다. 새로 추가된 훅이 실제로 반영되려면 `/hooks` 메뉴를 한 번 열거나 세션을 재시작해야 할 수 있다.
-
----
-
-## `.claude/skills/` — 마케팅 스킬 47종
-
-`ab-testing`부터 `video`까지, 마케팅 업무 전 영역(광고·카피·CRO·이메일·SEO·프라이싱·리퍼럴 등)을 커버하는 스킬 모듈. `exploding-topics`·`sparktoro`는 트렌드/오디언스 리서치 전용 스킬로 CLAUDE.md 규칙6과 직접 연동된다. 출처·버전은 `skills-lock.json`에 잠겨 있다(대부분 `coreyhaines31/marketingskills` 저장소 기준).
-
-## `.mcp.json` — 연동 MCP 서버
-
-| 서버 | 용도 |
-|---|---|
-| `sparktoro` | 오디언스 리서치 (HTTP, `mcp.sparktoro.com`) |
-| `browsermcp` | 브라우저 재조사(규칙2), 사용자 익스텐션 활성화 필요 |
-| `playwright` | Exploding Topics Pro 조작 전용(규칙6-1), 영구 프로필 `.playwright-mcp/`(git 추적 제외) |
-
-## 실제 세션 폴더 예시 (증거)
-
-`2026-07-05-solopreneur-operating-practices/`:
-```
-gaps.md                                    ← 규칙1의 미해결 체크리스트
-progress.md                                ← 규칙5의 실시간 진행 기록
-raw/axis1-workflow-ai-automation.md        ← 규칙5의 raw 백업 (조사 주제별로 분리)
-raw/axis2-customer-acquisition-distribution.md
-raw/axis3-decision-validate-to-pivot.md
-raw/axis4-ops-infra-solo-boundary.md
-raw/axis5-revenue-cashflow-failure.md
-raw/rule4-fix-notes.md                     ← 규칙4 검증 라운드에서 나온 수정 이력
-```
-
-`2026-07-03-shotgun-painpoints/raw/`는 규칙6-3의 단계가 폴더명으로 그대로 남아있다: `et-sweep`(ET 스윕 결과) → `methodd-*`(Method D 킬러게이트 결과) → `stage3-c01-carveout` 등(Stage 3 딥다이브별 폴더) → `product-spec-c*`(최종 제품 스펙). 즉 이 구조는 이론이 아니라 매 세션마다 실제로 반복 생성되며 운영되는 하네스다.
-
-## 전체가 맞물리는 흐름 (한 세션의 처음부터 끝까지)
-
-1. 사용자가 리서치 요청 → CLAUDE.md 자동 로드, 규칙1~6 적용.
-2. "exploding topics"/"SparkToro" 언급 → 해당 Skill 로드, 도구별 세부 절차 적용.
-3. 서브 에이전트/브라우저로 조사 → 규칙5에 따라 raw 파일 + progress.md 실시간 기록 의무.
-4. 접근 실패 자료 → 규칙1 체크리스트(gaps.md) 기록 → 규칙2에 따라 browsermcp로 순차 재조사.
-5. candidates.md 편집 시도 → 4개 PreToolUse 훅이 자동 개입해 형식적 결함 즉시 차단.
-6. 페이즈 종료 시 → 규칙4에 따라 완전히 새로운 에이전트로 PASS/FAIL 판정 → FAIL이면 보강 후 재검증 반복.
-7. 매 턴 종료 시 → Stop 훅이 방치 자료·스킬부적합 후보·형식적 대조표를 자동 점검.
-8. 규칙4 PASS가 나와야만 → 사용자에게 다음 단계 진입을 요청.
-
-한 문장으로 요약하면: **착한 의도의 글(CLAUDE.md)만으로는 과거에 실제로 사고가 났었기 때문에, 사고가 난 지점마다 기계적 관문(훅)을 추가로 박아서, 같은 실수를 두 번 반복하지 못하게 만든 시스템**이다.
-
-## 시작하기
-
-새 리서치 작업을 시작하려면 CLAUDE.md의 관련 규칙을 먼저 읽고, 프로젝트 루트에 `<YYYY-MM-DD>-<주제>/` 폴더를 만들어 `progress.md`/`candidates.md`/`gaps.md`를 SSOT 원칙에 따라 분리해 시작한다.
+세션 폴더는 `sessions/` 하위가 아니라 저장소 루트에 날짜별로 직접 생성됩니다. `2026-07-03-shotgun-painpoints/raw/`에는 `et-sweep`, `methodd-*`, `stage3-*`, `product-spec-*` 등 단계별 폴더가 남아 있습니다.
+
+## 요구사항 및 주의사항
+
+- **환경**: Claude Code에서 사용하는 구성을 전제로 합니다. 훅 스크립트는 `bash`·`jq`를 사용하고, `progress-timestamp-gate.sh`는 GNU `date -d`를 사용합니다.
+- **MCP 실행**: `browsermcp`와 `playwright` 서버는 `npx`로 실행되므로 Node.js/npx가 필요합니다. `playwright`는 `--browser chrome` 옵션을 사용합니다. `browsermcp`는 사용자가 브라우저 익스텐션을 직접 활성화해야 합니다.
+- **git 추적 제외**: `.claude/settings.local.json`(개인 설정)과 `.playwright-mcp/`(브라우저 프로필·쿠키·토큰)는 `.gitignore`에 등록되어 있으므로 커밋하지 않습니다.
+- **Stop 훅 경로 불일치**: `.claude/settings.json`의 Stop 훅 프롬프트는 `sessions/*/` 경로를 언급하지만, 실제 세션 폴더는 저장소 루트의 `<YYYY-MM-DD>-<주제>/`에 생성됩니다.
+- **훅의 한계**: PreToolUse 훅 4종은 파일 경로와 키워드·도메인 개수만 확인하는 프록시이며, 내용의 실제 타당성은 규칙 4 적대적 검증과 Stop 훅이 보조합니다.
+- **도구 경계**: Exploding Topics 작업은 Playwright MCP만 사용하고 `https://ko.semrush.com/app/exploding-topics/` 밖으로 나가지 않습니다. SparkToro는 `create_report`와 Help Hub 무료 예시 리포트 사용이 원칙적으로 금지되며, 두 금지 모두 사용자 명시 승인이 있을 때만 예외입니다.
+- **스킬 출처**: 대부분의 마케팅 스킬은 `coreyhaines31/marketingskills`에서 가져왔으며 출처와 해시는 `skills-lock.json`에 기록되어 있습니다.
